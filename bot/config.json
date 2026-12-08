@@ -1,0 +1,59 @@
+{
+  "fund_name": "Aurelia Quant II",
+  "fund_subtitle": "Motor Institucional Multi-Factor · 1.000 Activos Globales · Capital Inicial 1.000 € · Comisión 1 €/op",
+  "currency": "EUR",
+  "initial_capital": 1000.0,
+  "commission_per_trade": 1.0,
+  "strategy": {
+    "min_order_eur": 140.0,
+    "target_position_eur": 195.0,
+    "max_position_weight_pct": 24.0,
+    "max_open_positions": 5,
+    "max_per_sector": 1,
+    "allow_add_to_existing": false,
+    "max_trades_per_run": 2,
+    "max_annualized_vol_pct": 42.0,
+    "min_rsi": 38.0,
+    "max_rsi": 66.0,
+    "min_trend_r2": 0.35,
+    "min_alpha_score": 0.45,
+    "atr_trailing_multiplier": 2.8,
+    "min_trailing_stop_pct": 5.0,
+    "hard_stop_loss_pct": 8.5,
+    "min_hold_hours_for_signal_exit": 72,
+    "rebuy_cooldown_hours": 168,
+    "regime_exposure_caps": {
+      "BULL": 0.96,
+      "CAUTIOUS": 0.65,
+      "BEAR": 0.45
+    },
+    "safe_haven_tickers": ["GLD", "IAU", "IEF", "SHY", "TLT"],
+    "factor_weights": {
+      "risk_adj_momentum": 0.40,
+      "trend_smoothness": 0.25,
+      "relative_strength": 0.20,
+      "entry_timing": 0.15
+    }
+  },
+  "rss_feeds": [
+    {
+      "name": "Yahoo Finance",
+      "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=SPY,QQQ,AAPL,MSFT,NVDA,GLD,TLT,BTC-USD&region=US&lang=en-US"
+    },
+    {
+      "name": "MarketWatch",
+      "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories"
+    },
+    {
+      "name": "Investing.com ES",
+      "url": "https://es.investing.com/rss/news.rss"
+    },
+    {
+      "name": "Expansión Mercados",
+      "url": "https://e00-expansion.uecdn.es/rss/mercados.xml"
+    }
+  ],
+  "max_news_items": 35,
+  "top_screener_size": 60,
+  "max_history_snapshots": 4500
+}

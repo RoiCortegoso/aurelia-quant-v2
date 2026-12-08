@@ -1,0 +1,14 @@
+{
+  "snapshots": [
+    {
+      "timestamp": "2026-12-08T16:25:00Z",
+      "total_value": 1000.0,
+      "cash": 1000.0,
+      "positions_value": 0.0,
+      "benchmark_value": 1000.0,
+      "return_pct": 0.0,
+      "regime": "BULL"
+    }
+  ],
+  "trades": []
+}

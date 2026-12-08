@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T16:29:04Z",
+  "last_updated": "2026-12-08T16:31:51Z",
   "overall_sentiment": 0.029,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
@@ -7,7 +7,7 @@
     {
       "title": "Ecora Royalties en conferencia virtual: giro estratégico hacia el cobre",
       "source": "Investing.com ES",
-      "published": "2026-12-08T16:29:04Z",
+      "published": "2026-12-08T16:31:51Z",
       "link": "https://es.investing.com/news/transcripts/ecora-royalties-transicion-hacia-los-minerales-criticos-liderada-por-el-cobre-93CH-3950577",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -16,7 +16,7 @@
     {
       "title": "¿Por qué las acciones de Manchester United se disparan hoy?",
       "source": "Investing.com ES",
-      "published": "2026-12-08T16:29:04Z",
+      "published": "2026-12-08T16:31:51Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-manchester-united-se-disparan-hoy-93CH-3957709",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -25,7 +25,7 @@
     {
       "title": "Dermata Therapeutics se declara en quiebra y cesa operaciones",
       "source": "Investing.com ES",
-      "published": "2026-12-08T16:29:04Z",
+      "published": "2026-12-08T16:31:51Z",
       "link": "https://es.investing.com/news/sec-filings/dermata-therapeutics-se-declara-en-quiebra-y-cesa-operaciones-93CH-3957708",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -34,7 +34,7 @@
     {
       "title": "La acción Serie C de Atlanta Braves Holdings alcanza máximos históricos de 55,10 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-08T16:29:04Z",
+      "published": "2026-12-08T16:31:51Z",
       "link": "https://es.investing.com/news/company-news/la-accion-serie-c-de-atlanta-braves-holdings-alcanza-maximos-historicos-de-5510-dolares-93CH-3957707",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -43,7 +43,7 @@
     {
       "title": "Manchester United sube un 15% ante el interés saudí en una posible compra",
       "source": "Investing.com ES",
-      "published": "2026-12-08T16:29:04Z",
+      "published": "2026-12-08T16:31:51Z",
       "link": "https://es.investing.com/news/stock-market-news/manchester-united-sube-un-15-ante-el-interes-saudi-en-una-posible-compra-3957706",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -52,7 +52,7 @@
     {
       "title": "Guggenheim alcista en Airbnb y Booking, cauto con Expedia",
       "source": "Investing.com ES",
-      "published": "2026-12-08T16:29:04Z",
+      "published": "2026-12-08T16:31:51Z",
       "link": "https://es.investing.com/news/stock-market-news/guggenheim-alcista-en-airbnb-y-booking-cauto-con-expedia-3957703",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -61,7 +61,7 @@
     {
       "title": "VW fusionará su unidad de servicios financieros con su banco en 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-08T16:29:04Z",
+      "published": "2026-12-08T16:31:51Z",
       "link": "https://es.investing.com/news/stock-market-news/vw-fusionara-su-unidad-de-servicios-financieros-con-su-banco-en-2027-93CH-3957700",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -70,7 +70,7 @@
     {
       "title": "Avnet en la 55ª Conferencia Anual de Inversores Nasdaq en Londres: el crecimiento se amplía",
       "source": "Investing.com ES",
-      "published": "2026-12-08T16:29:04Z",
+      "published": "2026-12-08T16:31:51Z",
       "link": "https://es.investing.com/news/transcripts/avnet-en-la-55a-conferencia-anual-de-inversores-nasdaq-en-londres-el-crecimiento-se-amplia-93CH-3957699",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -79,7 +79,7 @@
     {
       "title": "Moomoo lanza operaciones en bolsa de EE.UU. los 7 días de la semana",
       "source": "Investing.com ES",
-      "published": "2026-12-08T16:29:04Z",
+      "published": "2026-12-08T16:31:51Z",
       "link": "https://es.investing.com/news/company-news/moomoo-lanza-operaciones-en-bolsa-de-eeuu-los-7-dias-de-la-semana-93CH-3957698",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -88,7 +88,7 @@
     {
       "title": "Citizens Financial en la conferencia de Goldman Sachs: el plan de crecimiento se consolida",
       "source": "Investing.com ES",
-      "published": "2026-12-08T16:29:04Z",
+      "published": "2026-12-08T16:31:51Z",
       "link": "https://es.investing.com/news/transcripts/citizens-financial-en-la-conferencia-de-goldman-sachs-el-plan-de-crecimiento-se-consolida-93CH-3957695",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -147,6 +147,15 @@
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "summary": "Goldman's institutional focus and JPMorgan's sprawling consumer footprint pull in opposite directions, and their valuation gap may tip the scales."
+    },
+    {
+      "title": "SPY And The 4% Rule: Your Start Year Decides",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T16:11:54Z",
+      "link": "https://www.trefis.com/stock/spy/articles/632217/does-the-4-rule-still-work-1-million-since-2000/2026-12-08?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "summary": "If you are retired or close to it, you have probably heard of the 4% rule. Take that share of your savings in the first year, raise the amount with prices after that, and the money should last a whole retirement. We t..."
     },
     {
       "title": "Nestlé’s Cyber Scare Comes With an $80 Million Question",
@@ -219,15 +228,6 @@
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "summary": "Shares of Marvell Technology are up about two-thirds since their March 12 close, far ahead of the roughly 9% the S&P 500 gained over the same months. That gain hides a sharp reversal: the stock soared into early June..."
-    },
-    {
-      "title": "Nvidia Is Down 45% From Its High. Is This Finally the Bottom?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T15:50:34Z",
-      "link": "https://www.tikr.com/blog/nvidia-is-down-45-from-its-high-is-this-finally-the-bottom?ref=yahoofinance&tlnk=yf-261208-r6hgh926&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "summary": "Key TakeawaysNvidia fell 5. 7% on Dec."
     },
     {
       "title": "‘AI is veering off course,’ Microsoft executive says. Why this warning is different.",

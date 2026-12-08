@@ -15,6 +15,8 @@
     tradeFilter: "ALL",
     tradeQuery: "",
     screenerQuery: "",
+    newsFilter: "ALL",
+    newsQuery: "",
   };
 
   const eurFmt = new Intl.NumberFormat("es-ES", { style: "currency", currency: "EUR", minimumFractionDigits: 2, maximumFractionDigits: 2 });
@@ -273,23 +275,101 @@
     }).join("");
   }
 
+  function renderBreakingAlerts() {
+    const bar = document.getElementById("breaking-alerts-bar");
+    const n = state.news;
+    if (!bar || !n) return;
+    const alerts = n.breaking_alerts || [];
+    const shock = Boolean(n.macro_shock_active);
+    if (!alerts.length && !shock) {
+      bar.hidden = true;
+      return;
+    }
+    bar.hidden = false;
+    bar.className = `breaking-bar${shock ? " shock" : ""}`;
+    const vetoes = n.vetoed_tickers || [];
+    const vetoTxt = vetoes.length ? ` · Vetos de compra activos: ${vetoes.join(", ")}` : "";
+    const headTitle = shock
+      ? `ALERTA DE SHOCK MACRO EN TIEMPO REAL (-15% exposición automática)${vetoTxt}`
+      : `ALERTAS CRÍTICAS DETECTADAS EN TIEMPO REAL (${alerts.length})${vetoTxt}`;
+
+    bar.innerHTML = `
+      <div class="breaking-head">
+        <span>${escapeHtml(headTitle)}</span>
+        <span class="mono">${n.total_headlines_scanned || 0} titulares analizados</span>
+      </div>
+      <div class="breaking-items">
+        ${alerts.slice(0, 4).map((a) => {
+          const href = a.link && /^https?:\/\//i.test(a.link) ? a.link : "#";
+          const tks = (a.matched_tickers || []).map((tk) => `<span class="ticker-chip">${escapeHtml(tk)}</span>`).join(" ");
+          return `<a class="breaking-link" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">
+            <span><strong>${escapeHtml(a.source)}:</strong> ${escapeHtml(a.title)} ${tks}</span>
+            <span class="mono muted" style="white-space:nowrap">${formatRelativeTime(a.published)}</span>
+          </a>`;
+        }).join("")}
+      </div>`;
+  }
+
   function renderNews() {
+    renderBreakingAlerts();
     const list = document.getElementById("news-list");
     const badge = document.getElementById("overall-sentiment-badge");
+    const sub = document.getElementById("news-telemetry-subtitle");
     const n = state.news;
     if (!n) return;
+
     const ov = Number(n.overall_sentiment || 0);
     badge.textContent = `${n.overall_sentiment_label || "Neutral"} (${ov >= 0 ? "+" : ""}${ov.toFixed(2)})`;
-    badge.className = `sentiment-summary-badge${ov >= 0.15 ? " positive" : ov <= -0.15 ? " negative" : ""}`;
-    const items = n.items || [];
-    if (!items.length) { list.innerHTML = `<p class="empty-state-text">Sin titulares todavía.</p>`; return; }
-    list.innerHTML = items.map((it) => {
+    badge.className = `sentiment-summary-badge${ov >= 0.18 ? " positive" : ov <= -0.18 ? " negative" : ""}`;
+
+    if (sub) {
+      const scanned = n.total_headlines_scanned || (n.items || []).length;
+      const srcs = n.sources_checked || 0;
+      const vetoes = (n.vetoed_tickers || []).length;
+      sub.textContent = `${scanned} titulares en tiempo real · ${srcs} fuentes activas · ${vetoes} vetos de riesgo`;
+    }
+
+    const allItems = n.items || [];
+    const filtered = allItems.filter((it) => {
+      if (state.newsFilter === "CRITICAL" && it.impact !== "CRITICAL" && it.impact !== "HIGH") return false;
+      if (state.newsFilter === "TICKERS" && !(it.matched_tickers && it.matched_tickers.length)) return false;
+      if (!["ALL", "CRITICAL", "TICKERS"].includes(state.newsFilter) && it.topic !== state.newsFilter) return false;
+      if (state.newsQuery) {
+        const hay = `${it.title} ${it.source} ${it.topic || ""} ${(it.matched_tickers || []).join(" ")}`.toLowerCase();
+        if (!hay.includes(state.newsQuery.toLowerCase())) return false;
+      }
+      return true;
+    });
+
+    if (!filtered.length) {
+      list.innerHTML = `<p class="empty-state-text">${allItems.length ? "Ningún titular coincide con el filtro." : "Sin titulares todavía."}</p>`;
+      return;
+    }
+
+    list.innerHTML = filtered.map((it) => {
       const s = Number(it.sentiment_score || 0);
       const href = it.link && /^https?:\/\//i.test(it.link) ? it.link : "#";
+      const impactBadge = it.impact === "CRITICAL"
+        ? `<span class="impact-chip">CRÍTICA</span>`
+        : it.impact === "HIGH"
+          ? `<span class="impact-chip high">ALTO IMPACTO</span>`
+          : "";
+      const topicChip = it.topic ? `<span class="topic-chip">${escapeHtml(it.topic)}</span>` : "";
+      const tickerChips = (it.matched_tickers || [])
+        .map((tk) => `<span class="ticker-chip">${escapeHtml(tk)}</span>`)
+        .join("");
+      const ageTxt = formatRelativeTime(it.published) || formatShortDate(it.published);
+
       return `<a class="news-item" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">
-        <div class="news-meta"><span>${escapeHtml(it.source)}</span><span class="mono">${formatShortDate(it.published)}</span></div>
+        <div class="news-meta">
+          <span>${escapeHtml(it.source)}</span>
+          <span class="mono">${escapeHtml(ageTxt)}</span>
+        </div>
         <h3 class="news-title">${escapeHtml(it.title)}</h3>
-        <span class="news-sent ${s >= 0.15 ? "positive" : s <= -0.15 ? "negative" : ""}">${escapeHtml(it.sentiment_label)} (${s >= 0 ? "+" : ""}${s.toFixed(2)})</span>
+        <div class="news-footer">
+          <div class="news-tags">${impactBadge}${topicChip}${tickerChips}</div>
+          <span class="news-sent ${s >= 0.18 ? "positive" : s <= -0.18 ? "negative" : ""}">${escapeHtml(it.sentiment_label)} (${s >= 0 ? "+" : ""}${s.toFixed(2)})</span>
+        </div>
       </a>`;
     }).join("");
   }
@@ -381,6 +461,13 @@
     }));
     document.getElementById("trade-search")?.addEventListener("input", (e) => { state.tradeQuery = e.target.value.trim(); renderTrades(); });
     document.getElementById("screener-search")?.addEventListener("input", (e) => { state.screenerQuery = e.target.value.trim(); renderScreener(); });
+    document.querySelectorAll(".news-filter-btn").forEach((b) => b.addEventListener("click", () => {
+      document.querySelectorAll(".news-filter-btn").forEach((x) => x.classList.remove("active"));
+      b.classList.add("active");
+      state.newsFilter = b.dataset.newsFilter || "ALL";
+      renderNews();
+    }));
+    document.getElementById("news-search")?.addEventListener("input", (e) => { state.newsQuery = e.target.value.trim(); renderNews(); });
 
     loadAllData();
     setInterval(() => { if (!document.hidden) loadAllData(); }, 60_000);

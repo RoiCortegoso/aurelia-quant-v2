@@ -22,11 +22,12 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 from typing import Any
 
-import feedparser
 import numpy as np
 import pandas as pd
 import requests
 import yfinance as yf
+
+from news_engine import gather_realtime_intelligence
 
 logging.basicConfig(
     level=logging.INFO,
@@ -665,9 +666,16 @@ def compute_trailing_stop_price(
     peak_price: float,
     atr_pct: float,
     strategy: dict[str, Any],
+    tightened: bool = False,
 ) -> float:
-    mult = float(strategy.get("atr_trailing_multiplier", 2.8))
-    min_trail_pct = float(strategy.get("min_trailing_stop_pct", 5.0))
+    mult = float(
+        strategy.get("crisis_atr_trailing_multiplier", 1.6)
+        if tightened
+        else strategy.get("atr_trailing_multiplier", 2.8)
+    )
+    min_trail_pct = float(
+        strategy.get("min_trailing_stop_pct", 5.0) * (0.6 if tightened else 1.0)
+    )
     hard_stop_pct = float(strategy.get("hard_stop_loss_pct", 8.5))
 
     trail_dist_pct = max(min_trail_pct, min(hard_stop_pct, atr_pct * mult))
@@ -680,7 +688,9 @@ def update_positions_valuation(
     portfolio: dict[str, Any],
     metrics_map: dict[str, dict[str, Any]],
     strategy: dict[str, Any],
+    news_vetoes: dict[str, str] | None = None,
 ) -> None:
+    vetoes = news_vetoes or {}
     positions_value = 0.0
     for pos in portfolio["positions"]:
         ticker = pos["ticker"]
@@ -699,7 +709,9 @@ def update_positions_valuation(
 
         atr_pct = float(pos.get("atr_14_pct", 2.0))
         prev_stop = float(pos.get("trailing_stop_price", 0.0))
-        new_stop = compute_trailing_stop_price(avg_price, peak_price, atr_pct, strategy)
+        has_alert = ticker in vetoes
+        pos["news_alert"] = vetoes.get(ticker)
+        new_stop = compute_trailing_stop_price(avg_price, peak_price, atr_pct, strategy, tightened=has_alert)
         # Trailing stop only ratchets UP, never down
         pos["trailing_stop_price"] = round(max(prev_stop, new_stop), 4)
 
@@ -764,8 +776,9 @@ def execute_trading_cycle(
     macro_regime: dict[str, Any],
     config: dict[str, Any],
     now_iso: str,
+    news_intel: dict[str, Any] | None = None,
 ) -> list[dict[str, Any]]:
-    """Execute institutional multi-factor portfolio rules with strict 1 EUR commission control."""
+    """Execute institutional multi-factor + real-time news rules with strict 1 EUR commission control."""
     strategy = config["strategy"]
     commission = round(float(config.get("commission_per_trade", 1.0)), 2)
     min_order_eur = float(strategy.get("min_order_eur", 140.0))
@@ -778,17 +791,44 @@ def execute_trading_cycle(
     min_hold_hours = float(strategy.get("min_hold_hours_for_signal_exit", 72.0))
     rebuy_cooldown = float(strategy.get("rebuy_cooldown_hours", 168.0))
     safe_havens = set(strategy.get("safe_haven_tickers", ["GLD", "IAU", "IEF", "SHY", "TLT"]))
+    max_news_adj = float(strategy.get("news_alpha_max_adjustment", 0.12))
+    veto_thresh = float(strategy.get("news_veto_threshold", -0.35))
+    macro_cut_pct = float(strategy.get("macro_shock_exposure_cut_pct", 15.0))
+
+    intel = news_intel or {}
+    ticker_sent = intel.get("ticker_sentiment", {})
+    sector_sent = intel.get("sector_sentiment", {})
+    ticker_vetoes = intel.get("ticker_vetoes", {})
+    macro_shock = bool(intel.get("macro_shock_active", False))
+
+    # Apply real-time news catalyst boost/penalty to alpha scores
+    for tk, m in metrics_map.items():
+        ts = ticker_sent.get(tk)
+        ss = sector_sent.get(m.get("sector", ""))
+        blended_news = 0.0
+        if ts is not None and ss is not None:
+            blended_news = 0.75 * ts + 0.25 * ss
+        elif ts is not None:
+            blended_news = ts
+        elif ss is not None:
+            blended_news = 0.5 * ss
+        news_adj = round(max(-max_news_adj, min(max_news_adj, blended_news * max_news_adj)), 3)
+        m["news_sentiment"] = round(blended_news, 3)
+        m["news_veto"] = tk in ticker_vetoes or (ts is not None and ts <= veto_thresh)
+        m["alpha_score"] = round(max(-1.0, min(1.0, float(m["alpha_score"]) + news_adj)), 3)
 
     regime = macro_regime.get("regime", "BULL")
-    exposure_cap = float(macro_regime.get("exposure_cap_pct", 96.0)) / 100.0
+    base_cap_pct = float(macro_regime.get("exposure_cap_pct", 96.0))
+    effective_cap_pct = max(25.0, base_cap_pct - (macro_cut_pct if macro_shock else 0.0))
+    exposure_cap = effective_cap_pct / 100.0
     now_dt = parse_iso_utc(now_iso) or datetime.now(timezone.utc)
 
-    update_positions_valuation(portfolio, metrics_map, strategy)
+    update_positions_valuation(portfolio, metrics_map, strategy, ticker_vetoes)
 
     executed_trades: list[dict[str, Any]] = []
     trades_count = len(history["trades"])
 
-    # --- STEP 1: EXITS (ATR Chandelier Trailing Stop, BEAR Defense, Trend Breakdown) ---
+    # --- STEP 1: EXITS (ATR Chandelier Trailing Stop, Crisis News Tightening, BEAR Defense, Trend Breakdown) ---
     remaining_positions: list[dict[str, Any]] = []
     for pos in portfolio["positions"]:
         ticker = pos["ticker"]
@@ -806,12 +846,14 @@ def execute_trading_cycle(
         pnl_pct = float(pos["unrealized_pnl_pct"])
         held_hours = hours_since(pos.get("opened_at"), now_dt)
         is_safe = ticker in safe_havens
+        news_alert = ticker_vetoes.get(ticker)
 
         sell_reason: str | None = None
         if cur_price <= trail_stop and trail_stop > 0:
+            alert_note = f" [Stop ceñido por alerta: {news_alert[:75]}]" if news_alert else ""
             sell_reason = (
                 f"ATR Trailing Stop activado ({cur_price:.2f} € <= stop {trail_stop:.2f} €, "
-                f"máximo {pos['peak_price']:.2f} €, P&L {pnl_pct:+.2f}%): protección dinámica de capital/beneficios."
+                f"máximo {pos['peak_price']:.2f} €, P&L {pnl_pct:+.2f}%): protección dinámica de capital/beneficios.{alert_note}"
             )
         elif regime == "BEAR" and not is_safe and not m["above_sma50"]:
             sell_reason = (
@@ -869,20 +911,22 @@ def execute_trading_cycle(
             remaining_positions.append(pos)
 
     portfolio["positions"] = remaining_positions
-    update_positions_valuation(portfolio, metrics_map, strategy)
+    update_positions_valuation(portfolio, metrics_map, strategy, ticker_vetoes)
 
-    # --- STEP 2: ENTRIES (Single-Shot High-Conviction, 1 Per Sector, Macro Exposure Cap) ---
+    # --- STEP 2: ENTRIES (Single-Shot High-Conviction, Event-Risk News Veto, 1 Per Sector) ---
     if len(executed_trades) < max_trades_per_run:
         if regime == "BEAR":
             eligible_list = [
                 m for m in metrics_map.values()
                 if m["eligible_safe_haven"]
+                and not m.get("news_veto", False)
                 and is_asset_market_open(m["ticker"], m["sector"], now_dt)
             ]
         else:
             eligible_list = [
                 m for m in metrics_map.values()
                 if m["eligible"]
+                and not m.get("news_veto", False)
                 and m["alpha_score"] >= min_alpha
                 and is_asset_market_open(m["ticker"], m["sector"], now_dt)
             ]
@@ -912,7 +956,6 @@ def execute_trading_cycle(
             if existing is not None and not allow_add:
                 continue
 
-            # Strict sector diversification: max 1 asset per sector
             sector_count = sum(1 for p in portfolio["positions"] if p.get("sector") == sector)
             if sector_count >= max_per_sector:
                 continue
@@ -965,14 +1008,16 @@ def execute_trading_cycle(
                     "weight_pct": 0.0,
                     "opened_at": now_iso,
                     "last_alpha_score": cand["alpha_score"],
+                    "news_alert": None,
                 }
             )
 
+            ns = cand.get("news_sentiment", 0.0)
             reason = (
                 f"Líder Multi-Factor [{regime}] (Alpha {cand['alpha_score']:+.2f}): "
                 f"Ret 3M {cand['ret_3m']:+.1f}%, RS vs SPY {cand['rel_strength_spy']:+.1f}%, "
-                f"R² {cand['trend_r2']:.2f}, Vol {cand['vol_20d']:.1f}%, RSI {cand['rsi_14']:.1f}. "
-                f"Stop ATR inicial: {init_stop:.2f} €."
+                f"R² {cand['trend_r2']:.2f}, Vol {cand['vol_20d']:.1f}%, RSI {cand['rsi_14']:.1f}, "
+                f"Noticias {ns:+.2f}. Stop ATR inicial: {init_stop:.2f} €."
             )
 
             trades_count += 1
@@ -996,9 +1041,9 @@ def execute_trading_cycle(
             history["trades"].append(tr)
             executed_trades.append(tr)
             logger.info("COMPRA %s (%s) | bruto=%.2f € | Alpha=%+.3f", ticker, sector, gross, cand["alpha_score"])
-            update_positions_valuation(portfolio, metrics_map, strategy)
+            update_positions_valuation(portfolio, metrics_map, strategy, ticker_vetoes)
 
-    update_positions_valuation(portfolio, metrics_map, strategy)
+    update_positions_valuation(portfolio, metrics_map, strategy, ticker_vetoes)
     return executed_trades
 
 
@@ -1027,7 +1072,33 @@ def run_bot(dry_run: bool = False) -> None:
         config=config,
         priority_tickers=priority_tickers,
     )
-    news_payload = fetch_news(config, now_iso)
+
+    # Build dynamic focus list: open positions + top 12 screener leaders + safe havens
+    focus_seen: set[str] = set()
+    focus_tickers: list[dict[str, str]] = []
+    for p in portfolio.get("positions", []):
+        if p["ticker"] not in focus_seen:
+            focus_seen.add(p["ticker"])
+            focus_tickers.append({"ticker": p["ticker"], "name": p["name"]})
+
+    for m in sorted(metrics_map.values(), key=lambda x: (1 if x["eligible"] else 0, x["alpha_score"]), reverse=True)[:12]:
+        if m["ticker"] not in focus_seen:
+            focus_seen.add(m["ticker"])
+            focus_tickers.append({"ticker": m["ticker"], "name": m["name"]})
+
+    for sh in config["strategy"].get("safe_haven_tickers", ["GLD", "TLT", "SHY"]):
+        if sh not in focus_seen and sh in metrics_map:
+            focus_seen.add(sh)
+            focus_tickers.append({"ticker": sh, "name": metrics_map[sh]["name"]})
+
+    news_bundle = gather_realtime_intelligence(
+        config=config,
+        universe=universe,
+        focus_tickers=focus_tickers,
+        now_iso=now_iso,
+    )
+    news_payload = news_bundle["news_payload"]
+    news_intel = news_bundle["intelligence"]
 
     if not metrics_map:
         portfolio["last_updated"] = now_iso
@@ -1045,6 +1116,7 @@ def run_bot(dry_run: bool = False) -> None:
         macro_regime=macro_regime,
         config=config,
         now_iso=now_iso,
+        news_intel=news_intel,
     )
 
     eligible_count = sum(1 for m in metrics_map.values() if m["eligible"])
@@ -1071,6 +1143,8 @@ def run_bot(dry_run: bool = False) -> None:
             "vol_20d": m["vol_20d"],
             "rsi_14": m["rsi_14"],
             "trend_r2": m["trend_r2"],
+            "news_sentiment": m.get("news_sentiment", 0.0),
+            "news_veto": m.get("news_veto", False),
             "alpha_score": m["alpha_score"],
             "eligible": m["eligible"],
         }
@@ -1079,6 +1153,7 @@ def run_bot(dry_run: bool = False) -> None:
 
     now_dt = parse_iso_utc(now_iso) or datetime.now(timezone.utc)
     markets_txt = active_markets_label(now_dt)
+    shock_txt = " ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)" if news_intel.get("macro_shock_active") else ""
     portfolio["last_updated"] = now_iso
     portfolio["last_run_status"] = "OK"
 
@@ -1086,13 +1161,15 @@ def run_bot(dry_run: bool = False) -> None:
         parts = [f"{t['type']} {t['ticker']} ({t['gross_amount']:.2f} €)" for t in executed_trades]
         portfolio["last_run_summary"] = (
             f"Ejecutadas {len(executed_trades)} operación(es): " + ", ".join(parts)
-            + f". Escaneados {len(metrics_map)}/{len(universe)} activos ({eligible_count} aptos). "
-            + f"Régimen: {macro_regime['regime']} · Mercados: {markets_txt}."
+            + f". Escaneados {len(metrics_map)}/{len(universe)} activos ({eligible_count} aptos) y "
+            + f"{news_intel['total_headlines_scanned']} noticias de {news_intel['sources_checked']} fuentes. "
+            + f"Régimen: {macro_regime['regime']} · Mercados: {markets_txt}.{shock_txt}"
         )
     else:
         portfolio["last_run_summary"] = (
-            f"Escaneados {len(metrics_map)}/{len(universe)} activos globales ({eligible_count} pasan filtros de calidad). "
-            f"Régimen: {macro_regime['regime']} · Mercados: {markets_txt}. Sin rotaciones necesarias."
+            f"Escaneados {len(metrics_map)}/{len(universe)} activos ({eligible_count} aptos) y "
+            f"{news_intel['total_headlines_scanned']} titulares en tiempo real de {news_intel['sources_checked']} fuentes. "
+            f"Régimen: {macro_regime['regime']} · Mercados: {markets_txt}.{shock_txt}"
         )
 
     history["snapshots"].append(

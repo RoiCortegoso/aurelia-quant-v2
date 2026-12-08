@@ -18,10 +18,14 @@
     "min_trend_r2": 0.35,
     "min_alpha_score": 0.45,
     "atr_trailing_multiplier": 2.8,
+    "crisis_atr_trailing_multiplier": 1.6,
     "min_trailing_stop_pct": 5.0,
     "hard_stop_loss_pct": 8.5,
     "min_hold_hours_for_signal_exit": 72,
     "rebuy_cooldown_hours": 168,
+    "news_alpha_max_adjustment": 0.12,
+    "news_veto_threshold": -0.35,
+    "macro_shock_exposure_cut_pct": 15.0,
     "regime_exposure_caps": {
       "BULL": 0.96,
       "CAUTIOUS": 0.65,
@@ -37,23 +41,85 @@
   },
   "rss_feeds": [
     {
-      "name": "Yahoo Finance",
-      "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=SPY,QQQ,AAPL,MSFT,NVDA,GLD,TLT,BTC-USD&region=US&lang=en-US"
+      "name": "Google News Wall Street (24h)",
+      "topic": "Mercados",
+      "limit": 22,
+      "url": "https://news.google.com/rss/search?q=stock+market+OR+wall+street+OR+S%26P+500+OR+Nasdaq+when:1d&hl=en-US&gl=US&ceid=US:en"
     },
     {
-      "name": "MarketWatch",
+      "name": "Google News Macro & Geopolítica (24h)",
+      "topic": "Geopolítica",
+      "limit": 22,
+      "url": "https://news.google.com/rss/search?q=inflation+OR+interest+rates+OR+tariffs+OR+federal+reserve+OR+ECB+OR+oil+OR+war+when:1d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "name": "Google News Bolsa España/Europa (24h)",
+      "topic": "Mercados",
+      "limit": 20,
+      "url": "https://news.google.com/rss/search?q=bolsa+OR+ibex+35+OR+mercados+financieros+OR+BCE+when:1d&hl=es&gl=ES&ceid=ES:es"
+    },
+    {
+      "name": "MarketWatch Realtime",
+      "topic": "Mercados",
+      "limit": 12,
+      "url": "https://feeds.content.dowjones.io/public/rss/mw_realtimeheadlines"
+    },
+    {
+      "name": "MarketWatch Top Stories",
+      "topic": "Mercados",
+      "limit": 12,
       "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories"
     },
     {
-      "name": "Investing.com ES",
+      "name": "Investing.com Global",
+      "topic": "Mercados",
+      "limit": 12,
+      "url": "https://www.investing.com/rss/news.rss"
+    },
+    {
+      "name": "Investing.com España",
+      "topic": "Mercados",
+      "limit": 12,
       "url": "https://es.investing.com/rss/news.rss"
     },
     {
       "name": "Expansión Mercados",
+      "topic": "Mercados",
+      "limit": 16,
       "url": "https://e00-expansion.uecdn.es/rss/mercados.xml"
+    },
+    {
+      "name": "Cinco Días",
+      "topic": "Mercados",
+      "limit": 16,
+      "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/cincodias.elpais.com/portada"
+    },
+    {
+      "name": "BBC Business",
+      "topic": "Macro / Fed / BCE",
+      "limit": 14,
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml"
+    },
+    {
+      "name": "Federal Reserve Oficial",
+      "topic": "Macro / Fed / BCE",
+      "limit": 8,
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml"
+    },
+    {
+      "name": "BCE (ECB) Oficial",
+      "topic": "Macro / Fed / BCE",
+      "limit": 8,
+      "url": "https://www.ecb.europa.eu/rss/press.html"
+    },
+    {
+      "name": "Cointelegraph 24/7",
+      "topic": "Cripto",
+      "limit": 14,
+      "url": "https://cointelegraph.com/rss"
     }
   ],
-  "max_news_items": 35,
+  "max_news_items": 65,
   "top_screener_size": 60,
   "max_history_snapshots": 4500
 }

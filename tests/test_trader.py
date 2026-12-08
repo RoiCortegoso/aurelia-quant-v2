@@ -146,6 +146,27 @@ class TestAureliaQuantII(unittest.TestCase):
         trades = trader.execute_trading_cycle(p, h, metrics, macro, cfg, now_iso)
         self.assertEqual([t["ticker"] for t in trades], ["GLD"])
 
+    def test_news_veto_blocks_buy_even_with_high_alpha(self):
+        cfg = make_config()
+        now_iso = "2026-12-08T16:00:00Z"
+        p = trader.init_portfolio(cfg, now_iso, 1000)
+        h = trader.init_history(1000.0, now_iso)
+        macro = {"regime": "BULL", "exposure_cap_pct": 96.0, "vix": 15.0}
+
+        metrics = {
+            "NVDA": make_metric("NVDA", "Information Technology", 120.0, alpha=0.90),
+            "LLY": make_metric("LLY", "Health Care", 300.0, alpha=0.70),
+        }
+        news_intel = {
+            "ticker_sentiment": {"NVDA": -0.75, "LLY": 0.45},
+            "sector_sentiment": {},
+            "ticker_vetoes": {"NVDA": "Breaking: SEC investigation and profit warning"},
+            "macro_shock_active": False,
+        }
+        trades = trader.execute_trading_cycle(p, h, metrics, macro, cfg, now_iso, news_intel=news_intel)
+        # NVDA must be vetoed; LLY bought instead
+        self.assertEqual([t["ticker"] for t in trades], ["LLY"])
+
 
 if __name__ == "__main__":
     unittest.main()

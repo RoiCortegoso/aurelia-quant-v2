@@ -68,6 +68,9 @@
       </div>
     </section>
 
+    <!-- Live Breaking News Alerts (shown when high-severity catalysts are detected) -->
+    <section id="breaking-alerts-bar" class="breaking-bar" aria-label="Alertas críticas en tiempo real" hidden></section>
+
     <div id="bot-toast" class="bot-toast" role="status" hidden></div>
     <div id="error-banner" class="error-banner" role="alert" hidden></div>
 
@@ -278,13 +281,24 @@
       <aside class="panel news-panel">
         <div class="panel-header">
           <div>
-            <h2 class="panel-title">Noticias Económicas</h2>
-            <p class="panel-subtitle">Titulares procesados en la última ejecución</p>
+            <h2 class="panel-title">Inteligencia de Noticias en Tiempo Real</h2>
+            <p class="panel-subtitle" id="news-telemetry-subtitle">Cargando fuentes globales, Fed/BCE y alertas por activo...</p>
           </div>
           <span class="sentiment-summary-badge" id="overall-sentiment-badge">Neutral</span>
         </div>
+        <div class="news-controls">
+          <div class="filter-pills news-filter-pills" role="tablist">
+            <button type="button" class="news-filter-btn active" data-news-filter="ALL">Todas</button>
+            <button type="button" class="news-filter-btn" data-news-filter="CRITICAL">Críticas</button>
+            <button type="button" class="news-filter-btn" data-news-filter="TICKERS">Activos</button>
+            <button type="button" class="news-filter-btn" data-news-filter="Macro / Fed / BCE">Macro/Fed</button>
+            <button type="button" class="news-filter-btn" data-news-filter="Geopolítica">Geopolítica</button>
+            <button type="button" class="news-filter-btn" data-news-filter="Cripto">Cripto</button>
+          </div>
+          <input type="search" id="news-search" class="search-input news-search-input" placeholder="Buscar titular, fuente o ticker..." />
+        </div>
         <div class="news-list" id="news-list">
-          <p class="empty-state-text">Cargando titulares...</p>
+          <p class="empty-state-text">Cargando titulares en tiempo real...</p>
         </div>
       </aside>
     </section>

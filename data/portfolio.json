@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 20.7. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-10T05:19:42Z",
+  "last_updated": "2026-12-10T05:30:59Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (125 aptos) y 225 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (125 aptos) y 211 titulares en tiempo real de 19 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -101,7 +101,7 @@
       "vol_20d": 24.27,
       "rsi_14": 57.04,
       "trend_r2": 0.781,
-      "news_sentiment": 0.007,
+      "news_sentiment": 0.008,
       "news_veto": false,
       "alpha_score": 0.785,
       "eligible": true
@@ -254,9 +254,9 @@
       "vol_20d": 19.57,
       "rsi_14": 55.71,
       "trend_r2": 0.734,
-      "news_sentiment": -0.404,
+      "news_sentiment": -0.405,
       "news_veto": true,
-      "alpha_score": 0.707,
+      "alpha_score": 0.706,
       "eligible": true
     },
     {
@@ -543,7 +543,7 @@
       "vol_20d": 21.78,
       "rsi_14": 65.82,
       "trend_r2": 0.78,
-      "news_sentiment": -0.058,
+      "news_sentiment": -0.06,
       "news_veto": false,
       "alpha_score": 0.651,
       "eligible": true
@@ -662,7 +662,7 @@
       "vol_20d": 18.55,
       "rsi_14": 64.5,
       "trend_r2": 0.546,
-      "news_sentiment": 0.013,
+      "news_sentiment": 0.016,
       "news_veto": false,
       "alpha_score": 0.642,
       "eligible": true
@@ -679,26 +679,9 @@
       "vol_20d": 22.78,
       "rsi_14": 59.0,
       "trend_r2": 0.667,
-      "news_sentiment": 0.013,
+      "news_sentiment": 0.016,
       "news_veto": false,
       "alpha_score": 0.638,
-      "eligible": true
-    },
-    {
-      "ticker": "MA",
-      "name": "Mastercard",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 621.57,
-      "change_1d_pct": -0.11,
-      "ret_3m": 19.87,
-      "rel_strength_spy": 24.0,
-      "vol_20d": 20.45,
-      "rsi_14": 64.1,
-      "trend_r2": 0.722,
-      "news_sentiment": -0.029,
-      "news_veto": false,
-      "alpha_score": 0.637,
       "eligible": true
     },
     {
@@ -713,7 +696,24 @@
       "vol_20d": 30.87,
       "rsi_14": 63.55,
       "trend_r2": 0.625,
-      "news_sentiment": 0.013,
+      "news_sentiment": 0.016,
+      "news_veto": false,
+      "alpha_score": 0.636,
+      "eligible": true
+    },
+    {
+      "ticker": "MA",
+      "name": "Mastercard",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 621.57,
+      "change_1d_pct": -0.11,
+      "ret_3m": 19.87,
+      "rel_strength_spy": 24.0,
+      "vol_20d": 20.45,
+      "rsi_14": 64.1,
+      "trend_r2": 0.722,
+      "news_sentiment": -0.03,
       "news_veto": false,
       "alpha_score": 0.636,
       "eligible": true
@@ -747,7 +747,7 @@
       "vol_20d": 24.75,
       "rsi_14": 57.83,
       "trend_r2": 0.73,
-      "news_sentiment": 0.013,
+      "news_sentiment": 0.016,
       "news_veto": false,
       "alpha_score": 0.624,
       "eligible": true
@@ -764,7 +764,7 @@
       "vol_20d": 13.07,
       "rsi_14": 51.12,
       "trend_r2": 0.731,
-      "news_sentiment": -0.058,
+      "news_sentiment": -0.06,
       "news_veto": false,
       "alpha_score": 0.622,
       "eligible": true
@@ -866,7 +866,7 @@
       "vol_20d": 18.72,
       "rsi_14": 65.03,
       "trend_r2": 0.787,
-      "news_sentiment": -0.058,
+      "news_sentiment": -0.06,
       "news_veto": false,
       "alpha_score": 0.611,
       "eligible": true
@@ -883,7 +883,7 @@
       "vol_20d": 32.48,
       "rsi_14": 55.34,
       "trend_r2": 0.49,
-      "news_sentiment": -0.058,
+      "news_sentiment": -0.06,
       "news_veto": false,
       "alpha_score": 0.609,
       "eligible": true
@@ -951,7 +951,7 @@
       "vol_20d": 17.49,
       "rsi_14": 53.42,
       "trend_r2": 0.857,
-      "news_sentiment": 0.013,
+      "news_sentiment": 0.016,
       "news_veto": false,
       "alpha_score": 0.607,
       "eligible": true
@@ -985,7 +985,7 @@
       "vol_20d": 15.51,
       "rsi_14": 47.49,
       "trend_r2": 0.853,
-      "news_sentiment": -0.058,
+      "news_sentiment": -0.06,
       "news_veto": false,
       "alpha_score": 0.606,
       "eligible": true
@@ -1036,7 +1036,7 @@
       "vol_20d": 19.46,
       "rsi_14": 58.36,
       "trend_r2": 0.397,
-      "news_sentiment": -0.058,
+      "news_sentiment": -0.06,
       "news_veto": false,
       "alpha_score": 0.597,
       "eligible": true
@@ -1070,7 +1070,7 @@
       "vol_20d": 21.15,
       "rsi_14": 59.88,
       "trend_r2": 0.434,
-      "news_sentiment": 0.013,
+      "news_sentiment": 0.016,
       "news_veto": false,
       "alpha_score": 0.596,
       "eligible": true

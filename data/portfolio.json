@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 20.7. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-10T07:30:56Z",
+  "last_updated": "2026-12-10T07:40:54Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (125 aptos) y 197 titulares en tiempo real de 19 fuentes. Régimen: BEAR · Mercados: Cripto 24/7, Europa.",
+  "last_run_summary": "Escaneados 999/1000 activos (125 aptos) y 225 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7, Europa.",
   "positions": [
     {
       "ticker": "SHY",
@@ -101,9 +101,9 @@
       "vol_20d": 24.27,
       "rsi_14": 57.04,
       "trend_r2": 0.781,
-      "news_sentiment": -0.014,
+      "news_sentiment": -0.008,
       "news_veto": false,
-      "alpha_score": 0.782,
+      "alpha_score": 0.783,
       "eligible": true
     },
     {
@@ -118,9 +118,9 @@
       "vol_20d": 19.57,
       "rsi_14": 55.71,
       "trend_r2": 0.734,
-      "news_sentiment": 0.183,
+      "news_sentiment": 0.179,
       "news_veto": true,
-      "alpha_score": 0.777,
+      "alpha_score": 0.776,
       "eligible": true
     },
     {
@@ -220,9 +220,9 @@
       "vol_20d": 33.36,
       "rsi_14": 55.86,
       "trend_r2": 0.826,
-      "news_sentiment": 0.1,
+      "news_sentiment": 0.117,
       "news_veto": false,
-      "alpha_score": 0.735,
+      "alpha_score": 0.737,
       "eligible": true
     },
     {
@@ -237,9 +237,9 @@
       "vol_20d": 18.83,
       "rsi_14": 59.06,
       "trend_r2": 0.772,
-      "news_sentiment": 0.1,
+      "news_sentiment": 0.117,
       "news_veto": false,
-      "alpha_score": 0.729,
+      "alpha_score": 0.731,
       "eligible": true
     },
     {
@@ -271,9 +271,9 @@
       "vol_20d": 16.69,
       "rsi_14": 58.45,
       "trend_r2": 0.68,
-      "news_sentiment": 0.098,
+      "news_sentiment": 0.081,
       "news_veto": false,
-      "alpha_score": 0.712,
+      "alpha_score": 0.71,
       "eligible": true
     },
     {
@@ -328,23 +328,6 @@
       "eligible": true
     },
     {
-      "ticker": "UNA.AS",
-      "name": "Unilever PLC",
-      "sector": "Consumer Staples",
-      "region": "Europe",
-      "price_eur": 61.7,
-      "change_1d_pct": -0.36,
-      "ret_3m": 17.08,
-      "rel_strength_spy": 21.21,
-      "vol_20d": 20.46,
-      "rsi_14": 63.68,
-      "trend_r2": 0.724,
-      "news_sentiment": 0.098,
-      "news_veto": false,
-      "alpha_score": 0.701,
-      "eligible": true
-    },
-    {
       "ticker": "A",
       "name": "Agilent Technologies",
       "sector": "Health Care",
@@ -379,6 +362,23 @@
       "eligible": true
     },
     {
+      "ticker": "UNA.AS",
+      "name": "Unilever PLC",
+      "sector": "Consumer Staples",
+      "region": "Europe",
+      "price_eur": 61.7,
+      "change_1d_pct": -0.36,
+      "ret_3m": 17.08,
+      "rel_strength_spy": 21.21,
+      "vol_20d": 20.46,
+      "rsi_14": 63.68,
+      "trend_r2": 0.724,
+      "news_sentiment": 0.081,
+      "news_veto": false,
+      "alpha_score": 0.699,
+      "eligible": true
+    },
+    {
       "ticker": "MCK",
       "name": "McKesson",
       "sector": "Health Care",
@@ -393,6 +393,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.694,
+      "eligible": true
+    },
+    {
+      "ticker": "HAS",
+      "name": "Hasbro",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 110.53,
+      "change_1d_pct": 2.66,
+      "ret_3m": 34.11,
+      "rel_strength_spy": 38.24,
+      "vol_20d": 29.48,
+      "rsi_14": 63.75,
+      "trend_r2": 0.623,
+      "news_sentiment": 0.117,
+      "news_veto": false,
+      "alpha_score": 0.684,
       "eligible": true
     },
     {
@@ -413,20 +430,20 @@
       "eligible": true
     },
     {
-      "ticker": "HAS",
-      "name": "Hasbro",
-      "sector": "Consumer Discretionary",
+      "ticker": "ALLE",
+      "name": "Allegion",
+      "sector": "Industrials",
       "region": "US",
-      "price_eur": 110.53,
-      "change_1d_pct": 2.66,
-      "ret_3m": 34.11,
-      "rel_strength_spy": 38.24,
-      "vol_20d": 29.48,
-      "rsi_14": 63.75,
-      "trend_r2": 0.623,
-      "news_sentiment": 0.1,
+      "price_eur": 173.45,
+      "change_1d_pct": 0.28,
+      "ret_3m": 25.14,
+      "rel_strength_spy": 29.27,
+      "vol_20d": 18.34,
+      "rsi_14": 54.15,
+      "trend_r2": 0.51,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.682,
+      "alpha_score": 0.67,
       "eligible": true
     },
     {
@@ -441,24 +458,7 @@
       "vol_20d": 17.43,
       "rsi_14": 54.26,
       "trend_r2": 0.535,
-      "news_sentiment": 0.098,
-      "news_veto": false,
-      "alpha_score": 0.672,
-      "eligible": true
-    },
-    {
-      "ticker": "ALLE",
-      "name": "Allegion",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 173.45,
-      "change_1d_pct": 0.28,
-      "ret_3m": 25.14,
-      "rel_strength_spy": 29.27,
-      "vol_20d": 18.34,
-      "rsi_14": 54.15,
-      "trend_r2": 0.51,
-      "news_sentiment": 0.0,
+      "news_sentiment": 0.081,
       "news_veto": false,
       "alpha_score": 0.67,
       "eligible": true
@@ -577,9 +577,9 @@
       "vol_20d": 21.86,
       "rsi_14": 59.07,
       "trend_r2": 0.867,
-      "news_sentiment": 0.098,
+      "news_sentiment": 0.081,
       "news_veto": false,
-      "alpha_score": 0.653,
+      "alpha_score": 0.651,
       "eligible": true
     },
     {
@@ -685,23 +685,6 @@
       "eligible": true
     },
     {
-      "ticker": "KO",
-      "name": "Coca-Cola Company (The)",
-      "sector": "Consumer Staples",
-      "region": "US",
-      "price_eur": 88.35,
-      "change_1d_pct": -1.0,
-      "ret_3m": 10.66,
-      "rel_strength_spy": 14.79,
-      "vol_20d": 17.25,
-      "rsi_14": 53.35,
-      "trend_r2": 0.719,
-      "news_sentiment": 0.098,
-      "news_veto": false,
-      "alpha_score": 0.638,
-      "eligible": true
-    },
-    {
       "ticker": "MSI",
       "name": "Motorola Solutions",
       "sector": "Information Technology",
@@ -713,9 +696,26 @@
       "vol_20d": 18.55,
       "rsi_14": 64.5,
       "trend_r2": 0.546,
-      "news_sentiment": -0.028,
+      "news_sentiment": -0.015,
       "news_veto": false,
-      "alpha_score": 0.637,
+      "alpha_score": 0.638,
+      "eligible": true
+    },
+    {
+      "ticker": "KO",
+      "name": "Coca-Cola Company (The)",
+      "sector": "Consumer Staples",
+      "region": "US",
+      "price_eur": 88.35,
+      "change_1d_pct": -1.0,
+      "ret_3m": 10.66,
+      "rel_strength_spy": 14.79,
+      "vol_20d": 17.25,
+      "rsi_14": 53.35,
+      "trend_r2": 0.719,
+      "news_sentiment": 0.081,
+      "news_veto": false,
+      "alpha_score": 0.636,
       "eligible": true
     },
     {
@@ -730,9 +730,9 @@
       "vol_20d": 37.88,
       "rsi_14": 54.23,
       "trend_r2": 0.757,
-      "news_sentiment": 0.098,
+      "news_sentiment": 0.081,
       "news_veto": false,
-      "alpha_score": 0.637,
+      "alpha_score": 0.635,
       "eligible": true
     },
     {
@@ -747,9 +747,9 @@
       "vol_20d": 22.78,
       "rsi_14": 59.0,
       "trend_r2": 0.667,
-      "news_sentiment": -0.028,
+      "news_sentiment": -0.015,
       "news_veto": false,
-      "alpha_score": 0.633,
+      "alpha_score": 0.634,
       "eligible": true
     },
     {
@@ -764,9 +764,9 @@
       "vol_20d": 30.87,
       "rsi_14": 63.55,
       "trend_r2": 0.625,
-      "news_sentiment": -0.028,
+      "news_sentiment": -0.015,
       "news_veto": false,
-      "alpha_score": 0.631,
+      "alpha_score": 0.632,
       "eligible": true
     },
     {
@@ -798,9 +798,26 @@
       "vol_20d": 26.42,
       "rsi_14": 60.83,
       "trend_r2": 0.556,
-      "news_sentiment": 0.1,
+      "news_sentiment": 0.117,
       "news_veto": false,
-      "alpha_score": 0.621,
+      "alpha_score": 0.623,
+      "eligible": true
+    },
+    {
+      "ticker": "HLT",
+      "name": "Hilton Worldwide",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 342.04,
+      "change_1d_pct": -0.85,
+      "ret_3m": 21.51,
+      "rel_strength_spy": 25.64,
+      "vol_20d": 18.85,
+      "rsi_14": 56.71,
+      "trend_r2": 0.691,
+      "news_sentiment": 0.117,
+      "news_veto": false,
+      "alpha_score": 0.622,
       "eligible": true
     },
     {
@@ -838,40 +855,6 @@
       "eligible": true
     },
     {
-      "ticker": "EL",
-      "name": "Estée Lauder Companies (The)",
-      "sector": "Consumer Staples",
-      "region": "US",
-      "price_eur": 103.37,
-      "change_1d_pct": -2.4,
-      "ret_3m": 16.9,
-      "rel_strength_spy": 21.03,
-      "vol_20d": 37.34,
-      "rsi_14": 54.27,
-      "trend_r2": 0.631,
-      "news_sentiment": 0.098,
-      "news_veto": false,
-      "alpha_score": 0.62,
-      "eligible": true
-    },
-    {
-      "ticker": "HLT",
-      "name": "Hilton Worldwide",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 342.04,
-      "change_1d_pct": -0.85,
-      "ret_3m": 21.51,
-      "rel_strength_spy": 25.64,
-      "vol_20d": 18.85,
-      "rsi_14": 56.71,
-      "trend_r2": 0.691,
-      "news_sentiment": 0.1,
-      "news_veto": false,
-      "alpha_score": 0.62,
-      "eligible": true
-    },
-    {
       "ticker": "VRSN",
       "name": "Verisign",
       "sector": "Information Technology",
@@ -883,9 +866,26 @@
       "vol_20d": 24.75,
       "rsi_14": 57.83,
       "trend_r2": 0.73,
-      "news_sentiment": -0.028,
+      "news_sentiment": -0.015,
       "news_veto": false,
-      "alpha_score": 0.619,
+      "alpha_score": 0.62,
+      "eligible": true
+    },
+    {
+      "ticker": "EL",
+      "name": "Estée Lauder Companies (The)",
+      "sector": "Consumer Staples",
+      "region": "US",
+      "price_eur": 103.37,
+      "change_1d_pct": -2.4,
+      "ret_3m": 16.9,
+      "rel_strength_spy": 21.03,
+      "vol_20d": 37.34,
+      "rsi_14": 54.27,
+      "trend_r2": 0.631,
+      "news_sentiment": 0.081,
+      "news_veto": false,
+      "alpha_score": 0.618,
       "eligible": true
     },
     {
@@ -940,23 +940,6 @@
       "eligible": true
     },
     {
-      "ticker": "KR",
-      "name": "Kroger",
-      "sector": "Consumer Staples",
-      "region": "US",
-      "price_eur": 62.64,
-      "change_1d_pct": -2.0,
-      "ret_3m": 20.28,
-      "rel_strength_spy": 24.41,
-      "vol_20d": 30.85,
-      "rsi_14": 50.76,
-      "trend_r2": 0.881,
-      "news_sentiment": 0.098,
-      "news_veto": false,
-      "alpha_score": 0.615,
-      "eligible": true
-    },
-    {
       "ticker": "RGA",
       "name": "Reinsurance Group of America",
       "sector": "Financials",
@@ -971,6 +954,23 @@
       "news_sentiment": 0.015,
       "news_veto": false,
       "alpha_score": 0.615,
+      "eligible": true
+    },
+    {
+      "ticker": "KR",
+      "name": "Kroger",
+      "sector": "Consumer Staples",
+      "region": "US",
+      "price_eur": 62.64,
+      "change_1d_pct": -2.0,
+      "ret_3m": 20.28,
+      "rel_strength_spy": 24.41,
+      "vol_20d": 30.85,
+      "rsi_14": 50.76,
+      "trend_r2": 0.881,
+      "news_sentiment": 0.081,
+      "news_veto": false,
+      "alpha_score": 0.613,
       "eligible": true
     },
     {
@@ -1025,6 +1025,23 @@
       "eligible": true
     },
     {
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 323.93,
+      "change_1d_pct": -0.5,
+      "ret_3m": 7.95,
+      "rel_strength_spy": 12.08,
+      "vol_20d": 17.49,
+      "rsi_14": 53.42,
+      "trend_r2": 0.857,
+      "news_sentiment": -0.015,
+      "news_veto": false,
+      "alpha_score": 0.603,
+      "eligible": true
+    },
+    {
       "ticker": "TRV",
       "name": "Travelers Companies (The)",
       "sector": "Financials",
@@ -1039,23 +1056,6 @@
       "news_sentiment": 0.015,
       "news_veto": false,
       "alpha_score": 0.603,
-      "eligible": true
-    },
-    {
-      "ticker": "AAPL",
-      "name": "Apple Inc.",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 323.93,
-      "change_1d_pct": -0.5,
-      "ret_3m": 7.95,
-      "rel_strength_spy": 12.08,
-      "vol_20d": 17.49,
-      "rsi_14": 53.42,
-      "trend_r2": 0.857,
-      "news_sentiment": -0.028,
-      "news_veto": false,
-      "alpha_score": 0.602,
       "eligible": true
     },
     {

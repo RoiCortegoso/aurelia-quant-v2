@@ -26,7 +26,7 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 23.2. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-11T23:21:05Z",
+  "last_updated": "2026-12-11T23:30:59Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 215 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
@@ -107,6 +107,23 @@
       "eligible": true
     },
     {
+      "ticker": "MTD",
+      "name": "Mettler Toledo",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 1547.11,
+      "change_1d_pct": 0.25,
+      "ret_3m": 29.85,
+      "rel_strength_spy": 36.93,
+      "vol_20d": 24.15,
+      "rsi_14": 46.15,
+      "trend_r2": 0.775,
+      "news_sentiment": 0.037,
+      "news_veto": true,
+      "alpha_score": 0.746,
+      "eligible": true
+    },
+    {
       "ticker": "HEIA.AS",
       "name": "Heineken N.V.",
       "sector": "Consumer Staples",
@@ -135,26 +152,9 @@
       "vol_20d": 23.01,
       "rsi_14": 54.5,
       "trend_r2": 0.839,
-      "news_sentiment": 0.073,
+      "news_sentiment": 0.086,
       "news_veto": false,
-      "alpha_score": 0.734,
-      "eligible": true
-    },
-    {
-      "ticker": "MTD",
-      "name": "Mettler Toledo",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 1547.11,
-      "change_1d_pct": 0.25,
-      "ret_3m": 29.85,
-      "rel_strength_spy": 36.93,
-      "vol_20d": 24.15,
-      "rsi_14": 46.15,
-      "trend_r2": 0.775,
-      "news_sentiment": -0.063,
-      "news_veto": true,
-      "alpha_score": 0.734,
+      "alpha_score": 0.735,
       "eligible": true
     },
     {
@@ -169,7 +169,7 @@
       "vol_20d": 22.71,
       "rsi_14": 55.65,
       "trend_r2": 0.794,
-      "news_sentiment": -0.009,
+      "news_sentiment": -0.006,
       "news_veto": false,
       "alpha_score": 0.724,
       "eligible": true
@@ -186,9 +186,9 @@
       "vol_20d": 22.28,
       "rsi_14": 52.51,
       "trend_r2": 0.848,
-      "news_sentiment": 0.004,
+      "news_sentiment": 0.029,
       "news_veto": false,
-      "alpha_score": 0.71,
+      "alpha_score": 0.713,
       "eligible": true
     },
     {
@@ -203,7 +203,7 @@
       "vol_20d": 21.3,
       "rsi_14": 54.04,
       "trend_r2": 0.736,
-      "news_sentiment": -0.019,
+      "news_sentiment": -0.013,
       "news_veto": false,
       "alpha_score": 0.71,
       "eligible": true
@@ -226,23 +226,6 @@
       "eligible": true
     },
     {
-      "ticker": "PG",
-      "name": "Procter & Gamble",
-      "sector": "Consumer Staples",
-      "region": "US",
-      "price_eur": 160.5,
-      "change_1d_pct": -0.39,
-      "ret_3m": 19.21,
-      "rel_strength_spy": 26.29,
-      "vol_20d": 15.03,
-      "rsi_14": 57.05,
-      "trend_r2": 0.886,
-      "news_sentiment": 0.065,
-      "news_veto": false,
-      "alpha_score": 0.706,
-      "eligible": true
-    },
-    {
       "ticker": "EXEL",
       "name": "Exelixis",
       "sector": "Health Care",
@@ -254,9 +237,26 @@
       "vol_20d": 27.03,
       "rsi_14": 50.23,
       "trend_r2": 0.875,
-      "news_sentiment": 0.004,
+      "news_sentiment": 0.029,
       "news_veto": false,
-      "alpha_score": 0.704,
+      "alpha_score": 0.707,
+      "eligible": true
+    },
+    {
+      "ticker": "PG",
+      "name": "Procter & Gamble",
+      "sector": "Consumer Staples",
+      "region": "US",
+      "price_eur": 160.37,
+      "change_1d_pct": -0.39,
+      "ret_3m": 19.21,
+      "rel_strength_spy": 26.29,
+      "vol_20d": 15.03,
+      "rsi_14": 57.05,
+      "trend_r2": 0.886,
+      "news_sentiment": 0.065,
+      "news_veto": false,
+      "alpha_score": 0.706,
       "eligible": true
     },
     {
@@ -274,6 +274,23 @@
       "news_sentiment": 0.079,
       "news_veto": false,
       "alpha_score": 0.697,
+      "eligible": true
+    },
+    {
+      "ticker": "MAR",
+      "name": "Marriott International",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 387.2,
+      "change_1d_pct": -0.82,
+      "ret_3m": 22.93,
+      "rel_strength_spy": 30.01,
+      "vol_20d": 19.13,
+      "rsi_14": 50.71,
+      "trend_r2": 0.788,
+      "news_sentiment": 0.101,
+      "news_veto": false,
+      "alpha_score": 0.696,
       "eligible": true
     },
     {
@@ -311,23 +328,6 @@
       "eligible": true
     },
     {
-      "ticker": "MAR",
-      "name": "Marriott International",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 387.2,
-      "change_1d_pct": -0.82,
-      "ret_3m": 22.93,
-      "rel_strength_spy": 30.01,
-      "vol_20d": 19.13,
-      "rsi_14": 50.71,
-      "trend_r2": 0.788,
-      "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.684,
-      "eligible": true
-    },
-    {
       "ticker": "MUV2.DE",
       "name": "Munich Re",
       "sector": "Financials",
@@ -339,7 +339,7 @@
       "vol_20d": 16.07,
       "rsi_14": 57.66,
       "trend_r2": 0.758,
-      "news_sentiment": -0.019,
+      "news_sentiment": -0.013,
       "news_veto": false,
       "alpha_score": 0.682,
       "eligible": true
@@ -356,9 +356,9 @@
       "vol_20d": 18.22,
       "rsi_14": 61.68,
       "trend_r2": 0.551,
-      "news_sentiment": 0.021,
+      "news_sentiment": 0.018,
       "news_veto": false,
-      "alpha_score": 0.679,
+      "alpha_score": 0.678,
       "eligible": true
     },
     {
@@ -373,9 +373,9 @@
       "vol_20d": 27.15,
       "rsi_14": 44.24,
       "trend_r2": 0.765,
-      "news_sentiment": 0.021,
+      "news_sentiment": 0.018,
       "news_veto": false,
-      "alpha_score": 0.676,
+      "alpha_score": 0.675,
       "eligible": true
     },
     {
@@ -424,9 +424,26 @@
       "vol_20d": 22.32,
       "rsi_14": 49.02,
       "trend_r2": 0.747,
-      "news_sentiment": 0.004,
+      "news_sentiment": 0.029,
       "news_veto": false,
-      "alpha_score": 0.667,
+      "alpha_score": 0.67,
+      "eligible": true
+    },
+    {
+      "ticker": "DGX",
+      "name": "Quest Diagnostics",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 245.06,
+      "change_1d_pct": -0.56,
+      "ret_3m": 11.57,
+      "rel_strength_spy": 18.65,
+      "vol_20d": 19.47,
+      "rsi_14": 54.56,
+      "trend_r2": 0.586,
+      "news_sentiment": 0.029,
+      "news_veto": false,
+      "alpha_score": 0.668,
       "eligible": true
     },
     {
@@ -447,23 +464,6 @@
       "eligible": true
     },
     {
-      "ticker": "DGX",
-      "name": "Quest Diagnostics",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 245.06,
-      "change_1d_pct": -0.56,
-      "ret_3m": 11.57,
-      "rel_strength_spy": 18.65,
-      "vol_20d": 19.47,
-      "rsi_14": 54.56,
-      "trend_r2": 0.586,
-      "news_sentiment": 0.004,
-      "news_veto": false,
-      "alpha_score": 0.665,
-      "eligible": true
-    },
-    {
       "ticker": "AMGN",
       "name": "Amgen",
       "sector": "Health Care",
@@ -475,9 +475,9 @@
       "vol_20d": 32.01,
       "rsi_14": 54.93,
       "trend_r2": 0.495,
-      "news_sentiment": 0.004,
+      "news_sentiment": 0.029,
       "news_veto": false,
-      "alpha_score": 0.661,
+      "alpha_score": 0.664,
       "eligible": true
     },
     {
@@ -492,9 +492,9 @@
       "vol_20d": 32.43,
       "rsi_14": 47.85,
       "trend_r2": 0.836,
-      "news_sentiment": 0.004,
+      "news_sentiment": 0.029,
       "news_veto": false,
-      "alpha_score": 0.653,
+      "alpha_score": 0.656,
       "eligible": true
     },
     {
@@ -509,9 +509,26 @@
       "vol_20d": 18.84,
       "rsi_14": 52.48,
       "trend_r2": 0.789,
-      "news_sentiment": -0.019,
+      "news_sentiment": -0.013,
       "news_veto": false,
       "alpha_score": 0.651,
+      "eligible": true
+    },
+    {
+      "ticker": "HAS",
+      "name": "Hasbro",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 110.14,
+      "change_1d_pct": 1.3,
+      "ret_3m": 31.73,
+      "rel_strength_spy": 38.81,
+      "vol_20d": 29.45,
+      "rsi_14": 59.38,
+      "trend_r2": 0.633,
+      "news_sentiment": 0.101,
+      "news_veto": false,
+      "alpha_score": 0.65,
       "eligible": true
     },
     {
@@ -577,26 +594,9 @@
       "vol_20d": 32.19,
       "rsi_14": 46.87,
       "trend_r2": 0.796,
-      "news_sentiment": 0.004,
+      "news_sentiment": 0.029,
       "news_veto": false,
-      "alpha_score": 0.64,
-      "eligible": true
-    },
-    {
-      "ticker": "HAS",
-      "name": "Hasbro",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 110.14,
-      "change_1d_pct": 1.3,
-      "ret_3m": 31.73,
-      "rel_strength_spy": 38.81,
-      "vol_20d": 29.45,
-      "rsi_14": 59.38,
-      "trend_r2": 0.633,
-      "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.638,
+      "alpha_score": 0.643,
       "eligible": true
     },
     {
@@ -611,9 +611,9 @@
       "vol_20d": 18.17,
       "rsi_14": 58.56,
       "trend_r2": 0.576,
-      "news_sentiment": 0.004,
+      "news_sentiment": 0.029,
       "news_veto": false,
-      "alpha_score": 0.636,
+      "alpha_score": 0.639,
       "eligible": true
     },
     {
@@ -628,9 +628,26 @@
       "vol_20d": 24.72,
       "rsi_14": 43.86,
       "trend_r2": 0.871,
-      "news_sentiment": 0.004,
+      "news_sentiment": 0.029,
       "news_veto": false,
-      "alpha_score": 0.635,
+      "alpha_score": 0.638,
+      "eligible": true
+    },
+    {
+      "ticker": "CHH",
+      "name": "Choice Hotels",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 115.94,
+      "change_1d_pct": 2.99,
+      "ret_3m": 29.96,
+      "rel_strength_spy": 37.04,
+      "vol_20d": 28.89,
+      "rsi_14": 60.46,
+      "trend_r2": 0.619,
+      "news_sentiment": 0.101,
+      "news_veto": false,
+      "alpha_score": 0.636,
       "eligible": true
     },
     {
@@ -645,9 +662,9 @@
       "vol_20d": 25.48,
       "rsi_14": 55.13,
       "trend_r2": 0.771,
-      "news_sentiment": 0.021,
+      "news_sentiment": 0.018,
       "news_veto": false,
-      "alpha_score": 0.634,
+      "alpha_score": 0.633,
       "eligible": true
     },
     {
@@ -662,9 +679,26 @@
       "vol_20d": 23.06,
       "rsi_14": 51.77,
       "trend_r2": 0.659,
-      "news_sentiment": 0.021,
+      "news_sentiment": 0.018,
       "news_veto": false,
-      "alpha_score": 0.633,
+      "alpha_score": 0.632,
+      "eligible": true
+    },
+    {
+      "ticker": "HLT",
+      "name": "Hilton Worldwide",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 338.41,
+      "change_1d_pct": -0.13,
+      "ret_3m": 17.62,
+      "rel_strength_spy": 24.7,
+      "vol_20d": 19.24,
+      "rsi_14": 49.34,
+      "trend_r2": 0.701,
+      "news_sentiment": 0.101,
+      "news_veto": false,
+      "alpha_score": 0.63,
       "eligible": true
     },
     {
@@ -679,7 +713,7 @@
       "vol_20d": 20.91,
       "rsi_14": 53.47,
       "trend_r2": 0.443,
-      "news_sentiment": -0.019,
+      "news_sentiment": -0.013,
       "news_veto": false,
       "alpha_score": 0.63,
       "eligible": true
@@ -696,26 +730,26 @@
       "vol_20d": 23.27,
       "rsi_14": 57.82,
       "trend_r2": 0.78,
-      "news_sentiment": 0.004,
+      "news_sentiment": 0.029,
       "news_veto": false,
-      "alpha_score": 0.627,
+      "alpha_score": 0.63,
       "eligible": true
     },
     {
-      "ticker": "CHH",
-      "name": "Choice Hotels",
+      "ticker": "ULTA",
+      "name": "Ulta Beauty",
       "sector": "Consumer Discretionary",
       "region": "US",
-      "price_eur": 115.94,
-      "change_1d_pct": 2.99,
-      "ret_3m": 29.96,
-      "rel_strength_spy": 37.04,
-      "vol_20d": 28.89,
-      "rsi_14": 60.46,
-      "trend_r2": 0.619,
-      "news_sentiment": 0.0,
+      "price_eur": 590.34,
+      "change_1d_pct": 0.08,
+      "ret_3m": 16.11,
+      "rel_strength_spy": 23.19,
+      "vol_20d": 34.97,
+      "rsi_14": 48.61,
+      "trend_r2": 0.832,
+      "news_sentiment": 0.101,
       "news_veto": false,
-      "alpha_score": 0.624,
+      "alpha_score": 0.629,
       "eligible": true
     },
     {
@@ -736,40 +770,6 @@
       "eligible": true
     },
     {
-      "ticker": "CAP.PA",
-      "name": "Capgemini SE",
-      "sector": "Information Technology",
-      "region": "Europe",
-      "price_eur": 125.6,
-      "change_1d_pct": -3.46,
-      "ret_3m": 14.49,
-      "rel_strength_spy": 21.57,
-      "vol_20d": 32.72,
-      "rsi_14": 54.6,
-      "trend_r2": 0.649,
-      "news_sentiment": 0.021,
-      "news_veto": false,
-      "alpha_score": 0.62,
-      "eligible": true
-    },
-    {
-      "ticker": "HLT",
-      "name": "Hilton Worldwide",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 338.41,
-      "change_1d_pct": -0.13,
-      "ret_3m": 17.62,
-      "rel_strength_spy": 24.7,
-      "vol_20d": 19.24,
-      "rsi_14": 49.34,
-      "trend_r2": 0.701,
-      "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.618,
-      "eligible": true
-    },
-    {
       "ticker": "EW",
       "name": "Edwards Lifesciences",
       "sector": "Health Care",
@@ -781,26 +781,26 @@
       "vol_20d": 20.8,
       "rsi_14": 58.65,
       "trend_r2": 0.52,
-      "news_sentiment": 0.004,
+      "news_sentiment": 0.029,
       "news_veto": false,
-      "alpha_score": 0.617,
+      "alpha_score": 0.62,
       "eligible": true
     },
     {
-      "ticker": "ULTA",
-      "name": "Ulta Beauty",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 590.34,
-      "change_1d_pct": 0.08,
-      "ret_3m": 16.11,
-      "rel_strength_spy": 23.19,
-      "vol_20d": 34.97,
-      "rsi_14": 48.61,
-      "trend_r2": 0.832,
-      "news_sentiment": 0.0,
+      "ticker": "CAP.PA",
+      "name": "Capgemini SE",
+      "sector": "Information Technology",
+      "region": "Europe",
+      "price_eur": 125.6,
+      "change_1d_pct": -3.46,
+      "ret_3m": 14.49,
+      "rel_strength_spy": 21.57,
+      "vol_20d": 32.72,
+      "rsi_14": 54.6,
+      "trend_r2": 0.649,
+      "news_sentiment": 0.018,
       "news_veto": false,
-      "alpha_score": 0.617,
+      "alpha_score": 0.619,
       "eligible": true
     },
     {
@@ -815,7 +815,7 @@
       "vol_20d": 28.43,
       "rsi_14": 59.43,
       "trend_r2": 0.642,
-      "news_sentiment": -0.019,
+      "news_sentiment": -0.013,
       "news_veto": false,
       "alpha_score": 0.613,
       "eligible": true
@@ -832,9 +832,9 @@
       "vol_20d": 38.61,
       "rsi_14": 52.02,
       "trend_r2": 0.779,
-      "news_sentiment": 0.004,
+      "news_sentiment": 0.029,
       "news_veto": false,
-      "alpha_score": 0.605,
+      "alpha_score": 0.608,
       "eligible": true
     },
     {
@@ -849,9 +849,9 @@
       "vol_20d": 26.6,
       "rsi_14": 57.04,
       "trend_r2": 0.573,
-      "news_sentiment": -0.027,
+      "news_sentiment": -0.004,
       "news_veto": true,
-      "alpha_score": 0.603,
+      "alpha_score": 0.606,
       "eligible": true
     },
     {
@@ -866,9 +866,9 @@
       "vol_20d": 18.68,
       "rsi_14": 56.41,
       "trend_r2": 0.63,
-      "news_sentiment": 0.004,
+      "news_sentiment": 0.029,
       "news_veto": false,
-      "alpha_score": 0.601,
+      "alpha_score": 0.604,
       "eligible": true
     },
     {
@@ -883,7 +883,7 @@
       "vol_20d": 20.75,
       "rsi_14": 58.94,
       "trend_r2": 0.665,
-      "news_sentiment": -0.019,
+      "news_sentiment": -0.013,
       "news_veto": false,
       "alpha_score": 0.595,
       "eligible": true
@@ -900,9 +900,9 @@
       "vol_20d": 3.88,
       "rsi_14": 61.53,
       "trend_r2": 0.634,
-      "news_sentiment": 0.021,
+      "news_sentiment": 0.018,
       "news_veto": false,
-      "alpha_score": 0.592,
+      "alpha_score": 0.591,
       "eligible": true
     },
     {
@@ -934,7 +934,7 @@
       "vol_20d": 28.89,
       "rsi_14": 49.93,
       "trend_r2": 0.682,
-      "news_sentiment": -0.019,
+      "news_sentiment": -0.013,
       "news_veto": false,
       "alpha_score": 0.585,
       "eligible": true
@@ -951,9 +951,9 @@
       "vol_20d": 28.49,
       "rsi_14": 43.54,
       "trend_r2": 0.896,
-      "news_sentiment": 0.004,
+      "news_sentiment": 0.029,
       "news_veto": false,
-      "alpha_score": 0.582,
+      "alpha_score": 0.585,
       "eligible": true
     },
     {
@@ -968,9 +968,9 @@
       "vol_20d": 36.72,
       "rsi_14": 57.44,
       "trend_r2": 0.548,
-      "news_sentiment": 0.004,
+      "news_sentiment": 0.029,
       "news_veto": false,
-      "alpha_score": 0.582,
+      "alpha_score": 0.585,
       "eligible": true
     },
     {
@@ -1002,9 +1002,9 @@
       "vol_20d": 24.28,
       "rsi_14": 61.12,
       "trend_r2": 0.585,
-      "news_sentiment": 0.004,
+      "news_sentiment": 0.029,
       "news_veto": false,
-      "alpha_score": 0.572,
+      "alpha_score": 0.575,
       "eligible": true
     },
     {
@@ -1019,9 +1019,9 @@
       "vol_20d": 3.62,
       "rsi_14": 60.25,
       "trend_r2": 0.729,
-      "news_sentiment": 0.004,
+      "news_sentiment": 0.029,
       "news_veto": false,
-      "alpha_score": 0.57,
+      "alpha_score": 0.573,
       "eligible": true
     },
     {

@@ -26,7 +26,7 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 23.2. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-12T13:41:05Z",
+  "last_updated": "2026-12-12T13:50:58Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 210 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
   "positions": [
@@ -118,7 +118,24 @@
       "vol_20d": 14.71,
       "rsi_14": 60.49,
       "trend_r2": 0.705,
-      "news_sentiment": -0.042,
+      "news_sentiment": -0.021,
+      "news_veto": false,
+      "alpha_score": 0.739,
+      "eligible": true
+    },
+    {
+      "ticker": "IBE.MC",
+      "name": "Iberdrola",
+      "sector": "Utilities",
+      "region": "Spain",
+      "price_eur": 23.02,
+      "change_1d_pct": -0.43,
+      "ret_3m": 14.87,
+      "rel_strength_spy": 21.95,
+      "vol_20d": 16.25,
+      "rsi_14": 49.98,
+      "trend_r2": 0.878,
+      "news_sentiment": -0.075,
       "news_veto": false,
       "alpha_score": 0.737,
       "eligible": true
@@ -138,23 +155,6 @@
       "news_sentiment": 0.008,
       "news_veto": false,
       "alpha_score": 0.736,
-      "eligible": true
-    },
-    {
-      "ticker": "IBE.MC",
-      "name": "Iberdrola",
-      "sector": "Utilities",
-      "region": "Spain",
-      "price_eur": 23.02,
-      "change_1d_pct": -0.43,
-      "ret_3m": 14.87,
-      "rel_strength_spy": 21.95,
-      "vol_20d": 16.25,
-      "rsi_14": 49.98,
-      "trend_r2": 0.878,
-      "news_sentiment": -0.095,
-      "news_veto": false,
-      "alpha_score": 0.735,
       "eligible": true
     },
     {
@@ -226,6 +226,23 @@
       "eligible": true
     },
     {
+      "ticker": "HEN3.DE",
+      "name": "Henkel AG",
+      "sector": "Consumer Staples",
+      "region": "Europe",
+      "price_eur": 87.96,
+      "change_1d_pct": 0.07,
+      "ret_3m": 20.69,
+      "rel_strength_spy": 27.77,
+      "vol_20d": 13.38,
+      "rsi_14": 58.47,
+      "trend_r2": 0.67,
+      "news_sentiment": -0.021,
+      "news_veto": false,
+      "alpha_score": 0.703,
+      "eligible": true
+    },
+    {
       "ticker": "MAR",
       "name": "Marriott International",
       "sector": "Consumer Discretionary",
@@ -277,23 +294,6 @@
       "eligible": true
     },
     {
-      "ticker": "HEN3.DE",
-      "name": "Henkel AG",
-      "sector": "Consumer Staples",
-      "region": "Europe",
-      "price_eur": 87.96,
-      "change_1d_pct": 0.07,
-      "ret_3m": 20.69,
-      "rel_strength_spy": 27.77,
-      "vol_20d": 13.38,
-      "rsi_14": 58.47,
-      "trend_r2": 0.67,
-      "news_sentiment": -0.042,
-      "news_veto": false,
-      "alpha_score": 0.701,
-      "eligible": true
-    },
-    {
       "ticker": "PG",
       "name": "Procter & Gamble",
       "sector": "Consumer Staples",
@@ -305,9 +305,9 @@
       "vol_20d": 15.03,
       "rsi_14": 57.05,
       "trend_r2": 0.886,
-      "news_sentiment": -0.042,
+      "news_sentiment": -0.021,
       "news_veto": false,
-      "alpha_score": 0.693,
+      "alpha_score": 0.695,
       "eligible": true
     },
     {
@@ -509,9 +509,26 @@
       "vol_20d": 17.43,
       "rsi_14": 52.56,
       "trend_r2": 0.585,
-      "news_sentiment": -0.042,
+      "news_sentiment": -0.021,
       "news_veto": false,
-      "alpha_score": 0.654,
+      "alpha_score": 0.656,
+      "eligible": true
+    },
+    {
+      "ticker": "UNA.AS",
+      "name": "Unilever PLC",
+      "sector": "Consumer Staples",
+      "region": "Europe",
+      "price_eur": 61.18,
+      "change_1d_pct": 0.76,
+      "ret_3m": 13.57,
+      "rel_strength_spy": 20.65,
+      "vol_20d": 20.58,
+      "rsi_14": 58.78,
+      "trend_r2": 0.766,
+      "news_sentiment": -0.021,
+      "news_veto": false,
+      "alpha_score": 0.652,
       "eligible": true
     },
     {
@@ -532,23 +549,6 @@
       "eligible": true
     },
     {
-      "ticker": "UNA.AS",
-      "name": "Unilever PLC",
-      "sector": "Consumer Staples",
-      "region": "Europe",
-      "price_eur": 61.18,
-      "change_1d_pct": 0.76,
-      "ret_3m": 13.57,
-      "rel_strength_spy": 20.65,
-      "vol_20d": 20.58,
-      "rsi_14": 58.78,
-      "trend_r2": 0.766,
-      "news_sentiment": -0.042,
-      "news_veto": false,
-      "alpha_score": 0.65,
-      "eligible": true
-    },
-    {
       "ticker": "COST",
       "name": "Costco",
       "sector": "Consumer Staples",
@@ -560,9 +560,9 @@
       "vol_20d": 17.16,
       "rsi_14": 46.21,
       "trend_r2": 0.703,
-      "news_sentiment": 0.279,
+      "news_sentiment": 0.289,
       "news_veto": false,
-      "alpha_score": 0.643,
+      "alpha_score": 0.644,
       "eligible": true
     },
     {
@@ -832,9 +832,9 @@
       "vol_20d": 13.11,
       "rsi_14": 65.34,
       "trend_r2": 0.78,
-      "news_sentiment": -0.042,
+      "news_sentiment": -0.021,
       "news_veto": false,
-      "alpha_score": 0.61,
+      "alpha_score": 0.612,
       "eligible": true
     },
     {

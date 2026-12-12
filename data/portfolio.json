@@ -26,7 +26,7 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 23.2. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-12T06:51:00Z",
+  "last_updated": "2026-12-12T07:00:53Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 217 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 0.99,
       "weight_pct": 19.67,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.204,
+      "last_alpha_score": 0.199,
       "news_alert": null
     }
   ],
@@ -118,9 +118,9 @@
       "vol_20d": 24.15,
       "rsi_14": 46.15,
       "trend_r2": 0.775,
-      "news_sentiment": -0.08,
+      "news_sentiment": -0.022,
       "news_veto": true,
-      "alpha_score": 0.732,
+      "alpha_score": 0.739,
       "eligible": true
     },
     {
@@ -152,9 +152,9 @@
       "vol_20d": 23.01,
       "rsi_14": 54.5,
       "trend_r2": 0.839,
-      "news_sentiment": -0.011,
+      "news_sentiment": -0.003,
       "news_veto": false,
-      "alpha_score": 0.724,
+      "alpha_score": 0.725,
       "eligible": true
     },
     {
@@ -175,23 +175,6 @@
       "eligible": true
     },
     {
-      "ticker": "MA",
-      "name": "Mastercard",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 613.47,
-      "change_1d_pct": -0.3,
-      "ret_3m": 15.3,
-      "rel_strength_spy": 22.38,
-      "vol_20d": 21.3,
-      "rsi_14": 54.04,
-      "trend_r2": 0.736,
-      "news_sentiment": -0.022,
-      "news_veto": false,
-      "alpha_score": 0.709,
-      "eligible": true
-    },
-    {
       "ticker": "ABBV",
       "name": "AbbVie",
       "sector": "Health Care",
@@ -203,9 +186,26 @@
       "vol_20d": 22.28,
       "rsi_14": 52.51,
       "trend_r2": 0.848,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.006,
       "news_veto": false,
-      "alpha_score": 0.707,
+      "alpha_score": 0.709,
+      "eligible": true
+    },
+    {
+      "ticker": "MA",
+      "name": "Mastercard",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 613.47,
+      "change_1d_pct": -0.3,
+      "ret_3m": 15.3,
+      "rel_strength_spy": 22.38,
+      "vol_20d": 21.3,
+      "rsi_14": 54.04,
+      "trend_r2": 0.736,
+      "news_sentiment": -0.021,
+      "news_veto": false,
+      "alpha_score": 0.709,
       "eligible": true
     },
     {
@@ -271,9 +271,9 @@
       "vol_20d": 27.03,
       "rsi_14": 50.23,
       "trend_r2": 0.875,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.006,
       "news_veto": false,
-      "alpha_score": 0.701,
+      "alpha_score": 0.703,
       "eligible": true
     },
     {
@@ -322,7 +322,7 @@
       "vol_20d": 16.07,
       "rsi_14": 57.66,
       "trend_r2": 0.758,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.021,
       "news_veto": false,
       "alpha_score": 0.681,
       "eligible": true
@@ -396,6 +396,23 @@
       "eligible": true
     },
     {
+      "ticker": "BDX",
+      "name": "Becton Dickinson",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 194.36,
+      "change_1d_pct": 2.16,
+      "ret_3m": 15.24,
+      "rel_strength_spy": 22.32,
+      "vol_20d": 22.32,
+      "rsi_14": 49.02,
+      "trend_r2": 0.747,
+      "news_sentiment": -0.006,
+      "news_veto": false,
+      "alpha_score": 0.666,
+      "eligible": true
+    },
+    {
       "ticker": "OR.PA",
       "name": "L'Oréal S.A.",
       "sector": "Consumer Staples",
@@ -413,23 +430,6 @@
       "eligible": true
     },
     {
-      "ticker": "BDX",
-      "name": "Becton Dickinson",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 194.36,
-      "change_1d_pct": 2.16,
-      "ret_3m": 15.24,
-      "rel_strength_spy": 22.32,
-      "vol_20d": 22.32,
-      "rsi_14": 49.02,
-      "trend_r2": 0.747,
-      "news_sentiment": -0.022,
-      "news_veto": false,
-      "alpha_score": 0.664,
-      "eligible": true
-    },
-    {
       "ticker": "DGX",
       "name": "Quest Diagnostics",
       "sector": "Health Care",
@@ -441,9 +441,9 @@
       "vol_20d": 19.47,
       "rsi_14": 54.56,
       "trend_r2": 0.586,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.006,
       "news_veto": false,
-      "alpha_score": 0.662,
+      "alpha_score": 0.664,
       "eligible": true
     },
     {
@@ -475,9 +475,9 @@
       "vol_20d": 32.01,
       "rsi_14": 54.93,
       "trend_r2": 0.495,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.006,
       "news_veto": false,
-      "alpha_score": 0.658,
+      "alpha_score": 0.66,
       "eligible": true
     },
     {
@@ -492,7 +492,7 @@
       "vol_20d": 18.38,
       "rsi_14": 54.05,
       "trend_r2": 0.79,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.021,
       "news_veto": false,
       "alpha_score": 0.658,
       "eligible": true
@@ -526,9 +526,9 @@
       "vol_20d": 32.43,
       "rsi_14": 47.85,
       "trend_r2": 0.836,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.006,
       "news_veto": false,
-      "alpha_score": 0.65,
+      "alpha_score": 0.652,
       "eligible": true
     },
     {
@@ -600,6 +600,23 @@
       "eligible": true
     },
     {
+      "ticker": "A",
+      "name": "Agilent Technologies",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 163.22,
+      "change_1d_pct": -0.28,
+      "ret_3m": 20.16,
+      "rel_strength_spy": 27.24,
+      "vol_20d": 32.19,
+      "rsi_14": 46.87,
+      "trend_r2": 0.796,
+      "news_sentiment": -0.006,
+      "news_veto": false,
+      "alpha_score": 0.639,
+      "eligible": true
+    },
+    {
       "ticker": "HLT",
       "name": "Hilton Worldwide",
       "sector": "Consumer Discretionary",
@@ -614,23 +631,6 @@
       "news_sentiment": 0.163,
       "news_veto": false,
       "alpha_score": 0.638,
-      "eligible": true
-    },
-    {
-      "ticker": "A",
-      "name": "Agilent Technologies",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 163.22,
-      "change_1d_pct": -0.28,
-      "ret_3m": 20.16,
-      "rel_strength_spy": 27.24,
-      "vol_20d": 32.19,
-      "rsi_14": 46.87,
-      "trend_r2": 0.796,
-      "news_sentiment": -0.022,
-      "news_veto": false,
-      "alpha_score": 0.637,
       "eligible": true
     },
     {
@@ -662,9 +662,9 @@
       "vol_20d": 18.17,
       "rsi_14": 58.56,
       "trend_r2": 0.576,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.006,
       "news_veto": false,
-      "alpha_score": 0.633,
+      "alpha_score": 0.635,
       "eligible": true
     },
     {
@@ -679,9 +679,9 @@
       "vol_20d": 24.72,
       "rsi_14": 43.86,
       "trend_r2": 0.871,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.006,
       "news_veto": false,
-      "alpha_score": 0.632,
+      "alpha_score": 0.634,
       "eligible": true
     },
     {
@@ -696,7 +696,7 @@
       "vol_20d": 20.91,
       "rsi_14": 53.47,
       "trend_r2": 0.443,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.021,
       "news_veto": false,
       "alpha_score": 0.629,
       "eligible": true
@@ -747,9 +747,9 @@
       "vol_20d": 23.27,
       "rsi_14": 57.82,
       "trend_r2": 0.78,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.006,
       "news_veto": false,
-      "alpha_score": 0.624,
+      "alpha_score": 0.626,
       "eligible": true
     },
     {
@@ -770,6 +770,23 @@
       "eligible": true
     },
     {
+      "ticker": "EW",
+      "name": "Edwards Lifesciences",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 98.07,
+      "change_1d_pct": 0.73,
+      "ret_3m": 23.75,
+      "rel_strength_spy": 30.83,
+      "vol_20d": 20.8,
+      "rsi_14": 58.65,
+      "trend_r2": 0.52,
+      "news_sentiment": -0.006,
+      "news_veto": false,
+      "alpha_score": 0.616,
+      "eligible": true
+    },
+    {
       "ticker": "CAP.PA",
       "name": "Capgemini SE",
       "sector": "Information Technology",
@@ -787,23 +804,6 @@
       "eligible": true
     },
     {
-      "ticker": "EW",
-      "name": "Edwards Lifesciences",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 98.07,
-      "change_1d_pct": 0.73,
-      "ret_3m": 23.75,
-      "rel_strength_spy": 30.83,
-      "vol_20d": 20.8,
-      "rsi_14": 58.65,
-      "trend_r2": 0.52,
-      "news_sentiment": -0.022,
-      "news_veto": false,
-      "alpha_score": 0.614,
-      "eligible": true
-    },
-    {
       "ticker": "CBOE",
       "name": "Cboe Global Markets",
       "sector": "Financials",
@@ -815,7 +815,7 @@
       "vol_20d": 28.43,
       "rsi_14": 59.43,
       "trend_r2": 0.642,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.021,
       "news_veto": false,
       "alpha_score": 0.612,
       "eligible": true
@@ -832,9 +832,9 @@
       "vol_20d": 38.61,
       "rsi_14": 52.02,
       "trend_r2": 0.779,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.006,
       "news_veto": false,
-      "alpha_score": 0.602,
+      "alpha_score": 0.604,
       "eligible": true
     },
     {
@@ -849,7 +849,7 @@
       "vol_20d": 26.6,
       "rsi_14": 57.04,
       "trend_r2": 0.573,
-      "news_sentiment": -0.045,
+      "news_sentiment": -0.042,
       "news_veto": true,
       "alpha_score": 0.601,
       "eligible": true
@@ -866,9 +866,9 @@
       "vol_20d": 18.68,
       "rsi_14": 56.41,
       "trend_r2": 0.63,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.006,
       "news_veto": false,
-      "alpha_score": 0.598,
+      "alpha_score": 0.6,
       "eligible": true
     },
     {
@@ -883,7 +883,7 @@
       "vol_20d": 20.75,
       "rsi_14": 58.94,
       "trend_r2": 0.665,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.021,
       "news_veto": false,
       "alpha_score": 0.594,
       "eligible": true
@@ -934,7 +934,7 @@
       "vol_20d": 28.89,
       "rsi_14": 49.93,
       "trend_r2": 0.682,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.021,
       "news_veto": false,
       "alpha_score": 0.584,
       "eligible": true
@@ -951,9 +951,9 @@
       "vol_20d": 28.49,
       "rsi_14": 43.54,
       "trend_r2": 0.896,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.006,
       "news_veto": false,
-      "alpha_score": 0.579,
+      "alpha_score": 0.581,
       "eligible": true
     },
     {
@@ -968,9 +968,9 @@
       "vol_20d": 36.72,
       "rsi_14": 57.44,
       "trend_r2": 0.548,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.006,
       "news_veto": false,
-      "alpha_score": 0.579,
+      "alpha_score": 0.581,
       "eligible": true
     },
     {
@@ -1002,9 +1002,9 @@
       "vol_20d": 24.28,
       "rsi_14": 61.12,
       "trend_r2": 0.585,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.006,
       "news_veto": false,
-      "alpha_score": 0.569,
+      "alpha_score": 0.571,
       "eligible": true
     },
     {
@@ -1019,9 +1019,9 @@
       "vol_20d": 3.62,
       "rsi_14": 60.25,
       "trend_r2": 0.729,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.006,
       "news_veto": false,
-      "alpha_score": 0.567,
+      "alpha_score": 0.569,
       "eligible": true
     },
     {
@@ -1059,20 +1059,20 @@
       "eligible": true
     },
     {
-      "ticker": "EL",
-      "name": "Estée Lauder Companies (The)",
-      "sector": "Consumer Staples",
+      "ticker": "LLY",
+      "name": "Lilly (Eli)",
+      "sector": "Health Care",
       "region": "US",
-      "price_eur": 101.16,
-      "change_1d_pct": 1.79,
-      "ret_3m": 11.49,
-      "rel_strength_spy": 18.57,
-      "vol_20d": 40.88,
-      "rsi_14": 48.9,
-      "trend_r2": 0.605,
-      "news_sentiment": 0.019,
+      "price_eur": 1274.08,
+      "change_1d_pct": 0.36,
+      "ret_3m": 20.93,
+      "rel_strength_spy": 28.01,
+      "vol_20d": 25.86,
+      "rsi_14": 48.88,
+      "trend_r2": 0.635,
+      "news_sentiment": -0.006,
       "news_veto": false,
-      "alpha_score": 0.556,
+      "alpha_score": 0.558,
       "eligible": true
     }
   ]

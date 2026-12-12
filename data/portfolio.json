@@ -26,7 +26,7 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 23.2. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-12T09:41:03Z",
+  "last_updated": "2026-12-12T09:50:54Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 213 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
@@ -67,7 +67,7 @@
       "vol_20d": 31.4,
       "rsi_14": 52.34,
       "trend_r2": 0.721,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.017,
       "news_veto": false,
       "alpha_score": 0.776,
       "eligible": true
@@ -84,9 +84,9 @@
       "vol_20d": 27.62,
       "rsi_14": 53.09,
       "trend_r2": 0.764,
-      "news_sentiment": 0.139,
+      "news_sentiment": 0.137,
       "news_veto": false,
-      "alpha_score": 0.77,
+      "alpha_score": 0.769,
       "eligible": true
     },
     {
@@ -152,7 +152,7 @@
       "vol_20d": 28.73,
       "rsi_14": 65.69,
       "trend_r2": 0.813,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.017,
       "news_veto": false,
       "alpha_score": 0.737,
       "eligible": true
@@ -186,7 +186,7 @@
       "vol_20d": 22.71,
       "rsi_14": 55.65,
       "trend_r2": 0.794,
-      "news_sentiment": -0.036,
+      "news_sentiment": -0.035,
       "news_veto": false,
       "alpha_score": 0.721,
       "eligible": true
@@ -237,26 +237,9 @@
       "vol_20d": 21.3,
       "rsi_14": 54.04,
       "trend_r2": 0.736,
-      "news_sentiment": -0.036,
+      "news_sentiment": -0.035,
       "news_veto": false,
       "alpha_score": 0.708,
-      "eligible": true
-    },
-    {
-      "ticker": "ADP",
-      "name": "Automatic Data Processing",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 288.48,
-      "change_1d_pct": -1.01,
-      "ret_3m": 13.21,
-      "rel_strength_spy": 20.29,
-      "vol_20d": 20.42,
-      "rsi_14": 53.73,
-      "trend_r2": 0.66,
-      "news_sentiment": 0.038,
-      "news_veto": false,
-      "alpha_score": 0.705,
       "eligible": true
     },
     {
@@ -274,6 +257,23 @@
       "news_sentiment": 0.056,
       "news_veto": false,
       "alpha_score": 0.705,
+      "eligible": true
+    },
+    {
+      "ticker": "ADP",
+      "name": "Automatic Data Processing",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 288.48,
+      "change_1d_pct": -1.01,
+      "ret_3m": 13.21,
+      "rel_strength_spy": 20.29,
+      "vol_20d": 20.42,
+      "rsi_14": 53.73,
+      "trend_r2": 0.66,
+      "news_sentiment": 0.035,
+      "news_veto": false,
+      "alpha_score": 0.704,
       "eligible": true
     },
     {
@@ -322,7 +322,7 @@
       "vol_20d": 16.67,
       "rsi_14": 50.46,
       "trend_r2": 0.764,
-      "news_sentiment": -0.036,
+      "news_sentiment": -0.035,
       "news_veto": false,
       "alpha_score": 0.687,
       "eligible": true
@@ -339,9 +339,9 @@
       "vol_20d": 19.07,
       "rsi_14": 48.16,
       "trend_r2": 0.727,
-      "news_sentiment": 0.038,
+      "news_sentiment": 0.035,
       "news_veto": false,
-      "alpha_score": 0.686,
+      "alpha_score": 0.685,
       "eligible": true
     },
     {
@@ -379,23 +379,6 @@
       "eligible": true
     },
     {
-      "ticker": "G",
-      "name": "Genpact",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 40.77,
-      "change_1d_pct": -0.81,
-      "ret_3m": 21.25,
-      "rel_strength_spy": 28.33,
-      "vol_20d": 28.98,
-      "rsi_14": 54.79,
-      "trend_r2": 0.659,
-      "news_sentiment": 0.038,
-      "news_veto": false,
-      "alpha_score": 0.669,
-      "eligible": true
-    },
-    {
       "ticker": "MANH",
       "name": "Manhattan Associates",
       "sector": "Information Technology",
@@ -410,6 +393,23 @@
       "news_sentiment": -0.035,
       "news_veto": false,
       "alpha_score": 0.669,
+      "eligible": true
+    },
+    {
+      "ticker": "G",
+      "name": "Genpact",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 40.77,
+      "change_1d_pct": -0.81,
+      "ret_3m": 21.25,
+      "rel_strength_spy": 28.33,
+      "vol_20d": 28.98,
+      "rsi_14": 54.79,
+      "trend_r2": 0.659,
+      "news_sentiment": 0.035,
+      "news_veto": false,
+      "alpha_score": 0.668,
       "eligible": true
     },
     {
@@ -509,7 +509,7 @@
       "vol_20d": 18.38,
       "rsi_14": 54.05,
       "trend_r2": 0.79,
-      "news_sentiment": -0.036,
+      "news_sentiment": -0.035,
       "news_veto": false,
       "alpha_score": 0.657,
       "eligible": true
@@ -594,9 +594,9 @@
       "vol_20d": 18.63,
       "rsi_14": 52.23,
       "trend_r2": 0.661,
-      "news_sentiment": 0.038,
+      "news_sentiment": 0.035,
       "news_veto": false,
-      "alpha_score": 0.641,
+      "alpha_score": 0.64,
       "eligible": true
     },
     {
@@ -713,7 +713,7 @@
       "vol_20d": 20.91,
       "rsi_14": 53.47,
       "trend_r2": 0.443,
-      "news_sentiment": -0.036,
+      "news_sentiment": -0.035,
       "news_veto": false,
       "alpha_score": 0.628,
       "eligible": true
@@ -798,9 +798,9 @@
       "vol_20d": 40.13,
       "rsi_14": 54.02,
       "trend_r2": 0.657,
-      "news_sentiment": 0.038,
+      "news_sentiment": 0.035,
       "news_veto": false,
-      "alpha_score": 0.62,
+      "alpha_score": 0.619,
       "eligible": true
     },
     {
@@ -832,7 +832,7 @@
       "vol_20d": 28.43,
       "rsi_14": 59.43,
       "trend_r2": 0.642,
-      "news_sentiment": -0.036,
+      "news_sentiment": -0.035,
       "news_veto": false,
       "alpha_score": 0.611,
       "eligible": true
@@ -866,9 +866,9 @@
       "vol_20d": 26.6,
       "rsi_14": 57.04,
       "trend_r2": 0.573,
-      "news_sentiment": -0.071,
+      "news_sentiment": -0.068,
       "news_veto": true,
-      "alpha_score": 0.597,
+      "alpha_score": 0.598,
       "eligible": true
     },
     {
@@ -883,7 +883,7 @@
       "vol_20d": 20.75,
       "rsi_14": 58.94,
       "trend_r2": 0.665,
-      "news_sentiment": -0.036,
+      "news_sentiment": -0.035,
       "news_veto": false,
       "alpha_score": 0.593,
       "eligible": true
@@ -917,7 +917,7 @@
       "vol_20d": 28.89,
       "rsi_14": 49.93,
       "trend_r2": 0.682,
-      "news_sentiment": -0.036,
+      "news_sentiment": -0.035,
       "news_veto": false,
       "alpha_score": 0.583,
       "eligible": true
@@ -968,9 +968,9 @@
       "vol_20d": 21.99,
       "rsi_14": 49.67,
       "trend_r2": 0.548,
-      "news_sentiment": 0.038,
+      "news_sentiment": 0.035,
       "news_veto": false,
-      "alpha_score": 0.577,
+      "alpha_score": 0.576,
       "eligible": true
     },
     {
@@ -1070,9 +1070,9 @@
       "vol_20d": 33.51,
       "rsi_14": 53.99,
       "trend_r2": 0.401,
-      "news_sentiment": 0.038,
+      "news_sentiment": 0.035,
       "news_veto": false,
-      "alpha_score": 0.563,
+      "alpha_score": 0.562,
       "eligible": true
     }
   ]

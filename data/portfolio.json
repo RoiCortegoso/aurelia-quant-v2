@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 23.2. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-12T18:50:57Z",
+  "last_updated": "2026-12-12T19:01:02Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 198 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 197 titulares en tiempo real de 20 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -67,9 +67,9 @@
       "vol_20d": 31.4,
       "rsi_14": 52.34,
       "trend_r2": 0.721,
-      "news_sentiment": 0.014,
+      "news_sentiment": 0.036,
       "news_veto": false,
-      "alpha_score": 0.776,
+      "alpha_score": 0.778,
       "eligible": true
     },
     {
@@ -101,7 +101,7 @@
       "vol_20d": 27.62,
       "rsi_14": 53.09,
       "trend_r2": 0.764,
-      "news_sentiment": 0.014,
+      "news_sentiment": 0.018,
       "news_veto": false,
       "alpha_score": 0.755,
       "eligible": true
@@ -118,7 +118,7 @@
       "vol_20d": 28.73,
       "rsi_14": 65.69,
       "trend_r2": 0.813,
-      "news_sentiment": 0.014,
+      "news_sentiment": 0.018,
       "news_veto": false,
       "alpha_score": 0.737,
       "eligible": true
@@ -158,23 +158,6 @@
       "eligible": true
     },
     {
-      "ticker": "IBE.MC",
-      "name": "Iberdrola",
-      "sector": "Utilities",
-      "region": "Spain",
-      "price_eur": 23.02,
-      "change_1d_pct": -0.43,
-      "ret_3m": 14.87,
-      "rel_strength_spy": 21.95,
-      "vol_20d": 16.25,
-      "rsi_14": 49.98,
-      "trend_r2": 0.878,
-      "news_sentiment": -0.165,
-      "news_veto": false,
-      "alpha_score": 0.726,
-      "eligible": true
-    },
-    {
       "ticker": "V",
       "name": "Visa Inc.",
       "sector": "Financials",
@@ -189,6 +172,23 @@
       "news_sentiment": -0.019,
       "news_veto": false,
       "alpha_score": 0.723,
+      "eligible": true
+    },
+    {
+      "ticker": "IBE.MC",
+      "name": "Iberdrola",
+      "sector": "Utilities",
+      "region": "Spain",
+      "price_eur": 23.02,
+      "change_1d_pct": -0.43,
+      "ret_3m": 14.87,
+      "rel_strength_spy": 21.95,
+      "vol_20d": 16.25,
+      "rsi_14": 49.98,
+      "trend_r2": 0.878,
+      "news_sentiment": -0.2,
+      "news_veto": false,
+      "alpha_score": 0.722,
       "eligible": true
     },
     {
@@ -254,9 +254,9 @@
       "vol_20d": 20.42,
       "rsi_14": 53.73,
       "trend_r2": 0.66,
-      "news_sentiment": 0.029,
+      "news_sentiment": 0.036,
       "news_veto": false,
-      "alpha_score": 0.703,
+      "alpha_score": 0.704,
       "eligible": true
     },
     {
@@ -339,9 +339,9 @@
       "vol_20d": 19.07,
       "rsi_14": 48.16,
       "trend_r2": 0.727,
-      "news_sentiment": 0.029,
+      "news_sentiment": 0.036,
       "news_veto": false,
-      "alpha_score": 0.684,
+      "alpha_score": 0.685,
       "eligible": true
     },
     {
@@ -356,9 +356,9 @@
       "vol_20d": 18.22,
       "rsi_14": 61.68,
       "trend_r2": 0.551,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.025,
       "news_veto": false,
-      "alpha_score": 0.678,
+      "alpha_score": 0.679,
       "eligible": true
     },
     {
@@ -390,9 +390,9 @@
       "vol_20d": 27.15,
       "rsi_14": 44.24,
       "trend_r2": 0.765,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.025,
       "news_veto": false,
-      "alpha_score": 0.675,
+      "alpha_score": 0.676,
       "eligible": true
     },
     {
@@ -441,9 +441,9 @@
       "vol_20d": 28.98,
       "rsi_14": 54.79,
       "trend_r2": 0.659,
-      "news_sentiment": 0.029,
+      "news_sentiment": 0.036,
       "news_veto": false,
-      "alpha_score": 0.667,
+      "alpha_score": 0.668,
       "eligible": true
     },
     {
@@ -577,7 +577,24 @@
       "vol_20d": 32.66,
       "rsi_14": 53.32,
       "trend_r2": 0.657,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.025,
+      "news_veto": false,
+      "alpha_score": 0.641,
+      "eligible": true
+    },
+    {
+      "ticker": "CTAS",
+      "name": "Cintas",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 206.74,
+      "change_1d_pct": 1.27,
+      "ret_3m": 11.34,
+      "rel_strength_spy": 18.42,
+      "vol_20d": 18.63,
+      "rsi_14": 52.23,
+      "trend_r2": 0.661,
+      "news_sentiment": 0.036,
       "news_veto": false,
       "alpha_score": 0.64,
       "eligible": true
@@ -597,23 +614,6 @@
       "news_sentiment": 0.036,
       "news_veto": false,
       "alpha_score": 0.64,
-      "eligible": true
-    },
-    {
-      "ticker": "CTAS",
-      "name": "Cintas",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 206.74,
-      "change_1d_pct": 1.27,
-      "ret_3m": 11.34,
-      "rel_strength_spy": 18.42,
-      "vol_20d": 18.63,
-      "rsi_14": 52.23,
-      "trend_r2": 0.661,
-      "news_sentiment": 0.029,
-      "news_veto": false,
-      "alpha_score": 0.639,
       "eligible": true
     },
     {
@@ -645,9 +645,9 @@
       "vol_20d": 25.48,
       "rsi_14": 55.13,
       "trend_r2": 0.771,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.025,
       "news_veto": false,
-      "alpha_score": 0.633,
+      "alpha_score": 0.634,
       "eligible": true
     },
     {
@@ -662,7 +662,7 @@
       "vol_20d": 23.06,
       "rsi_14": 51.77,
       "trend_r2": 0.659,
-      "news_sentiment": 0.009,
+      "news_sentiment": 0.012,
       "news_veto": false,
       "alpha_score": 0.631,
       "eligible": true
@@ -781,9 +781,9 @@
       "vol_20d": 40.13,
       "rsi_14": 54.02,
       "trend_r2": 0.657,
-      "news_sentiment": 0.029,
+      "news_sentiment": 0.036,
       "news_veto": false,
-      "alpha_score": 0.618,
+      "alpha_score": 0.619,
       "eligible": true
     },
     {
@@ -900,9 +900,9 @@
       "vol_20d": 3.88,
       "rsi_14": 61.53,
       "trend_r2": 0.634,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.025,
       "news_veto": false,
-      "alpha_score": 0.591,
+      "alpha_score": 0.592,
       "eligible": true
     },
     {
@@ -968,9 +968,26 @@
       "vol_20d": 21.36,
       "rsi_14": 53.37,
       "trend_r2": 0.356,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.025,
       "news_veto": false,
-      "alpha_score": 0.579,
+      "alpha_score": 0.58,
+      "eligible": true
+    },
+    {
+      "ticker": "ALLE",
+      "name": "Allegion",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 172.5,
+      "change_1d_pct": 1.77,
+      "ret_3m": 20.22,
+      "rel_strength_spy": 27.3,
+      "vol_20d": 21.99,
+      "rsi_14": 49.67,
+      "trend_r2": 0.548,
+      "news_sentiment": 0.036,
+      "news_veto": false,
+      "alpha_score": 0.576,
       "eligible": true
     },
     {
@@ -988,23 +1005,6 @@
       "news_sentiment": 0.036,
       "news_veto": false,
       "alpha_score": 0.576,
-      "eligible": true
-    },
-    {
-      "ticker": "ALLE",
-      "name": "Allegion",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 172.5,
-      "change_1d_pct": 1.77,
-      "ret_3m": 20.22,
-      "rel_strength_spy": 27.3,
-      "vol_20d": 21.99,
-      "rsi_14": 49.67,
-      "trend_r2": 0.548,
-      "news_sentiment": 0.029,
-      "news_veto": false,
-      "alpha_score": 0.575,
       "eligible": true
     },
     {

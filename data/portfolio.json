@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 23.2. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-12T15:10:53Z",
+  "last_updated": "2026-12-12T15:20:54Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 204 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
+  "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 183 titulares en tiempo real de 20 fuentes. Régimen: BEAR · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
   "positions": [
     {
       "ticker": "SHY",
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 0.99,
       "weight_pct": 19.67,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.182,
+      "last_alpha_score": 0.191,
       "news_alert": null
     }
   ],
@@ -169,9 +169,9 @@
       "vol_20d": 22.71,
       "rsi_14": 55.65,
       "trend_r2": 0.794,
-      "news_sentiment": 0.017,
+      "news_sentiment": 0.025,
       "news_veto": false,
-      "alpha_score": 0.727,
+      "alpha_score": 0.728,
       "eligible": true
     },
     {
@@ -203,9 +203,9 @@
       "vol_20d": 21.3,
       "rsi_14": 54.04,
       "trend_r2": 0.736,
-      "news_sentiment": 0.008,
+      "news_sentiment": 0.025,
       "news_veto": false,
-      "alpha_score": 0.713,
+      "alpha_score": 0.715,
       "eligible": true
     },
     {
@@ -322,9 +322,9 @@
       "vol_20d": 16.67,
       "rsi_14": 50.46,
       "trend_r2": 0.764,
-      "news_sentiment": 0.017,
+      "news_sentiment": 0.025,
       "news_veto": false,
-      "alpha_score": 0.693,
+      "alpha_score": 0.694,
       "eligible": true
     },
     {
@@ -356,7 +356,7 @@
       "vol_20d": 18.22,
       "rsi_14": 61.68,
       "trend_r2": 0.551,
-      "news_sentiment": 0.018,
+      "news_sentiment": 0.017,
       "news_veto": false,
       "alpha_score": 0.678,
       "eligible": true
@@ -390,7 +390,7 @@
       "vol_20d": 27.15,
       "rsi_14": 44.24,
       "trend_r2": 0.765,
-      "news_sentiment": 0.018,
+      "news_sentiment": 0.017,
       "news_veto": false,
       "alpha_score": 0.675,
       "eligible": true
@@ -447,6 +447,23 @@
       "eligible": true
     },
     {
+      "ticker": "CME",
+      "name": "CME Group",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 291.57,
+      "change_1d_pct": -1.41,
+      "ret_3m": 12.64,
+      "rel_strength_spy": 19.72,
+      "vol_20d": 18.38,
+      "rsi_14": 54.05,
+      "trend_r2": 0.79,
+      "news_sentiment": 0.025,
+      "news_veto": false,
+      "alpha_score": 0.664,
+      "eligible": true
+    },
+    {
       "ticker": "AMGN",
       "name": "Amgen",
       "sector": "Health Care",
@@ -459,23 +476,6 @@
       "rsi_14": 54.93,
       "trend_r2": 0.495,
       "news_sentiment": 0.018,
-      "news_veto": false,
-      "alpha_score": 0.663,
-      "eligible": true
-    },
-    {
-      "ticker": "CME",
-      "name": "CME Group",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 291.57,
-      "change_1d_pct": -1.41,
-      "ret_3m": 12.64,
-      "rel_strength_spy": 19.72,
-      "vol_20d": 18.38,
-      "rsi_14": 54.05,
-      "trend_r2": 0.79,
-      "news_sentiment": 0.017,
       "news_veto": false,
       "alpha_score": 0.663,
       "eligible": true
@@ -611,7 +611,7 @@
       "vol_20d": 32.66,
       "rsi_14": 53.32,
       "trend_r2": 0.657,
-      "news_sentiment": 0.018,
+      "news_sentiment": 0.017,
       "news_veto": false,
       "alpha_score": 0.64,
       "eligible": true
@@ -713,9 +713,9 @@
       "vol_20d": 20.91,
       "rsi_14": 53.47,
       "trend_r2": 0.443,
-      "news_sentiment": 0.017,
+      "news_sentiment": 0.025,
       "news_veto": false,
-      "alpha_score": 0.634,
+      "alpha_score": 0.635,
       "eligible": true
     },
     {
@@ -730,7 +730,7 @@
       "vol_20d": 25.48,
       "rsi_14": 55.13,
       "trend_r2": 0.771,
-      "news_sentiment": 0.018,
+      "news_sentiment": 0.017,
       "news_veto": false,
       "alpha_score": 0.633,
       "eligible": true
@@ -747,7 +747,7 @@
       "vol_20d": 23.06,
       "rsi_14": 51.77,
       "trend_r2": 0.659,
-      "news_sentiment": 0.018,
+      "news_sentiment": 0.017,
       "news_veto": false,
       "alpha_score": 0.632,
       "eligible": true
@@ -798,7 +798,24 @@
       "vol_20d": 28.43,
       "rsi_14": 59.43,
       "trend_r2": 0.642,
-      "news_sentiment": 0.017,
+      "news_sentiment": 0.025,
+      "news_veto": false,
+      "alpha_score": 0.618,
+      "eligible": true
+    },
+    {
+      "ticker": "NDAQ",
+      "name": "Nasdaq, Inc.",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 103.17,
+      "change_1d_pct": -0.75,
+      "ret_3m": 21.92,
+      "rel_strength_spy": 29.0,
+      "vol_20d": 26.6,
+      "rsi_14": 57.04,
+      "trend_r2": 0.573,
+      "news_sentiment": 0.095,
       "news_veto": false,
       "alpha_score": 0.617,
       "eligible": true
@@ -818,23 +835,6 @@
       "news_sentiment": 0.018,
       "news_veto": false,
       "alpha_score": 0.617,
-      "eligible": true
-    },
-    {
-      "ticker": "NDAQ",
-      "name": "Nasdaq, Inc.",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 103.17,
-      "change_1d_pct": -0.75,
-      "ret_3m": 21.92,
-      "rel_strength_spy": 29.0,
-      "vol_20d": 26.6,
-      "rsi_14": 57.04,
-      "trend_r2": 0.573,
-      "news_sentiment": 0.068,
-      "news_veto": false,
-      "alpha_score": 0.614,
       "eligible": true
     },
     {
@@ -883,9 +883,9 @@
       "vol_20d": 20.75,
       "rsi_14": 58.94,
       "trend_r2": 0.665,
-      "news_sentiment": 0.017,
+      "news_sentiment": 0.025,
       "news_veto": false,
-      "alpha_score": 0.599,
+      "alpha_score": 0.6,
       "eligible": true
     },
     {
@@ -900,7 +900,7 @@
       "vol_20d": 3.88,
       "rsi_14": 61.53,
       "trend_r2": 0.634,
-      "news_sentiment": 0.018,
+      "news_sentiment": 0.017,
       "news_veto": false,
       "alpha_score": 0.591,
       "eligible": true
@@ -917,9 +917,9 @@
       "vol_20d": 28.89,
       "rsi_14": 49.93,
       "trend_r2": 0.682,
-      "news_sentiment": 0.017,
+      "news_sentiment": 0.025,
       "news_veto": false,
-      "alpha_score": 0.589,
+      "alpha_score": 0.59,
       "eligible": true
     },
     {
@@ -968,7 +968,7 @@
       "vol_20d": 21.36,
       "rsi_14": 53.37,
       "trend_r2": 0.356,
-      "news_sentiment": 0.018,
+      "news_sentiment": 0.017,
       "news_veto": false,
       "alpha_score": 0.579,
       "eligible": true
@@ -1053,9 +1053,9 @@
       "vol_20d": 21.61,
       "rsi_14": 47.97,
       "trend_r2": 0.692,
-      "news_sentiment": -0.166,
+      "news_sentiment": -0.15,
       "news_veto": false,
-      "alpha_score": 0.564,
+      "alpha_score": 0.566,
       "eligible": true
     },
     {

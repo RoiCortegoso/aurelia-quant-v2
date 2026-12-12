@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 23.2. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-12T04:40:58Z",
+  "last_updated": "2026-12-12T04:50:56Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 213 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 214 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -356,7 +356,7 @@
       "vol_20d": 18.22,
       "rsi_14": 61.68,
       "trend_r2": 0.551,
-      "news_sentiment": -0.016,
+      "news_sentiment": -0.015,
       "news_veto": false,
       "alpha_score": 0.674,
       "eligible": true
@@ -390,7 +390,7 @@
       "vol_20d": 27.15,
       "rsi_14": 44.24,
       "trend_r2": 0.765,
-      "news_sentiment": -0.016,
+      "news_sentiment": -0.015,
       "news_veto": false,
       "alpha_score": 0.671,
       "eligible": true
@@ -713,7 +713,7 @@
       "vol_20d": 25.48,
       "rsi_14": 55.13,
       "trend_r2": 0.771,
-      "news_sentiment": -0.016,
+      "news_sentiment": -0.015,
       "news_veto": false,
       "alpha_score": 0.629,
       "eligible": true
@@ -730,7 +730,7 @@
       "vol_20d": 23.06,
       "rsi_14": 51.77,
       "trend_r2": 0.659,
-      "news_sentiment": -0.016,
+      "news_sentiment": -0.015,
       "news_veto": false,
       "alpha_score": 0.628,
       "eligible": true
@@ -781,7 +781,7 @@
       "vol_20d": 32.72,
       "rsi_14": 54.6,
       "trend_r2": 0.649,
-      "news_sentiment": -0.016,
+      "news_sentiment": -0.015,
       "news_veto": false,
       "alpha_score": 0.615,
       "eligible": true
@@ -849,9 +849,9 @@
       "vol_20d": 26.6,
       "rsi_14": 57.04,
       "trend_r2": 0.573,
-      "news_sentiment": -0.047,
+      "news_sentiment": -0.045,
       "news_veto": true,
-      "alpha_score": 0.6,
+      "alpha_score": 0.601,
       "eligible": true
     },
     {
@@ -917,7 +917,7 @@
       "vol_20d": 3.88,
       "rsi_14": 61.53,
       "trend_r2": 0.634,
-      "news_sentiment": -0.016,
+      "news_sentiment": -0.015,
       "news_veto": false,
       "alpha_score": 0.587,
       "eligible": true
@@ -1025,23 +1025,6 @@
       "eligible": true
     },
     {
-      "ticker": "HST",
-      "name": "Host Hotels & Resorts",
-      "sector": "Real Estate",
-      "region": "US",
-      "price_eur": 23.22,
-      "change_1d_pct": -0.87,
-      "ret_3m": 13.03,
-      "rel_strength_spy": 20.11,
-      "vol_20d": 21.61,
-      "rsi_14": 47.97,
-      "trend_r2": 0.692,
-      "news_sentiment": -0.15,
-      "news_veto": false,
-      "alpha_score": 0.566,
-      "eligible": true
-    },
-    {
       "ticker": "DD",
       "name": "DuPont",
       "sector": "Industrials",
@@ -1056,6 +1039,23 @@
       "news_sentiment": 0.062,
       "news_veto": false,
       "alpha_score": 0.565,
+      "eligible": true
+    },
+    {
+      "ticker": "HST",
+      "name": "Host Hotels & Resorts",
+      "sector": "Real Estate",
+      "region": "US",
+      "price_eur": 23.22,
+      "change_1d_pct": -0.87,
+      "ret_3m": 13.03,
+      "rel_strength_spy": 20.11,
+      "vol_20d": 21.61,
+      "rsi_14": 47.97,
+      "trend_r2": 0.692,
+      "news_sentiment": -0.168,
+      "news_veto": false,
+      "alpha_score": 0.564,
       "eligible": true
     },
     {

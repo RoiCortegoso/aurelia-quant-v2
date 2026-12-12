@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 23.2. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-12T07:41:00Z",
+  "last_updated": "2026-12-12T07:50:52Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 217 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 216 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -256,7 +256,7 @@
       "trend_r2": 0.788,
       "news_sentiment": 0.163,
       "news_veto": false,
-      "alpha_score": 0.704,
+      "alpha_score": 0.703,
       "eligible": true
     },
     {
@@ -511,7 +511,7 @@
       "trend_r2": 0.633,
       "news_sentiment": 0.163,
       "news_veto": false,
-      "alpha_score": 0.658,
+      "alpha_score": 0.657,
       "eligible": true
     },
     {
@@ -562,7 +562,7 @@
       "trend_r2": 0.619,
       "news_sentiment": 0.163,
       "news_veto": false,
-      "alpha_score": 0.644,
+      "alpha_score": 0.643,
       "eligible": true
     },
     {
@@ -630,7 +630,7 @@
       "trend_r2": 0.701,
       "news_sentiment": 0.163,
       "news_veto": false,
-      "alpha_score": 0.638,
+      "alpha_score": 0.637,
       "eligible": true
     },
     {
@@ -647,7 +647,7 @@
       "trend_r2": 0.832,
       "news_sentiment": 0.163,
       "news_veto": false,
-      "alpha_score": 0.637,
+      "alpha_score": 0.636,
       "eligible": true
     },
     {
@@ -866,7 +866,7 @@
       "vol_20d": 26.6,
       "rsi_14": 57.04,
       "trend_r2": 0.573,
-      "news_sentiment": -0.064,
+      "news_sentiment": -0.066,
       "news_veto": true,
       "alpha_score": 0.598,
       "eligible": true

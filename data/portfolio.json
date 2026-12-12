@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 23.2. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-12T23:00:56Z",
+  "last_updated": "2026-12-12T23:10:58Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 195 titulares en tiempo real de 20 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 199 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
   "positions": [
     {
       "ticker": "SHY",
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 0.99,
       "weight_pct": 19.67,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.182,
+      "last_alpha_score": 0.183,
       "news_alert": null
     }
   ],
@@ -73,6 +73,23 @@
       "eligible": true
     },
     {
+      "ticker": "IBE.MC",
+      "name": "Iberdrola",
+      "sector": "Utilities",
+      "region": "Spain",
+      "price_eur": 23.02,
+      "change_1d_pct": -0.43,
+      "ret_3m": 14.87,
+      "rel_strength_spy": 21.95,
+      "vol_20d": 16.25,
+      "rsi_14": 49.98,
+      "trend_r2": 0.878,
+      "news_sentiment": 0.071,
+      "news_veto": false,
+      "alpha_score": 0.755,
+      "eligible": true
+    },
+    {
       "ticker": "EXLS",
       "name": "EXL Service",
       "sector": "Industrials",
@@ -87,23 +104,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.753,
-      "eligible": true
-    },
-    {
-      "ticker": "IBE.MC",
-      "name": "Iberdrola",
-      "sector": "Utilities",
-      "region": "Spain",
-      "price_eur": 23.02,
-      "change_1d_pct": -0.43,
-      "ret_3m": 14.87,
-      "rel_strength_spy": 21.95,
-      "vol_20d": 16.25,
-      "rsi_14": 49.98,
-      "trend_r2": 0.878,
-      "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.746,
       "eligible": true
     },
     {
@@ -152,9 +152,9 @@
       "vol_20d": 14.71,
       "rsi_14": 60.49,
       "trend_r2": 0.705,
-      "news_sentiment": -0.078,
+      "news_sentiment": -0.09,
       "news_veto": false,
-      "alpha_score": 0.733,
+      "alpha_score": 0.731,
       "eligible": true
     },
     {
@@ -169,7 +169,7 @@
       "vol_20d": 22.71,
       "rsi_14": 55.65,
       "trend_r2": 0.794,
-      "news_sentiment": -0.004,
+      "news_sentiment": -0.005,
       "news_veto": false,
       "alpha_score": 0.724,
       "eligible": true
@@ -186,7 +186,7 @@
       "vol_20d": 23.01,
       "rsi_14": 54.5,
       "trend_r2": 0.839,
-      "news_sentiment": -0.071,
+      "news_sentiment": -0.075,
       "news_veto": true,
       "alpha_score": 0.716,
       "eligible": true
@@ -203,7 +203,7 @@
       "vol_20d": 21.3,
       "rsi_14": 54.04,
       "trend_r2": 0.736,
-      "news_sentiment": -0.002,
+      "news_sentiment": -0.003,
       "news_veto": false,
       "alpha_score": 0.712,
       "eligible": true
@@ -220,7 +220,7 @@
       "vol_20d": 22.28,
       "rsi_14": 52.51,
       "trend_r2": 0.848,
-      "news_sentiment": -0.029,
+      "news_sentiment": -0.031,
       "news_veto": false,
       "alpha_score": 0.706,
       "eligible": true
@@ -254,7 +254,7 @@
       "vol_20d": 27.03,
       "rsi_14": 50.23,
       "trend_r2": 0.875,
-      "news_sentiment": -0.029,
+      "news_sentiment": -0.031,
       "news_veto": false,
       "alpha_score": 0.7,
       "eligible": true
@@ -271,9 +271,9 @@
       "vol_20d": 13.38,
       "rsi_14": 58.47,
       "trend_r2": 0.67,
-      "news_sentiment": -0.078,
+      "news_sentiment": -0.09,
       "news_veto": false,
-      "alpha_score": 0.697,
+      "alpha_score": 0.695,
       "eligible": true
     },
     {
@@ -305,7 +305,7 @@
       "vol_20d": 16.67,
       "rsi_14": 50.46,
       "trend_r2": 0.764,
-      "news_sentiment": -0.004,
+      "news_sentiment": -0.005,
       "news_veto": false,
       "alpha_score": 0.69,
       "eligible": true
@@ -322,9 +322,9 @@
       "vol_20d": 15.03,
       "rsi_14": 57.05,
       "trend_r2": 0.886,
-      "news_sentiment": -0.078,
+      "news_sentiment": -0.09,
       "news_veto": false,
-      "alpha_score": 0.689,
+      "alpha_score": 0.687,
       "eligible": true
     },
     {
@@ -390,7 +390,7 @@
       "vol_20d": 18.62,
       "rsi_14": 54.26,
       "trend_r2": 0.664,
-      "news_sentiment": -0.029,
+      "news_sentiment": -0.031,
       "news_veto": false,
       "alpha_score": 0.669,
       "eligible": true
@@ -424,7 +424,7 @@
       "vol_20d": 22.32,
       "rsi_14": 49.02,
       "trend_r2": 0.747,
-      "news_sentiment": -0.029,
+      "news_sentiment": -0.031,
       "news_veto": false,
       "alpha_score": 0.663,
       "eligible": true
@@ -441,7 +441,7 @@
       "vol_20d": 19.47,
       "rsi_14": 54.56,
       "trend_r2": 0.586,
-      "news_sentiment": -0.029,
+      "news_sentiment": -0.031,
       "news_veto": false,
       "alpha_score": 0.661,
       "eligible": true
@@ -458,7 +458,7 @@
       "vol_20d": 18.38,
       "rsi_14": 54.05,
       "trend_r2": 0.79,
-      "news_sentiment": -0.004,
+      "news_sentiment": -0.005,
       "news_veto": false,
       "alpha_score": 0.66,
       "eligible": true
@@ -475,26 +475,9 @@
       "vol_20d": 32.01,
       "rsi_14": 54.93,
       "trend_r2": 0.495,
-      "news_sentiment": -0.029,
+      "news_sentiment": -0.031,
       "news_veto": false,
       "alpha_score": 0.657,
-      "eligible": true
-    },
-    {
-      "ticker": "CHD",
-      "name": "Church & Dwight",
-      "sector": "Consumer Staples",
-      "region": "US",
-      "price_eur": 103.41,
-      "change_1d_pct": -0.06,
-      "ret_3m": 18.31,
-      "rel_strength_spy": 25.39,
-      "vol_20d": 17.43,
-      "rsi_14": 52.56,
-      "trend_r2": 0.585,
-      "news_sentiment": -0.078,
-      "news_veto": false,
-      "alpha_score": 0.65,
       "eligible": true
     },
     {
@@ -509,26 +492,26 @@
       "vol_20d": 32.43,
       "rsi_14": 47.85,
       "trend_r2": 0.836,
-      "news_sentiment": -0.029,
+      "news_sentiment": -0.031,
       "news_veto": false,
       "alpha_score": 0.649,
       "eligible": true
     },
     {
-      "ticker": "UNA.AS",
-      "name": "Unilever PLC",
+      "ticker": "CHD",
+      "name": "Church & Dwight",
       "sector": "Consumer Staples",
-      "region": "Europe",
-      "price_eur": 61.18,
-      "change_1d_pct": 0.76,
-      "ret_3m": 13.57,
-      "rel_strength_spy": 20.65,
-      "vol_20d": 20.58,
-      "rsi_14": 58.78,
-      "trend_r2": 0.766,
-      "news_sentiment": -0.078,
+      "region": "US",
+      "price_eur": 103.41,
+      "change_1d_pct": -0.06,
+      "ret_3m": 18.31,
+      "rel_strength_spy": 25.39,
+      "vol_20d": 17.43,
+      "rsi_14": 52.56,
+      "trend_r2": 0.585,
+      "news_sentiment": -0.09,
       "news_veto": false,
-      "alpha_score": 0.646,
+      "alpha_score": 0.648,
       "eligible": true
     },
     {
@@ -546,6 +529,23 @@
       "news_sentiment": 0.056,
       "news_veto": false,
       "alpha_score": 0.645,
+      "eligible": true
+    },
+    {
+      "ticker": "UNA.AS",
+      "name": "Unilever PLC",
+      "sector": "Consumer Staples",
+      "region": "Europe",
+      "price_eur": 61.18,
+      "change_1d_pct": 0.76,
+      "ret_3m": 13.57,
+      "rel_strength_spy": 20.65,
+      "vol_20d": 20.58,
+      "rsi_14": 58.78,
+      "trend_r2": 0.766,
+      "news_sentiment": -0.09,
+      "news_veto": false,
+      "alpha_score": 0.644,
       "eligible": true
     },
     {
@@ -577,7 +577,7 @@
       "vol_20d": 32.19,
       "rsi_14": 46.87,
       "trend_r2": 0.796,
-      "news_sentiment": -0.029,
+      "news_sentiment": -0.031,
       "news_veto": false,
       "alpha_score": 0.636,
       "eligible": true
@@ -611,7 +611,7 @@
       "vol_20d": 18.17,
       "rsi_14": 58.56,
       "trend_r2": 0.576,
-      "news_sentiment": -0.029,
+      "news_sentiment": -0.031,
       "news_veto": false,
       "alpha_score": 0.632,
       "eligible": true
@@ -628,7 +628,7 @@
       "vol_20d": 24.72,
       "rsi_14": 43.86,
       "trend_r2": 0.871,
-      "news_sentiment": -0.029,
+      "news_sentiment": -0.031,
       "news_veto": false,
       "alpha_score": 0.631,
       "eligible": true
@@ -645,7 +645,7 @@
       "vol_20d": 20.91,
       "rsi_14": 53.47,
       "trend_r2": 0.443,
-      "news_sentiment": -0.004,
+      "news_sentiment": -0.005,
       "news_veto": false,
       "alpha_score": 0.631,
       "eligible": true
@@ -747,7 +747,7 @@
       "vol_20d": 23.27,
       "rsi_14": 57.82,
       "trend_r2": 0.78,
-      "news_sentiment": -0.029,
+      "news_sentiment": -0.031,
       "news_veto": false,
       "alpha_score": 0.623,
       "eligible": true
@@ -781,7 +781,7 @@
       "vol_20d": 28.43,
       "rsi_14": 59.43,
       "trend_r2": 0.642,
-      "news_sentiment": -0.004,
+      "news_sentiment": -0.005,
       "news_veto": false,
       "alpha_score": 0.614,
       "eligible": true
@@ -798,7 +798,7 @@
       "vol_20d": 20.8,
       "rsi_14": 58.65,
       "trend_r2": 0.52,
-      "news_sentiment": -0.029,
+      "news_sentiment": -0.031,
       "news_veto": false,
       "alpha_score": 0.613,
       "eligible": true
@@ -815,9 +815,9 @@
       "vol_20d": 13.11,
       "rsi_14": 65.34,
       "trend_r2": 0.78,
-      "news_sentiment": -0.078,
+      "news_sentiment": -0.09,
       "news_veto": false,
-      "alpha_score": 0.606,
+      "alpha_score": 0.604,
       "eligible": true
     },
     {
@@ -832,7 +832,7 @@
       "vol_20d": 26.6,
       "rsi_14": 57.04,
       "trend_r2": 0.573,
-      "news_sentiment": -0.016,
+      "news_sentiment": -0.017,
       "news_veto": true,
       "alpha_score": 0.604,
       "eligible": true
@@ -849,7 +849,7 @@
       "vol_20d": 38.61,
       "rsi_14": 52.02,
       "trend_r2": 0.779,
-      "news_sentiment": -0.029,
+      "news_sentiment": -0.031,
       "news_veto": false,
       "alpha_score": 0.601,
       "eligible": true
@@ -866,9 +866,9 @@
       "vol_20d": 17.16,
       "rsi_14": 46.21,
       "trend_r2": 0.703,
-      "news_sentiment": -0.078,
+      "news_sentiment": -0.09,
       "news_veto": false,
-      "alpha_score": 0.6,
+      "alpha_score": 0.598,
       "eligible": true
     },
     {
@@ -883,7 +883,7 @@
       "vol_20d": 20.75,
       "rsi_14": 58.94,
       "trend_r2": 0.665,
-      "news_sentiment": -0.004,
+      "news_sentiment": -0.005,
       "news_veto": false,
       "alpha_score": 0.596,
       "eligible": true
@@ -917,7 +917,7 @@
       "vol_20d": 28.89,
       "rsi_14": 49.93,
       "trend_r2": 0.682,
-      "news_sentiment": -0.004,
+      "news_sentiment": -0.005,
       "news_veto": false,
       "alpha_score": 0.586,
       "eligible": true
@@ -934,7 +934,7 @@
       "vol_20d": 28.49,
       "rsi_14": 43.54,
       "trend_r2": 0.896,
-      "news_sentiment": -0.029,
+      "news_sentiment": -0.031,
       "news_veto": false,
       "alpha_score": 0.578,
       "eligible": true
@@ -951,7 +951,7 @@
       "vol_20d": 36.72,
       "rsi_14": 57.44,
       "trend_r2": 0.548,
-      "news_sentiment": -0.029,
+      "news_sentiment": -0.031,
       "news_veto": false,
       "alpha_score": 0.578,
       "eligible": true
@@ -1019,7 +1019,7 @@
       "vol_20d": 24.28,
       "rsi_14": 61.12,
       "trend_r2": 0.585,
-      "news_sentiment": -0.029,
+      "news_sentiment": -0.031,
       "news_veto": false,
       "alpha_score": 0.568,
       "eligible": true
@@ -1036,7 +1036,7 @@
       "vol_20d": 3.62,
       "rsi_14": 60.25,
       "trend_r2": 0.729,
-      "news_sentiment": -0.029,
+      "news_sentiment": -0.031,
       "news_veto": false,
       "alpha_score": 0.566,
       "eligible": true

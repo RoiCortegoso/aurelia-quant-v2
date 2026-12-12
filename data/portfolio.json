@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 23.2. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-12T22:50:55Z",
+  "last_updated": "2026-12-12T23:00:56Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 197 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 195 titulares en tiempo real de 20 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -73,23 +73,6 @@
       "eligible": true
     },
     {
-      "ticker": "IBE.MC",
-      "name": "Iberdrola",
-      "sector": "Utilities",
-      "region": "Spain",
-      "price_eur": 23.02,
-      "change_1d_pct": -0.43,
-      "ret_3m": 14.87,
-      "rel_strength_spy": 21.95,
-      "vol_20d": 16.25,
-      "rsi_14": 49.98,
-      "trend_r2": 0.878,
-      "news_sentiment": 0.071,
-      "news_veto": false,
-      "alpha_score": 0.755,
-      "eligible": true
-    },
-    {
       "ticker": "EXLS",
       "name": "EXL Service",
       "sector": "Industrials",
@@ -107,6 +90,23 @@
       "eligible": true
     },
     {
+      "ticker": "IBE.MC",
+      "name": "Iberdrola",
+      "sector": "Utilities",
+      "region": "Spain",
+      "price_eur": 23.02,
+      "change_1d_pct": -0.43,
+      "ret_3m": 14.87,
+      "rel_strength_spy": 21.95,
+      "vol_20d": 16.25,
+      "rsi_14": 49.98,
+      "trend_r2": 0.878,
+      "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.746,
+      "eligible": true
+    },
+    {
       "ticker": "MTD",
       "name": "Mettler Toledo",
       "sector": "Health Care",
@@ -118,7 +118,7 @@
       "vol_20d": 24.15,
       "rsi_14": 46.15,
       "trend_r2": 0.775,
-      "news_sentiment": -0.013,
+      "news_sentiment": -0.015,
       "news_veto": false,
       "alpha_score": 0.74,
       "eligible": true
@@ -152,9 +152,9 @@
       "vol_20d": 14.71,
       "rsi_14": 60.49,
       "trend_r2": 0.705,
-      "news_sentiment": -0.09,
+      "news_sentiment": -0.078,
       "news_veto": false,
-      "alpha_score": 0.731,
+      "alpha_score": 0.733,
       "eligible": true
     },
     {
@@ -186,9 +186,9 @@
       "vol_20d": 23.01,
       "rsi_14": 54.5,
       "trend_r2": 0.839,
-      "news_sentiment": -0.069,
+      "news_sentiment": -0.071,
       "news_veto": true,
-      "alpha_score": 0.717,
+      "alpha_score": 0.716,
       "eligible": true
     },
     {
@@ -220,26 +220,9 @@
       "vol_20d": 22.28,
       "rsi_14": 52.51,
       "trend_r2": 0.848,
-      "news_sentiment": -0.026,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.707,
-      "eligible": true
-    },
-    {
-      "ticker": "EXEL",
-      "name": "Exelixis",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 62.81,
-      "change_1d_pct": -1.04,
-      "ret_3m": 20.58,
-      "rel_strength_spy": 27.66,
-      "vol_20d": 27.03,
-      "rsi_14": 50.23,
-      "trend_r2": 0.875,
-      "news_sentiment": -0.026,
-      "news_veto": false,
-      "alpha_score": 0.701,
+      "alpha_score": 0.706,
       "eligible": true
     },
     {
@@ -260,6 +243,23 @@
       "eligible": true
     },
     {
+      "ticker": "EXEL",
+      "name": "Exelixis",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 62.81,
+      "change_1d_pct": -1.04,
+      "ret_3m": 20.58,
+      "rel_strength_spy": 27.66,
+      "vol_20d": 27.03,
+      "rsi_14": 50.23,
+      "trend_r2": 0.875,
+      "news_sentiment": -0.029,
+      "news_veto": false,
+      "alpha_score": 0.7,
+      "eligible": true
+    },
+    {
       "ticker": "HEN3.DE",
       "name": "Henkel AG",
       "sector": "Consumer Staples",
@@ -271,9 +271,9 @@
       "vol_20d": 13.38,
       "rsi_14": 58.47,
       "trend_r2": 0.67,
-      "news_sentiment": -0.09,
+      "news_sentiment": -0.078,
       "news_veto": false,
-      "alpha_score": 0.695,
+      "alpha_score": 0.697,
       "eligible": true
     },
     {
@@ -322,9 +322,9 @@
       "vol_20d": 15.03,
       "rsi_14": 57.05,
       "trend_r2": 0.886,
-      "news_sentiment": -0.09,
+      "news_sentiment": -0.078,
       "news_veto": false,
-      "alpha_score": 0.687,
+      "alpha_score": 0.689,
       "eligible": true
     },
     {
@@ -390,26 +390,9 @@
       "vol_20d": 18.62,
       "rsi_14": 54.26,
       "trend_r2": 0.664,
-      "news_sentiment": -0.026,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.67,
-      "eligible": true
-    },
-    {
-      "ticker": "BDX",
-      "name": "Becton Dickinson",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 194.36,
-      "change_1d_pct": 2.16,
-      "ret_3m": 15.24,
-      "rel_strength_spy": 22.32,
-      "vol_20d": 22.32,
-      "rsi_14": 49.02,
-      "trend_r2": 0.747,
-      "news_sentiment": -0.026,
-      "news_veto": false,
-      "alpha_score": 0.664,
+      "alpha_score": 0.669,
       "eligible": true
     },
     {
@@ -430,6 +413,23 @@
       "eligible": true
     },
     {
+      "ticker": "BDX",
+      "name": "Becton Dickinson",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 194.36,
+      "change_1d_pct": 2.16,
+      "ret_3m": 15.24,
+      "rel_strength_spy": 22.32,
+      "vol_20d": 22.32,
+      "rsi_14": 49.02,
+      "trend_r2": 0.747,
+      "news_sentiment": -0.029,
+      "news_veto": false,
+      "alpha_score": 0.663,
+      "eligible": true
+    },
+    {
       "ticker": "DGX",
       "name": "Quest Diagnostics",
       "sector": "Health Care",
@@ -441,9 +441,9 @@
       "vol_20d": 19.47,
       "rsi_14": 54.56,
       "trend_r2": 0.586,
-      "news_sentiment": -0.026,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.662,
+      "alpha_score": 0.661,
       "eligible": true
     },
     {
@@ -475,26 +475,9 @@
       "vol_20d": 32.01,
       "rsi_14": 54.93,
       "trend_r2": 0.495,
-      "news_sentiment": -0.026,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.658,
-      "eligible": true
-    },
-    {
-      "ticker": "WAT",
-      "name": "Waters Corporation",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 427.0,
-      "change_1d_pct": 1.0,
-      "ret_3m": 12.38,
-      "rel_strength_spy": 19.46,
-      "vol_20d": 32.43,
-      "rsi_14": 47.85,
-      "trend_r2": 0.836,
-      "news_sentiment": -0.026,
-      "news_veto": false,
-      "alpha_score": 0.65,
+      "alpha_score": 0.657,
       "eligible": true
     },
     {
@@ -509,9 +492,43 @@
       "vol_20d": 17.43,
       "rsi_14": 52.56,
       "trend_r2": 0.585,
-      "news_sentiment": -0.09,
+      "news_sentiment": -0.078,
       "news_veto": false,
-      "alpha_score": 0.648,
+      "alpha_score": 0.65,
+      "eligible": true
+    },
+    {
+      "ticker": "WAT",
+      "name": "Waters Corporation",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 427.0,
+      "change_1d_pct": 1.0,
+      "ret_3m": 12.38,
+      "rel_strength_spy": 19.46,
+      "vol_20d": 32.43,
+      "rsi_14": 47.85,
+      "trend_r2": 0.836,
+      "news_sentiment": -0.029,
+      "news_veto": false,
+      "alpha_score": 0.649,
+      "eligible": true
+    },
+    {
+      "ticker": "UNA.AS",
+      "name": "Unilever PLC",
+      "sector": "Consumer Staples",
+      "region": "Europe",
+      "price_eur": 61.18,
+      "change_1d_pct": 0.76,
+      "ret_3m": 13.57,
+      "rel_strength_spy": 20.65,
+      "vol_20d": 20.58,
+      "rsi_14": 58.78,
+      "trend_r2": 0.766,
+      "news_sentiment": -0.078,
+      "news_veto": false,
+      "alpha_score": 0.646,
       "eligible": true
     },
     {
@@ -529,23 +546,6 @@
       "news_sentiment": 0.056,
       "news_veto": false,
       "alpha_score": 0.645,
-      "eligible": true
-    },
-    {
-      "ticker": "UNA.AS",
-      "name": "Unilever PLC",
-      "sector": "Consumer Staples",
-      "region": "Europe",
-      "price_eur": 61.18,
-      "change_1d_pct": 0.76,
-      "ret_3m": 13.57,
-      "rel_strength_spy": 20.65,
-      "vol_20d": 20.58,
-      "rsi_14": 58.78,
-      "trend_r2": 0.766,
-      "news_sentiment": -0.09,
-      "news_veto": false,
-      "alpha_score": 0.644,
       "eligible": true
     },
     {
@@ -577,9 +577,9 @@
       "vol_20d": 32.19,
       "rsi_14": 46.87,
       "trend_r2": 0.796,
-      "news_sentiment": -0.026,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.637,
+      "alpha_score": 0.636,
       "eligible": true
     },
     {
@@ -611,9 +611,9 @@
       "vol_20d": 18.17,
       "rsi_14": 58.56,
       "trend_r2": 0.576,
-      "news_sentiment": -0.026,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.633,
+      "alpha_score": 0.632,
       "eligible": true
     },
     {
@@ -628,9 +628,9 @@
       "vol_20d": 24.72,
       "rsi_14": 43.86,
       "trend_r2": 0.871,
-      "news_sentiment": -0.026,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.632,
+      "alpha_score": 0.631,
       "eligible": true
     },
     {
@@ -747,9 +747,9 @@
       "vol_20d": 23.27,
       "rsi_14": 57.82,
       "trend_r2": 0.78,
-      "news_sentiment": -0.026,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.624,
+      "alpha_score": 0.623,
       "eligible": true
     },
     {
@@ -798,9 +798,9 @@
       "vol_20d": 20.8,
       "rsi_14": 58.65,
       "trend_r2": 0.52,
-      "news_sentiment": -0.026,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.614,
+      "alpha_score": 0.613,
       "eligible": true
     },
     {
@@ -815,9 +815,9 @@
       "vol_20d": 13.11,
       "rsi_14": 65.34,
       "trend_r2": 0.78,
-      "news_sentiment": -0.09,
+      "news_sentiment": -0.078,
       "news_veto": false,
-      "alpha_score": 0.604,
+      "alpha_score": 0.606,
       "eligible": true
     },
     {
@@ -849,9 +849,9 @@
       "vol_20d": 38.61,
       "rsi_14": 52.02,
       "trend_r2": 0.779,
-      "news_sentiment": -0.026,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.602,
+      "alpha_score": 0.601,
       "eligible": true
     },
     {
@@ -866,9 +866,9 @@
       "vol_20d": 17.16,
       "rsi_14": 46.21,
       "trend_r2": 0.703,
-      "news_sentiment": -0.09,
+      "news_sentiment": -0.078,
       "news_veto": false,
-      "alpha_score": 0.598,
+      "alpha_score": 0.6,
       "eligible": true
     },
     {
@@ -934,9 +934,9 @@
       "vol_20d": 28.49,
       "rsi_14": 43.54,
       "trend_r2": 0.896,
-      "news_sentiment": -0.026,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.579,
+      "alpha_score": 0.578,
       "eligible": true
     },
     {
@@ -951,9 +951,9 @@
       "vol_20d": 36.72,
       "rsi_14": 57.44,
       "trend_r2": 0.548,
-      "news_sentiment": -0.026,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.579,
+      "alpha_score": 0.578,
       "eligible": true
     },
     {
@@ -1019,9 +1019,9 @@
       "vol_20d": 24.28,
       "rsi_14": 61.12,
       "trend_r2": 0.585,
-      "news_sentiment": -0.026,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.569,
+      "alpha_score": 0.568,
       "eligible": true
     },
     {
@@ -1036,9 +1036,9 @@
       "vol_20d": 3.62,
       "rsi_14": 60.25,
       "trend_r2": 0.729,
-      "news_sentiment": -0.026,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.567,
+      "alpha_score": 0.566,
       "eligible": true
     },
     {

@@ -26,7 +26,7 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 23.2. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-12T00:41:01Z",
+  "last_updated": "2026-12-12T00:51:00Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 214 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
@@ -67,9 +67,9 @@
       "vol_20d": 27.62,
       "rsi_14": 53.09,
       "trend_r2": 0.764,
-      "news_sentiment": 0.247,
+      "news_sentiment": 0.234,
       "news_veto": false,
-      "alpha_score": 0.783,
+      "alpha_score": 0.781,
       "eligible": true
     },
     {
@@ -84,7 +84,7 @@
       "vol_20d": 31.4,
       "rsi_14": 52.34,
       "trend_r2": 0.721,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.022,
       "news_veto": false,
       "alpha_score": 0.777,
       "eligible": true
@@ -169,7 +169,7 @@
       "vol_20d": 22.71,
       "rsi_14": 55.65,
       "trend_r2": 0.794,
-      "news_sentiment": -0.011,
+      "news_sentiment": -0.01,
       "news_veto": false,
       "alpha_score": 0.724,
       "eligible": true
@@ -203,9 +203,9 @@
       "vol_20d": 21.3,
       "rsi_14": 54.04,
       "trend_r2": 0.736,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.021,
       "news_veto": false,
-      "alpha_score": 0.709,
+      "alpha_score": 0.71,
       "eligible": true
     },
     {
@@ -271,9 +271,9 @@
       "vol_20d": 29.11,
       "rsi_14": 65.24,
       "trend_r2": 0.805,
-      "news_sentiment": 0.051,
+      "news_sentiment": 0.044,
       "news_veto": false,
-      "alpha_score": 0.705,
+      "alpha_score": 0.704,
       "eligible": true
     },
     {
@@ -288,9 +288,9 @@
       "vol_20d": 20.94,
       "rsi_14": 51.61,
       "trend_r2": 0.659,
-      "news_sentiment": 0.051,
+      "news_sentiment": 0.044,
       "news_veto": false,
-      "alpha_score": 0.694,
+      "alpha_score": 0.693,
       "eligible": true
     },
     {
@@ -322,9 +322,9 @@
       "vol_20d": 19.07,
       "rsi_14": 48.16,
       "trend_r2": 0.727,
-      "news_sentiment": 0.051,
+      "news_sentiment": 0.044,
       "news_veto": false,
-      "alpha_score": 0.687,
+      "alpha_score": 0.686,
       "eligible": true
     },
     {
@@ -339,9 +339,9 @@
       "vol_20d": 16.07,
       "rsi_14": 57.66,
       "trend_r2": 0.758,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.021,
       "news_veto": false,
-      "alpha_score": 0.681,
+      "alpha_score": 0.682,
       "eligible": true
     },
     {
@@ -356,7 +356,7 @@
       "vol_20d": 18.22,
       "rsi_14": 61.68,
       "trend_r2": 0.551,
-      "news_sentiment": -0.008,
+      "news_sentiment": -0.009,
       "news_veto": false,
       "alpha_score": 0.675,
       "eligible": true
@@ -373,7 +373,7 @@
       "vol_20d": 27.15,
       "rsi_14": 44.24,
       "trend_r2": 0.765,
-      "news_sentiment": -0.008,
+      "news_sentiment": -0.009,
       "news_veto": false,
       "alpha_score": 0.672,
       "eligible": true
@@ -424,9 +424,9 @@
       "vol_20d": 28.98,
       "rsi_14": 54.79,
       "trend_r2": 0.659,
-      "news_sentiment": 0.051,
+      "news_sentiment": 0.044,
       "news_veto": false,
-      "alpha_score": 0.67,
+      "alpha_score": 0.669,
       "eligible": true
     },
     {
@@ -526,9 +526,9 @@
       "vol_20d": 18.84,
       "rsi_14": 52.48,
       "trend_r2": 0.789,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.021,
       "news_veto": false,
-      "alpha_score": 0.65,
+      "alpha_score": 0.651,
       "eligible": true
     },
     {
@@ -611,9 +611,9 @@
       "vol_20d": 18.63,
       "rsi_14": 52.23,
       "trend_r2": 0.661,
-      "news_sentiment": 0.051,
+      "news_sentiment": 0.044,
       "news_veto": false,
-      "alpha_score": 0.642,
+      "alpha_score": 0.641,
       "eligible": true
     },
     {
@@ -685,6 +685,23 @@
       "eligible": true
     },
     {
+      "ticker": "MRSH",
+      "name": "Marsh McLennan",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 195.21,
+      "change_1d_pct": 0.91,
+      "ret_3m": 17.43,
+      "rel_strength_spy": 24.51,
+      "vol_20d": 20.91,
+      "rsi_14": 53.47,
+      "trend_r2": 0.443,
+      "news_sentiment": -0.021,
+      "news_veto": false,
+      "alpha_score": 0.63,
+      "eligible": true
+    },
+    {
       "ticker": "VRSN",
       "name": "Verisign",
       "sector": "Information Technology",
@@ -696,7 +713,7 @@
       "vol_20d": 25.48,
       "rsi_14": 55.13,
       "trend_r2": 0.771,
-      "news_sentiment": -0.008,
+      "news_sentiment": -0.009,
       "news_veto": false,
       "alpha_score": 0.63,
       "eligible": true
@@ -719,23 +736,6 @@
       "eligible": true
     },
     {
-      "ticker": "MRSH",
-      "name": "Marsh McLennan",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 195.21,
-      "change_1d_pct": 0.91,
-      "ret_3m": 17.43,
-      "rel_strength_spy": 24.51,
-      "vol_20d": 20.91,
-      "rsi_14": 53.47,
-      "trend_r2": 0.443,
-      "news_sentiment": -0.022,
-      "news_veto": false,
-      "alpha_score": 0.629,
-      "eligible": true
-    },
-    {
       "ticker": "TYL",
       "name": "Tyler Technologies",
       "sector": "Information Technology",
@@ -747,26 +747,9 @@
       "vol_20d": 23.06,
       "rsi_14": 51.77,
       "trend_r2": 0.659,
-      "news_sentiment": -0.008,
+      "news_sentiment": -0.009,
       "news_veto": false,
       "alpha_score": 0.629,
-      "eligible": true
-    },
-    {
-      "ticker": "GXO",
-      "name": "GXO Logistics",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 52.43,
-      "change_1d_pct": 0.75,
-      "ret_3m": 20.56,
-      "rel_strength_spy": 27.64,
-      "vol_20d": 40.13,
-      "rsi_14": 54.02,
-      "trend_r2": 0.657,
-      "news_sentiment": 0.051,
-      "news_veto": false,
-      "alpha_score": 0.621,
       "eligible": true
     },
     {
@@ -787,6 +770,23 @@
       "eligible": true
     },
     {
+      "ticker": "GXO",
+      "name": "GXO Logistics",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 52.43,
+      "change_1d_pct": 0.75,
+      "ret_3m": 20.56,
+      "rel_strength_spy": 27.64,
+      "vol_20d": 40.13,
+      "rsi_14": 54.02,
+      "trend_r2": 0.657,
+      "news_sentiment": 0.044,
+      "news_veto": false,
+      "alpha_score": 0.62,
+      "eligible": true
+    },
+    {
       "ticker": "CAP.PA",
       "name": "Capgemini SE",
       "sector": "Information Technology",
@@ -798,7 +798,7 @@
       "vol_20d": 32.72,
       "rsi_14": 54.6,
       "trend_r2": 0.649,
-      "news_sentiment": -0.008,
+      "news_sentiment": -0.009,
       "news_veto": false,
       "alpha_score": 0.616,
       "eligible": true
@@ -815,9 +815,9 @@
       "vol_20d": 28.43,
       "rsi_14": 59.43,
       "trend_r2": 0.642,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.021,
       "news_veto": false,
-      "alpha_score": 0.612,
+      "alpha_score": 0.613,
       "eligible": true
     },
     {
@@ -866,7 +866,7 @@
       "vol_20d": 26.6,
       "rsi_14": 57.04,
       "trend_r2": 0.573,
-      "news_sentiment": -0.029,
+      "news_sentiment": -0.021,
       "news_veto": true,
       "alpha_score": 0.603,
       "eligible": true
@@ -883,9 +883,9 @@
       "vol_20d": 20.75,
       "rsi_14": 58.94,
       "trend_r2": 0.665,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.021,
       "news_veto": false,
-      "alpha_score": 0.594,
+      "alpha_score": 0.595,
       "eligible": true
     },
     {
@@ -917,9 +917,26 @@
       "vol_20d": 3.88,
       "rsi_14": 61.53,
       "trend_r2": 0.634,
-      "news_sentiment": -0.008,
+      "news_sentiment": -0.009,
       "news_veto": false,
       "alpha_score": 0.588,
+      "eligible": true
+    },
+    {
+      "ticker": "MSCI",
+      "name": "MSCI",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 593.51,
+      "change_1d_pct": -1.04,
+      "ret_3m": 16.04,
+      "rel_strength_spy": 23.12,
+      "vol_20d": 28.89,
+      "rsi_14": 49.93,
+      "trend_r2": 0.682,
+      "news_sentiment": -0.021,
+      "news_veto": false,
+      "alpha_score": 0.585,
       "eligible": true
     },
     {
@@ -957,23 +974,6 @@
       "eligible": true
     },
     {
-      "ticker": "MSCI",
-      "name": "MSCI",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 593.51,
-      "change_1d_pct": -1.04,
-      "ret_3m": 16.04,
-      "rel_strength_spy": 23.12,
-      "vol_20d": 28.89,
-      "rsi_14": 49.93,
-      "trend_r2": 0.682,
-      "news_sentiment": -0.022,
-      "news_veto": false,
-      "alpha_score": 0.584,
-      "eligible": true
-    },
-    {
       "ticker": "ALLE",
       "name": "Allegion",
       "sector": "Industrials",
@@ -985,9 +985,9 @@
       "vol_20d": 21.99,
       "rsi_14": 49.67,
       "trend_r2": 0.548,
-      "news_sentiment": 0.051,
+      "news_sentiment": 0.044,
       "news_veto": false,
-      "alpha_score": 0.578,
+      "alpha_score": 0.577,
       "eligible": true
     },
     {
@@ -1053,9 +1053,9 @@
       "vol_20d": 33.51,
       "rsi_14": 53.99,
       "trend_r2": 0.401,
-      "news_sentiment": 0.051,
+      "news_sentiment": 0.044,
       "news_veto": false,
-      "alpha_score": 0.564,
+      "alpha_score": 0.563,
       "eligible": true
     },
     {

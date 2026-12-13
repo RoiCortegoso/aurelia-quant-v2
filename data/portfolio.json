@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 23.2. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-13T02:00:52Z",
+  "last_updated": "2026-12-13T02:10:55Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 179 titulares en tiempo real de 19 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 200 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 0.99,
       "weight_pct": 19.67,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.183,
+      "last_alpha_score": 0.184,
       "news_alert": null
     }
   ],
@@ -373,9 +373,26 @@
       "vol_20d": 18.22,
       "rsi_14": 61.68,
       "trend_r2": 0.551,
-      "news_sentiment": -0.072,
+      "news_sentiment": -0.063,
       "news_veto": false,
-      "alpha_score": 0.667,
+      "alpha_score": 0.668,
+      "eligible": true
+    },
+    {
+      "ticker": "MANH",
+      "name": "Manhattan Associates",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 226.12,
+      "change_1d_pct": -1.81,
+      "ret_3m": 15.35,
+      "rel_strength_spy": 22.43,
+      "vol_20d": 27.15,
+      "rsi_14": 44.24,
+      "trend_r2": 0.765,
+      "news_sentiment": -0.063,
+      "news_veto": false,
+      "alpha_score": 0.665,
       "eligible": true
     },
     {
@@ -408,23 +425,6 @@
       "rsi_14": 54.79,
       "trend_r2": 0.659,
       "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.664,
-      "eligible": true
-    },
-    {
-      "ticker": "MANH",
-      "name": "Manhattan Associates",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 226.12,
-      "change_1d_pct": -1.81,
-      "ret_3m": 15.35,
-      "rel_strength_spy": 22.43,
-      "vol_20d": 27.15,
-      "rsi_14": 44.24,
-      "trend_r2": 0.765,
-      "news_sentiment": -0.072,
       "news_veto": false,
       "alpha_score": 0.664,
       "eligible": true
@@ -662,9 +662,9 @@
       "vol_20d": 32.66,
       "rsi_14": 53.32,
       "trend_r2": 0.657,
-      "news_sentiment": -0.072,
+      "news_sentiment": -0.063,
       "news_veto": false,
-      "alpha_score": 0.629,
+      "alpha_score": 0.63,
       "eligible": true
     },
     {
@@ -696,7 +696,7 @@
       "vol_20d": 23.06,
       "rsi_14": 51.77,
       "trend_r2": 0.659,
-      "news_sentiment": -0.036,
+      "news_sentiment": -0.032,
       "news_veto": false,
       "alpha_score": 0.626,
       "eligible": true
@@ -747,9 +747,9 @@
       "vol_20d": 25.48,
       "rsi_14": 55.13,
       "trend_r2": 0.771,
-      "news_sentiment": -0.072,
+      "news_sentiment": -0.063,
       "news_veto": false,
-      "alpha_score": 0.622,
+      "alpha_score": 0.623,
       "eligible": true
     },
     {
@@ -815,9 +815,9 @@
       "vol_20d": 26.6,
       "rsi_14": 57.04,
       "trend_r2": 0.573,
-      "news_sentiment": -0.023,
+      "news_sentiment": -0.021,
       "news_veto": true,
-      "alpha_score": 0.603,
+      "alpha_score": 0.604,
       "eligible": true
     },
     {
@@ -917,9 +917,9 @@
       "vol_20d": 3.88,
       "rsi_14": 61.53,
       "trend_r2": 0.634,
-      "news_sentiment": -0.072,
+      "news_sentiment": -0.063,
       "news_veto": false,
-      "alpha_score": 0.58,
+      "alpha_score": 0.581,
       "eligible": true
     },
     {
@@ -991,6 +991,23 @@
       "eligible": true
     },
     {
+      "ticker": "AMS.MC",
+      "name": "Amadeus IT Group",
+      "sector": "Information Technology",
+      "region": "Spain",
+      "price_eur": 62.02,
+      "change_1d_pct": -0.19,
+      "ret_3m": 14.77,
+      "rel_strength_spy": 21.85,
+      "vol_20d": 21.36,
+      "rsi_14": 53.37,
+      "trend_r2": 0.356,
+      "news_sentiment": -0.063,
+      "news_veto": false,
+      "alpha_score": 0.569,
+      "eligible": true
+    },
+    {
       "ticker": "COR",
       "name": "Cencora",
       "sector": "Health Care",
@@ -1005,23 +1022,6 @@
       "news_sentiment": -0.029,
       "news_veto": false,
       "alpha_score": 0.569,
-      "eligible": true
-    },
-    {
-      "ticker": "AMS.MC",
-      "name": "Amadeus IT Group",
-      "sector": "Information Technology",
-      "region": "Spain",
-      "price_eur": 62.02,
-      "change_1d_pct": -0.19,
-      "ret_3m": 14.77,
-      "rel_strength_spy": 21.85,
-      "vol_20d": 21.36,
-      "rsi_14": 53.37,
-      "trend_r2": 0.356,
-      "news_sentiment": -0.072,
-      "news_veto": false,
-      "alpha_score": 0.568,
       "eligible": true
     },
     {

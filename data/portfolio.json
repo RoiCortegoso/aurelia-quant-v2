@@ -26,7 +26,7 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 23.2. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-13T13:41:01Z",
+  "last_updated": "2026-12-13T13:50:54Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 197 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 0.99,
       "weight_pct": 19.67,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.165,
+      "last_alpha_score": 0.179,
       "news_alert": null
     }
   ],
@@ -158,23 +158,6 @@
       "eligible": true
     },
     {
-      "ticker": "V",
-      "name": "Visa Inc.",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 397.76,
-      "change_1d_pct": -0.26,
-      "ret_3m": 14.63,
-      "rel_strength_spy": 21.71,
-      "vol_20d": 22.71,
-      "rsi_14": 55.65,
-      "trend_r2": 0.794,
-      "news_sentiment": -0.004,
-      "news_veto": false,
-      "alpha_score": 0.725,
-      "eligible": true
-    },
-    {
       "ticker": "HEN3.DE",
       "name": "Henkel AG",
       "sector": "Consumer Staples",
@@ -187,6 +170,23 @@
       "rsi_14": 58.47,
       "trend_r2": 0.67,
       "news_sentiment": 0.147,
+      "news_veto": false,
+      "alpha_score": 0.724,
+      "eligible": true
+    },
+    {
+      "ticker": "V",
+      "name": "Visa Inc.",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 397.76,
+      "change_1d_pct": -0.26,
+      "ret_3m": 14.63,
+      "rel_strength_spy": 21.71,
+      "vol_20d": 22.71,
+      "rsi_14": 55.65,
+      "trend_r2": 0.794,
+      "news_sentiment": -0.009,
       "news_veto": false,
       "alpha_score": 0.724,
       "eligible": true
@@ -237,9 +237,9 @@
       "vol_20d": 21.3,
       "rsi_14": 54.04,
       "trend_r2": 0.736,
-      "news_sentiment": -0.004,
+      "news_sentiment": -0.009,
       "news_veto": false,
-      "alpha_score": 0.712,
+      "alpha_score": 0.711,
       "eligible": true
     },
     {
@@ -305,9 +305,9 @@
       "vol_20d": 16.67,
       "rsi_14": 50.46,
       "trend_r2": 0.764,
-      "news_sentiment": -0.004,
+      "news_sentiment": -0.009,
       "news_veto": false,
-      "alpha_score": 0.691,
+      "alpha_score": 0.69,
       "eligible": true
     },
     {
@@ -475,9 +475,9 @@
       "vol_20d": 18.38,
       "rsi_14": 54.05,
       "trend_r2": 0.79,
-      "news_sentiment": -0.004,
+      "news_sentiment": -0.009,
       "news_veto": false,
-      "alpha_score": 0.661,
+      "alpha_score": 0.66,
       "eligible": true
     },
     {
@@ -617,23 +617,6 @@
       "eligible": true
     },
     {
-      "ticker": "MRSH",
-      "name": "Marsh McLennan",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 195.21,
-      "change_1d_pct": 0.91,
-      "ret_3m": 17.43,
-      "rel_strength_spy": 24.51,
-      "vol_20d": 20.91,
-      "rsi_14": 53.47,
-      "trend_r2": 0.443,
-      "news_sentiment": -0.004,
-      "news_veto": false,
-      "alpha_score": 0.632,
-      "eligible": true
-    },
-    {
       "ticker": "LH",
       "name": "Labcorp",
       "sector": "Health Care",
@@ -646,6 +629,23 @@
       "rsi_14": 58.56,
       "trend_r2": 0.576,
       "news_sentiment": -0.042,
+      "news_veto": false,
+      "alpha_score": 0.631,
+      "eligible": true
+    },
+    {
+      "ticker": "MRSH",
+      "name": "Marsh McLennan",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 195.21,
+      "change_1d_pct": 0.91,
+      "ret_3m": 17.43,
+      "rel_strength_spy": 24.51,
+      "vol_20d": 20.91,
+      "rsi_14": 53.47,
+      "trend_r2": 0.443,
+      "news_sentiment": -0.009,
       "news_veto": false,
       "alpha_score": 0.631,
       "eligible": true
@@ -787,23 +787,6 @@
       "eligible": true
     },
     {
-      "ticker": "CBOE",
-      "name": "Cboe Global Markets",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 347.02,
-      "change_1d_pct": 0.24,
-      "ret_3m": 31.95,
-      "rel_strength_spy": 39.03,
-      "vol_20d": 28.43,
-      "rsi_14": 59.43,
-      "trend_r2": 0.642,
-      "news_sentiment": -0.004,
-      "news_veto": false,
-      "alpha_score": 0.615,
-      "eligible": true
-    },
-    {
       "ticker": "GXO",
       "name": "GXO Logistics",
       "sector": "Industrials",
@@ -821,18 +804,18 @@
       "eligible": true
     },
     {
-      "ticker": "NDAQ",
-      "name": "Nasdaq, Inc.",
+      "ticker": "CBOE",
+      "name": "Cboe Global Markets",
       "sector": "Financials",
       "region": "US",
-      "price_eur": 103.17,
-      "change_1d_pct": -0.75,
-      "ret_3m": 21.92,
-      "rel_strength_spy": 29.0,
-      "vol_20d": 26.6,
-      "rsi_14": 57.04,
-      "trend_r2": 0.573,
-      "news_sentiment": 0.069,
+      "price_eur": 347.02,
+      "change_1d_pct": 0.24,
+      "ret_3m": 31.95,
+      "rel_strength_spy": 39.03,
+      "vol_20d": 28.43,
+      "rsi_14": 59.43,
+      "trend_r2": 0.642,
+      "news_sentiment": -0.009,
       "news_veto": false,
       "alpha_score": 0.614,
       "eligible": true
@@ -850,6 +833,23 @@
       "rsi_14": 58.65,
       "trend_r2": 0.52,
       "news_sentiment": -0.042,
+      "news_veto": false,
+      "alpha_score": 0.612,
+      "eligible": true
+    },
+    {
+      "ticker": "NDAQ",
+      "name": "Nasdaq, Inc.",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 103.17,
+      "change_1d_pct": -0.75,
+      "ret_3m": 21.92,
+      "rel_strength_spy": 29.0,
+      "vol_20d": 26.6,
+      "rsi_14": 57.04,
+      "trend_r2": 0.573,
+      "news_sentiment": 0.049,
       "news_veto": false,
       "alpha_score": 0.612,
       "eligible": true
@@ -883,9 +883,9 @@
       "vol_20d": 20.75,
       "rsi_14": 58.94,
       "trend_r2": 0.665,
-      "news_sentiment": -0.004,
+      "news_sentiment": -0.009,
       "news_veto": false,
-      "alpha_score": 0.597,
+      "alpha_score": 0.596,
       "eligible": true
     },
     {
@@ -917,9 +917,9 @@
       "vol_20d": 28.89,
       "rsi_14": 49.93,
       "trend_r2": 0.682,
-      "news_sentiment": -0.004,
+      "news_sentiment": -0.009,
       "news_veto": false,
-      "alpha_score": 0.587,
+      "alpha_score": 0.586,
       "eligible": true
     },
     {

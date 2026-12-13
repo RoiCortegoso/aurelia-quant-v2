@@ -26,7 +26,7 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 23.2. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-13T02:21:04Z",
+  "last_updated": "2026-12-13T02:30:55Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 200 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 0.99,
       "weight_pct": 19.67,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.193,
+      "last_alpha_score": 0.184,
       "news_alert": null
     }
   ],
@@ -169,9 +169,9 @@
       "vol_20d": 22.71,
       "rsi_14": 55.65,
       "trend_r2": 0.794,
-      "news_sentiment": -0.021,
+      "news_sentiment": -0.005,
       "news_veto": false,
-      "alpha_score": 0.723,
+      "alpha_score": 0.724,
       "eligible": true
     },
     {
@@ -203,9 +203,9 @@
       "vol_20d": 21.3,
       "rsi_14": 54.04,
       "trend_r2": 0.736,
-      "news_sentiment": -0.01,
+      "news_sentiment": -0.003,
       "news_veto": false,
-      "alpha_score": 0.711,
+      "alpha_score": 0.712,
       "eligible": true
     },
     {
@@ -305,9 +305,9 @@
       "vol_20d": 16.67,
       "rsi_14": 50.46,
       "trend_r2": 0.764,
-      "news_sentiment": -0.021,
+      "news_sentiment": -0.005,
       "news_veto": false,
-      "alpha_score": 0.689,
+      "alpha_score": 0.69,
       "eligible": true
     },
     {
@@ -458,9 +458,9 @@
       "vol_20d": 18.38,
       "rsi_14": 54.05,
       "trend_r2": 0.79,
-      "news_sentiment": -0.021,
+      "news_sentiment": -0.005,
       "news_veto": false,
-      "alpha_score": 0.659,
+      "alpha_score": 0.66,
       "eligible": true
     },
     {
@@ -634,6 +634,23 @@
       "eligible": true
     },
     {
+      "ticker": "MRSH",
+      "name": "Marsh McLennan",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 195.21,
+      "change_1d_pct": 0.91,
+      "ret_3m": 17.43,
+      "rel_strength_spy": 24.51,
+      "vol_20d": 20.91,
+      "rsi_14": 53.47,
+      "trend_r2": 0.443,
+      "news_sentiment": -0.005,
+      "news_veto": false,
+      "alpha_score": 0.631,
+      "eligible": true
+    },
+    {
       "ticker": "CAP.PA",
       "name": "Capgemini SE",
       "sector": "Information Technology",
@@ -646,23 +663,6 @@
       "rsi_14": 53.32,
       "trend_r2": 0.657,
       "news_sentiment": -0.063,
-      "news_veto": false,
-      "alpha_score": 0.63,
-      "eligible": true
-    },
-    {
-      "ticker": "MRSH",
-      "name": "Marsh McLennan",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 195.21,
-      "change_1d_pct": 0.91,
-      "ret_3m": 17.43,
-      "rel_strength_spy": 24.51,
-      "vol_20d": 20.91,
-      "rsi_14": 53.47,
-      "trend_r2": 0.443,
-      "news_sentiment": -0.021,
       "news_veto": false,
       "alpha_score": 0.63,
       "eligible": true
@@ -770,6 +770,23 @@
       "eligible": true
     },
     {
+      "ticker": "CBOE",
+      "name": "Cboe Global Markets",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 347.02,
+      "change_1d_pct": 0.24,
+      "ret_3m": 31.95,
+      "rel_strength_spy": 39.03,
+      "vol_20d": 28.43,
+      "rsi_14": 59.43,
+      "trend_r2": 0.642,
+      "news_sentiment": -0.005,
+      "news_veto": false,
+      "alpha_score": 0.614,
+      "eligible": true
+    },
+    {
       "ticker": "EW",
       "name": "Edwards Lifesciences",
       "sector": "Health Care",
@@ -787,20 +804,20 @@
       "eligible": true
     },
     {
-      "ticker": "CBOE",
-      "name": "Cboe Global Markets",
+      "ticker": "NDAQ",
+      "name": "Nasdaq, Inc.",
       "sector": "Financials",
       "region": "US",
-      "price_eur": 347.02,
-      "change_1d_pct": 0.24,
-      "ret_3m": 31.95,
-      "rel_strength_spy": 39.03,
-      "vol_20d": 28.43,
-      "rsi_14": 59.43,
-      "trend_r2": 0.642,
+      "price_eur": 103.17,
+      "change_1d_pct": -0.75,
+      "ret_3m": 21.92,
+      "rel_strength_spy": 29.0,
+      "vol_20d": 26.6,
+      "rsi_14": 57.04,
+      "trend_r2": 0.573,
       "news_sentiment": -0.021,
-      "news_veto": false,
-      "alpha_score": 0.613,
+      "news_veto": true,
+      "alpha_score": 0.604,
       "eligible": true
     },
     {
@@ -838,6 +855,23 @@
       "eligible": true
     },
     {
+      "ticker": "ICE",
+      "name": "Intercontinental Exchange",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 166.84,
+      "change_1d_pct": -0.59,
+      "ret_3m": 14.51,
+      "rel_strength_spy": 21.59,
+      "vol_20d": 20.75,
+      "rsi_14": 58.94,
+      "trend_r2": 0.665,
+      "news_sentiment": -0.005,
+      "news_veto": false,
+      "alpha_score": 0.596,
+      "eligible": true
+    },
+    {
       "ticker": "COST",
       "name": "Costco",
       "sector": "Consumer Staples",
@@ -855,40 +889,6 @@
       "eligible": true
     },
     {
-      "ticker": "ICE",
-      "name": "Intercontinental Exchange",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 166.84,
-      "change_1d_pct": -0.59,
-      "ret_3m": 14.51,
-      "rel_strength_spy": 21.59,
-      "vol_20d": 20.75,
-      "rsi_14": 58.94,
-      "trend_r2": 0.665,
-      "news_sentiment": -0.021,
-      "news_veto": false,
-      "alpha_score": 0.595,
-      "eligible": true
-    },
-    {
-      "ticker": "NDAQ",
-      "name": "Nasdaq, Inc.",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 103.17,
-      "change_1d_pct": -0.75,
-      "ret_3m": 21.92,
-      "rel_strength_spy": 29.0,
-      "vol_20d": 26.6,
-      "rsi_14": 57.04,
-      "trend_r2": 0.573,
-      "news_sentiment": -0.097,
-      "news_veto": true,
-      "alpha_score": 0.594,
-      "eligible": true
-    },
-    {
       "ticker": "MSCI",
       "name": "MSCI",
       "sector": "Financials",
@@ -900,9 +900,9 @@
       "vol_20d": 28.89,
       "rsi_14": 49.93,
       "trend_r2": 0.682,
-      "news_sentiment": -0.021,
+      "news_sentiment": -0.005,
       "news_veto": false,
-      "alpha_score": 0.585,
+      "alpha_score": 0.586,
       "eligible": true
     },
     {
@@ -1059,20 +1059,20 @@
       "eligible": true
     },
     {
-      "ticker": "SPOT",
-      "name": "Spotify Technology",
-      "sector": "Communication Services",
-      "region": "Europe",
-      "price_eur": 587.48,
-      "change_1d_pct": -0.29,
-      "ret_3m": 13.96,
-      "rel_strength_spy": 21.04,
-      "vol_20d": 25.2,
-      "rsi_14": 60.27,
-      "trend_r2": 0.626,
-      "news_sentiment": 0.167,
+      "ticker": "DD",
+      "name": "DuPont",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 143.43,
+      "change_1d_pct": 1.79,
+      "ret_3m": 25.01,
+      "rel_strength_spy": 32.09,
+      "vol_20d": 33.51,
+      "rsi_14": 53.99,
+      "trend_r2": 0.401,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.56,
+      "alpha_score": 0.558,
       "eligible": true
     }
   ]

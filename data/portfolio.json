@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 23.2. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-13T01:30:58Z",
+  "last_updated": "2026-12-13T01:41:06Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 173 titulares en tiempo real de 18 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 116 titulares en tiempo real de 10 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 0.99,
       "weight_pct": 19.67,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.182,
+      "last_alpha_score": 0.174,
       "news_alert": null
     }
   ],
@@ -73,23 +73,6 @@
       "eligible": true
     },
     {
-      "ticker": "IBE.MC",
-      "name": "Iberdrola",
-      "sector": "Utilities",
-      "region": "Spain",
-      "price_eur": 23.02,
-      "change_1d_pct": -0.43,
-      "ret_3m": 14.87,
-      "rel_strength_spy": 21.95,
-      "vol_20d": 16.25,
-      "rsi_14": 49.98,
-      "trend_r2": 0.878,
-      "news_sentiment": 0.071,
-      "news_veto": false,
-      "alpha_score": 0.755,
-      "eligible": true
-    },
-    {
       "ticker": "EXLS",
       "name": "EXL Service",
       "sector": "Industrials",
@@ -104,6 +87,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.753,
+      "eligible": true
+    },
+    {
+      "ticker": "IBE.MC",
+      "name": "Iberdrola",
+      "sector": "Utilities",
+      "region": "Spain",
+      "price_eur": 23.02,
+      "change_1d_pct": -0.43,
+      "ret_3m": 14.87,
+      "rel_strength_spy": 21.95,
+      "vol_20d": 16.25,
+      "rsi_14": 49.98,
+      "trend_r2": 0.878,
+      "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.746,
       "eligible": true
     },
     {
@@ -141,6 +141,23 @@
       "eligible": true
     },
     {
+      "ticker": "HEIA.AS",
+      "name": "Heineken N.V.",
+      "sector": "Consumer Staples",
+      "region": "Europe",
+      "price_eur": 86.06,
+      "change_1d_pct": 0.37,
+      "ret_3m": 19.73,
+      "rel_strength_spy": 26.81,
+      "vol_20d": 14.71,
+      "rsi_14": 60.49,
+      "trend_r2": 0.705,
+      "news_sentiment": -0.133,
+      "news_veto": false,
+      "alpha_score": 0.726,
+      "eligible": true
+    },
+    {
       "ticker": "MCK",
       "name": "McKesson",
       "sector": "Health Care",
@@ -172,23 +189,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.725,
-      "eligible": true
-    },
-    {
-      "ticker": "HEIA.AS",
-      "name": "Heineken N.V.",
-      "sector": "Consumer Staples",
-      "region": "Europe",
-      "price_eur": 86.06,
-      "change_1d_pct": 0.37,
-      "ret_3m": 19.73,
-      "rel_strength_spy": 26.81,
-      "vol_20d": 14.71,
-      "rsi_14": 60.49,
-      "trend_r2": 0.705,
-      "news_sentiment": -0.15,
-      "news_veto": false,
-      "alpha_score": 0.724,
       "eligible": true
     },
     {
@@ -271,9 +271,9 @@
       "vol_20d": 19.13,
       "rsi_14": 50.71,
       "trend_r2": 0.788,
-      "news_sentiment": 0.065,
+      "news_sentiment": 0.106,
       "news_veto": false,
-      "alpha_score": 0.692,
+      "alpha_score": 0.697,
       "eligible": true
     },
     {
@@ -305,9 +305,26 @@
       "vol_20d": 13.38,
       "rsi_14": 58.47,
       "trend_r2": 0.67,
-      "news_sentiment": -0.15,
+      "news_sentiment": -0.133,
       "news_veto": false,
-      "alpha_score": 0.688,
+      "alpha_score": 0.69,
+      "eligible": true
+    },
+    {
+      "ticker": "PG",
+      "name": "Procter & Gamble",
+      "sector": "Consumer Staples",
+      "region": "US",
+      "price_eur": 160.63,
+      "change_1d_pct": -0.39,
+      "ret_3m": 19.21,
+      "rel_strength_spy": 26.29,
+      "vol_20d": 15.03,
+      "rsi_14": 57.05,
+      "trend_r2": 0.886,
+      "news_sentiment": -0.133,
+      "news_veto": false,
+      "alpha_score": 0.682,
       "eligible": true
     },
     {
@@ -325,23 +342,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.681,
-      "eligible": true
-    },
-    {
-      "ticker": "PG",
-      "name": "Procter & Gamble",
-      "sector": "Consumer Staples",
-      "region": "US",
-      "price_eur": 160.63,
-      "change_1d_pct": -0.39,
-      "ret_3m": 19.21,
-      "rel_strength_spy": 26.29,
-      "vol_20d": 15.03,
-      "rsi_14": 57.05,
-      "trend_r2": 0.886,
-      "news_sentiment": -0.15,
-      "news_veto": false,
-      "alpha_score": 0.68,
       "eligible": true
     },
     {
@@ -509,9 +509,9 @@
       "vol_20d": 29.45,
       "rsi_14": 59.38,
       "trend_r2": 0.633,
-      "news_sentiment": 0.065,
+      "news_sentiment": 0.106,
       "news_veto": false,
-      "alpha_score": 0.646,
+      "alpha_score": 0.651,
       "eligible": true
     },
     {
@@ -526,9 +526,9 @@
       "vol_20d": 17.43,
       "rsi_14": 52.56,
       "trend_r2": 0.585,
-      "news_sentiment": -0.15,
+      "news_sentiment": -0.133,
       "news_veto": false,
-      "alpha_score": 0.641,
+      "alpha_score": 0.643,
       "eligible": true
     },
     {
@@ -549,6 +549,23 @@
       "eligible": true
     },
     {
+      "ticker": "UNA.AS",
+      "name": "Unilever PLC",
+      "sector": "Consumer Staples",
+      "region": "Europe",
+      "price_eur": 61.18,
+      "change_1d_pct": 0.76,
+      "ret_3m": 13.57,
+      "rel_strength_spy": 20.65,
+      "vol_20d": 20.58,
+      "rsi_14": 58.78,
+      "trend_r2": 0.766,
+      "news_sentiment": -0.133,
+      "news_veto": false,
+      "alpha_score": 0.639,
+      "eligible": true
+    },
+    {
       "ticker": "CAP.PA",
       "name": "Capgemini SE",
       "sector": "Information Technology",
@@ -566,18 +583,18 @@
       "eligible": true
     },
     {
-      "ticker": "UNA.AS",
-      "name": "Unilever PLC",
-      "sector": "Consumer Staples",
-      "region": "Europe",
-      "price_eur": 61.18,
-      "change_1d_pct": 0.76,
-      "ret_3m": 13.57,
-      "rel_strength_spy": 20.65,
-      "vol_20d": 20.58,
-      "rsi_14": 58.78,
-      "trend_r2": 0.766,
-      "news_sentiment": -0.15,
+      "ticker": "CHH",
+      "name": "Choice Hotels",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 115.94,
+      "change_1d_pct": 2.99,
+      "ret_3m": 29.96,
+      "rel_strength_spy": 37.04,
+      "vol_20d": 28.89,
+      "rsi_14": 60.46,
+      "trend_r2": 0.619,
+      "news_sentiment": 0.106,
       "news_veto": false,
       "alpha_score": 0.637,
       "eligible": true
@@ -651,20 +668,20 @@
       "eligible": true
     },
     {
-      "ticker": "CHH",
-      "name": "Choice Hotels",
+      "ticker": "HLT",
+      "name": "Hilton Worldwide",
       "sector": "Consumer Discretionary",
       "region": "US",
-      "price_eur": 115.94,
-      "change_1d_pct": 2.99,
-      "ret_3m": 29.96,
-      "rel_strength_spy": 37.04,
-      "vol_20d": 28.89,
-      "rsi_14": 60.46,
-      "trend_r2": 0.619,
-      "news_sentiment": 0.065,
+      "price_eur": 338.41,
+      "change_1d_pct": -0.13,
+      "ret_3m": 17.62,
+      "rel_strength_spy": 24.7,
+      "vol_20d": 19.24,
+      "rsi_14": 49.34,
+      "trend_r2": 0.701,
+      "news_sentiment": 0.106,
       "news_veto": false,
-      "alpha_score": 0.632,
+      "alpha_score": 0.631,
       "eligible": true
     },
     {
@@ -702,6 +719,23 @@
       "eligible": true
     },
     {
+      "ticker": "ULTA",
+      "name": "Ulta Beauty",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 590.34,
+      "change_1d_pct": 0.08,
+      "ret_3m": 16.11,
+      "rel_strength_spy": 23.19,
+      "vol_20d": 34.97,
+      "rsi_14": 48.61,
+      "trend_r2": 0.832,
+      "news_sentiment": 0.106,
+      "news_veto": false,
+      "alpha_score": 0.63,
+      "eligible": true
+    },
+    {
       "ticker": "HAE",
       "name": "Haemonetics",
       "sector": "Health Care",
@@ -716,40 +750,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.627,
-      "eligible": true
-    },
-    {
-      "ticker": "HLT",
-      "name": "Hilton Worldwide",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 338.41,
-      "change_1d_pct": -0.13,
-      "ret_3m": 17.62,
-      "rel_strength_spy": 24.7,
-      "vol_20d": 19.24,
-      "rsi_14": 49.34,
-      "trend_r2": 0.701,
-      "news_sentiment": 0.065,
-      "news_veto": false,
-      "alpha_score": 0.626,
-      "eligible": true
-    },
-    {
-      "ticker": "ULTA",
-      "name": "Ulta Beauty",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 590.34,
-      "change_1d_pct": 0.08,
-      "ret_3m": 16.11,
-      "rel_strength_spy": 23.19,
-      "vol_20d": 34.97,
-      "rsi_14": 48.61,
-      "trend_r2": 0.832,
-      "news_sentiment": 0.065,
-      "news_veto": false,
-      "alpha_score": 0.625,
       "eligible": true
     },
     {
@@ -849,9 +849,9 @@
       "vol_20d": 13.11,
       "rsi_14": 65.34,
       "trend_r2": 0.78,
-      "news_sentiment": -0.15,
+      "news_sentiment": -0.133,
       "news_veto": false,
-      "alpha_score": 0.597,
+      "alpha_score": 0.599,
       "eligible": true
     },
     {
@@ -883,9 +883,9 @@
       "vol_20d": 17.16,
       "rsi_14": 46.21,
       "trend_r2": 0.703,
-      "news_sentiment": -0.15,
+      "news_sentiment": -0.133,
       "news_veto": false,
-      "alpha_score": 0.591,
+      "alpha_score": 0.593,
       "eligible": true
     },
     {
@@ -1053,7 +1053,7 @@
       "vol_20d": 21.61,
       "rsi_14": 47.97,
       "trend_r2": 0.692,
-      "news_sentiment": -0.167,
+      "news_sentiment": -0.163,
       "news_veto": false,
       "alpha_score": 0.564,
       "eligible": true

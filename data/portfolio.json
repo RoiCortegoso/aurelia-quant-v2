@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 23.2. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-13T03:30:57Z",
+  "last_updated": "2026-12-13T03:41:11Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 199 titulares en tiempo real de 20 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 200 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -118,7 +118,7 @@
       "vol_20d": 24.15,
       "rsi_14": 46.15,
       "trend_r2": 0.775,
-      "news_sentiment": -0.015,
+      "news_sentiment": -0.016,
       "news_veto": false,
       "alpha_score": 0.74,
       "eligible": true
@@ -186,9 +186,9 @@
       "vol_20d": 23.01,
       "rsi_14": 54.5,
       "trend_r2": 0.839,
-      "news_sentiment": -0.079,
+      "news_sentiment": -0.081,
       "news_veto": true,
-      "alpha_score": 0.716,
+      "alpha_score": 0.715,
       "eligible": true
     },
     {
@@ -220,26 +220,9 @@
       "vol_20d": 22.28,
       "rsi_14": 52.51,
       "trend_r2": 0.848,
-      "news_sentiment": -0.029,
+      "news_sentiment": -0.033,
       "news_veto": false,
-      "alpha_score": 0.707,
-      "eligible": true
-    },
-    {
-      "ticker": "EXEL",
-      "name": "Exelixis",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 62.81,
-      "change_1d_pct": -1.04,
-      "ret_3m": 20.58,
-      "rel_strength_spy": 27.66,
-      "vol_20d": 27.03,
-      "rsi_14": 50.23,
-      "trend_r2": 0.875,
-      "news_sentiment": -0.029,
-      "news_veto": false,
-      "alpha_score": 0.701,
+      "alpha_score": 0.706,
       "eligible": true
     },
     {
@@ -255,6 +238,23 @@
       "rsi_14": 53.73,
       "trend_r2": 0.66,
       "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.7,
+      "eligible": true
+    },
+    {
+      "ticker": "EXEL",
+      "name": "Exelixis",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 62.81,
+      "change_1d_pct": -1.04,
+      "ret_3m": 20.58,
+      "rel_strength_spy": 27.66,
+      "vol_20d": 27.03,
+      "rsi_14": 50.23,
+      "trend_r2": 0.875,
+      "news_sentiment": -0.033,
       "news_veto": false,
       "alpha_score": 0.7,
       "eligible": true
@@ -345,23 +345,6 @@
       "eligible": true
     },
     {
-      "ticker": "MRK.DE",
-      "name": "Merck KGaA",
-      "sector": "Health Care",
-      "region": "Europe",
-      "price_eur": 153.65,
-      "change_1d_pct": -0.52,
-      "ret_3m": 17.38,
-      "rel_strength_spy": 24.46,
-      "vol_20d": 18.62,
-      "rsi_14": 54.26,
-      "trend_r2": 0.664,
-      "news_sentiment": -0.029,
-      "news_veto": false,
-      "alpha_score": 0.67,
-      "eligible": true
-    },
-    {
       "ticker": "MSI",
       "name": "Motorola Solutions",
       "sector": "Information Technology",
@@ -373,9 +356,26 @@
       "vol_20d": 18.22,
       "rsi_14": 61.68,
       "trend_r2": 0.551,
-      "news_sentiment": -0.07,
+      "news_sentiment": -0.05,
       "news_veto": false,
-      "alpha_score": 0.668,
+      "alpha_score": 0.67,
+      "eligible": true
+    },
+    {
+      "ticker": "MRK.DE",
+      "name": "Merck KGaA",
+      "sector": "Health Care",
+      "region": "Europe",
+      "price_eur": 153.65,
+      "change_1d_pct": -0.52,
+      "ret_3m": 17.38,
+      "rel_strength_spy": 24.46,
+      "vol_20d": 18.62,
+      "rsi_14": 54.26,
+      "trend_r2": 0.664,
+      "news_sentiment": -0.033,
+      "news_veto": false,
+      "alpha_score": 0.669,
       "eligible": true
     },
     {
@@ -390,26 +390,9 @@
       "vol_20d": 27.15,
       "rsi_14": 44.24,
       "trend_r2": 0.765,
-      "news_sentiment": -0.07,
+      "news_sentiment": -0.05,
       "news_veto": false,
-      "alpha_score": 0.665,
-      "eligible": true
-    },
-    {
-      "ticker": "BDX",
-      "name": "Becton Dickinson",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 194.36,
-      "change_1d_pct": 2.16,
-      "ret_3m": 15.24,
-      "rel_strength_spy": 22.32,
-      "vol_20d": 22.32,
-      "rsi_14": 49.02,
-      "trend_r2": 0.747,
-      "news_sentiment": -0.029,
-      "news_veto": false,
-      "alpha_score": 0.664,
+      "alpha_score": 0.667,
       "eligible": true
     },
     {
@@ -430,6 +413,23 @@
       "eligible": true
     },
     {
+      "ticker": "BDX",
+      "name": "Becton Dickinson",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 194.36,
+      "change_1d_pct": 2.16,
+      "ret_3m": 15.24,
+      "rel_strength_spy": 22.32,
+      "vol_20d": 22.32,
+      "rsi_14": 49.02,
+      "trend_r2": 0.747,
+      "news_sentiment": -0.033,
+      "news_veto": false,
+      "alpha_score": 0.663,
+      "eligible": true
+    },
+    {
       "ticker": "DGX",
       "name": "Quest Diagnostics",
       "sector": "Health Care",
@@ -441,9 +441,9 @@
       "vol_20d": 19.47,
       "rsi_14": 54.56,
       "trend_r2": 0.586,
-      "news_sentiment": -0.029,
+      "news_sentiment": -0.033,
       "news_veto": false,
-      "alpha_score": 0.662,
+      "alpha_score": 0.661,
       "eligible": true
     },
     {
@@ -475,9 +475,9 @@
       "vol_20d": 32.01,
       "rsi_14": 54.93,
       "trend_r2": 0.495,
-      "news_sentiment": -0.029,
+      "news_sentiment": -0.033,
       "news_veto": false,
-      "alpha_score": 0.658,
+      "alpha_score": 0.657,
       "eligible": true
     },
     {
@@ -492,9 +492,9 @@
       "vol_20d": 32.43,
       "rsi_14": 47.85,
       "trend_r2": 0.836,
-      "news_sentiment": -0.029,
+      "news_sentiment": -0.033,
       "news_veto": false,
-      "alpha_score": 0.65,
+      "alpha_score": 0.649,
       "eligible": true
     },
     {
@@ -560,9 +560,9 @@
       "vol_20d": 32.19,
       "rsi_14": 46.87,
       "trend_r2": 0.796,
-      "news_sentiment": -0.029,
+      "news_sentiment": -0.033,
       "news_veto": false,
-      "alpha_score": 0.637,
+      "alpha_score": 0.636,
       "eligible": true
     },
     {
@@ -583,6 +583,23 @@
       "eligible": true
     },
     {
+      "ticker": "CAP.PA",
+      "name": "Capgemini SE",
+      "sector": "Information Technology",
+      "region": "Europe",
+      "price_eur": 124.95,
+      "change_1d_pct": -0.52,
+      "ret_3m": 14.95,
+      "rel_strength_spy": 22.03,
+      "vol_20d": 32.66,
+      "rsi_14": 53.32,
+      "trend_r2": 0.657,
+      "news_sentiment": -0.05,
+      "news_veto": false,
+      "alpha_score": 0.632,
+      "eligible": true
+    },
+    {
       "ticker": "LH",
       "name": "Labcorp",
       "sector": "Health Care",
@@ -594,24 +611,7 @@
       "vol_20d": 18.17,
       "rsi_14": 58.56,
       "trend_r2": 0.576,
-      "news_sentiment": -0.029,
-      "news_veto": false,
-      "alpha_score": 0.633,
-      "eligible": true
-    },
-    {
-      "ticker": "GILD",
-      "name": "Gilead Sciences",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 154.04,
-      "change_1d_pct": -1.87,
-      "ret_3m": 14.18,
-      "rel_strength_spy": 21.26,
-      "vol_20d": 24.72,
-      "rsi_14": 43.86,
-      "trend_r2": 0.871,
-      "news_sentiment": -0.029,
+      "news_sentiment": -0.033,
       "news_veto": false,
       "alpha_score": 0.632,
       "eligible": true
@@ -634,6 +634,23 @@
       "eligible": true
     },
     {
+      "ticker": "GILD",
+      "name": "Gilead Sciences",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 154.04,
+      "change_1d_pct": -1.87,
+      "ret_3m": 14.18,
+      "rel_strength_spy": 21.26,
+      "vol_20d": 24.72,
+      "rsi_14": 43.86,
+      "trend_r2": 0.871,
+      "news_sentiment": -0.033,
+      "news_veto": false,
+      "alpha_score": 0.631,
+      "eligible": true
+    },
+    {
       "ticker": "MRSH",
       "name": "Marsh McLennan",
       "sector": "Financials",
@@ -651,20 +668,20 @@
       "eligible": true
     },
     {
-      "ticker": "CAP.PA",
-      "name": "Capgemini SE",
+      "ticker": "TYL",
+      "name": "Tyler Technologies",
       "sector": "Information Technology",
-      "region": "Europe",
-      "price_eur": 124.95,
-      "change_1d_pct": -0.52,
-      "ret_3m": 14.95,
-      "rel_strength_spy": 22.03,
-      "vol_20d": 32.66,
-      "rsi_14": 53.32,
-      "trend_r2": 0.657,
-      "news_sentiment": -0.07,
+      "region": "US",
+      "price_eur": 383.31,
+      "change_1d_pct": -1.2,
+      "ret_3m": 15.04,
+      "rel_strength_spy": 22.12,
+      "vol_20d": 23.06,
+      "rsi_14": 51.77,
+      "trend_r2": 0.659,
+      "news_sentiment": -0.025,
       "news_veto": false,
-      "alpha_score": 0.63,
+      "alpha_score": 0.627,
       "eligible": true
     },
     {
@@ -680,23 +697,6 @@
       "rsi_14": 49.34,
       "trend_r2": 0.701,
       "news_sentiment": 0.065,
-      "news_veto": false,
-      "alpha_score": 0.626,
-      "eligible": true
-    },
-    {
-      "ticker": "TYL",
-      "name": "Tyler Technologies",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 383.31,
-      "change_1d_pct": -1.2,
-      "ret_3m": 15.04,
-      "rel_strength_spy": 22.12,
-      "vol_20d": 23.06,
-      "rsi_14": 51.77,
-      "trend_r2": 0.659,
-      "news_sentiment": -0.035,
       "news_veto": false,
       "alpha_score": 0.626,
       "eligible": true
@@ -719,23 +719,6 @@
       "eligible": true
     },
     {
-      "ticker": "HAE",
-      "name": "Haemonetics",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 116.28,
-      "change_1d_pct": 0.42,
-      "ret_3m": 18.03,
-      "rel_strength_spy": 25.11,
-      "vol_20d": 23.27,
-      "rsi_14": 57.82,
-      "trend_r2": 0.78,
-      "news_sentiment": -0.029,
-      "news_veto": false,
-      "alpha_score": 0.624,
-      "eligible": true
-    },
-    {
       "ticker": "VRSN",
       "name": "Verisign",
       "sector": "Information Technology",
@@ -747,7 +730,24 @@
       "vol_20d": 25.48,
       "rsi_14": 55.13,
       "trend_r2": 0.771,
-      "news_sentiment": -0.07,
+      "news_sentiment": -0.05,
+      "news_veto": false,
+      "alpha_score": 0.625,
+      "eligible": true
+    },
+    {
+      "ticker": "HAE",
+      "name": "Haemonetics",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 116.28,
+      "change_1d_pct": 0.42,
+      "ret_3m": 18.03,
+      "rel_strength_spy": 25.11,
+      "vol_20d": 23.27,
+      "rsi_14": 57.82,
+      "trend_r2": 0.78,
+      "news_sentiment": -0.033,
       "news_veto": false,
       "alpha_score": 0.623,
       "eligible": true
@@ -798,9 +798,9 @@
       "vol_20d": 20.8,
       "rsi_14": 58.65,
       "trend_r2": 0.52,
-      "news_sentiment": -0.029,
+      "news_sentiment": -0.033,
       "news_veto": false,
-      "alpha_score": 0.614,
+      "alpha_score": 0.613,
       "eligible": true
     },
     {
@@ -821,23 +821,6 @@
       "eligible": true
     },
     {
-      "ticker": "HCA",
-      "name": "HCA Healthcare",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 446.02,
-      "change_1d_pct": 0.87,
-      "ret_3m": 13.33,
-      "rel_strength_spy": 20.41,
-      "vol_20d": 38.61,
-      "rsi_14": 52.02,
-      "trend_r2": 0.779,
-      "news_sentiment": -0.029,
-      "news_veto": false,
-      "alpha_score": 0.602,
-      "eligible": true
-    },
-    {
       "ticker": "OR.PA",
       "name": "L'Oréal S.A.",
       "sector": "Consumer Staples",
@@ -850,6 +833,23 @@
       "rsi_14": 65.34,
       "trend_r2": 0.78,
       "news_sentiment": -0.119,
+      "news_veto": false,
+      "alpha_score": 0.601,
+      "eligible": true
+    },
+    {
+      "ticker": "HCA",
+      "name": "HCA Healthcare",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 446.02,
+      "change_1d_pct": 0.87,
+      "ret_3m": 13.33,
+      "rel_strength_spy": 20.41,
+      "vol_20d": 38.61,
+      "rsi_14": 52.02,
+      "trend_r2": 0.779,
+      "news_sentiment": -0.033,
       "news_veto": false,
       "alpha_score": 0.601,
       "eligible": true
@@ -917,9 +917,9 @@
       "vol_20d": 3.88,
       "rsi_14": 61.53,
       "trend_r2": 0.634,
-      "news_sentiment": -0.07,
+      "news_sentiment": -0.05,
       "news_veto": false,
-      "alpha_score": 0.581,
+      "alpha_score": 0.583,
       "eligible": true
     },
     {
@@ -934,9 +934,9 @@
       "vol_20d": 28.49,
       "rsi_14": 43.54,
       "trend_r2": 0.896,
-      "news_sentiment": -0.029,
+      "news_sentiment": -0.033,
       "news_veto": false,
-      "alpha_score": 0.579,
+      "alpha_score": 0.578,
       "eligible": true
     },
     {
@@ -951,9 +951,9 @@
       "vol_20d": 36.72,
       "rsi_14": 57.44,
       "trend_r2": 0.548,
-      "news_sentiment": -0.029,
+      "news_sentiment": -0.033,
       "news_veto": false,
-      "alpha_score": 0.579,
+      "alpha_score": 0.578,
       "eligible": true
     },
     {
@@ -1002,9 +1002,9 @@
       "vol_20d": 21.36,
       "rsi_14": 53.37,
       "trend_r2": 0.356,
-      "news_sentiment": -0.07,
+      "news_sentiment": -0.05,
       "news_veto": false,
-      "alpha_score": 0.569,
+      "alpha_score": 0.571,
       "eligible": true
     },
     {
@@ -1019,9 +1019,9 @@
       "vol_20d": 24.28,
       "rsi_14": 61.12,
       "trend_r2": 0.585,
-      "news_sentiment": -0.029,
+      "news_sentiment": -0.033,
       "news_veto": false,
-      "alpha_score": 0.569,
+      "alpha_score": 0.568,
       "eligible": true
     },
     {
@@ -1036,9 +1036,9 @@
       "vol_20d": 3.62,
       "rsi_14": 60.25,
       "trend_r2": 0.729,
-      "news_sentiment": -0.029,
+      "news_sentiment": -0.033,
       "news_veto": false,
-      "alpha_score": 0.567,
+      "alpha_score": 0.566,
       "eligible": true
     },
     {

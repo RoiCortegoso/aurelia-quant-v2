@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 23.2. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-13T11:20:58Z",
+  "last_updated": "2026-12-13T11:30:58Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 197 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 196 titulares en tiempo real de 20 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -84,9 +84,9 @@
       "vol_20d": 16.25,
       "rsi_14": 49.98,
       "trend_r2": 0.878,
-      "news_sentiment": 0.111,
+      "news_sentiment": 0.134,
       "news_veto": false,
-      "alpha_score": 0.759,
+      "alpha_score": 0.762,
       "eligible": true
     },
     {
@@ -135,7 +135,7 @@
       "vol_20d": 24.15,
       "rsi_14": 46.15,
       "trend_r2": 0.775,
-      "news_sentiment": -0.019,
+      "news_sentiment": -0.017,
       "news_veto": false,
       "alpha_score": 0.74,
       "eligible": true
@@ -169,7 +169,7 @@
       "vol_20d": 23.01,
       "rsi_14": 54.5,
       "trend_r2": 0.839,
-      "news_sentiment": -0.019,
+      "news_sentiment": -0.017,
       "news_veto": false,
       "alpha_score": 0.723,
       "eligible": true
@@ -254,9 +254,9 @@
       "vol_20d": 22.28,
       "rsi_14": 52.51,
       "trend_r2": 0.848,
-      "news_sentiment": -0.038,
+      "news_sentiment": -0.033,
       "news_veto": false,
-      "alpha_score": 0.705,
+      "alpha_score": 0.706,
       "eligible": true
     },
     {
@@ -288,9 +288,9 @@
       "vol_20d": 27.03,
       "rsi_14": 50.23,
       "trend_r2": 0.875,
-      "news_sentiment": -0.038,
+      "news_sentiment": -0.033,
       "news_veto": false,
-      "alpha_score": 0.699,
+      "alpha_score": 0.7,
       "eligible": true
     },
     {
@@ -396,6 +396,23 @@
       "eligible": true
     },
     {
+      "ticker": "MRK.DE",
+      "name": "Merck KGaA",
+      "sector": "Health Care",
+      "region": "Europe",
+      "price_eur": 153.65,
+      "change_1d_pct": -0.52,
+      "ret_3m": 17.38,
+      "rel_strength_spy": 24.46,
+      "vol_20d": 18.62,
+      "rsi_14": 54.26,
+      "trend_r2": 0.664,
+      "news_sentiment": -0.033,
+      "news_veto": false,
+      "alpha_score": 0.669,
+      "eligible": true
+    },
+    {
       "ticker": "UNA.AS",
       "name": "Unilever PLC",
       "sector": "Consumer Staples",
@@ -408,23 +425,6 @@
       "rsi_14": 58.78,
       "trend_r2": 0.766,
       "news_sentiment": 0.108,
-      "news_veto": false,
-      "alpha_score": 0.668,
-      "eligible": true
-    },
-    {
-      "ticker": "MRK.DE",
-      "name": "Merck KGaA",
-      "sector": "Health Care",
-      "region": "Europe",
-      "price_eur": 153.65,
-      "change_1d_pct": -0.52,
-      "ret_3m": 17.38,
-      "rel_strength_spy": 24.46,
-      "vol_20d": 18.62,
-      "rsi_14": 54.26,
-      "trend_r2": 0.664,
-      "news_sentiment": -0.038,
       "news_veto": false,
       "alpha_score": 0.668,
       "eligible": true
@@ -458,9 +458,9 @@
       "vol_20d": 22.32,
       "rsi_14": 49.02,
       "trend_r2": 0.747,
-      "news_sentiment": -0.038,
+      "news_sentiment": -0.033,
       "news_veto": false,
-      "alpha_score": 0.662,
+      "alpha_score": 0.663,
       "eligible": true
     },
     {
@@ -475,9 +475,9 @@
       "vol_20d": 19.47,
       "rsi_14": 54.56,
       "trend_r2": 0.586,
-      "news_sentiment": -0.038,
+      "news_sentiment": -0.033,
       "news_veto": false,
-      "alpha_score": 0.66,
+      "alpha_score": 0.661,
       "eligible": true
     },
     {
@@ -492,9 +492,9 @@
       "vol_20d": 32.01,
       "rsi_14": 54.93,
       "trend_r2": 0.495,
-      "news_sentiment": -0.038,
+      "news_sentiment": -0.033,
       "news_veto": false,
-      "alpha_score": 0.656,
+      "alpha_score": 0.657,
       "eligible": true
     },
     {
@@ -526,7 +526,7 @@
       "vol_20d": 32.43,
       "rsi_14": 47.85,
       "trend_r2": 0.836,
-      "news_sentiment": -0.019,
+      "news_sentiment": -0.017,
       "news_veto": false,
       "alpha_score": 0.651,
       "eligible": true
@@ -566,6 +566,23 @@
       "eligible": true
     },
     {
+      "ticker": "A",
+      "name": "Agilent Technologies",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 163.22,
+      "change_1d_pct": -0.28,
+      "ret_3m": 20.16,
+      "rel_strength_spy": 27.24,
+      "vol_20d": 32.19,
+      "rsi_14": 46.87,
+      "trend_r2": 0.796,
+      "news_sentiment": -0.033,
+      "news_veto": false,
+      "alpha_score": 0.636,
+      "eligible": true
+    },
+    {
       "ticker": "CTAS",
       "name": "Cintas",
       "sector": "Industrials",
@@ -583,23 +600,6 @@
       "eligible": true
     },
     {
-      "ticker": "A",
-      "name": "Agilent Technologies",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 163.22,
-      "change_1d_pct": -0.28,
-      "ret_3m": 20.16,
-      "rel_strength_spy": 27.24,
-      "vol_20d": 32.19,
-      "rsi_14": 46.87,
-      "trend_r2": 0.796,
-      "news_sentiment": -0.038,
-      "news_veto": false,
-      "alpha_score": 0.635,
-      "eligible": true
-    },
-    {
       "ticker": "LH",
       "name": "Labcorp",
       "sector": "Health Care",
@@ -611,7 +611,24 @@
       "vol_20d": 18.17,
       "rsi_14": 58.56,
       "trend_r2": 0.576,
-      "news_sentiment": -0.038,
+      "news_sentiment": -0.033,
+      "news_veto": false,
+      "alpha_score": 0.632,
+      "eligible": true
+    },
+    {
+      "ticker": "GILD",
+      "name": "Gilead Sciences",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 154.04,
+      "change_1d_pct": -1.87,
+      "ret_3m": 14.18,
+      "rel_strength_spy": 21.26,
+      "vol_20d": 24.72,
+      "rsi_14": 43.86,
+      "trend_r2": 0.871,
+      "news_sentiment": -0.033,
       "news_veto": false,
       "alpha_score": 0.631,
       "eligible": true
@@ -631,23 +648,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.631,
-      "eligible": true
-    },
-    {
-      "ticker": "GILD",
-      "name": "Gilead Sciences",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 154.04,
-      "change_1d_pct": -1.87,
-      "ret_3m": 14.18,
-      "rel_strength_spy": 21.26,
-      "vol_20d": 24.72,
-      "rsi_14": 43.86,
-      "trend_r2": 0.871,
-      "news_sentiment": -0.038,
-      "news_veto": false,
-      "alpha_score": 0.63,
       "eligible": true
     },
     {
@@ -719,6 +719,23 @@
       "eligible": true
     },
     {
+      "ticker": "HAE",
+      "name": "Haemonetics",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 116.28,
+      "change_1d_pct": 0.42,
+      "ret_3m": 18.03,
+      "rel_strength_spy": 25.11,
+      "vol_20d": 23.27,
+      "rsi_14": 57.82,
+      "trend_r2": 0.78,
+      "news_sentiment": -0.033,
+      "news_veto": false,
+      "alpha_score": 0.623,
+      "eligible": true
+    },
+    {
       "ticker": "COST",
       "name": "Costco",
       "sector": "Consumer Staples",
@@ -731,23 +748,6 @@
       "rsi_14": 46.21,
       "trend_r2": 0.703,
       "news_sentiment": 0.108,
-      "news_veto": false,
-      "alpha_score": 0.622,
-      "eligible": true
-    },
-    {
-      "ticker": "HAE",
-      "name": "Haemonetics",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 116.28,
-      "change_1d_pct": 0.42,
-      "ret_3m": 18.03,
-      "rel_strength_spy": 25.11,
-      "vol_20d": 23.27,
-      "rsi_14": 57.82,
-      "trend_r2": 0.78,
-      "news_sentiment": -0.038,
       "news_veto": false,
       "alpha_score": 0.622,
       "eligible": true
@@ -815,9 +815,9 @@
       "vol_20d": 20.8,
       "rsi_14": 58.65,
       "trend_r2": 0.52,
-      "news_sentiment": -0.038,
+      "news_sentiment": -0.033,
       "news_veto": false,
-      "alpha_score": 0.612,
+      "alpha_score": 0.613,
       "eligible": true
     },
     {
@@ -849,9 +849,9 @@
       "vol_20d": 38.61,
       "rsi_14": 52.02,
       "trend_r2": 0.779,
-      "news_sentiment": -0.038,
+      "news_sentiment": -0.033,
       "news_veto": false,
-      "alpha_score": 0.6,
+      "alpha_score": 0.601,
       "eligible": true
     },
     {
@@ -923,23 +923,6 @@
       "eligible": true
     },
     {
-      "ticker": "AMS.MC",
-      "name": "Amadeus IT Group",
-      "sector": "Information Technology",
-      "region": "Spain",
-      "price_eur": 62.02,
-      "change_1d_pct": -0.19,
-      "ret_3m": 14.77,
-      "rel_strength_spy": 21.85,
-      "vol_20d": 21.36,
-      "rsi_14": 53.37,
-      "trend_r2": 0.356,
-      "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.577,
-      "eligible": true
-    },
-    {
       "ticker": "VTRS",
       "name": "Viatris",
       "sector": "Health Care",
@@ -951,9 +934,9 @@
       "vol_20d": 28.49,
       "rsi_14": 43.54,
       "trend_r2": 0.896,
-      "news_sentiment": -0.038,
+      "news_sentiment": -0.033,
       "news_veto": false,
-      "alpha_score": 0.577,
+      "alpha_score": 0.578,
       "eligible": true
     },
     {
@@ -968,7 +951,24 @@
       "vol_20d": 36.72,
       "rsi_14": 57.44,
       "trend_r2": 0.548,
-      "news_sentiment": -0.038,
+      "news_sentiment": -0.033,
+      "news_veto": false,
+      "alpha_score": 0.578,
+      "eligible": true
+    },
+    {
+      "ticker": "AMS.MC",
+      "name": "Amadeus IT Group",
+      "sector": "Information Technology",
+      "region": "Spain",
+      "price_eur": 62.02,
+      "change_1d_pct": -0.19,
+      "ret_3m": 14.77,
+      "rel_strength_spy": 21.85,
+      "vol_20d": 21.36,
+      "rsi_14": 53.37,
+      "trend_r2": 0.356,
+      "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.577,
       "eligible": true
@@ -1002,9 +1002,9 @@
       "vol_20d": 24.28,
       "rsi_14": 61.12,
       "trend_r2": 0.585,
-      "news_sentiment": -0.038,
+      "news_sentiment": -0.033,
       "news_veto": false,
-      "alpha_score": 0.567,
+      "alpha_score": 0.568,
       "eligible": true
     },
     {
@@ -1053,9 +1053,9 @@
       "vol_20d": 3.62,
       "rsi_14": 60.25,
       "trend_r2": 0.729,
-      "news_sentiment": -0.038,
+      "news_sentiment": -0.033,
       "news_veto": false,
-      "alpha_score": 0.565,
+      "alpha_score": 0.566,
       "eligible": true
     },
     {

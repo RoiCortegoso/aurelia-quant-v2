@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 23.2. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-13T03:20:58Z",
+  "last_updated": "2026-12-13T03:30:57Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 201 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 199 titulares en tiempo real de 20 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 0.99,
       "weight_pct": 19.67,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.182,
+      "last_alpha_score": 0.183,
       "news_alert": null
     }
   ],
@@ -373,9 +373,9 @@
       "vol_20d": 18.22,
       "rsi_14": 61.68,
       "trend_r2": 0.551,
-      "news_sentiment": -0.05,
+      "news_sentiment": -0.07,
       "news_veto": false,
-      "alpha_score": 0.67,
+      "alpha_score": 0.668,
       "eligible": true
     },
     {
@@ -390,9 +390,9 @@
       "vol_20d": 27.15,
       "rsi_14": 44.24,
       "trend_r2": 0.765,
-      "news_sentiment": -0.05,
+      "news_sentiment": -0.07,
       "news_veto": false,
-      "alpha_score": 0.667,
+      "alpha_score": 0.665,
       "eligible": true
     },
     {
@@ -600,23 +600,6 @@
       "eligible": true
     },
     {
-      "ticker": "CAP.PA",
-      "name": "Capgemini SE",
-      "sector": "Information Technology",
-      "region": "Europe",
-      "price_eur": 124.95,
-      "change_1d_pct": -0.52,
-      "ret_3m": 14.95,
-      "rel_strength_spy": 22.03,
-      "vol_20d": 32.66,
-      "rsi_14": 53.32,
-      "trend_r2": 0.657,
-      "news_sentiment": -0.05,
-      "news_veto": false,
-      "alpha_score": 0.632,
-      "eligible": true
-    },
-    {
       "ticker": "GILD",
       "name": "Gilead Sciences",
       "sector": "Health Care",
@@ -668,20 +651,20 @@
       "eligible": true
     },
     {
-      "ticker": "TYL",
-      "name": "Tyler Technologies",
+      "ticker": "CAP.PA",
+      "name": "Capgemini SE",
       "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 383.31,
-      "change_1d_pct": -1.2,
-      "ret_3m": 15.04,
-      "rel_strength_spy": 22.12,
-      "vol_20d": 23.06,
-      "rsi_14": 51.77,
-      "trend_r2": 0.659,
-      "news_sentiment": -0.025,
+      "region": "Europe",
+      "price_eur": 124.95,
+      "change_1d_pct": -0.52,
+      "ret_3m": 14.95,
+      "rel_strength_spy": 22.03,
+      "vol_20d": 32.66,
+      "rsi_14": 53.32,
+      "trend_r2": 0.657,
+      "news_sentiment": -0.07,
       "news_veto": false,
-      "alpha_score": 0.627,
+      "alpha_score": 0.63,
       "eligible": true
     },
     {
@@ -697,6 +680,23 @@
       "rsi_14": 49.34,
       "trend_r2": 0.701,
       "news_sentiment": 0.065,
+      "news_veto": false,
+      "alpha_score": 0.626,
+      "eligible": true
+    },
+    {
+      "ticker": "TYL",
+      "name": "Tyler Technologies",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 383.31,
+      "change_1d_pct": -1.2,
+      "ret_3m": 15.04,
+      "rel_strength_spy": 22.12,
+      "vol_20d": 23.06,
+      "rsi_14": 51.77,
+      "trend_r2": 0.659,
+      "news_sentiment": -0.035,
       "news_veto": false,
       "alpha_score": 0.626,
       "eligible": true
@@ -719,23 +719,6 @@
       "eligible": true
     },
     {
-      "ticker": "VRSN",
-      "name": "Verisign",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 300.95,
-      "change_1d_pct": 0.86,
-      "ret_3m": 9.04,
-      "rel_strength_spy": 16.12,
-      "vol_20d": 25.48,
-      "rsi_14": 55.13,
-      "trend_r2": 0.771,
-      "news_sentiment": -0.05,
-      "news_veto": false,
-      "alpha_score": 0.625,
-      "eligible": true
-    },
-    {
       "ticker": "HAE",
       "name": "Haemonetics",
       "sector": "Health Care",
@@ -750,6 +733,23 @@
       "news_sentiment": -0.029,
       "news_veto": false,
       "alpha_score": 0.624,
+      "eligible": true
+    },
+    {
+      "ticker": "VRSN",
+      "name": "Verisign",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 300.95,
+      "change_1d_pct": 0.86,
+      "ret_3m": 9.04,
+      "rel_strength_spy": 16.12,
+      "vol_20d": 25.48,
+      "rsi_14": 55.13,
+      "trend_r2": 0.771,
+      "news_sentiment": -0.07,
+      "news_veto": false,
+      "alpha_score": 0.623,
       "eligible": true
     },
     {
@@ -917,9 +917,9 @@
       "vol_20d": 3.88,
       "rsi_14": 61.53,
       "trend_r2": 0.634,
-      "news_sentiment": -0.05,
+      "news_sentiment": -0.07,
       "news_veto": false,
-      "alpha_score": 0.583,
+      "alpha_score": 0.581,
       "eligible": true
     },
     {
@@ -1002,9 +1002,9 @@
       "vol_20d": 21.36,
       "rsi_14": 53.37,
       "trend_r2": 0.356,
-      "news_sentiment": -0.05,
+      "news_sentiment": -0.07,
       "news_veto": false,
-      "alpha_score": 0.571,
+      "alpha_score": 0.569,
       "eligible": true
     },
     {

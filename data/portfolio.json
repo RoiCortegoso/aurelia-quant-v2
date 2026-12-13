@@ -26,7 +26,7 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 23.2. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-13T03:41:11Z",
+  "last_updated": "2026-12-13T03:51:08Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 200 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
@@ -73,23 +73,6 @@
       "eligible": true
     },
     {
-      "ticker": "IBE.MC",
-      "name": "Iberdrola",
-      "sector": "Utilities",
-      "region": "Spain",
-      "price_eur": 23.02,
-      "change_1d_pct": -0.43,
-      "ret_3m": 14.87,
-      "rel_strength_spy": 21.95,
-      "vol_20d": 16.25,
-      "rsi_14": 49.98,
-      "trend_r2": 0.878,
-      "news_sentiment": 0.071,
-      "news_veto": false,
-      "alpha_score": 0.755,
-      "eligible": true
-    },
-    {
       "ticker": "EXLS",
       "name": "EXL Service",
       "sector": "Industrials",
@@ -104,6 +87,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.753,
+      "eligible": true
+    },
+    {
+      "ticker": "IBE.MC",
+      "name": "Iberdrola",
+      "sector": "Utilities",
+      "region": "Spain",
+      "price_eur": 23.02,
+      "change_1d_pct": -0.43,
+      "ret_3m": 14.87,
+      "rel_strength_spy": 21.95,
+      "vol_20d": 16.25,
+      "rsi_14": 49.98,
+      "trend_r2": 0.878,
+      "news_sentiment": 0.017,
+      "news_veto": false,
+      "alpha_score": 0.748,
       "eligible": true
     },
     {

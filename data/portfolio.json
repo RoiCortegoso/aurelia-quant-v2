@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 23.2. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-12T23:50:52Z",
+  "last_updated": "2026-12-13T00:00:57Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 197 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 173 titulares en tiempo real de 17 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -73,23 +73,6 @@
       "eligible": true
     },
     {
-      "ticker": "IBE.MC",
-      "name": "Iberdrola",
-      "sector": "Utilities",
-      "region": "Spain",
-      "price_eur": 23.02,
-      "change_1d_pct": -0.43,
-      "ret_3m": 14.87,
-      "rel_strength_spy": 21.95,
-      "vol_20d": 16.25,
-      "rsi_14": 49.98,
-      "trend_r2": 0.878,
-      "news_sentiment": 0.071,
-      "news_veto": false,
-      "alpha_score": 0.755,
-      "eligible": true
-    },
-    {
       "ticker": "EXLS",
       "name": "EXL Service",
       "sector": "Industrials",
@@ -104,6 +87,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.753,
+      "eligible": true
+    },
+    {
+      "ticker": "IBE.MC",
+      "name": "Iberdrola",
+      "sector": "Utilities",
+      "region": "Spain",
+      "price_eur": 23.02,
+      "change_1d_pct": -0.43,
+      "ret_3m": 14.87,
+      "rel_strength_spy": 21.95,
+      "vol_20d": 16.25,
+      "rsi_14": 49.98,
+      "trend_r2": 0.878,
+      "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.746,
       "eligible": true
     },
     {
@@ -152,9 +152,9 @@
       "vol_20d": 14.71,
       "rsi_14": 60.49,
       "trend_r2": 0.705,
-      "news_sentiment": -0.09,
+      "news_sentiment": -0.064,
       "news_veto": false,
-      "alpha_score": 0.731,
+      "alpha_score": 0.734,
       "eligible": true
     },
     {
@@ -169,7 +169,7 @@
       "vol_20d": 22.71,
       "rsi_14": 55.65,
       "trend_r2": 0.794,
-      "news_sentiment": -0.008,
+      "news_sentiment": -0.009,
       "news_veto": false,
       "alpha_score": 0.724,
       "eligible": true
@@ -186,9 +186,9 @@
       "vol_20d": 23.01,
       "rsi_14": 54.5,
       "trend_r2": 0.839,
-      "news_sentiment": -0.086,
+      "news_sentiment": -0.076,
       "news_veto": true,
-      "alpha_score": 0.715,
+      "alpha_score": 0.716,
       "eligible": true
     },
     {
@@ -205,7 +205,7 @@
       "trend_r2": 0.736,
       "news_sentiment": -0.004,
       "news_veto": false,
-      "alpha_score": 0.712,
+      "alpha_score": 0.711,
       "eligible": true
     },
     {
@@ -271,9 +271,9 @@
       "vol_20d": 13.38,
       "rsi_14": 58.47,
       "trend_r2": 0.67,
-      "news_sentiment": -0.09,
+      "news_sentiment": -0.064,
       "news_veto": false,
-      "alpha_score": 0.695,
+      "alpha_score": 0.698,
       "eligible": true
     },
     {
@@ -305,7 +305,7 @@
       "vol_20d": 16.67,
       "rsi_14": 50.46,
       "trend_r2": 0.764,
-      "news_sentiment": -0.008,
+      "news_sentiment": -0.009,
       "news_veto": false,
       "alpha_score": 0.69,
       "eligible": true
@@ -322,9 +322,9 @@
       "vol_20d": 15.03,
       "rsi_14": 57.05,
       "trend_r2": 0.886,
-      "news_sentiment": -0.09,
+      "news_sentiment": -0.064,
       "news_veto": false,
-      "alpha_score": 0.687,
+      "alpha_score": 0.69,
       "eligible": true
     },
     {
@@ -458,7 +458,7 @@
       "vol_20d": 18.38,
       "rsi_14": 54.05,
       "trend_r2": 0.79,
-      "news_sentiment": -0.008,
+      "news_sentiment": -0.009,
       "news_veto": false,
       "alpha_score": 0.66,
       "eligible": true
@@ -481,6 +481,23 @@
       "eligible": true
     },
     {
+      "ticker": "CHD",
+      "name": "Church & Dwight",
+      "sector": "Consumer Staples",
+      "region": "US",
+      "price_eur": 103.41,
+      "change_1d_pct": -0.06,
+      "ret_3m": 18.31,
+      "rel_strength_spy": 25.39,
+      "vol_20d": 17.43,
+      "rsi_14": 52.56,
+      "trend_r2": 0.585,
+      "news_sentiment": -0.064,
+      "news_veto": false,
+      "alpha_score": 0.651,
+      "eligible": true
+    },
+    {
       "ticker": "WAT",
       "name": "Waters Corporation",
       "sector": "Health Care",
@@ -498,20 +515,20 @@
       "eligible": true
     },
     {
-      "ticker": "CHD",
-      "name": "Church & Dwight",
+      "ticker": "UNA.AS",
+      "name": "Unilever PLC",
       "sector": "Consumer Staples",
-      "region": "US",
-      "price_eur": 103.41,
-      "change_1d_pct": -0.06,
-      "ret_3m": 18.31,
-      "rel_strength_spy": 25.39,
-      "vol_20d": 17.43,
-      "rsi_14": 52.56,
-      "trend_r2": 0.585,
-      "news_sentiment": -0.09,
+      "region": "Europe",
+      "price_eur": 61.18,
+      "change_1d_pct": 0.76,
+      "ret_3m": 13.57,
+      "rel_strength_spy": 20.65,
+      "vol_20d": 20.58,
+      "rsi_14": 58.78,
+      "trend_r2": 0.766,
+      "news_sentiment": -0.064,
       "news_veto": false,
-      "alpha_score": 0.648,
+      "alpha_score": 0.647,
       "eligible": true
     },
     {
@@ -529,23 +546,6 @@
       "news_sentiment": 0.056,
       "news_veto": false,
       "alpha_score": 0.645,
-      "eligible": true
-    },
-    {
-      "ticker": "UNA.AS",
-      "name": "Unilever PLC",
-      "sector": "Consumer Staples",
-      "region": "Europe",
-      "price_eur": 61.18,
-      "change_1d_pct": 0.76,
-      "ret_3m": 13.57,
-      "rel_strength_spy": 20.65,
-      "vol_20d": 20.58,
-      "rsi_14": 58.78,
-      "trend_r2": 0.766,
-      "news_sentiment": -0.09,
-      "news_veto": false,
-      "alpha_score": 0.644,
       "eligible": true
     },
     {
@@ -645,7 +645,7 @@
       "vol_20d": 20.91,
       "rsi_14": 53.47,
       "trend_r2": 0.443,
-      "news_sentiment": -0.008,
+      "news_sentiment": -0.009,
       "news_veto": false,
       "alpha_score": 0.631,
       "eligible": true
@@ -781,7 +781,7 @@
       "vol_20d": 28.43,
       "rsi_14": 59.43,
       "trend_r2": 0.642,
-      "news_sentiment": -0.008,
+      "news_sentiment": -0.009,
       "news_veto": false,
       "alpha_score": 0.614,
       "eligible": true
@@ -815,9 +815,9 @@
       "vol_20d": 13.11,
       "rsi_14": 65.34,
       "trend_r2": 0.78,
-      "news_sentiment": -0.09,
+      "news_sentiment": -0.064,
       "news_veto": false,
-      "alpha_score": 0.604,
+      "alpha_score": 0.607,
       "eligible": true
     },
     {
@@ -832,9 +832,26 @@
       "vol_20d": 26.6,
       "rsi_14": 57.04,
       "trend_r2": 0.573,
-      "news_sentiment": -0.028,
+      "news_sentiment": -0.031,
       "news_veto": true,
-      "alpha_score": 0.603,
+      "alpha_score": 0.602,
+      "eligible": true
+    },
+    {
+      "ticker": "COST",
+      "name": "Costco",
+      "sector": "Consumer Staples",
+      "region": "US",
+      "price_eur": 972.0,
+      "change_1d_pct": -1.64,
+      "ret_3m": 17.52,
+      "rel_strength_spy": 24.6,
+      "vol_20d": 17.16,
+      "rsi_14": 46.21,
+      "trend_r2": 0.703,
+      "news_sentiment": -0.064,
+      "news_veto": false,
+      "alpha_score": 0.601,
       "eligible": true
     },
     {
@@ -855,23 +872,6 @@
       "eligible": true
     },
     {
-      "ticker": "COST",
-      "name": "Costco",
-      "sector": "Consumer Staples",
-      "region": "US",
-      "price_eur": 972.0,
-      "change_1d_pct": -1.64,
-      "ret_3m": 17.52,
-      "rel_strength_spy": 24.6,
-      "vol_20d": 17.16,
-      "rsi_14": 46.21,
-      "trend_r2": 0.703,
-      "news_sentiment": -0.09,
-      "news_veto": false,
-      "alpha_score": 0.598,
-      "eligible": true
-    },
-    {
       "ticker": "ICE",
       "name": "Intercontinental Exchange",
       "sector": "Financials",
@@ -883,7 +883,7 @@
       "vol_20d": 20.75,
       "rsi_14": 58.94,
       "trend_r2": 0.665,
-      "news_sentiment": -0.008,
+      "news_sentiment": -0.009,
       "news_veto": false,
       "alpha_score": 0.596,
       "eligible": true
@@ -917,7 +917,7 @@
       "vol_20d": 28.89,
       "rsi_14": 49.93,
       "trend_r2": 0.682,
-      "news_sentiment": -0.008,
+      "news_sentiment": -0.009,
       "news_veto": false,
       "alpha_score": 0.586,
       "eligible": true

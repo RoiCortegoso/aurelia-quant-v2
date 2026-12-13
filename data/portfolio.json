@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 23.2. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-13T19:50:55Z",
+  "last_updated": "2026-12-13T20:01:02Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 184 titulares en tiempo real de 20 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 192 titulares en tiempo real de 19 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -135,9 +135,9 @@
       "vol_20d": 24.15,
       "rsi_14": 46.15,
       "trend_r2": 0.775,
-      "news_sentiment": -0.035,
+      "news_sentiment": -0.051,
       "news_veto": false,
-      "alpha_score": 0.738,
+      "alpha_score": 0.736,
       "eligible": true
     },
     {
@@ -186,9 +186,9 @@
       "vol_20d": 23.01,
       "rsi_14": 54.5,
       "trend_r2": 0.839,
-      "news_sentiment": -0.035,
+      "news_sentiment": -0.025,
       "news_veto": false,
-      "alpha_score": 0.721,
+      "alpha_score": 0.722,
       "eligible": true
     },
     {
@@ -237,9 +237,9 @@
       "vol_20d": 22.28,
       "rsi_14": 52.51,
       "trend_r2": 0.848,
-      "news_sentiment": -0.069,
+      "news_sentiment": -0.051,
       "news_veto": false,
-      "alpha_score": 0.702,
+      "alpha_score": 0.704,
       "eligible": true
     },
     {
@@ -288,9 +288,9 @@
       "vol_20d": 27.03,
       "rsi_14": 50.23,
       "trend_r2": 0.875,
-      "news_sentiment": -0.069,
+      "news_sentiment": -0.051,
       "news_veto": false,
-      "alpha_score": 0.696,
+      "alpha_score": 0.698,
       "eligible": true
     },
     {
@@ -322,7 +322,7 @@
       "vol_20d": 19.13,
       "rsi_14": 50.71,
       "trend_r2": 0.788,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.015,
       "news_veto": false,
       "alpha_score": 0.686,
       "eligible": true
@@ -390,9 +390,9 @@
       "vol_20d": 18.62,
       "rsi_14": 54.26,
       "trend_r2": 0.664,
-      "news_sentiment": -0.069,
+      "news_sentiment": -0.051,
       "news_veto": false,
-      "alpha_score": 0.665,
+      "alpha_score": 0.667,
       "eligible": true
     },
     {
@@ -413,6 +413,23 @@
       "eligible": true
     },
     {
+      "ticker": "BDX",
+      "name": "Becton Dickinson",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 194.36,
+      "change_1d_pct": 2.16,
+      "ret_3m": 15.24,
+      "rel_strength_spy": 22.32,
+      "vol_20d": 22.32,
+      "rsi_14": 49.02,
+      "trend_r2": 0.747,
+      "news_sentiment": -0.051,
+      "news_veto": false,
+      "alpha_score": 0.661,
+      "eligible": true
+    },
+    {
       "ticker": "CME",
       "name": "CME Group",
       "sector": "Financials",
@@ -427,23 +444,6 @@
       "news_sentiment": 0.001,
       "news_veto": false,
       "alpha_score": 0.661,
-      "eligible": true
-    },
-    {
-      "ticker": "BDX",
-      "name": "Becton Dickinson",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 194.36,
-      "change_1d_pct": 2.16,
-      "ret_3m": 15.24,
-      "rel_strength_spy": 22.32,
-      "vol_20d": 22.32,
-      "rsi_14": 49.02,
-      "trend_r2": 0.747,
-      "news_sentiment": -0.069,
-      "news_veto": false,
-      "alpha_score": 0.659,
       "eligible": true
     },
     {
@@ -475,9 +475,9 @@
       "vol_20d": 19.47,
       "rsi_14": 54.56,
       "trend_r2": 0.586,
-      "news_sentiment": -0.069,
+      "news_sentiment": -0.051,
       "news_veto": false,
-      "alpha_score": 0.657,
+      "alpha_score": 0.659,
       "eligible": true
     },
     {
@@ -509,9 +509,9 @@
       "vol_20d": 32.01,
       "rsi_14": 54.93,
       "trend_r2": 0.495,
-      "news_sentiment": -0.069,
+      "news_sentiment": -0.051,
       "news_veto": false,
-      "alpha_score": 0.653,
+      "alpha_score": 0.655,
       "eligible": true
     },
     {
@@ -526,9 +526,9 @@
       "vol_20d": 32.43,
       "rsi_14": 47.85,
       "trend_r2": 0.836,
-      "news_sentiment": -0.069,
+      "news_sentiment": -0.051,
       "news_veto": false,
-      "alpha_score": 0.645,
+      "alpha_score": 0.647,
       "eligible": true
     },
     {
@@ -560,7 +560,7 @@
       "vol_20d": 29.45,
       "rsi_14": 59.38,
       "trend_r2": 0.633,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.015,
       "news_veto": false,
       "alpha_score": 0.64,
       "eligible": true
@@ -580,6 +580,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.636,
+      "eligible": true
+    },
+    {
+      "ticker": "A",
+      "name": "Agilent Technologies",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 163.22,
+      "change_1d_pct": -0.28,
+      "ret_3m": 20.16,
+      "rel_strength_spy": 27.24,
+      "vol_20d": 32.19,
+      "rsi_14": 46.87,
+      "trend_r2": 0.796,
+      "news_sentiment": -0.051,
+      "news_veto": false,
+      "alpha_score": 0.634,
       "eligible": true
     },
     {
@@ -617,23 +634,6 @@
       "eligible": true
     },
     {
-      "ticker": "A",
-      "name": "Agilent Technologies",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 163.22,
-      "change_1d_pct": -0.28,
-      "ret_3m": 20.16,
-      "rel_strength_spy": 27.24,
-      "vol_20d": 32.19,
-      "rsi_14": 46.87,
-      "trend_r2": 0.796,
-      "news_sentiment": -0.069,
-      "news_veto": false,
-      "alpha_score": 0.632,
-      "eligible": true
-    },
-    {
       "ticker": "MRSH",
       "name": "Marsh McLennan",
       "sector": "Financials",
@@ -662,9 +662,9 @@
       "vol_20d": 18.17,
       "rsi_14": 58.56,
       "trend_r2": 0.576,
-      "news_sentiment": -0.069,
+      "news_sentiment": -0.051,
       "news_veto": false,
-      "alpha_score": 0.628,
+      "alpha_score": 0.63,
       "eligible": true
     },
     {
@@ -679,9 +679,9 @@
       "vol_20d": 24.72,
       "rsi_14": 43.86,
       "trend_r2": 0.871,
-      "news_sentiment": -0.069,
+      "news_sentiment": -0.051,
       "news_veto": false,
-      "alpha_score": 0.627,
+      "alpha_score": 0.629,
       "eligible": true
     },
     {
@@ -696,9 +696,26 @@
       "vol_20d": 28.89,
       "rsi_14": 60.46,
       "trend_r2": 0.619,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.015,
       "news_veto": false,
       "alpha_score": 0.626,
+      "eligible": true
+    },
+    {
+      "ticker": "HAE",
+      "name": "Haemonetics",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 116.28,
+      "change_1d_pct": 0.42,
+      "ret_3m": 18.03,
+      "rel_strength_spy": 25.11,
+      "vol_20d": 23.27,
+      "rsi_14": 57.82,
+      "trend_r2": 0.78,
+      "news_sentiment": -0.051,
+      "news_veto": false,
+      "alpha_score": 0.621,
       "eligible": true
     },
     {
@@ -713,7 +730,7 @@
       "vol_20d": 19.24,
       "rsi_14": 49.34,
       "trend_r2": 0.701,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.015,
       "news_veto": false,
       "alpha_score": 0.62,
       "eligible": true
@@ -730,24 +747,7 @@
       "vol_20d": 34.97,
       "rsi_14": 48.61,
       "trend_r2": 0.832,
-      "news_sentiment": 0.019,
-      "news_veto": false,
-      "alpha_score": 0.619,
-      "eligible": true
-    },
-    {
-      "ticker": "HAE",
-      "name": "Haemonetics",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 116.28,
-      "change_1d_pct": 0.42,
-      "ret_3m": 18.03,
-      "rel_strength_spy": 25.11,
-      "vol_20d": 23.27,
-      "rsi_14": 57.82,
-      "trend_r2": 0.78,
-      "news_sentiment": -0.069,
+      "news_sentiment": 0.015,
       "news_veto": false,
       "alpha_score": 0.619,
       "eligible": true
@@ -798,7 +798,7 @@
       "vol_20d": 26.6,
       "rsi_14": 57.04,
       "trend_r2": 0.573,
-      "news_sentiment": 0.072,
+      "news_sentiment": 0.079,
       "news_veto": false,
       "alpha_score": 0.615,
       "eligible": true
@@ -821,6 +821,23 @@
       "eligible": true
     },
     {
+      "ticker": "EW",
+      "name": "Edwards Lifesciences",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 98.07,
+      "change_1d_pct": 0.73,
+      "ret_3m": 23.75,
+      "rel_strength_spy": 30.83,
+      "vol_20d": 20.8,
+      "rsi_14": 58.65,
+      "trend_r2": 0.52,
+      "news_sentiment": -0.051,
+      "news_veto": false,
+      "alpha_score": 0.611,
+      "eligible": true
+    },
+    {
       "ticker": "COST",
       "name": "Costco",
       "sector": "Consumer Staples",
@@ -838,23 +855,6 @@
       "eligible": true
     },
     {
-      "ticker": "EW",
-      "name": "Edwards Lifesciences",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 98.07,
-      "change_1d_pct": 0.73,
-      "ret_3m": 23.75,
-      "rel_strength_spy": 30.83,
-      "vol_20d": 20.8,
-      "rsi_14": 58.65,
-      "trend_r2": 0.52,
-      "news_sentiment": -0.069,
-      "news_veto": false,
-      "alpha_score": 0.609,
-      "eligible": true
-    },
-    {
       "ticker": "HCA",
       "name": "HCA Healthcare",
       "sector": "Health Care",
@@ -866,9 +866,9 @@
       "vol_20d": 38.61,
       "rsi_14": 52.02,
       "trend_r2": 0.779,
-      "news_sentiment": -0.069,
+      "news_sentiment": -0.051,
       "news_veto": false,
-      "alpha_score": 0.597,
+      "alpha_score": 0.599,
       "eligible": true
     },
     {
@@ -951,9 +951,9 @@
       "vol_20d": 28.49,
       "rsi_14": 43.54,
       "trend_r2": 0.896,
-      "news_sentiment": -0.069,
+      "news_sentiment": -0.051,
       "news_veto": false,
-      "alpha_score": 0.574,
+      "alpha_score": 0.576,
       "eligible": true
     },
     {
@@ -968,9 +968,9 @@
       "vol_20d": 36.72,
       "rsi_14": 57.44,
       "trend_r2": 0.548,
-      "news_sentiment": -0.069,
+      "news_sentiment": -0.051,
       "news_veto": false,
-      "alpha_score": 0.574,
+      "alpha_score": 0.576,
       "eligible": true
     },
     {
@@ -1008,6 +1008,23 @@
       "eligible": true
     },
     {
+      "ticker": "COR",
+      "name": "Cencora",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 335.21,
+      "change_1d_pct": 0.84,
+      "ret_3m": 11.09,
+      "rel_strength_spy": 18.17,
+      "vol_20d": 24.28,
+      "rsi_14": 61.12,
+      "trend_r2": 0.585,
+      "news_sentiment": -0.051,
+      "news_veto": false,
+      "alpha_score": 0.566,
+      "eligible": true
+    },
+    {
       "ticker": "HST",
       "name": "Host Hotels & Resorts",
       "sector": "Real Estate",
@@ -1025,23 +1042,6 @@
       "eligible": true
     },
     {
-      "ticker": "COR",
-      "name": "Cencora",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 335.21,
-      "change_1d_pct": 0.84,
-      "ret_3m": 11.09,
-      "rel_strength_spy": 18.17,
-      "vol_20d": 24.28,
-      "rsi_14": 61.12,
-      "trend_r2": 0.585,
-      "news_sentiment": -0.069,
-      "news_veto": false,
-      "alpha_score": 0.564,
-      "eligible": true
-    },
-    {
       "ticker": "OPCH",
       "name": "Option Care Health",
       "sector": "Health Care",
@@ -1053,9 +1053,9 @@
       "vol_20d": 3.62,
       "rsi_14": 60.25,
       "trend_r2": 0.729,
-      "news_sentiment": -0.069,
+      "news_sentiment": -0.051,
       "news_veto": false,
-      "alpha_score": 0.562,
+      "alpha_score": 0.564,
       "eligible": true
     },
     {

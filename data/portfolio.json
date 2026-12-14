@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 23.2. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-14T04:50:54Z",
+  "last_updated": "2026-12-14T05:00:56Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 196 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 167 titulares en tiempo real de 16 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -87,23 +87,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.753,
-      "eligible": true
-    },
-    {
-      "ticker": "IBE.MC",
-      "name": "Iberdrola",
-      "sector": "Utilities",
-      "region": "Spain",
-      "price_eur": 23.02,
-      "change_1d_pct": -0.43,
-      "ret_3m": 14.87,
-      "rel_strength_spy": 21.95,
-      "vol_20d": 16.25,
-      "rsi_14": 49.98,
-      "trend_r2": 0.878,
-      "news_sentiment": -0.013,
-      "news_veto": false,
-      "alpha_score": 0.744,
       "eligible": true
     },
     {
@@ -175,6 +158,23 @@
       "eligible": true
     },
     {
+      "ticker": "IBE.MC",
+      "name": "Iberdrola",
+      "sector": "Utilities",
+      "region": "Spain",
+      "price_eur": 23.02,
+      "change_1d_pct": -0.43,
+      "ret_3m": 14.87,
+      "rel_strength_spy": 21.95,
+      "vol_20d": 16.25,
+      "rsi_14": 49.98,
+      "trend_r2": 0.878,
+      "news_sentiment": -0.183,
+      "news_veto": false,
+      "alpha_score": 0.724,
+      "eligible": true
+    },
+    {
       "ticker": "V",
       "name": "Visa Inc.",
       "sector": "Financials",
@@ -186,7 +186,7 @@
       "vol_20d": 22.71,
       "rsi_14": 55.65,
       "trend_r2": 0.794,
-      "news_sentiment": -0.021,
+      "news_sentiment": -0.026,
       "news_veto": false,
       "alpha_score": 0.722,
       "eligible": true
@@ -220,7 +220,7 @@
       "vol_20d": 21.3,
       "rsi_14": 54.04,
       "trend_r2": 0.736,
-      "news_sentiment": -0.021,
+      "news_sentiment": -0.026,
       "news_veto": false,
       "alpha_score": 0.709,
       "eligible": true
@@ -322,9 +322,26 @@
       "vol_20d": 16.67,
       "rsi_14": 50.46,
       "trend_r2": 0.764,
-      "news_sentiment": -0.021,
+      "news_sentiment": -0.026,
       "news_veto": false,
       "alpha_score": 0.688,
+      "eligible": true
+    },
+    {
+      "ticker": "MSI",
+      "name": "Motorola Solutions",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 508.87,
+      "change_1d_pct": 0.8,
+      "ret_3m": 16.09,
+      "rel_strength_spy": 23.17,
+      "vol_20d": 18.22,
+      "rsi_14": 61.68,
+      "trend_r2": 0.551,
+      "news_sentiment": 0.047,
+      "news_veto": false,
+      "alpha_score": 0.682,
       "eligible": true
     },
     {
@@ -345,23 +362,6 @@
       "eligible": true
     },
     {
-      "ticker": "MSI",
-      "name": "Motorola Solutions",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 508.87,
-      "change_1d_pct": 0.8,
-      "ret_3m": 16.09,
-      "rel_strength_spy": 23.17,
-      "vol_20d": 18.22,
-      "rsi_14": 61.68,
-      "trend_r2": 0.551,
-      "news_sentiment": 0.029,
-      "news_veto": false,
-      "alpha_score": 0.679,
-      "eligible": true
-    },
-    {
       "ticker": "MANH",
       "name": "Manhattan Associates",
       "sector": "Information Technology",
@@ -373,9 +373,9 @@
       "vol_20d": 27.15,
       "rsi_14": 44.24,
       "trend_r2": 0.765,
-      "news_sentiment": 0.029,
+      "news_sentiment": 0.047,
       "news_veto": false,
-      "alpha_score": 0.676,
+      "alpha_score": 0.679,
       "eligible": true
     },
     {
@@ -492,7 +492,7 @@
       "vol_20d": 18.38,
       "rsi_14": 54.05,
       "trend_r2": 0.79,
-      "news_sentiment": -0.021,
+      "news_sentiment": -0.026,
       "news_veto": false,
       "alpha_score": 0.658,
       "eligible": true
@@ -560,9 +560,9 @@
       "vol_20d": 32.66,
       "rsi_14": 53.32,
       "trend_r2": 0.657,
-      "news_sentiment": 0.029,
+      "news_sentiment": 0.047,
       "news_veto": false,
-      "alpha_score": 0.641,
+      "alpha_score": 0.644,
       "eligible": true
     },
     {
@@ -617,6 +617,23 @@
       "eligible": true
     },
     {
+      "ticker": "TYL",
+      "name": "Tyler Technologies",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 383.38,
+      "change_1d_pct": -1.2,
+      "ret_3m": 15.04,
+      "rel_strength_spy": 22.12,
+      "vol_20d": 23.06,
+      "rsi_14": 51.77,
+      "trend_r2": 0.659,
+      "news_sentiment": 0.047,
+      "news_veto": false,
+      "alpha_score": 0.636,
+      "eligible": true
+    },
+    {
       "ticker": "GILD",
       "name": "Gilead Sciences",
       "sector": "Health Care",
@@ -645,26 +662,9 @@
       "vol_20d": 25.48,
       "rsi_14": 55.13,
       "trend_r2": 0.771,
-      "news_sentiment": 0.029,
+      "news_sentiment": 0.024,
       "news_veto": false,
       "alpha_score": 0.634,
-      "eligible": true
-    },
-    {
-      "ticker": "TYL",
-      "name": "Tyler Technologies",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 383.38,
-      "change_1d_pct": -1.2,
-      "ret_3m": 15.04,
-      "rel_strength_spy": 22.12,
-      "vol_20d": 23.06,
-      "rsi_14": 51.77,
-      "trend_r2": 0.659,
-      "news_sentiment": 0.029,
-      "news_veto": false,
-      "alpha_score": 0.633,
       "eligible": true
     },
     {
@@ -696,7 +696,7 @@
       "vol_20d": 20.91,
       "rsi_14": 53.47,
       "trend_r2": 0.443,
-      "news_sentiment": -0.021,
+      "news_sentiment": -0.026,
       "news_veto": false,
       "alpha_score": 0.629,
       "eligible": true
@@ -815,7 +815,7 @@
       "vol_20d": 28.43,
       "rsi_14": 59.43,
       "trend_r2": 0.642,
-      "news_sentiment": -0.021,
+      "news_sentiment": -0.026,
       "news_veto": false,
       "alpha_score": 0.612,
       "eligible": true
@@ -866,26 +866,9 @@
       "vol_20d": 26.6,
       "rsi_14": 57.04,
       "trend_r2": 0.573,
-      "news_sentiment": -0.024,
+      "news_sentiment": -0.027,
       "news_veto": true,
       "alpha_score": 0.603,
-      "eligible": true
-    },
-    {
-      "ticker": "ICE",
-      "name": "Intercontinental Exchange",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 166.87,
-      "change_1d_pct": -0.59,
-      "ret_3m": 14.51,
-      "rel_strength_spy": 21.59,
-      "vol_20d": 20.75,
-      "rsi_14": 58.94,
-      "trend_r2": 0.665,
-      "news_sentiment": -0.021,
-      "news_veto": false,
-      "alpha_score": 0.594,
       "eligible": true
     },
     {
@@ -900,9 +883,26 @@
       "vol_20d": 3.88,
       "rsi_14": 61.53,
       "trend_r2": 0.634,
-      "news_sentiment": 0.029,
+      "news_sentiment": 0.047,
       "news_veto": false,
-      "alpha_score": 0.592,
+      "alpha_score": 0.595,
+      "eligible": true
+    },
+    {
+      "ticker": "ICE",
+      "name": "Intercontinental Exchange",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 166.87,
+      "change_1d_pct": -0.59,
+      "ret_3m": 14.51,
+      "rel_strength_spy": 21.59,
+      "vol_20d": 20.75,
+      "rsi_14": 58.94,
+      "trend_r2": 0.665,
+      "news_sentiment": -0.026,
+      "news_veto": false,
+      "alpha_score": 0.594,
       "eligible": true
     },
     {
@@ -917,9 +917,26 @@
       "vol_20d": 28.89,
       "rsi_14": 49.93,
       "trend_r2": 0.682,
-      "news_sentiment": -0.021,
+      "news_sentiment": -0.026,
       "news_veto": false,
       "alpha_score": 0.584,
+      "eligible": true
+    },
+    {
+      "ticker": "AMS.MC",
+      "name": "Amadeus IT Group",
+      "sector": "Information Technology",
+      "region": "Spain",
+      "price_eur": 62.02,
+      "change_1d_pct": -0.19,
+      "ret_3m": 14.77,
+      "rel_strength_spy": 21.85,
+      "vol_20d": 21.36,
+      "rsi_14": 53.37,
+      "trend_r2": 0.356,
+      "news_sentiment": 0.047,
+      "news_veto": false,
+      "alpha_score": 0.583,
       "eligible": true
     },
     {
@@ -954,23 +971,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.582,
-      "eligible": true
-    },
-    {
-      "ticker": "AMS.MC",
-      "name": "Amadeus IT Group",
-      "sector": "Information Technology",
-      "region": "Spain",
-      "price_eur": 62.02,
-      "change_1d_pct": -0.19,
-      "ret_3m": 14.77,
-      "rel_strength_spy": 21.85,
-      "vol_20d": 21.36,
-      "rsi_14": 53.37,
-      "trend_r2": 0.356,
-      "news_sentiment": 0.029,
-      "news_veto": false,
-      "alpha_score": 0.58,
       "eligible": true
     },
     {

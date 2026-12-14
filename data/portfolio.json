@@ -26,7 +26,7 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 23.2. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-14T06:40:58Z",
+  "last_updated": "2026-12-14T06:51:01Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (121 aptos) y 197 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [

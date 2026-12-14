@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 24.6. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-14T23:20:55Z",
+  "last_updated": "2026-12-14T23:30:59Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (109 aptos) y 215 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (109 aptos) y 214 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -169,7 +169,7 @@
       "vol_20d": 22.29,
       "rsi_14": 54.98,
       "trend_r2": 0.8,
-      "news_sentiment": 0.027,
+      "news_sentiment": 0.025,
       "news_veto": false,
       "alpha_score": 0.731,
       "eligible": true
@@ -379,23 +379,6 @@
       "eligible": true
     },
     {
-      "ticker": "NDAQ",
-      "name": "Nasdaq, Inc.",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 101.79,
-      "change_1d_pct": -1.76,
-      "ret_3m": 22.91,
-      "rel_strength_spy": 30.6,
-      "vol_20d": 27.44,
-      "rsi_14": 51.63,
-      "trend_r2": 0.582,
-      "news_sentiment": -0.078,
-      "news_veto": true,
-      "alpha_score": 0.648,
-      "eligible": true
-    },
-    {
       "ticker": "CAP.PA",
       "name": "Capgemini SE",
       "sector": "Information Technology",
@@ -409,6 +392,23 @@
       "trend_r2": 0.657,
       "news_sentiment": 0.072,
       "news_veto": false,
+      "alpha_score": 0.647,
+      "eligible": true
+    },
+    {
+      "ticker": "NDAQ",
+      "name": "Nasdaq, Inc.",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 101.79,
+      "change_1d_pct": -1.76,
+      "ret_3m": 22.91,
+      "rel_strength_spy": 30.6,
+      "vol_20d": 27.44,
+      "rsi_14": 51.63,
+      "trend_r2": 0.582,
+      "news_sentiment": -0.081,
+      "news_veto": true,
       "alpha_score": 0.647,
       "eligible": true
     },

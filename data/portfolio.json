@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 24.6. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-15T04:20:53Z",
+  "last_updated": "2026-12-15T04:30:56Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (109 aptos) y 213 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (109 aptos) y 192 titulares en tiempo real de 20 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 1.28,
       "weight_pct": 19.72,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.187,
+      "last_alpha_score": 0.189,
       "news_alert": null
     }
   ],
@@ -339,9 +339,9 @@
       "vol_20d": 18.46,
       "rsi_14": 64.73,
       "trend_r2": 0.572,
-      "news_sentiment": 0.109,
+      "news_sentiment": 0.103,
       "news_veto": false,
-      "alpha_score": 0.664,
+      "alpha_score": 0.663,
       "eligible": true
     },
     {
@@ -358,23 +358,6 @@
       "trend_r2": 0.766,
       "news_sentiment": 0.011,
       "news_veto": false,
-      "alpha_score": 0.656,
-      "eligible": true
-    },
-    {
-      "ticker": "NDAQ",
-      "name": "Nasdaq, Inc.",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 101.82,
-      "change_1d_pct": -1.76,
-      "ret_3m": 22.91,
-      "rel_strength_spy": 30.6,
-      "vol_20d": 27.44,
-      "rsi_14": 51.63,
-      "trend_r2": 0.582,
-      "news_sentiment": -0.006,
-      "news_veto": true,
       "alpha_score": 0.656,
       "eligible": true
     },
@@ -396,6 +379,23 @@
       "eligible": true
     },
     {
+      "ticker": "NDAQ",
+      "name": "Nasdaq, Inc.",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 101.82,
+      "change_1d_pct": -1.76,
+      "ret_3m": 22.91,
+      "rel_strength_spy": 30.6,
+      "vol_20d": 27.44,
+      "rsi_14": 51.63,
+      "trend_r2": 0.582,
+      "news_sentiment": -0.045,
+      "news_veto": false,
+      "alpha_score": 0.652,
+      "eligible": true
+    },
+    {
       "ticker": "CAP.PA",
       "name": "Capgemini SE",
       "sector": "Information Technology",
@@ -407,24 +407,7 @@
       "vol_20d": 32.66,
       "rsi_14": 53.32,
       "trend_r2": 0.657,
-      "news_sentiment": 0.109,
-      "news_veto": false,
-      "alpha_score": 0.651,
-      "eligible": true
-    },
-    {
-      "ticker": "HAS",
-      "name": "Hasbro",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 109.61,
-      "change_1d_pct": -0.94,
-      "ret_3m": 31.28,
-      "rel_strength_spy": 38.97,
-      "vol_20d": 29.51,
-      "rsi_14": 56.78,
-      "trend_r2": 0.637,
-      "news_sentiment": 0.122,
+      "news_sentiment": 0.103,
       "news_veto": false,
       "alpha_score": 0.65,
       "eligible": true
@@ -475,9 +458,9 @@
       "vol_20d": 25.65,
       "rsi_14": 57.68,
       "trend_r2": 0.785,
-      "news_sentiment": 0.109,
+      "news_sentiment": 0.103,
       "news_veto": false,
-      "alpha_score": 0.64,
+      "alpha_score": 0.639,
       "eligible": true
     },
     {
@@ -498,20 +481,20 @@
       "eligible": true
     },
     {
-      "ticker": "ULTA",
-      "name": "Ulta Beauty",
+      "ticker": "HAS",
+      "name": "Hasbro",
       "sector": "Consumer Discretionary",
       "region": "US",
-      "price_eur": 587.96,
-      "change_1d_pct": -0.86,
-      "ret_3m": 16.02,
-      "rel_strength_spy": 23.71,
-      "vol_20d": 34.56,
-      "rsi_14": 46.76,
-      "trend_r2": 0.83,
-      "news_sentiment": 0.122,
+      "price_eur": 109.61,
+      "change_1d_pct": -0.94,
+      "ret_3m": 31.28,
+      "rel_strength_spy": 38.97,
+      "vol_20d": 29.51,
+      "rsi_14": 56.78,
+      "trend_r2": 0.637,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.627,
+      "alpha_score": 0.635,
       "eligible": true
     },
     {
@@ -529,23 +512,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.625,
-      "eligible": true
-    },
-    {
-      "ticker": "MAR",
-      "name": "Marriott International",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 381.18,
-      "change_1d_pct": -2.01,
-      "ret_3m": 21.61,
-      "rel_strength_spy": 29.3,
-      "vol_20d": 20.32,
-      "rsi_14": 43.85,
-      "trend_r2": 0.795,
-      "news_sentiment": 0.122,
-      "news_veto": false,
-      "alpha_score": 0.619,
       "eligible": true
     },
     {
@@ -617,6 +583,23 @@
       "eligible": true
     },
     {
+      "ticker": "ULTA",
+      "name": "Ulta Beauty",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 587.96,
+      "change_1d_pct": -0.86,
+      "ret_3m": 16.02,
+      "rel_strength_spy": 23.71,
+      "vol_20d": 34.56,
+      "rsi_14": 46.76,
+      "trend_r2": 0.83,
+      "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.612,
+      "eligible": true
+    },
+    {
       "ticker": "PTC",
       "name": "PTC Inc.",
       "sector": "Information Technology",
@@ -628,9 +611,9 @@
       "vol_20d": 3.88,
       "rsi_14": 62.82,
       "trend_r2": 0.634,
-      "news_sentiment": 0.109,
+      "news_sentiment": 0.103,
       "news_veto": false,
-      "alpha_score": 0.61,
+      "alpha_score": 0.609,
       "eligible": true
     },
     {
@@ -680,6 +663,23 @@
       "rsi_14": 42.44,
       "trend_r2": 0.711,
       "news_sentiment": 0.011,
+      "news_veto": false,
+      "alpha_score": 0.604,
+      "eligible": true
+    },
+    {
+      "ticker": "MAR",
+      "name": "Marriott International",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 381.18,
+      "change_1d_pct": -2.01,
+      "ret_3m": 21.61,
+      "rel_strength_spy": 29.3,
+      "vol_20d": 20.32,
+      "rsi_14": 43.85,
+      "trend_r2": 0.795,
+      "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.604,
       "eligible": true
@@ -747,9 +747,9 @@
       "vol_20d": 23.1,
       "rsi_14": 49.85,
       "trend_r2": 0.652,
-      "news_sentiment": 0.109,
+      "news_sentiment": 0.103,
       "news_veto": false,
-      "alpha_score": 0.594,
+      "alpha_score": 0.593,
       "eligible": true
     },
     {
@@ -781,9 +781,9 @@
       "vol_20d": 21.36,
       "rsi_14": 53.37,
       "trend_r2": 0.356,
-      "news_sentiment": 0.109,
+      "news_sentiment": 0.103,
       "news_veto": false,
-      "alpha_score": 0.59,
+      "alpha_score": 0.589,
       "eligible": true
     },
     {
@@ -889,23 +889,6 @@
       "eligible": true
     },
     {
-      "ticker": "CHH",
-      "name": "Choice Hotels",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 111.13,
-      "change_1d_pct": -4.6,
-      "ret_3m": 22.87,
-      "rel_strength_spy": 30.56,
-      "vol_20d": 33.69,
-      "rsi_14": 47.66,
-      "trend_r2": 0.643,
-      "news_sentiment": 0.122,
-      "news_veto": false,
-      "alpha_score": 0.573,
-      "eligible": true
-    },
-    {
       "ticker": "AI.PA",
       "name": "Air Liquide",
       "sector": "Materials",
@@ -974,23 +957,6 @@
       "eligible": true
     },
     {
-      "ticker": "HLT",
-      "name": "Hilton Worldwide",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 335.9,
-      "change_1d_pct": -1.2,
-      "ret_3m": 17.27,
-      "rel_strength_spy": 24.96,
-      "vol_20d": 19.62,
-      "rsi_14": 44.98,
-      "trend_r2": 0.704,
-      "news_sentiment": 0.122,
-      "news_veto": false,
-      "alpha_score": 0.566,
-      "eligible": true
-    },
-    {
       "ticker": "RSG",
       "name": "Republic Services",
       "sector": "Industrials",
@@ -1022,6 +988,23 @@
       "news_sentiment": 0.048,
       "news_veto": false,
       "alpha_score": 0.56,
+      "eligible": true
+    },
+    {
+      "ticker": "CHH",
+      "name": "Choice Hotels",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 111.13,
+      "change_1d_pct": -4.6,
+      "ret_3m": 22.87,
+      "rel_strength_spy": 30.56,
+      "vol_20d": 33.69,
+      "rsi_14": 47.66,
+      "trend_r2": 0.643,
+      "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.558,
       "eligible": true
     },
     {
@@ -1073,6 +1056,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.553,
+      "eligible": true
+    },
+    {
+      "ticker": "HLT",
+      "name": "Hilton Worldwide",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 335.9,
+      "change_1d_pct": -1.2,
+      "ret_3m": 17.27,
+      "rel_strength_spy": 24.96,
+      "vol_20d": 19.62,
+      "rsi_14": 44.98,
+      "trend_r2": 0.704,
+      "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.551,
       "eligible": true
     }
   ]

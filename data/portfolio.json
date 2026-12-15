@@ -26,7 +26,7 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 24.6. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-15T04:41:01Z",
+  "last_updated": "2026-12-15T04:51:03Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (109 aptos) y 214 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 1.29,
       "weight_pct": 19.72,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.187,
+      "last_alpha_score": 0.189,
       "news_alert": null
     }
   ],
@@ -101,7 +101,7 @@
       "vol_20d": 16.25,
       "rsi_14": 49.98,
       "trend_r2": 0.878,
-      "news_sentiment": 0.039,
+      "news_sentiment": 0.044,
       "news_veto": false,
       "alpha_score": 0.751,
       "eligible": true
@@ -162,16 +162,16 @@
       "name": "Visa Inc.",
       "sector": "Financials",
       "region": "US",
-      "price_eur": 399.76,
+      "price_eur": 399.73,
       "change_1d_pct": -0.17,
       "ret_3m": 14.34,
       "rel_strength_spy": 22.03,
       "vol_20d": 22.29,
       "rsi_14": 54.98,
       "trend_r2": 0.8,
-      "news_sentiment": 0.037,
+      "news_sentiment": 0.04,
       "news_veto": false,
-      "alpha_score": 0.732,
+      "alpha_score": 0.733,
       "eligible": true
     },
     {
@@ -203,7 +203,7 @@
       "vol_20d": 20.94,
       "rsi_14": 51.22,
       "trend_r2": 0.743,
-      "news_sentiment": 0.005,
+      "news_sentiment": 0.008,
       "news_veto": false,
       "alpha_score": 0.71,
       "eligible": true
@@ -254,7 +254,7 @@
       "vol_20d": 16.67,
       "rsi_14": 50.46,
       "trend_r2": 0.764,
-      "news_sentiment": 0.005,
+      "news_sentiment": 0.008,
       "news_veto": false,
       "alpha_score": 0.692,
       "eligible": true
@@ -271,7 +271,7 @@
       "vol_20d": 28.56,
       "rsi_14": 54.07,
       "trend_r2": 0.651,
-      "news_sentiment": 0.005,
+      "news_sentiment": 0.008,
       "news_veto": false,
       "alpha_score": 0.686,
       "eligible": true
@@ -288,7 +288,7 @@
       "vol_20d": 18.16,
       "rsi_14": 54.48,
       "trend_r2": 0.79,
-      "news_sentiment": 0.005,
+      "news_sentiment": 0.008,
       "news_veto": false,
       "alpha_score": 0.685,
       "eligible": true
@@ -390,7 +390,7 @@
       "vol_20d": 27.44,
       "rsi_14": 51.63,
       "trend_r2": 0.582,
-      "news_sentiment": 0.017,
+      "news_sentiment": 0.018,
       "news_veto": true,
       "alpha_score": 0.659,
       "eligible": true
@@ -441,7 +441,7 @@
       "vol_20d": 21.4,
       "rsi_14": 53.52,
       "trend_r2": 0.665,
-      "news_sentiment": 0.005,
+      "news_sentiment": 0.008,
       "news_veto": false,
       "alpha_score": 0.646,
       "eligible": true
@@ -968,7 +968,7 @@
       "vol_20d": 21.16,
       "rsi_14": 49.32,
       "trend_r2": 0.467,
-      "news_sentiment": 0.005,
+      "news_sentiment": 0.008,
       "news_veto": false,
       "alpha_score": 0.57,
       "eligible": true
@@ -1053,7 +1053,7 @@
       "vol_20d": 16.05,
       "rsi_14": 55.47,
       "trend_r2": 0.462,
-      "news_sentiment": 0.009,
+      "news_sentiment": 0.011,
       "news_veto": false,
       "alpha_score": 0.553,
       "eligible": true

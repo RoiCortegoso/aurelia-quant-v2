@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 23.8. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-17T03:11:01Z",
+  "last_updated": "2026-12-17T03:21:00Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (91 aptos) y 220 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (91 aptos) y 223 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -84,9 +84,9 @@
       "vol_20d": 14.47,
       "rsi_14": 54.99,
       "trend_r2": 0.754,
-      "news_sentiment": 0.044,
+      "news_sentiment": 0.019,
       "news_veto": false,
-      "alpha_score": 0.79,
+      "alpha_score": 0.787,
       "eligible": true
     },
     {
@@ -118,9 +118,9 @@
       "vol_20d": 19.13,
       "rsi_14": 55.33,
       "trend_r2": 0.596,
-      "news_sentiment": -0.078,
+      "news_sentiment": -0.013,
       "news_veto": false,
-      "alpha_score": 0.751,
+      "alpha_score": 0.758,
       "eligible": true
     },
     {
@@ -135,9 +135,9 @@
       "vol_20d": 13.03,
       "rsi_14": 55.68,
       "trend_r2": 0.906,
-      "news_sentiment": 0.123,
+      "news_sentiment": 0.113,
       "news_veto": false,
-      "alpha_score": 0.749,
+      "alpha_score": 0.748,
       "eligible": true
     },
     {
@@ -169,9 +169,9 @@
       "vol_20d": 20.09,
       "rsi_14": 57.4,
       "trend_r2": 0.581,
-      "news_sentiment": 0.128,
+      "news_sentiment": 0.113,
       "news_veto": false,
-      "alpha_score": 0.734,
+      "alpha_score": 0.733,
       "eligible": true
     },
     {
@@ -186,9 +186,9 @@
       "vol_20d": 29.99,
       "rsi_14": 50.75,
       "trend_r2": 0.665,
-      "news_sentiment": 0.09,
+      "news_sentiment": 0.078,
       "news_veto": false,
-      "alpha_score": 0.72,
+      "alpha_score": 0.718,
       "eligible": true
     },
     {
@@ -203,9 +203,9 @@
       "vol_20d": 12.86,
       "rsi_14": 63.43,
       "trend_r2": 0.803,
-      "news_sentiment": 0.044,
+      "news_sentiment": 0.037,
       "news_veto": false,
-      "alpha_score": 0.704,
+      "alpha_score": 0.703,
       "eligible": true
     },
     {
@@ -220,9 +220,9 @@
       "vol_20d": 12.86,
       "rsi_14": 56.08,
       "trend_r2": 0.722,
-      "news_sentiment": 0.044,
+      "news_sentiment": 0.037,
       "news_veto": false,
-      "alpha_score": 0.703,
+      "alpha_score": 0.702,
       "eligible": true
     },
     {
@@ -254,9 +254,9 @@
       "vol_20d": 24.92,
       "rsi_14": 51.4,
       "trend_r2": 0.597,
-      "news_sentiment": 0.18,
+      "news_sentiment": 0.148,
       "news_veto": false,
-      "alpha_score": 0.695,
+      "alpha_score": 0.691,
       "eligible": true
     },
     {
@@ -441,9 +441,9 @@
       "vol_20d": 19.71,
       "rsi_14": 56.02,
       "trend_r2": 0.779,
-      "news_sentiment": 0.044,
+      "news_sentiment": 0.037,
       "news_veto": false,
-      "alpha_score": 0.645,
+      "alpha_score": 0.644,
       "eligible": true
     },
     {
@@ -458,9 +458,9 @@
       "vol_20d": 29.39,
       "rsi_14": 50.75,
       "trend_r2": 0.668,
-      "news_sentiment": -0.04,
+      "news_sentiment": -0.027,
       "news_veto": false,
-      "alpha_score": 0.638,
+      "alpha_score": 0.64,
       "eligible": true
     },
     {
@@ -481,23 +481,6 @@
       "eligible": true
     },
     {
-      "ticker": "V",
-      "name": "Visa Inc.",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 392.28,
-      "change_1d_pct": 0.46,
-      "ret_3m": 13.46,
-      "rel_strength_spy": 21.95,
-      "vol_20d": 22.99,
-      "rsi_14": 46.96,
-      "trend_r2": 0.79,
-      "news_sentiment": 0.09,
-      "news_veto": false,
-      "alpha_score": 0.633,
-      "eligible": true
-    },
-    {
       "ticker": "VRSN",
       "name": "Verisign",
       "sector": "Information Technology",
@@ -509,9 +492,26 @@
       "vol_20d": 25.34,
       "rsi_14": 56.61,
       "trend_r2": 0.815,
-      "news_sentiment": -0.04,
+      "news_sentiment": -0.027,
       "news_veto": false,
-      "alpha_score": 0.632,
+      "alpha_score": 0.634,
+      "eligible": true
+    },
+    {
+      "ticker": "V",
+      "name": "Visa Inc.",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 392.28,
+      "change_1d_pct": 0.46,
+      "ret_3m": 13.46,
+      "rel_strength_spy": 21.95,
+      "vol_20d": 22.99,
+      "rsi_14": 46.96,
+      "trend_r2": 0.79,
+      "news_sentiment": 0.078,
+      "news_veto": false,
+      "alpha_score": 0.631,
       "eligible": true
     },
     {
@@ -566,23 +566,6 @@
       "eligible": true
     },
     {
-      "ticker": "MA",
-      "name": "Mastercard",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 601.72,
-      "change_1d_pct": 0.43,
-      "ret_3m": 13.77,
-      "rel_strength_spy": 22.26,
-      "vol_20d": 21.22,
-      "rsi_14": 44.31,
-      "trend_r2": 0.732,
-      "news_sentiment": 0.09,
-      "news_veto": false,
-      "alpha_score": 0.622,
-      "eligible": true
-    },
-    {
       "ticker": "DGX",
       "name": "Quest Diagnostics",
       "sector": "Health Care",
@@ -597,6 +580,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.622,
+      "eligible": true
+    },
+    {
+      "ticker": "MA",
+      "name": "Mastercard",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 601.72,
+      "change_1d_pct": 0.43,
+      "ret_3m": 13.77,
+      "rel_strength_spy": 22.26,
+      "vol_20d": 21.22,
+      "rsi_14": 44.31,
+      "trend_r2": 0.732,
+      "news_sentiment": 0.078,
+      "news_veto": false,
+      "alpha_score": 0.62,
       "eligible": true
     },
     {
@@ -628,9 +628,9 @@
       "vol_20d": 17.35,
       "rsi_14": 44.41,
       "trend_r2": 0.78,
-      "news_sentiment": 0.09,
+      "news_sentiment": 0.078,
       "news_veto": false,
-      "alpha_score": 0.618,
+      "alpha_score": 0.616,
       "eligible": true
     },
     {
@@ -645,9 +645,9 @@
       "vol_20d": 28.19,
       "rsi_14": 61.91,
       "trend_r2": 0.556,
-      "news_sentiment": 0.09,
+      "news_sentiment": 0.078,
       "news_veto": false,
-      "alpha_score": 0.617,
+      "alpha_score": 0.615,
       "eligible": true
     },
     {
@@ -662,9 +662,9 @@
       "vol_20d": 11.92,
       "rsi_14": 52.17,
       "trend_r2": 0.463,
-      "news_sentiment": 0.044,
+      "news_sentiment": 0.037,
       "news_veto": false,
-      "alpha_score": 0.616,
+      "alpha_score": 0.615,
       "eligible": true
     },
     {
@@ -696,9 +696,9 @@
       "vol_20d": 16.19,
       "rsi_14": 46.69,
       "trend_r2": 0.769,
-      "news_sentiment": 0.09,
+      "news_sentiment": 0.078,
       "news_veto": false,
-      "alpha_score": 0.613,
+      "alpha_score": 0.611,
       "eligible": true
     },
     {
@@ -747,9 +747,9 @@
       "vol_20d": 20.21,
       "rsi_14": 47.51,
       "trend_r2": 0.504,
-      "news_sentiment": 0.09,
+      "news_sentiment": 0.078,
       "news_veto": false,
-      "alpha_score": 0.598,
+      "alpha_score": 0.596,
       "eligible": true
     },
     {
@@ -798,9 +798,26 @@
       "vol_20d": 18.09,
       "rsi_14": 47.36,
       "trend_r2": 0.658,
-      "news_sentiment": 0.09,
+      "news_sentiment": 0.078,
       "news_veto": false,
-      "alpha_score": 0.593,
+      "alpha_score": 0.591,
+      "eligible": true
+    },
+    {
+      "ticker": "BILL",
+      "name": "Bill Holdings",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 57.96,
+      "change_1d_pct": 0.31,
+      "ret_3m": 30.12,
+      "rel_strength_spy": 38.61,
+      "vol_20d": 19.72,
+      "rsi_14": 65.73,
+      "trend_r2": 0.516,
+      "news_sentiment": -0.027,
+      "news_veto": false,
+      "alpha_score": 0.59,
       "eligible": true
     },
     {
@@ -815,9 +832,9 @@
       "vol_20d": 27.67,
       "rsi_14": 53.07,
       "trend_r2": 0.656,
-      "news_sentiment": 0.044,
+      "news_sentiment": 0.037,
       "news_veto": false,
-      "alpha_score": 0.59,
+      "alpha_score": 0.589,
       "eligible": true
     },
     {
@@ -855,23 +872,6 @@
       "eligible": true
     },
     {
-      "ticker": "BILL",
-      "name": "Bill Holdings",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 57.96,
-      "change_1d_pct": 0.31,
-      "ret_3m": 30.12,
-      "rel_strength_spy": 38.61,
-      "vol_20d": 19.72,
-      "rsi_14": 65.73,
-      "trend_r2": 0.516,
-      "news_sentiment": -0.04,
-      "news_veto": false,
-      "alpha_score": 0.588,
-      "eligible": true
-    },
-    {
       "ticker": "PTC",
       "name": "PTC Inc.",
       "sector": "Information Technology",
@@ -883,9 +883,9 @@
       "vol_20d": 3.58,
       "rsi_14": 62.57,
       "trend_r2": 0.635,
-      "news_sentiment": -0.04,
+      "news_sentiment": -0.027,
       "news_veto": false,
-      "alpha_score": 0.586,
+      "alpha_score": 0.588,
       "eligible": true
     },
     {
@@ -957,23 +957,6 @@
       "eligible": true
     },
     {
-      "ticker": "CHD",
-      "name": "Church & Dwight",
-      "sector": "Consumer Staples",
-      "region": "US",
-      "price_eur": 102.97,
-      "change_1d_pct": 0.3,
-      "ret_3m": 16.02,
-      "rel_strength_spy": 24.51,
-      "vol_20d": 14.8,
-      "rsi_14": 46.68,
-      "trend_r2": 0.646,
-      "news_sentiment": 0.044,
-      "news_veto": false,
-      "alpha_score": 0.572,
-      "eligible": true
-    },
-    {
       "ticker": "IDXX",
       "name": "Idexx Laboratories",
       "sector": "Health Care",
@@ -1008,6 +991,23 @@
       "eligible": true
     },
     {
+      "ticker": "CHD",
+      "name": "Church & Dwight",
+      "sector": "Consumer Staples",
+      "region": "US",
+      "price_eur": 102.97,
+      "change_1d_pct": 0.3,
+      "ret_3m": 16.02,
+      "rel_strength_spy": 24.51,
+      "vol_20d": 14.8,
+      "rsi_14": 46.68,
+      "trend_r2": 0.646,
+      "news_sentiment": 0.037,
+      "news_veto": false,
+      "alpha_score": 0.571,
+      "eligible": true
+    },
+    {
       "ticker": "ELAN",
       "name": "Elanco",
       "sector": "Health Care",
@@ -1036,9 +1036,9 @@
       "vol_20d": 32.11,
       "rsi_14": 52.92,
       "trend_r2": 0.459,
-      "news_sentiment": 0.09,
+      "news_sentiment": 0.078,
       "news_veto": false,
-      "alpha_score": 0.567,
+      "alpha_score": 0.565,
       "eligible": true
     },
     {
@@ -1053,9 +1053,9 @@
       "vol_20d": 21.99,
       "rsi_14": 44.99,
       "trend_r2": 0.63,
-      "news_sentiment": -0.04,
+      "news_sentiment": -0.027,
       "news_veto": false,
-      "alpha_score": 0.563,
+      "alpha_score": 0.565,
       "eligible": true
     },
     {

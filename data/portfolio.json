@@ -26,7 +26,7 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 23.8. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-17T04:30:58Z",
+  "last_updated": "2026-12-17T04:40:56Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (91 aptos) y 222 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
@@ -84,7 +84,7 @@
       "vol_20d": 14.47,
       "rsi_14": 54.99,
       "trend_r2": 0.754,
-      "news_sentiment": 0.014,
+      "news_sentiment": 0.013,
       "news_veto": false,
       "alpha_score": 0.787,
       "eligible": true
@@ -118,7 +118,7 @@
       "vol_20d": 19.13,
       "rsi_14": 55.33,
       "trend_r2": 0.596,
-      "news_sentiment": -0.014,
+      "news_sentiment": -0.015,
       "news_veto": false,
       "alpha_score": 0.758,
       "eligible": true
@@ -152,7 +152,7 @@
       "vol_20d": 13.03,
       "rsi_14": 55.68,
       "trend_r2": 0.906,
-      "news_sentiment": 0.09,
+      "news_sentiment": 0.089,
       "news_veto": false,
       "alpha_score": 0.745,
       "eligible": true
@@ -169,7 +169,7 @@
       "vol_20d": 20.09,
       "rsi_14": 57.4,
       "trend_r2": 0.581,
-      "news_sentiment": 0.089,
+      "news_sentiment": 0.096,
       "news_veto": false,
       "alpha_score": 0.73,
       "eligible": true
@@ -186,9 +186,9 @@
       "vol_20d": 29.99,
       "rsi_14": 50.75,
       "trend_r2": 0.665,
-      "news_sentiment": 0.068,
+      "news_sentiment": 0.074,
       "news_veto": false,
-      "alpha_score": 0.717,
+      "alpha_score": 0.718,
       "eligible": true
     },
     {
@@ -203,7 +203,7 @@
       "vol_20d": 12.86,
       "rsi_14": 63.43,
       "trend_r2": 0.803,
-      "news_sentiment": 0.029,
+      "news_sentiment": 0.025,
       "news_veto": false,
       "alpha_score": 0.702,
       "eligible": true
@@ -220,7 +220,7 @@
       "vol_20d": 12.86,
       "rsi_14": 56.08,
       "trend_r2": 0.722,
-      "news_sentiment": 0.029,
+      "news_sentiment": 0.025,
       "news_veto": false,
       "alpha_score": 0.701,
       "eligible": true
@@ -254,9 +254,9 @@
       "vol_20d": 24.92,
       "rsi_14": 51.4,
       "trend_r2": 0.597,
-      "news_sentiment": 0.143,
+      "news_sentiment": 0.146,
       "news_veto": false,
-      "alpha_score": 0.69,
+      "alpha_score": 0.691,
       "eligible": true
     },
     {
@@ -441,7 +441,7 @@
       "vol_20d": 19.71,
       "rsi_14": 56.02,
       "trend_r2": 0.779,
-      "news_sentiment": 0.029,
+      "news_sentiment": 0.025,
       "news_veto": false,
       "alpha_score": 0.643,
       "eligible": true
@@ -458,9 +458,9 @@
       "vol_20d": 29.39,
       "rsi_14": 50.75,
       "trend_r2": 0.668,
-      "news_sentiment": -0.028,
+      "news_sentiment": -0.031,
       "news_veto": false,
-      "alpha_score": 0.64,
+      "alpha_score": 0.639,
       "eligible": true
     },
     {
@@ -492,9 +492,26 @@
       "vol_20d": 25.34,
       "rsi_14": 56.61,
       "trend_r2": 0.815,
-      "news_sentiment": -0.028,
+      "news_sentiment": -0.031,
       "news_veto": false,
-      "alpha_score": 0.634,
+      "alpha_score": 0.633,
+      "eligible": true
+    },
+    {
+      "ticker": "V",
+      "name": "Visa Inc.",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 392.28,
+      "change_1d_pct": 0.46,
+      "ret_3m": 13.46,
+      "rel_strength_spy": 21.95,
+      "vol_20d": 22.99,
+      "rsi_14": 46.96,
+      "trend_r2": 0.79,
+      "news_sentiment": 0.074,
+      "news_veto": false,
+      "alpha_score": 0.631,
       "eligible": true
     },
     {
@@ -510,23 +527,6 @@
       "rsi_14": 43.65,
       "trend_r2": 0.832,
       "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.63,
-      "eligible": true
-    },
-    {
-      "ticker": "V",
-      "name": "Visa Inc.",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 392.28,
-      "change_1d_pct": 0.46,
-      "ret_3m": 13.46,
-      "rel_strength_spy": 21.95,
-      "vol_20d": 22.99,
-      "rsi_14": 46.96,
-      "trend_r2": 0.79,
-      "news_sentiment": 0.068,
       "news_veto": false,
       "alpha_score": 0.63,
       "eligible": true
@@ -594,9 +594,9 @@
       "vol_20d": 21.22,
       "rsi_14": 44.31,
       "trend_r2": 0.732,
-      "news_sentiment": 0.068,
+      "news_sentiment": 0.074,
       "news_veto": false,
-      "alpha_score": 0.619,
+      "alpha_score": 0.62,
       "eligible": true
     },
     {
@@ -611,7 +611,24 @@
       "vol_20d": 17.35,
       "rsi_14": 44.41,
       "trend_r2": 0.78,
-      "news_sentiment": 0.068,
+      "news_sentiment": 0.074,
+      "news_veto": false,
+      "alpha_score": 0.616,
+      "eligible": true
+    },
+    {
+      "ticker": "HDB",
+      "name": "HDFC Bank",
+      "sector": "Financials",
+      "region": "Asia",
+      "price_eur": 26.67,
+      "change_1d_pct": -1.32,
+      "ret_3m": 25.68,
+      "rel_strength_spy": 34.17,
+      "vol_20d": 28.19,
+      "rsi_14": 61.91,
+      "trend_r2": 0.556,
+      "news_sentiment": 0.074,
       "news_veto": false,
       "alpha_score": 0.615,
       "eligible": true
@@ -645,7 +662,7 @@
       "vol_20d": 11.92,
       "rsi_14": 52.17,
       "trend_r2": 0.463,
-      "news_sentiment": 0.029,
+      "news_sentiment": 0.025,
       "news_veto": false,
       "alpha_score": 0.614,
       "eligible": true
@@ -662,26 +679,9 @@
       "vol_20d": 16.19,
       "rsi_14": 46.69,
       "trend_r2": 0.769,
-      "news_sentiment": 0.068,
+      "news_sentiment": 0.074,
       "news_veto": false,
-      "alpha_score": 0.61,
-      "eligible": true
-    },
-    {
-      "ticker": "HDB",
-      "name": "HDFC Bank",
-      "sector": "Financials",
-      "region": "Asia",
-      "price_eur": 26.67,
-      "change_1d_pct": -1.32,
-      "ret_3m": 25.68,
-      "rel_strength_spy": 34.17,
-      "vol_20d": 28.19,
-      "rsi_14": 61.91,
-      "trend_r2": 0.556,
-      "news_sentiment": 0.034,
-      "news_veto": false,
-      "alpha_score": 0.61,
+      "alpha_score": 0.611,
       "eligible": true
     },
     {
@@ -747,9 +747,9 @@
       "vol_20d": 20.21,
       "rsi_14": 47.51,
       "trend_r2": 0.504,
-      "news_sentiment": 0.068,
+      "news_sentiment": 0.074,
       "news_veto": false,
-      "alpha_score": 0.595,
+      "alpha_score": 0.596,
       "eligible": true
     },
     {
@@ -798,9 +798,9 @@
       "vol_20d": 18.09,
       "rsi_14": 47.36,
       "trend_r2": 0.658,
-      "news_sentiment": 0.068,
+      "news_sentiment": 0.074,
       "news_veto": false,
-      "alpha_score": 0.59,
+      "alpha_score": 0.591,
       "eligible": true
     },
     {
@@ -815,9 +815,9 @@
       "vol_20d": 19.72,
       "rsi_14": 65.73,
       "trend_r2": 0.516,
-      "news_sentiment": -0.028,
+      "news_sentiment": -0.031,
       "news_veto": false,
-      "alpha_score": 0.59,
+      "alpha_score": 0.589,
       "eligible": true
     },
     {
@@ -849,7 +849,7 @@
       "vol_20d": 27.67,
       "rsi_14": 53.07,
       "trend_r2": 0.656,
-      "news_sentiment": 0.029,
+      "news_sentiment": 0.025,
       "news_veto": false,
       "alpha_score": 0.588,
       "eligible": true
@@ -883,9 +883,9 @@
       "vol_20d": 3.58,
       "rsi_14": 62.57,
       "trend_r2": 0.635,
-      "news_sentiment": -0.028,
+      "news_sentiment": -0.031,
       "news_veto": false,
-      "alpha_score": 0.588,
+      "alpha_score": 0.587,
       "eligible": true
     },
     {
@@ -1002,7 +1002,7 @@
       "vol_20d": 14.8,
       "rsi_14": 46.68,
       "trend_r2": 0.646,
-      "news_sentiment": 0.029,
+      "news_sentiment": 0.025,
       "news_veto": false,
       "alpha_score": 0.57,
       "eligible": true
@@ -1025,23 +1025,6 @@
       "eligible": true
     },
     {
-      "ticker": "TYL",
-      "name": "Tyler Technologies",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 377.32,
-      "change_1d_pct": 1.18,
-      "ret_3m": 17.98,
-      "rel_strength_spy": 26.47,
-      "vol_20d": 21.99,
-      "rsi_14": 44.99,
-      "trend_r2": 0.63,
-      "news_sentiment": -0.028,
-      "news_veto": false,
-      "alpha_score": 0.565,
-      "eligible": true
-    },
-    {
       "ticker": "CPAY",
       "name": "Corpay",
       "sector": "Financials",
@@ -1053,7 +1036,24 @@
       "vol_20d": 32.11,
       "rsi_14": 52.92,
       "trend_r2": 0.459,
-      "news_sentiment": 0.068,
+      "news_sentiment": 0.074,
+      "news_veto": false,
+      "alpha_score": 0.565,
+      "eligible": true
+    },
+    {
+      "ticker": "TYL",
+      "name": "Tyler Technologies",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 377.32,
+      "change_1d_pct": 1.18,
+      "ret_3m": 17.98,
+      "rel_strength_spy": 26.47,
+      "vol_20d": 21.99,
+      "rsi_14": 44.99,
+      "trend_r2": 0.63,
+      "news_sentiment": -0.031,
       "news_veto": false,
       "alpha_score": 0.564,
       "eligible": true
@@ -1070,7 +1070,7 @@
       "vol_20d": 21.0,
       "rsi_14": 59.02,
       "trend_r2": 0.502,
-      "news_sentiment": 0.029,
+      "news_sentiment": 0.025,
       "news_veto": false,
       "alpha_score": 0.553,
       "eligible": true

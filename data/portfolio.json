@@ -15,7 +15,7 @@
   "eur_usd_rate": 1.0684,
   "universe_count": 1000,
   "scanned_count": 999,
-  "eligible_count": 78,
+  "eligible_count": 79,
   "macro_regime": {
     "regime": "BEAR",
     "spy_price": 688.57,
@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 23.8. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-17T02:10:59Z",
+  "last_updated": "2026-12-17T02:21:04Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (78 aptos) y 216 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
+  "last_run_summary": "Escaneados 999/1000 activos (79 aptos) y 218 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
   "positions": [
     {
       "ticker": "SHY",
@@ -67,7 +67,7 @@
       "vol_20d": 19.19,
       "rsi_14": 61.27,
       "trend_r2": 0.803,
-      "news_sentiment": 0.05,
+      "news_sentiment": 0.052,
       "news_veto": false,
       "alpha_score": 0.814,
       "eligible": true
@@ -101,7 +101,7 @@
       "vol_20d": 20.03,
       "rsi_14": 55.25,
       "trend_r2": 0.586,
-      "news_sentiment": -0.068,
+      "news_sentiment": -0.066,
       "news_veto": false,
       "alpha_score": 0.744,
       "eligible": true
@@ -135,7 +135,7 @@
       "vol_20d": 19.16,
       "rsi_14": 63.94,
       "trend_r2": 0.56,
-      "news_sentiment": 0.029,
+      "news_sentiment": 0.035,
       "news_veto": false,
       "alpha_score": 0.743,
       "eligible": true
@@ -237,9 +237,26 @@
       "vol_20d": 18.2,
       "rsi_14": 51.7,
       "trend_r2": 0.787,
-      "news_sentiment": 0.059,
+      "news_sentiment": 0.071,
       "news_veto": false,
-      "alpha_score": 0.689,
+      "alpha_score": 0.691,
+      "eligible": true
+    },
+    {
+      "ticker": "PCTY",
+      "name": "Paylocity",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 162.57,
+      "change_1d_pct": 1.47,
+      "ret_3m": 18.78,
+      "rel_strength_spy": 27.24,
+      "vol_20d": 28.76,
+      "rsi_14": 44.69,
+      "trend_r2": 0.72,
+      "news_sentiment": 0.026,
+      "news_veto": false,
+      "alpha_score": 0.687,
       "eligible": true
     },
     {
@@ -254,9 +271,9 @@
       "vol_20d": 27.55,
       "rsi_14": 49.84,
       "trend_r2": 0.588,
-      "news_sentiment": 0.116,
+      "news_sentiment": 0.146,
       "news_veto": false,
-      "alpha_score": 0.674,
+      "alpha_score": 0.677,
       "eligible": true
     },
     {
@@ -271,9 +288,9 @@
       "vol_20d": 29.21,
       "rsi_14": 57.75,
       "trend_r2": 0.66,
-      "news_sentiment": 0.059,
+      "news_sentiment": 0.071,
       "news_veto": false,
-      "alpha_score": 0.672,
+      "alpha_score": 0.674,
       "eligible": true
     },
     {
@@ -305,7 +322,7 @@
       "vol_20d": 29.01,
       "rsi_14": 44.98,
       "trend_r2": 0.76,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.026,
       "news_veto": false,
       "alpha_score": 0.664,
       "eligible": true
@@ -322,7 +339,7 @@
       "vol_20d": 19.74,
       "rsi_14": 42.5,
       "trend_r2": 0.742,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.026,
       "news_veto": false,
       "alpha_score": 0.657,
       "eligible": true
@@ -339,7 +356,7 @@
       "vol_20d": 25.42,
       "rsi_14": 53.94,
       "trend_r2": 0.801,
-      "news_sentiment": -0.028,
+      "news_sentiment": -0.027,
       "news_veto": false,
       "alpha_score": 0.657,
       "eligible": true
@@ -413,6 +430,23 @@
       "eligible": true
     },
     {
+      "ticker": "ICE",
+      "name": "Intercontinental Exchange",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 163.75,
+      "change_1d_pct": -1.1,
+      "ret_3m": 13.87,
+      "rel_strength_spy": 22.33,
+      "vol_20d": 21.74,
+      "rsi_14": 49.82,
+      "trend_r2": 0.663,
+      "news_sentiment": 0.071,
+      "news_veto": false,
+      "alpha_score": 0.642,
+      "eligible": true
+    },
+    {
       "ticker": "CAP.PA",
       "name": "Capgemini SE",
       "sector": "Information Technology",
@@ -424,24 +458,7 @@
       "vol_20d": 29.39,
       "rsi_14": 50.75,
       "trend_r2": 0.668,
-      "news_sentiment": -0.028,
-      "news_veto": false,
-      "alpha_score": 0.64,
-      "eligible": true
-    },
-    {
-      "ticker": "ICE",
-      "name": "Intercontinental Exchange",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 164.24,
-      "change_1d_pct": -1.1,
-      "ret_3m": 13.87,
-      "rel_strength_spy": 22.33,
-      "vol_20d": 21.74,
-      "rsi_14": 49.82,
-      "trend_r2": 0.663,
-      "news_sentiment": 0.059,
+      "news_sentiment": -0.027,
       "news_veto": false,
       "alpha_score": 0.64,
       "eligible": true
@@ -458,7 +475,7 @@
       "vol_20d": 19.5,
       "rsi_14": 57.79,
       "trend_r2": 0.621,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.026,
       "news_veto": false,
       "alpha_score": 0.64,
       "eligible": true
@@ -492,9 +509,9 @@
       "vol_20d": 24.33,
       "rsi_14": 45.33,
       "trend_r2": 0.795,
-      "news_sentiment": 0.059,
+      "news_sentiment": 0.071,
       "news_veto": false,
-      "alpha_score": 0.616,
+      "alpha_score": 0.618,
       "eligible": true
     },
     {
@@ -543,9 +560,9 @@
       "vol_20d": 16.19,
       "rsi_14": 46.69,
       "trend_r2": 0.769,
-      "news_sentiment": 0.059,
+      "news_sentiment": 0.071,
       "news_veto": false,
-      "alpha_score": 0.609,
+      "alpha_score": 0.611,
       "eligible": true
     },
     {
@@ -583,6 +600,23 @@
       "eligible": true
     },
     {
+      "ticker": "MA",
+      "name": "Mastercard",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 598.91,
+      "change_1d_pct": -2.55,
+      "ret_3m": 12.88,
+      "rel_strength_spy": 21.34,
+      "vol_20d": 22.77,
+      "rsi_14": 42.66,
+      "trend_r2": 0.737,
+      "news_sentiment": 0.071,
+      "news_veto": false,
+      "alpha_score": 0.603,
+      "eligible": true
+    },
+    {
       "ticker": "DGX",
       "name": "Quest Diagnostics",
       "sector": "Health Care",
@@ -600,23 +634,6 @@
       "eligible": true
     },
     {
-      "ticker": "MA",
-      "name": "Mastercard",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 598.91,
-      "change_1d_pct": -2.55,
-      "ret_3m": 12.88,
-      "rel_strength_spy": 21.34,
-      "vol_20d": 22.77,
-      "rsi_14": 42.66,
-      "trend_r2": 0.737,
-      "news_sentiment": 0.059,
-      "news_veto": false,
-      "alpha_score": 0.601,
-      "eligible": true
-    },
-    {
       "ticker": "ADP",
       "name": "Automatic Data Processing",
       "sector": "Industrials",
@@ -628,7 +645,7 @@
       "vol_20d": 21.98,
       "rsi_14": 42.48,
       "trend_r2": 0.664,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.026,
       "news_veto": false,
       "alpha_score": 0.594,
       "eligible": true
@@ -645,7 +662,7 @@
       "vol_20d": 3.83,
       "rsi_14": 61.48,
       "trend_r2": 0.634,
-      "news_sentiment": -0.028,
+      "news_sentiment": -0.027,
       "news_veto": false,
       "alpha_score": 0.593,
       "eligible": true
@@ -798,7 +815,7 @@
       "vol_20d": 32.5,
       "rsi_14": 55.01,
       "trend_r2": 0.361,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.026,
       "news_veto": false,
       "alpha_score": 0.577,
       "eligible": true
@@ -815,9 +832,9 @@
       "vol_20d": 21.16,
       "rsi_14": 45.94,
       "trend_r2": 0.486,
-      "news_sentiment": 0.059,
+      "news_sentiment": 0.071,
       "news_veto": false,
-      "alpha_score": 0.57,
+      "alpha_score": 0.572,
       "eligible": true
     },
     {
@@ -832,7 +849,7 @@
       "vol_20d": 31.42,
       "rsi_14": 42.41,
       "trend_r2": 0.668,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.026,
       "news_veto": false,
       "alpha_score": 0.57,
       "eligible": true
@@ -866,26 +883,9 @@
       "vol_20d": 12.51,
       "rsi_14": 53.27,
       "trend_r2": 0.482,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.026,
       "news_veto": false,
       "alpha_score": 0.552,
-      "eligible": true
-    },
-    {
-      "ticker": "ROIV",
-      "name": "Roivant Sciences",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 40.74,
-      "change_1d_pct": -0.93,
-      "ret_3m": 10.01,
-      "rel_strength_spy": 18.47,
-      "vol_20d": 40.08,
-      "rsi_14": 54.22,
-      "trend_r2": 0.37,
-      "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.55,
       "eligible": true
     },
     {
@@ -934,7 +934,7 @@
       "vol_20d": 23.14,
       "rsi_14": 39.9,
       "trend_r2": 0.584,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.026,
       "news_veto": false,
       "alpha_score": 0.54,
       "eligible": true
@@ -951,7 +951,7 @@
       "vol_20d": 25.28,
       "rsi_14": 41.28,
       "trend_r2": 0.639,
-      "news_sentiment": -0.028,
+      "news_sentiment": -0.027,
       "news_veto": false,
       "alpha_score": 0.538,
       "eligible": true
@@ -968,7 +968,7 @@
       "vol_20d": 31.41,
       "rsi_14": 54.83,
       "trend_r2": 0.464,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.026,
       "news_veto": false,
       "alpha_score": 0.538,
       "eligible": true
@@ -1019,7 +1019,7 @@
       "vol_20d": 37.85,
       "rsi_14": 45.43,
       "trend_r2": 0.682,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.026,
       "news_veto": false,
       "alpha_score": 0.53,
       "eligible": true
@@ -1053,9 +1053,9 @@
       "vol_20d": 28.43,
       "rsi_14": 44.76,
       "trend_r2": 0.69,
-      "news_sentiment": 0.059,
+      "news_sentiment": 0.071,
       "news_veto": false,
-      "alpha_score": 0.522,
+      "alpha_score": 0.524,
       "eligible": true
     },
     {

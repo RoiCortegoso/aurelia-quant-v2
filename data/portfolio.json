@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.4. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-18T22:40:57Z",
+  "last_updated": "2026-12-18T22:51:09Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 223 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 222 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -118,9 +118,9 @@
       "vol_20d": 28.74,
       "rsi_14": 55.14,
       "trend_r2": 0.676,
-      "news_sentiment": 0.11,
+      "news_sentiment": 0.162,
       "news_veto": false,
-      "alpha_score": 0.751,
+      "alpha_score": 0.757,
       "eligible": true
     },
     {
@@ -135,9 +135,9 @@
       "vol_20d": 20.06,
       "rsi_14": 54.4,
       "trend_r2": 0.785,
-      "news_sentiment": 0.125,
+      "news_sentiment": 0.155,
       "news_veto": false,
-      "alpha_score": 0.75,
+      "alpha_score": 0.754,
       "eligible": true
     },
     {
@@ -175,6 +175,23 @@
       "eligible": true
     },
     {
+      "ticker": "IBN",
+      "name": "ICICI Bank",
+      "sector": "Financials",
+      "region": "Asia",
+      "price_eur": 34.55,
+      "change_1d_pct": -0.59,
+      "ret_3m": 30.19,
+      "rel_strength_spy": 36.15,
+      "vol_20d": 21.08,
+      "rsi_14": 59.79,
+      "trend_r2": 0.621,
+      "news_sentiment": 0.058,
+      "news_veto": false,
+      "alpha_score": 0.735,
+      "eligible": true
+    },
+    {
       "ticker": "IBE.MC",
       "name": "Iberdrola",
       "sector": "Utilities",
@@ -187,23 +204,6 @@
       "rsi_14": 57.36,
       "trend_r2": 0.918,
       "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.733,
-      "eligible": true
-    },
-    {
-      "ticker": "IBN",
-      "name": "ICICI Bank",
-      "sector": "Financials",
-      "region": "Asia",
-      "price_eur": 34.55,
-      "change_1d_pct": -0.59,
-      "ret_3m": 30.19,
-      "rel_strength_spy": 36.15,
-      "vol_20d": 21.08,
-      "rsi_14": 59.79,
-      "trend_r2": 0.621,
-      "news_sentiment": 0.042,
       "news_veto": false,
       "alpha_score": 0.733,
       "eligible": true
@@ -254,9 +254,9 @@
       "vol_20d": 19.3,
       "rsi_14": 51.33,
       "trend_r2": 0.723,
-      "news_sentiment": 0.042,
+      "news_sentiment": 0.058,
       "news_veto": false,
-      "alpha_score": 0.722,
+      "alpha_score": 0.724,
       "eligible": true
     },
     {
@@ -271,9 +271,9 @@
       "vol_20d": 16.55,
       "rsi_14": 51.88,
       "trend_r2": 0.769,
-      "news_sentiment": 0.042,
+      "news_sentiment": 0.058,
       "news_veto": false,
-      "alpha_score": 0.718,
+      "alpha_score": 0.72,
       "eligible": true
     },
     {
@@ -322,9 +322,9 @@
       "vol_20d": 17.85,
       "rsi_14": 51.4,
       "trend_r2": 0.765,
-      "news_sentiment": 0.042,
+      "news_sentiment": 0.058,
       "news_veto": false,
-      "alpha_score": 0.71,
+      "alpha_score": 0.712,
       "eligible": true
     },
     {
@@ -339,7 +339,7 @@
       "vol_20d": 20.0,
       "rsi_14": 64.32,
       "trend_r2": 0.626,
-      "news_sentiment": -0.091,
+      "news_sentiment": -0.095,
       "news_veto": false,
       "alpha_score": 0.708,
       "eligible": true
@@ -424,9 +424,9 @@
       "vol_20d": 14.52,
       "rsi_14": 56.82,
       "trend_r2": 0.801,
-      "news_sentiment": 0.042,
+      "news_sentiment": 0.058,
       "news_veto": false,
-      "alpha_score": 0.688,
+      "alpha_score": 0.69,
       "eligible": true
     },
     {
@@ -441,9 +441,9 @@
       "vol_20d": 18.44,
       "rsi_14": 52.72,
       "trend_r2": 0.653,
-      "news_sentiment": 0.042,
+      "news_sentiment": 0.058,
       "news_veto": false,
-      "alpha_score": 0.688,
+      "alpha_score": 0.69,
       "eligible": true
     },
     {
@@ -566,6 +566,23 @@
       "eligible": true
     },
     {
+      "ticker": "NDAQ",
+      "name": "Nasdaq, Inc.",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 105.2,
+      "change_1d_pct": 1.64,
+      "ret_3m": 18.89,
+      "rel_strength_spy": 24.85,
+      "vol_20d": 24.47,
+      "rsi_14": 58.7,
+      "trend_r2": 0.618,
+      "news_sentiment": 0.106,
+      "news_veto": true,
+      "alpha_score": 0.661,
+      "eligible": true
+    },
+    {
       "ticker": "AWK",
       "name": "American Water Works",
       "sector": "Utilities",
@@ -648,23 +665,6 @@
       "news_sentiment": 0.051,
       "news_veto": false,
       "alpha_score": 0.657,
-      "eligible": true
-    },
-    {
-      "ticker": "NDAQ",
-      "name": "Nasdaq, Inc.",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 105.2,
-      "change_1d_pct": 1.64,
-      "ret_3m": 18.89,
-      "rel_strength_spy": 24.85,
-      "vol_20d": 24.47,
-      "rsi_14": 58.7,
-      "trend_r2": 0.618,
-      "news_sentiment": 0.069,
-      "news_veto": true,
-      "alpha_score": 0.656,
       "eligible": true
     },
     {
@@ -821,6 +821,23 @@
       "eligible": true
     },
     {
+      "ticker": "MRSH",
+      "name": "Marsh McLennan",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 194.44,
+      "change_1d_pct": 0.89,
+      "ret_3m": 20.83,
+      "rel_strength_spy": 26.79,
+      "vol_20d": 20.45,
+      "rsi_14": 49.13,
+      "trend_r2": 0.536,
+      "news_sentiment": 0.058,
+      "news_veto": false,
+      "alpha_score": 0.636,
+      "eligible": true
+    },
+    {
       "ticker": "GXO",
       "name": "GXO Logistics",
       "sector": "Industrials",
@@ -838,23 +855,6 @@
       "eligible": true
     },
     {
-      "ticker": "MRSH",
-      "name": "Marsh McLennan",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 194.44,
-      "change_1d_pct": 0.89,
-      "ret_3m": 20.83,
-      "rel_strength_spy": 26.79,
-      "vol_20d": 20.45,
-      "rsi_14": 49.13,
-      "trend_r2": 0.536,
-      "news_sentiment": 0.042,
-      "news_veto": false,
-      "alpha_score": 0.634,
-      "eligible": true
-    },
-    {
       "ticker": "CAP.PA",
       "name": "Capgemini SE",
       "sector": "Information Technology",
@@ -866,7 +866,7 @@
       "vol_20d": 32.84,
       "rsi_14": 57.41,
       "trend_r2": 0.657,
-      "news_sentiment": -0.091,
+      "news_sentiment": -0.095,
       "news_veto": false,
       "alpha_score": 0.631,
       "eligible": true
@@ -917,7 +917,7 @@
       "vol_20d": 15.56,
       "rsi_14": 62.51,
       "trend_r2": 0.556,
-      "news_sentiment": -0.091,
+      "news_sentiment": -0.095,
       "news_veto": false,
       "alpha_score": 0.626,
       "eligible": true
@@ -968,7 +968,7 @@
       "vol_20d": 26.59,
       "rsi_14": 58.12,
       "trend_r2": 0.822,
-      "news_sentiment": -0.091,
+      "news_sentiment": -0.095,
       "news_veto": false,
       "alpha_score": 0.615,
       "eligible": true
@@ -1002,9 +1002,26 @@
       "vol_20d": 22.6,
       "rsi_14": 49.07,
       "trend_r2": 0.611,
-      "news_sentiment": -0.091,
+      "news_sentiment": -0.095,
       "news_veto": false,
       "alpha_score": 0.606,
+      "eligible": true
+    },
+    {
+      "ticker": "HDB",
+      "name": "HDFC Bank",
+      "sector": "Financials",
+      "region": "Asia",
+      "price_eur": 26.84,
+      "change_1d_pct": -0.21,
+      "ret_3m": 21.1,
+      "rel_strength_spy": 27.06,
+      "vol_20d": 28.2,
+      "rsi_14": 62.77,
+      "trend_r2": 0.596,
+      "news_sentiment": 0.058,
+      "news_veto": false,
+      "alpha_score": 0.605,
       "eligible": true
     },
     {
@@ -1042,37 +1059,20 @@
       "eligible": true
     },
     {
-      "ticker": "HDB",
-      "name": "HDFC Bank",
+      "ticker": "AJG",
+      "name": "Arthur J. Gallagher & Co.",
       "sector": "Financials",
-      "region": "Asia",
-      "price_eur": 26.84,
-      "change_1d_pct": -0.21,
-      "ret_3m": 21.1,
-      "rel_strength_spy": 27.06,
-      "vol_20d": 28.2,
-      "rsi_14": 62.77,
-      "trend_r2": 0.596,
-      "news_sentiment": 0.042,
-      "news_veto": false,
-      "alpha_score": 0.603,
-      "eligible": true
-    },
-    {
-      "ticker": "IDXX",
-      "name": "Idexx Laboratories",
-      "sector": "Health Care",
       "region": "US",
-      "price_eur": 666.04,
-      "change_1d_pct": 0.54,
-      "ret_3m": 37.93,
-      "rel_strength_spy": 43.89,
-      "vol_20d": 23.53,
-      "rsi_14": 57.98,
-      "trend_r2": 0.692,
-      "news_sentiment": 0.051,
+      "price_eur": 262.85,
+      "change_1d_pct": 1.89,
+      "ret_3m": 18.83,
+      "rel_strength_spy": 24.79,
+      "vol_20d": 26.88,
+      "rsi_14": 51.73,
+      "trend_r2": 0.393,
+      "news_sentiment": 0.058,
       "news_veto": false,
-      "alpha_score": 0.597,
+      "alpha_score": 0.598,
       "eligible": true
     }
   ]

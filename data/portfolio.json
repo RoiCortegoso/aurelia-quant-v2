@@ -26,7 +26,7 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.4. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-18T21:41:11Z",
+  "last_updated": "2026-12-18T21:51:00Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 223 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 1.73,
       "weight_pct": 19.79,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.285,
+      "last_alpha_score": 0.284,
       "news_alert": null
     }
   ],
@@ -111,16 +111,16 @@
       "name": "Cboe Global Markets",
       "sector": "Financials",
       "region": "US",
-      "price_eur": 347.47,
+      "price_eur": 347.48,
       "change_1d_pct": 1.78,
       "ret_3m": 36.9,
       "rel_strength_spy": 42.86,
       "vol_20d": 28.74,
       "rsi_14": 55.14,
       "trend_r2": 0.676,
-      "news_sentiment": 0.175,
+      "news_sentiment": 0.163,
       "news_veto": false,
-      "alpha_score": 0.759,
+      "alpha_score": 0.758,
       "eligible": true
     },
     {
@@ -135,9 +135,9 @@
       "vol_20d": 20.06,
       "rsi_14": 54.4,
       "trend_r2": 0.785,
-      "news_sentiment": 0.163,
+      "news_sentiment": 0.143,
       "news_veto": false,
-      "alpha_score": 0.755,
+      "alpha_score": 0.752,
       "eligible": true
     },
     {
@@ -186,9 +186,9 @@
       "vol_20d": 21.08,
       "rsi_14": 59.79,
       "trend_r2": 0.621,
-      "news_sentiment": 0.067,
+      "news_sentiment": 0.059,
       "news_veto": false,
-      "alpha_score": 0.736,
+      "alpha_score": 0.735,
       "eligible": true
     },
     {
@@ -254,26 +254,9 @@
       "vol_20d": 19.3,
       "rsi_14": 51.33,
       "trend_r2": 0.723,
-      "news_sentiment": 0.067,
+      "news_sentiment": 0.059,
       "news_veto": false,
-      "alpha_score": 0.725,
-      "eligible": true
-    },
-    {
-      "ticker": "MSI",
-      "name": "Motorola Solutions",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 523.41,
-      "change_1d_pct": 0.98,
-      "ret_3m": 21.32,
-      "rel_strength_spy": 27.28,
-      "vol_20d": 20.0,
-      "rsi_14": 64.32,
-      "trend_r2": 0.626,
-      "news_sentiment": 0.03,
-      "news_veto": false,
-      "alpha_score": 0.723,
+      "alpha_score": 0.724,
       "eligible": true
     },
     {
@@ -288,9 +271,26 @@
       "vol_20d": 16.55,
       "rsi_14": 51.88,
       "trend_r2": 0.769,
-      "news_sentiment": 0.067,
+      "news_sentiment": 0.059,
       "news_veto": false,
-      "alpha_score": 0.721,
+      "alpha_score": 0.72,
+      "eligible": true
+    },
+    {
+      "ticker": "MSI",
+      "name": "Motorola Solutions",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 523.42,
+      "change_1d_pct": 0.98,
+      "ret_3m": 21.32,
+      "rel_strength_spy": 27.28,
+      "vol_20d": 20.0,
+      "rsi_14": 64.32,
+      "trend_r2": 0.626,
+      "news_sentiment": -0.011,
+      "news_veto": false,
+      "alpha_score": 0.718,
       "eligible": true
     },
     {
@@ -298,7 +298,7 @@
       "name": "Procter & Gamble",
       "sector": "Consumer Staples",
       "region": "US",
-      "price_eur": 163.36,
+      "price_eur": 163.37,
       "change_1d_pct": 1.38,
       "ret_3m": 20.09,
       "rel_strength_spy": 26.05,
@@ -339,9 +339,9 @@
       "vol_20d": 17.85,
       "rsi_14": 51.4,
       "trend_r2": 0.765,
-      "news_sentiment": 0.067,
+      "news_sentiment": 0.059,
       "news_veto": false,
-      "alpha_score": 0.713,
+      "alpha_score": 0.712,
       "eligible": true
     },
     {
@@ -424,9 +424,9 @@
       "vol_20d": 14.52,
       "rsi_14": 56.82,
       "trend_r2": 0.801,
-      "news_sentiment": 0.067,
+      "news_sentiment": 0.059,
       "news_veto": false,
-      "alpha_score": 0.691,
+      "alpha_score": 0.69,
       "eligible": true
     },
     {
@@ -441,9 +441,9 @@
       "vol_20d": 18.44,
       "rsi_14": 52.72,
       "trend_r2": 0.653,
-      "news_sentiment": 0.067,
+      "news_sentiment": 0.059,
       "news_veto": false,
-      "alpha_score": 0.691,
+      "alpha_score": 0.69,
       "eligible": true
     },
     {
@@ -577,9 +577,9 @@
       "vol_20d": 24.47,
       "rsi_14": 58.7,
       "trend_r2": 0.618,
-      "news_sentiment": 0.136,
+      "news_sentiment": 0.117,
       "news_veto": false,
-      "alpha_score": 0.664,
+      "alpha_score": 0.662,
       "eligible": true
     },
     {
@@ -753,23 +753,6 @@
       "eligible": true
     },
     {
-      "ticker": "CAP.PA",
-      "name": "Capgemini SE",
-      "sector": "Information Technology",
-      "region": "Europe",
-      "price_eur": 127.9,
-      "change_1d_pct": 3.81,
-      "ret_3m": 20.32,
-      "rel_strength_spy": 26.28,
-      "vol_20d": 32.84,
-      "rsi_14": 57.41,
-      "trend_r2": 0.657,
-      "news_sentiment": 0.03,
-      "news_veto": false,
-      "alpha_score": 0.646,
-      "eligible": true
-    },
-    {
       "ticker": "AMGN",
       "name": "Amgen",
       "sector": "Health Care",
@@ -804,6 +787,23 @@
       "eligible": true
     },
     {
+      "ticker": "CAP.PA",
+      "name": "Capgemini SE",
+      "sector": "Information Technology",
+      "region": "Europe",
+      "price_eur": 127.9,
+      "change_1d_pct": 3.81,
+      "ret_3m": 20.32,
+      "rel_strength_spy": 26.28,
+      "vol_20d": 32.84,
+      "rsi_14": 57.41,
+      "trend_r2": 0.657,
+      "news_sentiment": -0.011,
+      "news_veto": false,
+      "alpha_score": 0.641,
+      "eligible": true
+    },
+    {
       "ticker": "HEN3.DE",
       "name": "Henkel AG",
       "sector": "Consumer Staples",
@@ -816,23 +816,6 @@
       "rsi_14": 43.25,
       "trend_r2": 0.761,
       "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.641,
-      "eligible": true
-    },
-    {
-      "ticker": "BILL",
-      "name": "Bill Holdings",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 57.7,
-      "change_1d_pct": -0.47,
-      "ret_3m": 30.79,
-      "rel_strength_spy": 36.75,
-      "vol_20d": 15.56,
-      "rsi_14": 62.51,
-      "trend_r2": 0.556,
-      "news_sentiment": 0.03,
       "news_veto": false,
       "alpha_score": 0.641,
       "eligible": true
@@ -866,9 +849,26 @@
       "vol_20d": 20.45,
       "rsi_14": 49.13,
       "trend_r2": 0.536,
-      "news_sentiment": 0.067,
+      "news_sentiment": 0.059,
       "news_veto": false,
-      "alpha_score": 0.637,
+      "alpha_score": 0.636,
+      "eligible": true
+    },
+    {
+      "ticker": "BILL",
+      "name": "Bill Holdings",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 57.7,
+      "change_1d_pct": -0.47,
+      "ret_3m": 30.79,
+      "rel_strength_spy": 36.75,
+      "vol_20d": 15.56,
+      "rsi_14": 62.51,
+      "trend_r2": 0.556,
+      "news_sentiment": -0.011,
+      "news_veto": false,
+      "alpha_score": 0.636,
       "eligible": true
     },
     {
@@ -886,23 +886,6 @@
       "news_sentiment": 0.018,
       "news_veto": false,
       "alpha_score": 0.635,
-      "eligible": true
-    },
-    {
-      "ticker": "VRSN",
-      "name": "Verisign",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 309.96,
-      "change_1d_pct": 2.08,
-      "ret_3m": 7.58,
-      "rel_strength_spy": 13.54,
-      "vol_20d": 26.59,
-      "rsi_14": 58.12,
-      "trend_r2": 0.822,
-      "news_sentiment": 0.03,
-      "news_veto": false,
-      "alpha_score": 0.63,
       "eligible": true
     },
     {
@@ -957,20 +940,20 @@
       "eligible": true
     },
     {
-      "ticker": "TYL",
-      "name": "Tyler Technologies",
+      "ticker": "VRSN",
+      "name": "Verisign",
       "sector": "Information Technology",
       "region": "US",
-      "price_eur": 382.26,
-      "change_1d_pct": 1.94,
-      "ret_3m": 22.66,
-      "rel_strength_spy": 28.62,
-      "vol_20d": 22.6,
-      "rsi_14": 49.07,
-      "trend_r2": 0.611,
-      "news_sentiment": 0.03,
+      "price_eur": 309.96,
+      "change_1d_pct": 2.08,
+      "ret_3m": 7.58,
+      "rel_strength_spy": 13.54,
+      "vol_20d": 26.59,
+      "rsi_14": 58.12,
+      "trend_r2": 0.822,
+      "news_sentiment": -0.011,
       "news_veto": false,
-      "alpha_score": 0.621,
+      "alpha_score": 0.625,
       "eligible": true
     },
     {
@@ -988,6 +971,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.617,
+      "eligible": true
+    },
+    {
+      "ticker": "TYL",
+      "name": "Tyler Technologies",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 382.26,
+      "change_1d_pct": 1.94,
+      "ret_3m": 22.66,
+      "rel_strength_spy": 28.62,
+      "vol_20d": 22.6,
+      "rsi_14": 49.07,
+      "trend_r2": 0.611,
+      "news_sentiment": -0.011,
+      "news_veto": false,
+      "alpha_score": 0.616,
       "eligible": true
     },
     {
@@ -1019,9 +1019,9 @@
       "vol_20d": 28.2,
       "rsi_14": 62.77,
       "trend_r2": 0.596,
-      "news_sentiment": 0.067,
+      "news_sentiment": 0.059,
       "news_veto": false,
-      "alpha_score": 0.606,
+      "alpha_score": 0.605,
       "eligible": true
     },
     {
@@ -1070,9 +1070,9 @@
       "vol_20d": 26.88,
       "rsi_14": 51.73,
       "trend_r2": 0.393,
-      "news_sentiment": 0.067,
+      "news_sentiment": 0.059,
       "news_veto": false,
-      "alpha_score": 0.599,
+      "alpha_score": 0.598,
       "eligible": true
     }
   ]

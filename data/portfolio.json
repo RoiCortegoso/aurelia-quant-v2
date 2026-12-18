@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.4. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-18T22:01:11Z",
+  "last_updated": "2026-12-18T22:11:19Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 201 titulares en tiempo real de 20 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 223 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -118,9 +118,9 @@
       "vol_20d": 28.74,
       "rsi_14": 55.14,
       "trend_r2": 0.676,
-      "news_sentiment": 0.153,
+      "news_sentiment": 0.164,
       "news_veto": false,
-      "alpha_score": 0.756,
+      "alpha_score": 0.758,
       "eligible": true
     },
     {
@@ -135,9 +135,9 @@
       "vol_20d": 20.06,
       "rsi_14": 54.4,
       "trend_r2": 0.785,
-      "news_sentiment": 0.147,
+      "news_sentiment": 0.143,
       "news_veto": false,
-      "alpha_score": 0.753,
+      "alpha_score": 0.752,
       "eligible": true
     },
     {
@@ -186,7 +186,7 @@
       "vol_20d": 21.08,
       "rsi_14": 59.79,
       "trend_r2": 0.621,
-      "news_sentiment": 0.056,
+      "news_sentiment": 0.06,
       "news_veto": false,
       "alpha_score": 0.735,
       "eligible": true
@@ -237,7 +237,7 @@
       "vol_20d": 28.13,
       "rsi_14": 46.96,
       "trend_r2": 0.708,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.018,
       "news_veto": false,
       "alpha_score": 0.729,
       "eligible": true
@@ -254,7 +254,7 @@
       "vol_20d": 19.3,
       "rsi_14": 51.33,
       "trend_r2": 0.723,
-      "news_sentiment": 0.056,
+      "news_sentiment": 0.06,
       "news_veto": false,
       "alpha_score": 0.724,
       "eligible": true
@@ -271,26 +271,9 @@
       "vol_20d": 16.55,
       "rsi_14": 51.88,
       "trend_r2": 0.769,
-      "news_sentiment": 0.056,
+      "news_sentiment": 0.06,
       "news_veto": false,
       "alpha_score": 0.72,
-      "eligible": true
-    },
-    {
-      "ticker": "MSI",
-      "name": "Motorola Solutions",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 523.27,
-      "change_1d_pct": 0.98,
-      "ret_3m": 21.32,
-      "rel_strength_spy": 27.28,
-      "vol_20d": 20.0,
-      "rsi_14": 64.32,
-      "trend_r2": 0.626,
-      "news_sentiment": -0.021,
-      "news_veto": false,
-      "alpha_score": 0.717,
       "eligible": true
     },
     {
@@ -328,6 +311,23 @@
       "eligible": true
     },
     {
+      "ticker": "MSI",
+      "name": "Motorola Solutions",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 523.27,
+      "change_1d_pct": 0.98,
+      "ret_3m": 21.32,
+      "rel_strength_spy": 27.28,
+      "vol_20d": 20.0,
+      "rsi_14": 64.32,
+      "trend_r2": 0.626,
+      "news_sentiment": -0.048,
+      "news_veto": false,
+      "alpha_score": 0.713,
+      "eligible": true
+    },
+    {
       "ticker": "CME",
       "name": "CME Group",
       "sector": "Financials",
@@ -339,7 +339,7 @@
       "vol_20d": 17.85,
       "rsi_14": 51.4,
       "trend_r2": 0.765,
-      "news_sentiment": 0.056,
+      "news_sentiment": 0.06,
       "news_veto": false,
       "alpha_score": 0.712,
       "eligible": true
@@ -349,16 +349,16 @@
       "name": "Walt Disney Company (The)",
       "sector": "Communication Services",
       "region": "US",
-      "price_eur": 120.89,
+      "price_eur": 120.88,
       "change_1d_pct": 2.18,
       "ret_3m": 24.84,
       "rel_strength_spy": 30.8,
       "vol_20d": 22.79,
       "rsi_14": 60.18,
       "trend_r2": 0.763,
-      "news_sentiment": -0.191,
+      "news_sentiment": -0.226,
       "news_veto": false,
-      "alpha_score": 0.704,
+      "alpha_score": 0.7,
       "eligible": true
     },
     {
@@ -373,7 +373,7 @@
       "vol_20d": 18.89,
       "rsi_14": 48.76,
       "trend_r2": 0.753,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.018,
       "news_veto": false,
       "alpha_score": 0.696,
       "eligible": true
@@ -390,7 +390,7 @@
       "vol_20d": 23.08,
       "rsi_14": 54.23,
       "trend_r2": 0.68,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.018,
       "news_veto": false,
       "alpha_score": 0.695,
       "eligible": true
@@ -424,7 +424,7 @@
       "vol_20d": 14.52,
       "rsi_14": 56.82,
       "trend_r2": 0.801,
-      "news_sentiment": 0.056,
+      "news_sentiment": 0.06,
       "news_veto": false,
       "alpha_score": 0.69,
       "eligible": true
@@ -441,7 +441,7 @@
       "vol_20d": 18.44,
       "rsi_14": 52.72,
       "trend_r2": 0.653,
-      "news_sentiment": 0.056,
+      "news_sentiment": 0.06,
       "news_veto": false,
       "alpha_score": 0.69,
       "eligible": true
@@ -475,7 +475,7 @@
       "vol_20d": 18.6,
       "rsi_14": 55.83,
       "trend_r2": 0.662,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.018,
       "news_veto": false,
       "alpha_score": 0.685,
       "eligible": true
@@ -532,23 +532,6 @@
       "eligible": true
     },
     {
-      "ticker": "NDAQ",
-      "name": "Nasdaq, Inc.",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 105.2,
-      "change_1d_pct": 1.64,
-      "ret_3m": 18.89,
-      "rel_strength_spy": 24.85,
-      "vol_20d": 24.47,
-      "rsi_14": 58.7,
-      "trend_r2": 0.618,
-      "news_sentiment": 0.204,
-      "news_veto": false,
-      "alpha_score": 0.672,
-      "eligible": true
-    },
-    {
       "ticker": "REGN",
       "name": "Regeneron Pharmaceuticals",
       "sector": "Health Care",
@@ -578,6 +561,23 @@
       "rsi_14": 53.62,
       "trend_r2": 0.847,
       "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.665,
+      "eligible": true
+    },
+    {
+      "ticker": "NDAQ",
+      "name": "Nasdaq, Inc.",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 105.2,
+      "change_1d_pct": 1.64,
+      "ret_3m": 18.89,
+      "rel_strength_spy": 24.85,
+      "vol_20d": 24.47,
+      "rsi_14": 58.7,
+      "trend_r2": 0.618,
+      "news_sentiment": 0.138,
       "news_veto": false,
       "alpha_score": 0.665,
       "eligible": true
@@ -713,7 +713,7 @@
       "vol_20d": 29.92,
       "rsi_14": 50.01,
       "trend_r2": 0.653,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.018,
       "news_veto": false,
       "alpha_score": 0.652,
       "eligible": true
@@ -804,23 +804,6 @@
       "eligible": true
     },
     {
-      "ticker": "CAP.PA",
-      "name": "Capgemini SE",
-      "sector": "Information Technology",
-      "region": "Europe",
-      "price_eur": 127.9,
-      "change_1d_pct": 3.81,
-      "ret_3m": 20.32,
-      "rel_strength_spy": 26.28,
-      "vol_20d": 32.84,
-      "rsi_14": 57.41,
-      "trend_r2": 0.657,
-      "news_sentiment": -0.021,
-      "news_veto": false,
-      "alpha_score": 0.64,
-      "eligible": true
-    },
-    {
       "ticker": "WAT",
       "name": "Waters Corporation",
       "sector": "Health Care",
@@ -838,6 +821,23 @@
       "eligible": true
     },
     {
+      "ticker": "CAP.PA",
+      "name": "Capgemini SE",
+      "sector": "Information Technology",
+      "region": "Europe",
+      "price_eur": 127.9,
+      "change_1d_pct": 3.81,
+      "ret_3m": 20.32,
+      "rel_strength_spy": 26.28,
+      "vol_20d": 32.84,
+      "rsi_14": 57.41,
+      "trend_r2": 0.657,
+      "news_sentiment": -0.048,
+      "news_veto": false,
+      "alpha_score": 0.636,
+      "eligible": true
+    },
+    {
       "ticker": "MRSH",
       "name": "Marsh McLennan",
       "sector": "Financials",
@@ -849,26 +849,9 @@
       "vol_20d": 20.45,
       "rsi_14": 49.13,
       "trend_r2": 0.536,
-      "news_sentiment": 0.056,
+      "news_sentiment": 0.06,
       "news_veto": false,
       "alpha_score": 0.636,
-      "eligible": true
-    },
-    {
-      "ticker": "BILL",
-      "name": "Bill Holdings",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 57.68,
-      "change_1d_pct": -0.47,
-      "ret_3m": 30.79,
-      "rel_strength_spy": 36.75,
-      "vol_20d": 15.56,
-      "rsi_14": 62.51,
-      "trend_r2": 0.556,
-      "news_sentiment": -0.021,
-      "news_veto": false,
-      "alpha_score": 0.635,
       "eligible": true
     },
     {
@@ -883,9 +866,26 @@
       "vol_20d": 35.26,
       "rsi_14": 52.44,
       "trend_r2": 0.709,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.018,
       "news_veto": false,
       "alpha_score": 0.635,
+      "eligible": true
+    },
+    {
+      "ticker": "BILL",
+      "name": "Bill Holdings",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 57.68,
+      "change_1d_pct": -0.47,
+      "ret_3m": 30.79,
+      "rel_strength_spy": 36.75,
+      "vol_20d": 15.56,
+      "rsi_14": 62.51,
+      "trend_r2": 0.556,
+      "news_sentiment": -0.048,
+      "news_veto": false,
+      "alpha_score": 0.631,
       "eligible": true
     },
     {
@@ -951,9 +951,9 @@
       "vol_20d": 26.59,
       "rsi_14": 58.12,
       "trend_r2": 0.822,
-      "news_sentiment": -0.021,
+      "news_sentiment": -0.048,
       "news_veto": false,
-      "alpha_score": 0.624,
+      "alpha_score": 0.62,
       "eligible": true
     },
     {
@@ -985,9 +985,9 @@
       "vol_20d": 22.6,
       "rsi_14": 49.07,
       "trend_r2": 0.611,
-      "news_sentiment": -0.021,
+      "news_sentiment": -0.048,
       "news_veto": false,
-      "alpha_score": 0.615,
+      "alpha_score": 0.611,
       "eligible": true
     },
     {
@@ -1019,7 +1019,7 @@
       "vol_20d": 28.2,
       "rsi_14": 62.77,
       "trend_r2": 0.596,
-      "news_sentiment": 0.056,
+      "news_sentiment": 0.06,
       "news_veto": false,
       "alpha_score": 0.605,
       "eligible": true
@@ -1070,7 +1070,7 @@
       "vol_20d": 26.88,
       "rsi_14": 51.73,
       "trend_r2": 0.393,
-      "news_sentiment": 0.056,
+      "news_sentiment": 0.06,
       "news_veto": false,
       "alpha_score": 0.598,
       "eligible": true

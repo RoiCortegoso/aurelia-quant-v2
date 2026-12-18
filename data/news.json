@@ -1,18 +1,18 @@
 {
-  "last_updated": "2026-12-18T11:01:01Z",
-  "overall_sentiment": -0.02,
+  "last_updated": "2026-12-18T11:11:03Z",
+  "overall_sentiment": -0.018,
   "overall_sentiment_label": "Neutral",
-  "sources_checked": 17,
+  "sources_checked": 21,
   "sources_total": 22,
-  "total_headlines_scanned": 188,
+  "total_headlines_scanned": 228,
   "macro_shock_active": true,
-  "macro_shock_count": 2,
+  "macro_shock_count": 3,
   "breaking_alerts": [
     {
       "title": "Leidos stock price target raised to $145 by BofA on earnings beat",
       "source": "Investing.com Global",
       "topic": "Empresas / Resultados",
-      "published": "2026-12-18T11:01:01Z",
+      "published": "2026-12-18T11:11:03Z",
       "age_minutes": 0,
       "sentiment_score": 0.764,
       "sentiment_label": "Positivo",
@@ -27,7 +27,7 @@
       "source": "Google News Macro & Geopolítica (24h)",
       "topic": "Macro / Fed / BCE",
       "published": "2026-12-18T10:02:40Z",
-      "age_minutes": 58,
+      "age_minutes": 68,
       "sentiment_score": -0.65,
       "sentiment_label": "Negativo",
       "matched_tickers": [
@@ -36,11 +36,24 @@
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbTBxRUFSWFlqWlZkTHlEOXZIQ3hyN05PN19Fbi10RVV1QXpKRjUyVkpZYXpKbTR1SXhETWhpUHdBdFRWOWtjNFIyMl9GRHZId0x5emZubWRxWFZBczV1ekxDbVFETzJQOUY1dEczamI4X1l3R0YyWjhCcXl5aXRUYS13RUJCRm55bzdSRw?oc=5"
     },
     {
+      "title": "If a Recession Hits in 2027, History Says Patient Investors Have a Major Advantage - Nasdaq",
+      "source": "Google News Wall Street (24h)",
+      "topic": "Macro / Fed / BCE",
+      "published": "2026-12-18T09:50:00Z",
+      "age_minutes": 81,
+      "sentiment_score": -0.7,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "NDAQ"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTy1tbV9sRk95X1p4RzZINy1qeUZTUVUxSkJJNUIzZDhPWjN1ejlpckxGWHpJeEdJVWJEdWNtY1ZpRFA3UnJtZzh0M1ZYNVhnUDNKSmRlYmhUMUZ2Mk1KSWhSdlhlbEVxUHdiRkdpME4wWHZZZEcxc0tNcHJ3dFBiWEd6MklTY0N3Rk16c1JBUU1SVF9XVnBzVVRwZ25fNTd3NGpxWnU4TUluQQ?oc=5"
+    },
+    {
       "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
       "source": "BBC Business",
       "topic": "Cripto",
       "published": "2026-12-18T07:48:21Z",
-      "age_minutes": 193,
+      "age_minutes": 203,
       "sentiment_score": -0.567,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
@@ -51,7 +64,7 @@
       "source": "Google News Bolsa España/Europa (24h)",
       "topic": "Macro / Fed / BCE",
       "published": "2026-12-18T07:44:40Z",
-      "age_minutes": 196,
+      "age_minutes": 206,
       "sentiment_score": -0.65,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
@@ -59,14 +72,158 @@
     }
   ],
   "vetoed_tickers": [
-    "NYT"
+    "NYT",
+    "NDAQ"
   ],
   "items": [
+    {
+      "title": "Morgan Stanley recorta el precio objetivo de Micron a 1.000 dólares por demanda mixta",
+      "source": "Investing.com España",
+      "topic": "Mercados",
+      "published": "2026-12-18T11:11:03Z",
+      "age_minutes": 0,
+      "link": "https://es.investing.com/news/analyst-ratings/morgan-stanley-recorta-el-precio-objetivo-de-micron-a-1000-dolares-por-demanda-mixta-93CH-3969928",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "impact": "NORMAL",
+      "catalysts": [],
+      "matched_tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "BofA eleva el precio objetivo de Micron a 1.100 dólares por el crecimiento de HBM impulsado por la IA",
+      "source": "Investing.com España",
+      "topic": "Mercados",
+      "published": "2026-12-18T11:11:03Z",
+      "age_minutes": 0,
+      "link": "https://es.investing.com/news/analyst-ratings/bofa-eleva-el-precio-objetivo-de-micron-a-1100-dolares-por-el-crecimiento-de-hbm-impulsado-por-la-ia-93CH-3969925",
+      "sentiment_score": 0.267,
+      "sentiment_label": "Positivo",
+      "impact": "NORMAL",
+      "catalysts": [],
+      "matched_tickers": []
+    },
+    {
+      "title": "BofA eleva el precio objetivo de AppLovin a 455 dólares por el acuerdo con Criteo",
+      "source": "Investing.com España",
+      "topic": "Mercados",
+      "published": "2026-12-18T11:11:03Z",
+      "age_minutes": 0,
+      "link": "https://es.investing.com/news/analyst-ratings/bofa-eleva-el-precio-objetivo-de-applovin-a-455-dolares-por-el-acuerdo-con-criteo-93CH-3969923",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "impact": "NORMAL",
+      "catalysts": [],
+      "matched_tickers": [
+        "APP"
+      ]
+    },
+    {
+      "title": "BofA Securities recorta el precio objetivo de XPO a 227 dólares",
+      "source": "Investing.com España",
+      "topic": "Mercados",
+      "published": "2026-12-18T11:11:03Z",
+      "age_minutes": 0,
+      "link": "https://es.investing.com/news/analyst-ratings/bofa-securities-recorta-el-precio-objetivo-de-xpo-a-227-dolares-93CH-3969921",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "impact": "NORMAL",
+      "catalysts": [],
+      "matched_tickers": []
+    },
+    {
+      "title": "El banco central de Rusia mantiene los tipos de interés en el 14%",
+      "source": "Investing.com España",
+      "topic": "Macro / Fed / BCE",
+      "published": "2026-12-18T11:11:03Z",
+      "age_minutes": 0,
+      "link": "https://es.investing.com/news/economic-indicators/el-banco-central-de-rusia-mantiene-los-tipos-de-interes-en-el-14-93CH-3969919",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "impact": "NORMAL",
+      "catalysts": [],
+      "matched_tickers": []
+    },
+    {
+      "title": "Morgan Stanley eleva el precio objetivo de CarMax a 56 dólares por mejoras internas",
+      "source": "Investing.com España",
+      "topic": "Mercados",
+      "published": "2026-12-18T11:11:03Z",
+      "age_minutes": 0,
+      "link": "https://es.investing.com/news/analyst-ratings/morgan-stanley-eleva-el-precio-objetivo-de-carmax-a-56-dolares-por-mejoras-internas-93CH-3969918",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "impact": "NORMAL",
+      "catalysts": [],
+      "matched_tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "Precio objetivo de CarMax elevado a 70 dólares por BofA tras sólidos resultados",
+      "source": "Investing.com España",
+      "topic": "Empresas / Resultados",
+      "published": "2026-12-18T11:11:03Z",
+      "age_minutes": 0,
+      "link": "https://es.investing.com/news/analyst-ratings/precio-objetivo-de-carmax-elevado-a-70-dolares-por-bofa-tras-solidos-resultados-93CH-3969917",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "impact": "NORMAL",
+      "catalysts": [],
+      "matched_tickers": []
+    },
+    {
+      "title": "BofA recorta el precio objetivo de Lennar a 48 dólares por márgenes débiles",
+      "source": "Investing.com España",
+      "topic": "Mercados",
+      "published": "2026-12-18T11:11:03Z",
+      "age_minutes": 0,
+      "link": "https://es.investing.com/news/analyst-ratings/bofa-recorta-el-precio-objetivo-de-lennar-a-48-dolares-por-margenes-debiles-93CH-3969916",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "impact": "NORMAL",
+      "catalysts": [],
+      "matched_tickers": [
+        "LEN"
+      ]
+    },
+    {
+      "title": "BofA sube el precio objetivo de Leidos a 145 dólares tras superar las estimaciones de BPA",
+      "source": "Investing.com España",
+      "topic": "Mercados",
+      "published": "2026-12-18T11:11:03Z",
+      "age_minutes": 0,
+      "link": "https://es.investing.com/news/analyst-ratings/bofa-sube-el-precio-objetivo-de-leidos-a-145-dolares-tras-superar-las-estimaciones-de-bpa-93CH-3969915",
+      "sentiment_score": 0.3,
+      "sentiment_label": "Positivo",
+      "impact": "HIGH",
+      "catalysts": [],
+      "matched_tickers": [
+        "LDOS"
+      ]
+    },
+    {
+      "title": "Morgan Stanley eleva el precio objetivo de FactSet a 353 dólares por el crecimiento del ASV",
+      "source": "Investing.com España",
+      "topic": "Mercados",
+      "published": "2026-12-18T11:11:03Z",
+      "age_minutes": 0,
+      "link": "https://es.investing.com/news/analyst-ratings/morgan-stanley-eleva-el-precio-objetivo-de-factset-a-353-dolares-por-el-crecimiento-del-asv-93CH-3969910",
+      "sentiment_score": 0.267,
+      "sentiment_label": "Positivo",
+      "impact": "NORMAL",
+      "catalysts": [],
+      "matched_tickers": [
+        "FDS",
+        "MS"
+      ]
+    },
     {
       "title": "Bank of England’s Mann favours early rate hikes to see off inflation risks",
       "source": "Investing.com Global",
       "topic": "Macro / Fed / BCE",
-      "published": "2026-12-18T11:01:01Z",
+      "published": "2026-12-18T11:11:03Z",
       "age_minutes": 0,
       "link": "https://www.investing.com/news/economy-news/bank-of-englands-mann-favours-early-rate-hikes-to-see-off-inflation-risks-5094662",
       "sentiment_score": -0.233,
@@ -79,7 +236,7 @@
       "title": "ECB policymakers put further rate hike on the table",
       "source": "Investing.com Global",
       "topic": "Macro / Fed / BCE",
-      "published": "2026-12-18T11:01:01Z",
+      "published": "2026-12-18T11:11:03Z",
       "age_minutes": 0,
       "link": "https://www.investing.com/news/economy-news/ecb-policymakers-put-further-rate-hike-on-the-table-5094708",
       "sentiment_score": 0.0,
@@ -92,7 +249,7 @@
       "title": "Russia’s central bank holds rate at 14% as inflation tops target",
       "source": "Investing.com Global",
       "topic": "Macro / Fed / BCE",
-      "published": "2026-12-18T11:01:01Z",
+      "published": "2026-12-18T11:11:03Z",
       "age_minutes": 0,
       "link": "https://www.investing.com/news/economic-indicators/russias-central-bank-holds-rate-at-14-as-inflation-tops-target-93CH-5094703",
       "sentiment_score": -0.233,
@@ -107,7 +264,7 @@
       "title": "BofA raises Micron stock price target to $1,100 on AI-driven HBM growth",
       "source": "Investing.com Global",
       "topic": "Mercados",
-      "published": "2026-12-18T11:01:01Z",
+      "published": "2026-12-18T11:11:03Z",
       "age_minutes": 0,
       "link": "https://www.investing.com/news/analyst-ratings/bofa-raises-micron-stock-price-target-to-1100-on-aidriven-hbm-growth-93CH-5094700",
       "sentiment_score": 0.267,
@@ -122,7 +279,7 @@
       "title": "General Mills stock price target cut to $34 by BofA on inflation, sales decline",
       "source": "Investing.com Global",
       "topic": "Macro / Fed / BCE",
-      "published": "2026-12-18T11:01:01Z",
+      "published": "2026-12-18T11:11:03Z",
       "age_minutes": 0,
       "link": "https://www.investing.com/news/analyst-ratings/general-mills-stock-price-target-cut-to-34-by-bofa-on-inflation-sales-decline-93CH-5094701",
       "sentiment_score": -0.375,
@@ -138,7 +295,7 @@
       "title": "Micron stock price target cut to $1,000 by Morgan Stanley on mixed demand",
       "source": "Investing.com Global",
       "topic": "Mercados",
-      "published": "2026-12-18T11:01:01Z",
+      "published": "2026-12-18T11:11:03Z",
       "age_minutes": 0,
       "link": "https://www.investing.com/news/analyst-ratings/micron-stock-price-target-cut-to-1000-by-morgan-stanley-on-mixed-demand-93CH-5094702",
       "sentiment_score": 0.0,
@@ -154,7 +311,7 @@
       "title": "AppLovin stock price target raised to $455 by BofA on Criteo deal",
       "source": "Investing.com Global",
       "topic": "Mercados",
-      "published": "2026-12-18T11:01:01Z",
+      "published": "2026-12-18T11:11:03Z",
       "age_minutes": 0,
       "link": "https://www.investing.com/news/analyst-ratings/applovin-stock-price-target-raised-to-455-by-bofa-on-criteo-deal-93CH-5094698",
       "sentiment_score": 0.0,
@@ -170,7 +327,7 @@
       "title": "CarMax stock price target raised to $70 by BofA on strong quarterly results",
       "source": "Investing.com Global",
       "topic": "Empresas / Resultados",
-      "published": "2026-12-18T11:01:01Z",
+      "published": "2026-12-18T11:11:03Z",
       "age_minutes": 0,
       "link": "https://www.investing.com/news/analyst-ratings/carmax-stock-price-target-raised-to-70-by-bofa-on-strong-quarterly-results-93CH-5094699",
       "sentiment_score": 0.267,
@@ -185,7 +342,7 @@
       "title": "Leidos stock price target raised to $145 by BofA on earnings beat",
       "source": "Investing.com Global",
       "topic": "Empresas / Resultados",
-      "published": "2026-12-18T11:01:01Z",
+      "published": "2026-12-18T11:11:03Z",
       "age_minutes": 0,
       "link": "https://www.investing.com/news/analyst-ratings/leidos-stock-price-target-raised-to-145-by-bofa-on-earnings-beat-93CH-5094696",
       "sentiment_score": 0.764,
@@ -203,7 +360,7 @@
       "title": "BofA Securities price target lowered on XPO stock to $227 on softer volume outlook",
       "source": "Investing.com Global",
       "topic": "Mercados",
-      "published": "2026-12-18T11:01:01Z",
+      "published": "2026-12-18T11:11:03Z",
       "age_minutes": 0,
       "link": "https://www.investing.com/news/analyst-ratings/bofa-securities-price-target-lowered-on-xpo-stock-to-227-on-softer-volume-outlook-93CH-5094697",
       "sentiment_score": 0.0,
@@ -215,155 +372,27 @@
       ]
     },
     {
-      "title": "Morgan Stanley recorta el precio objetivo de Micron a 1.000 dólares por demanda mixta",
-      "source": "Investing.com España",
-      "topic": "Mercados",
-      "published": "2026-12-18T11:01:01Z",
-      "age_minutes": 0,
-      "link": "https://es.investing.com/news/analyst-ratings/morgan-stanley-recorta-el-precio-objetivo-de-micron-a-1000-dolares-por-demanda-mixta-93CH-3969928",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "impact": "NORMAL",
-      "catalysts": [],
-      "matched_tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "BofA eleva el precio objetivo de Micron a 1.100 dólares por el crecimiento de HBM impulsado por la IA",
-      "source": "Investing.com España",
-      "topic": "Mercados",
-      "published": "2026-12-18T11:01:01Z",
-      "age_minutes": 0,
-      "link": "https://es.investing.com/news/analyst-ratings/bofa-eleva-el-precio-objetivo-de-micron-a-1100-dolares-por-el-crecimiento-de-hbm-impulsado-por-la-ia-93CH-3969925",
-      "sentiment_score": 0.267,
-      "sentiment_label": "Positivo",
-      "impact": "NORMAL",
-      "catalysts": [],
-      "matched_tickers": []
-    },
-    {
-      "title": "BofA eleva el precio objetivo de AppLovin a 455 dólares por el acuerdo con Criteo",
-      "source": "Investing.com España",
-      "topic": "Mercados",
-      "published": "2026-12-18T11:01:01Z",
-      "age_minutes": 0,
-      "link": "https://es.investing.com/news/analyst-ratings/bofa-eleva-el-precio-objetivo-de-applovin-a-455-dolares-por-el-acuerdo-con-criteo-93CH-3969923",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "impact": "NORMAL",
-      "catalysts": [],
-      "matched_tickers": [
-        "APP"
-      ]
-    },
-    {
-      "title": "BofA Securities recorta el precio objetivo de XPO a 227 dólares",
-      "source": "Investing.com España",
-      "topic": "Mercados",
-      "published": "2026-12-18T11:01:01Z",
-      "age_minutes": 0,
-      "link": "https://es.investing.com/news/analyst-ratings/bofa-securities-recorta-el-precio-objetivo-de-xpo-a-227-dolares-93CH-3969921",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "impact": "NORMAL",
-      "catalysts": [],
-      "matched_tickers": []
-    },
-    {
-      "title": "El banco central de Rusia mantiene los tipos de interés en el 14%",
-      "source": "Investing.com España",
-      "topic": "Macro / Fed / BCE",
-      "published": "2026-12-18T11:01:01Z",
-      "age_minutes": 0,
-      "link": "https://es.investing.com/news/economic-indicators/el-banco-central-de-rusia-mantiene-los-tipos-de-interes-en-el-14-93CH-3969919",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "impact": "NORMAL",
-      "catalysts": [],
-      "matched_tickers": []
-    },
-    {
-      "title": "Morgan Stanley eleva el precio objetivo de CarMax a 56 dólares por mejoras internas",
-      "source": "Investing.com España",
-      "topic": "Mercados",
-      "published": "2026-12-18T11:01:01Z",
-      "age_minutes": 0,
-      "link": "https://es.investing.com/news/analyst-ratings/morgan-stanley-eleva-el-precio-objetivo-de-carmax-a-56-dolares-por-mejoras-internas-93CH-3969918",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "impact": "NORMAL",
-      "catalysts": [],
-      "matched_tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "Precio objetivo de CarMax elevado a 70 dólares por BofA tras sólidos resultados",
-      "source": "Investing.com España",
-      "topic": "Empresas / Resultados",
-      "published": "2026-12-18T11:01:01Z",
-      "age_minutes": 0,
-      "link": "https://es.investing.com/news/analyst-ratings/precio-objetivo-de-carmax-elevado-a-70-dolares-por-bofa-tras-solidos-resultados-93CH-3969917",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "impact": "NORMAL",
-      "catalysts": [],
-      "matched_tickers": []
-    },
-    {
-      "title": "BofA recorta el precio objetivo de Lennar a 48 dólares por márgenes débiles",
-      "source": "Investing.com España",
-      "topic": "Mercados",
-      "published": "2026-12-18T11:01:01Z",
-      "age_minutes": 0,
-      "link": "https://es.investing.com/news/analyst-ratings/bofa-recorta-el-precio-objetivo-de-lennar-a-48-dolares-por-margenes-debiles-93CH-3969916",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "impact": "NORMAL",
-      "catalysts": [],
-      "matched_tickers": [
-        "LEN"
-      ]
-    },
-    {
-      "title": "BofA sube el precio objetivo de Leidos a 145 dólares tras superar las estimaciones de BPA",
-      "source": "Investing.com España",
-      "topic": "Mercados",
-      "published": "2026-12-18T11:01:01Z",
-      "age_minutes": 0,
-      "link": "https://es.investing.com/news/analyst-ratings/bofa-sube-el-precio-objetivo-de-leidos-a-145-dolares-tras-superar-las-estimaciones-de-bpa-93CH-3969915",
-      "sentiment_score": 0.3,
+      "title": "OKX credits regulated derivatives for its European volume surge",
+      "source": "Cointelegraph 24/7",
+      "topic": "Cripto",
+      "published": "2026-12-18T11:03:17Z",
+      "age_minutes": 8,
+      "link": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "sentiment_score": 0.367,
       "sentiment_label": "Positivo",
       "impact": "HIGH",
       "catalysts": [],
       "matched_tickers": [
-        "LDOS"
+        "COIN"
       ]
     },
     {
-      "title": "Morgan Stanley eleva el precio objetivo de FactSet a 353 dólares por el crecimiento del ASV",
-      "source": "Investing.com España",
-      "topic": "Mercados",
-      "published": "2026-12-18T11:01:01Z",
-      "age_minutes": 0,
-      "link": "https://es.investing.com/news/analyst-ratings/morgan-stanley-eleva-el-precio-objetivo-de-factset-a-353-dolares-por-el-crecimiento-del-asv-93CH-3969910",
-      "sentiment_score": 0.267,
-      "sentiment_label": "Positivo",
-      "impact": "NORMAL",
-      "catalysts": [],
-      "matched_tickers": [
-        "FDS",
-        "MS"
-      ]
-    },
-    {
-      "title": "Doximity and Wolters Kluwer Expand Partnership to Bring Trusted Medical Research into Ask Answers and Extend UpToDate to All Users - Business Wire",
+      "title": "Doximity and Wolters Kluwer Expand Partnership to Bring Trusted Medical Research into Ask Answers and Extend UpToDate to All Users - Rutland Herald",
       "source": "Breaking WKL.AS",
       "topic": "Empresas / Resultados",
-      "published": "2026-12-18T11:00:00Z",
-      "age_minutes": 1,
-      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQdGVUbDgtTEtRVmw4dExlWWJQaThMWFJUR0xxTEc2dHZ2ZFBIaW4tWHdDSEU1M2Z0dElhaU5xd2VUSTYyUE9IMkhpX2FOa1VHcGQ2N29rZ3RSN2dpbk5fejF2eHJwd3hUQWYxdFZNUEx2TFFSZXc3YmxpbVpKMGx0NWh1WWg2bk5keGt2Rkptd1AyNkpxUEkzRWs0b0lIcGwzOHpWSWtxa29KZnhhREFkQjdTdk5DYXZqMWNHWS0zM0YzUHQ1cjREZzRrZGp2M2hRc0tfU1dIa1VvaVZJVUNmUHNDRXdNZGZBWmJCaHUzLVRNdEZqY2dEZkYxd1ZBdUlBS25ISzlENnBEbXZ0bWNzaHZyYk9rZw?oc=5",
+      "published": "2026-12-18T11:01:01Z",
+      "age_minutes": 10,
+      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNc1puTlZ4akdmbDZacDVxdFNuVG9BZEJfZ0FtQWZIRnoyRElzcUhTUlFyODhGS05JWVdjNjl0eHh4dmlpVldkUTFrb2ZPNHFXaVcwTHFpMTk2YXFzMHgzLTlRVzNHMDlDNnI5WVJQYVpIQWVQc1NqbXJxQkVVN1puYmtudlB1NW0ybWNCNlNOVEl1UTRMSER1Y2tGUzdxZHAza1ZaRDhBUjBKQjhCQzAtekcwRmp4dTVsZU9qMVljaHozd0IzU1VHY0pNZUZMaVo0cERKZ1dTVnRqUV9WUnJaQ1pIbXljNTZwNFRBaXloMVgydk9lREs0RXhKUWthbmlvT01iM3doZ0tHY0FiZ09CX05XN3hrWHc3ZjZ4NG5LS2k?oc=5",
       "sentiment_score": 0.35,
       "sentiment_label": "Positivo",
       "impact": "HIGH",
@@ -374,11 +403,37 @@
       ]
     },
     {
+      "title": "El Banco de España aligera la previsión de inflación para 2027 hasta el 3,2%",
+      "source": "Cinco Días",
+      "topic": "Macro / Fed / BCE",
+      "published": "2026-12-18T11:00:22Z",
+      "age_minutes": 11,
+      "link": "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "impact": "NORMAL",
+      "catalysts": [],
+      "matched_tickers": []
+    },
+    {
+      "title": "The Fed’s Dot Plot Muddles the Message on Inflation - Bloomberg",
+      "source": "Google News Macro & Geopolítica (24h)",
+      "topic": "Macro / Fed / BCE",
+      "published": "2026-12-18T11:00:12Z",
+      "age_minutes": 11,
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN2hsYWVKSEdGOW9xMjg2Wm9jQWVncEw1X21pcUVkU0NmU3VtZGdPQkRoOHVsWUEwckhpMjFQcWFnbkFvT2dsdU41M2RRZjdjRzF3ZkNoeHpLOGgxWWxXcUNFb1BReS1DTzhTM3F6VHNXNTVRelRhRnJXSnZ1S2trbTQ0Ym5IN3hOUHZMRnBZbjAzR0p1b24wTW1CMFVXX1JyanRSTmJvYVFyNEtDV2ZGcTJSVQ?oc=5",
+      "sentiment_score": -0.35,
+      "sentiment_label": "Negativo",
+      "impact": "HIGH",
+      "catalysts": [],
+      "matched_tickers": []
+    },
+    {
       "title": "Flood of console sales for GTA 6 drives up UK retail activity",
       "source": "BBC Business",
       "topic": "Macro / Fed / BCE",
       "published": "2026-12-18T10:28:56Z",
-      "age_minutes": 32,
+      "age_minutes": 42,
       "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
       "sentiment_score": 0.3,
       "sentiment_label": "Positivo",
@@ -387,11 +442,26 @@
       "matched_tickers": []
     },
     {
+      "title": "2 Unstoppable Growth Stocks to Buy in December's Market Sell-Off - Nasdaq",
+      "source": "Google News Wall Street (24h)",
+      "topic": "Mercados",
+      "published": "2026-12-18T10:22:00Z",
+      "age_minutes": 49,
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUl95TlplZ0pyd1g2aWZPZ1MtQkF0ZkdsN3FFMUxERDZQcHN2RlZ6Z1g4SGNlTklhVWRBQk1fZ25xUldwTHROSkFpT3NvWFdXRFpNckpiQUR6UWdYQWUzVzM2QlFjYjBSUHNpUXpob2FPRXNySHlJWlVyYmJJNVR4dnBfek1McGRtQTBoNVd3?oc=5",
+      "sentiment_score": -0.125,
+      "sentiment_label": "Neutral",
+      "impact": "NORMAL",
+      "catalysts": [],
+      "matched_tickers": [
+        "NDAQ"
+      ]
+    },
+    {
       "title": "The ‘leading indicator of leading indicators’ is flashing warning signs for profit growth next year",
       "source": "MarketWatch Top Stories",
       "topic": "Geopolítica",
       "published": "2026-12-18T10:16:00Z",
-      "age_minutes": 45,
+      "age_minutes": 55,
       "link": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories",
       "sentiment_score": 0.083,
       "sentiment_label": "Neutral",
@@ -404,7 +474,7 @@
       "source": "MarketWatch Top Stories",
       "topic": "Geopolítica",
       "published": "2026-12-18T10:14:00Z",
-      "age_minutes": 47,
+      "age_minutes": 57,
       "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
       "sentiment_score": -0.3,
       "sentiment_label": "Negativo",
@@ -417,7 +487,7 @@
       "source": "Cinco Días",
       "topic": "Mercados",
       "published": "2026-12-18T10:13:02Z",
-      "age_minutes": 48,
+      "age_minutes": 58,
       "link": "https://cincodias.elpais.com/mercados-financieros/caracter-independiente/2026-12-18/estamos-constructivos.html",
       "sentiment_score": -0.333,
       "sentiment_label": "Negativo",
@@ -426,11 +496,26 @@
       "matched_tickers": []
     },
     {
+      "title": "Iberdrola doubles its capacity in Greece to 847 MW - Energy Global",
+      "source": "Breaking IBE.MC",
+      "topic": "Energía / Materias",
+      "published": "2026-12-18T10:12:04Z",
+      "age_minutes": 59,
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPME5vU3Z1eFVrbU5YWTdJMlRxNDRjM3dsWkpMNFdsbWs4Z1FkRGJpbG05T2Q2OWhPazU0RVphcnFCa3RLaDZoYVRFN2VLbzFmQm5tZVdnVWcxbFhYbWJDRVlOTGtHaEo0S2tRWkxGTjV2eUtuUUJKYkNjNlZ3dy15SWg3X1dOdDJ6Sy1TRXh0Z2VYY0NiLVpLRFZR?oc=5",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "impact": "NORMAL",
+      "catalysts": [],
+      "matched_tickers": [
+        "IBE.MC"
+      ]
+    },
+    {
       "title": "What Procter & Gamble (PG) Holders Bought Into - Simply Wall St",
       "source": "Breaking PG",
       "topic": "Empresas / Resultados",
       "published": "2026-12-18T10:11:25Z",
-      "age_minutes": 50,
+      "age_minutes": 60,
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUlUweHAzcjlsS25EMnk4cVAzWk9wSUZpSWFlTGZZdXZwVDIxcllUNlU5Qk0tWEJIOF9meFVtUkxBandTLXROcEkzbHV1aHFUZ21IVFVLcWduTUZYMFBPZ1Bxb0hMZGl6MGlpSm03VEdQRnlLQzRxekRNZnNzT3B0LTVQemZiREwySUlaNDhLWTltNUFLd1dPdTUtaGxDSWRQUms0aW1VMll2UXdsSUtXZ0Fn0gG3AUFVX3lxTFBiaUZoYnZiMXBhSHkxX1dFaG5wdEkyMFRvek5aRkRPVUdBNjVhTHRJelJac3ZfcXFuVnJYQlhjeGFnQkdjUXpyc3Q1Uk9CR3VJemtfTDg4bXhxYjVESGFxc0pKZk5nVUcydkR6b2xHcUx0OVhicFVidThwRlhGVVduWG1WU0J3Z1RIYVhYbjBqbHpIeDc0c0JESzFRc1RBZXFWVHpOclhqZjJ3M0I2QzJkRzNCN0RDbw?oc=5",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -445,7 +530,7 @@
       "source": "Google News Macro & Geopolítica (24h)",
       "topic": "Macro / Fed / BCE",
       "published": "2026-12-18T10:02:40Z",
-      "age_minutes": 58,
+      "age_minutes": 68,
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbTBxRUFSWFlqWlZkTHlEOXZIQ3hyN05PN19Fbi10RVV1QXpKRjUyVkpZYXpKbTR1SXhETWhpUHdBdFRWOWtjNFIyMl9GRHZId0x5emZubWRxWFZBczV1ekxDbVFETzJQOUY1dEczamI4X1l3R0YyWjhCcXl5aXRUYS13RUJCRm55bzdSRw?oc=5",
       "sentiment_score": -0.65,
       "sentiment_label": "Negativo",
@@ -456,11 +541,26 @@
       ]
     },
     {
+      "title": "Stock Market Today: Dow, S&P 500 Futures Mixed After Howard Lutnick Faces Scrutiny at Nvidia Hearing — MU - Benzinga",
+      "source": "Google News Wall Street (24h)",
+      "topic": "Geopolítica",
+      "published": "2026-12-18T10:02:14Z",
+      "age_minutes": 69,
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNQnpfYWtsRkRXNjVncmFBWHNEZGFwYVBjc05KZjd0NXJyNGpBSE04ZGVDQmdiM01qdWdKdkVyalBrNV95ME5CMTVtWW5JRlE5T0w1MS1LYVRlaGFrRUhjamVxdERqYVBMbkFsYzVWVGp6Vk5XRVF1dFN1UVhWS1FjUkt0c3piMzRUSVN2Z2pydF8zMkI3bVZ3VVhWZ0VadzdhWWVmMWhoajlHOUs1d29raDhXYVZ2OTZsb0lEbC14RUNwRHNkYzVDaHctNjdXcmM2bTdZOFRfM0RJemVFQkowSE53YWNlRDJUYW9kMENDNXRZTWhjV3NuVVBxXzkzdzk3NDhPWg?oc=5",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "impact": "NORMAL",
+      "catalysts": [],
+      "matched_tickers": [
+        "NVDA"
+      ]
+    },
+    {
       "title": "ECB’s Moulin Says Rates Are Still Very Moderate Despite Hike - Bloomberg",
       "source": "Google News Macro & Geopolítica (24h)",
       "topic": "Macro / Fed / BCE",
       "published": "2026-12-18T10:00:00Z",
-      "age_minutes": 61,
+      "age_minutes": 71,
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNamROMU91UnE5bVZ0Q2NOS0ZKa3dHb3p4Q2lWclRqZld6UTB0a1ZqcVJnVnFDU3ZzTUl0LWdYTkZCY19aUTl5dVRpQnJSWm94cTdiMEZoeVZpWU1id0RIR0Y1UWhhejlhWWtodVZvcFJuVFZXdFhKaXN1OFN4cE50bXJyNnBIQWNvdmRya1ZiRHRMajBoQmxEUnRmcEJuekpWdkdfRUVrdjFZWW5KQU1HMw?oc=5",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -469,11 +569,26 @@
       "matched_tickers": []
     },
     {
+      "title": "US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Estimates and Bank of Japan Raises Rates: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance",
+      "source": "Google News Wall Street (24h)",
+      "topic": "Empresas / Resultados",
+      "published": "2026-12-18T09:59:39Z",
+      "age_minutes": 71,
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWEZyMm9kaHNocXg2Ym9vT1BxeFRSUVRnRHU1VDlZUS1GVHpRSEpTWl9QMUJsUmZCNGlNOFpSMzViRlFHU1ZnUEpzX01kLXNfR2JPeEpnWmM1bFpObkRDQ1hqUkNfenhJc1RHMXVJaWtlZjlKV2t0RHlvQUpXUnYwU2ZQZTB3MmVndzJKYkZtQW5MVUpOZWo4UkFxWC0?oc=5",
+      "sentiment_score": -0.4,
+      "sentiment_label": "Negativo",
+      "impact": "HIGH",
+      "catalysts": [],
+      "matched_tickers": [
+        "NDAQ"
+      ]
+    },
+    {
       "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
       "source": "Cointelegraph 24/7",
       "topic": "Cripto",
       "published": "2026-12-18T09:54:19Z",
-      "age_minutes": 67,
+      "age_minutes": 77,
       "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -482,11 +597,26 @@
       "matched_tickers": []
     },
     {
+      "title": "If a Recession Hits in 2027, History Says Patient Investors Have a Major Advantage - Nasdaq",
+      "source": "Google News Wall Street (24h)",
+      "topic": "Macro / Fed / BCE",
+      "published": "2026-12-18T09:50:00Z",
+      "age_minutes": 81,
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTy1tbV9sRk95X1p4RzZINy1qeUZTUVUxSkJJNUIzZDhPWjN1ejlpckxGWHpJeEdJVWJEdWNtY1ZpRFA3UnJtZzh0M1ZYNVhnUDNKSmRlYmhUMUZ2Mk1KSWhSdlhlbEVxUHdiRkdpME4wWHZZZEcxc0tNcHJ3dFBiWEd6MklTY0N3Rk16c1JBUU1SVF9XVnBzVVRwZ25fNTd3NGpxWnU4TUluQQ?oc=5",
+      "sentiment_score": -0.7,
+      "sentiment_label": "Negativo",
+      "impact": "CRITICAL",
+      "catalysts": [],
+      "matched_tickers": [
+        "NDAQ"
+      ]
+    },
+    {
       "title": "Los bancos centrales agitan los mercados y el Ibex recupera los 18.838 puntos - Economía 3",
       "source": "Google News Bolsa España/Europa (24h)",
       "topic": "Mercados",
       "published": "2026-12-18T09:47:01Z",
-      "age_minutes": 74,
+      "age_minutes": 84,
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZGdUV0F2eG9DYWZFS1JLZ0xjQTJSRnZZVEhqa3R1VVQteVV2eXViX0ZZcHVSX1p4T25QTFN5N2xfRmY2Qkt3RmhtSFhaVjItTnczZEs5ZmJkcmVpODFJMTZhQ19MTmNqZDEyZHpLUTBKamNZQ3dFbTQxc1dBei04OTl2cDN1bkVFeWduSmVsSkRjTDhiVm1pd280NmJaSUhnY2NtcWlidUswcGhvVDN0MjNPSTl0aGFhN0E?oc=5",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -495,11 +625,26 @@
       "matched_tickers": []
     },
     {
+      "title": "Iberdrola Acquires More than 400 MW of Wind Capacity in Greece - ESG Today",
+      "source": "Breaking IBE.MC",
+      "topic": "Empresas / Resultados",
+      "published": "2026-12-18T09:39:12Z",
+      "age_minutes": 92,
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTk9xMndZMTdpSjNPbld3QTR6NTFjTWZyZzhXVG1LeXNDRm9tVmRFbUY0MmhiWlpHZVRBRWRZZDJ0eUpGMUtuN0hXVFJoMGJoNXdncHBQa0NuZm1KQmlGVWdHSHBmVzFKYkdvMk9lYUFpQzVSZU5rTnFBd2NXVV9icGZXQkwyR1lwRlFVaU5pdGJfdw?oc=5",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "impact": "NORMAL",
+      "catalysts": [],
+      "matched_tickers": [
+        "IBE.MC"
+      ]
+    },
+    {
       "title": "An MSI GeForce RTX 5090 32G VENTUS 3X OC owner showed a burnt 12V-2x6 cable after a year of use. - GameGPU",
       "source": "Breaking MSI",
       "topic": "Empresas / Resultados",
       "published": "2026-12-18T09:38:00Z",
-      "age_minutes": 83,
+      "age_minutes": 93,
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYjUzaTBid3NzdzhMUDE3amlHamp4NFV2M1R3NmtPS0IzSmswN1JvWEJ2MFRJdUhvR0J4WElwUjFTemhweHFJZkcxOWZFUER5bkV3QldZbFNzd2JMX0ZtRF9VbTRFN0w5ZHlyQUVXbnF6d3ZERThGaEhVQzA3aEZNLTRlSjE0bVFRNlBwY3RtYnplUVpnVWtxTzBmTURKRnNrYzNpdkVfVHgxYUw1QkM3dGdPZ2VNanVlU2ZUSXprRjRZeHY2SWFkazdQbXFaMkdZ?oc=5",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -514,21 +659,8 @@
       "source": "Cinco Días",
       "topic": "Macro / Fed / BCE",
       "published": "2026-12-18T09:36:04Z",
-      "age_minutes": 85,
+      "age_minutes": 95,
       "link": "https://cincodias.elpais.com/companias/2026-12-18/sacyr-cierra-una-refinanciacion-de-1079-millones-para-el-ferrocarril-central-de-uruguy.html",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "impact": "NORMAL",
-      "catalysts": [],
-      "matched_tickers": []
-    },
-    {
-      "title": "Barcelona suspende la concesión de licencias para instalar centros de datos",
-      "source": "Cinco Días",
-      "topic": "Mercados",
-      "published": "2026-12-18T09:32:14Z",
-      "age_minutes": 89,
-      "link": "https://elpais.com/espana/catalunya/2026-12-18/barcelona-suspende-la-concesion-de-licencias-para-instalar-centros-de-datos.html",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "impact": "NORMAL",
@@ -540,7 +672,7 @@
       "source": "Google News Bolsa España/Europa (24h)",
       "topic": "Mercados",
       "published": "2026-12-18T09:30:00Z",
-      "age_minutes": 91,
+      "age_minutes": 101,
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQnRKRU1qQndZaXJGQkZmMHFiSzl1anBacWhxN0hMNzd6eG1SQWVxWlpPX01pcUFMVzFiN0ZZNlZpOHlHa0NzcXBJOEh0QjFkWmhaQTRLeUY4YzZ0Q1FNU1hpaDQ0ak9OOU42SEFpTzBxYUNhZ280WVRvdjRWNUs2WjUwWkNfT05fWGFTYnVrVVBOUGtmNUxkbVJMUUlUUGxxU2d1SHhYejE4Sk1POU0wMEJNYkloUmxrdnlWbVZkeU5pZDdoR0RhY1lIU21td1hOTlM0SjJINW5wd9IBpgFBVV95cUxQVVpTOEl2Y25JcGFQSnBxZlc3RHVRMDZWZDBSQXUtaGxHVUVxVV9WTjlYYkJURVBkU0lsbVFaS0Z3X0dvSWE2UGxyTFdhY2ZvZXg0dUctUTBHMFpUcWQxUFE0MnZOZU1DMTliVzEtR2Y0NGRQRnhpOTRaUURKdFFsc1JhNVhiMWpyQzR1cjJmRVpSRzRGZDdzT3lJU3BWUVk1cDdqeGpn?oc=5",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -553,7 +685,7 @@
       "source": "Google News Macro & Geopolítica (24h)",
       "topic": "Macro / Fed / BCE",
       "published": "2026-12-18T09:24:27Z",
-      "age_minutes": 97,
+      "age_minutes": 107,
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd1FrQ3RvYi01LXFyTlloRHRfTXNvUHI1cHU1YmdhYTRwS2k1YnFhMkVsaGpUSTVZd2ZfVzRfdW1EaVpjQU9XZ1ZUT0R0MGI2ajVBRXRpUjB3aUU0N0Jtc1Y2ck9fYTVNbnl0WWlMY2hSeWowZWRVcWZMWjdlRjMzQ2c5R0RzY2ExcS1MR2lXeFN4QkhBV3E3blJkc2x1Y0REUU5OSGF0Q3R5dUF6TEhaazFxbnQ?oc=5",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -566,7 +698,7 @@
       "source": "Breaking MSI",
       "topic": "Empresas / Resultados",
       "published": "2026-12-18T09:23:00Z",
-      "age_minutes": 98,
+      "age_minutes": 108,
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFFsUF9JX05sWWM3T0hFLTVRcTB3dVNNLUx3cDNwU1hyTWt6Rkx0TFYyUENvbVhEN1FxS0lvQnZ2S3FrclVLU1JKeDNzX2hzQjJlakNCT1J0dkUyTFV5Sk5OZXlDeWJsY090aTBtdnA4aHVDRldjTks4RGJrM09Od3VQWDJ0XzhadXdwbGJxNGtMakM1bkUydlNyUzVacTJMLVY3cjFSdzdmYXBuM0dXWUxvaVZHNUxNRlIwTXRGOU0xS3VBR1Rrd0N2clNpVUdmVkZBcg?oc=5",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -581,7 +713,7 @@
       "source": "Google News Macro & Geopolítica (24h)",
       "topic": "Macro / Fed / BCE",
       "published": "2026-12-18T09:07:08Z",
-      "age_minutes": 114,
+      "age_minutes": 124,
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOODhmS3pnRWpGbUtnRldScVd3NHNVRTNzV3dWQ2xrdzFOMkRoc3EyakU4RWNEMW02X0NQc3lGb3ZQSjd1SW5kdlNHQ2liZDNCNkExVFRKUU1WbnJJNjZFa3JMRmpRdC1sdGtES2pQMEExSWFPa0tyRzZxUXQ4X0RFRDdaeTU3RTQ?oc=5",
       "sentiment_score": -0.35,
       "sentiment_label": "Negativo",
@@ -594,7 +726,7 @@
       "source": "MarketWatch Top Stories",
       "topic": "Empresas / Resultados",
       "published": "2026-12-18T09:07:00Z",
-      "age_minutes": 114,
+      "age_minutes": 124,
       "link": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
       "sentiment_score": -0.3,
       "sentiment_label": "Negativo",
@@ -603,11 +735,26 @@
       "matched_tickers": []
     },
     {
+      "title": "Iberdrola to buy 403 MW of Greek wind assets from Aer Soleir - Renewables Now",
+      "source": "Breaking IBE.MC",
+      "topic": "Empresas / Resultados",
+      "published": "2026-12-18T09:02:57Z",
+      "age_minutes": 128,
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTGR4aklOb1dWRXdRSEtENVR2N0RGaXpjSFRUYTF2YVdlaW5TZG5MRDJhMjAyd3pTTTJpZTY2eVQ0T2ZnaWhKcUJJMnZZbHNLV0pQMWg1Z3NvbEQyd25tTm4wRm5WbEM5X2F3Qk1rdmUxa0FHbXd5Z3pPY2o5eGFRUF85YXlSVy10b2lQM01GUGRaQmRsV0czdUdlZU9ERUwzRkE?oc=5",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "impact": "NORMAL",
+      "catalysts": [],
+      "matched_tickers": [
+        "IBE.MC"
+      ]
+    },
+    {
       "title": "ECB wage tracker at 2.7% in 2027",
       "source": "BCE (ECB) Oficial",
       "topic": "Macro / Fed / BCE",
       "published": "2026-12-18T09:00:00Z",
-      "age_minutes": 121,
+      "age_minutes": 131,
       "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -616,11 +763,26 @@
       "matched_tickers": []
     },
     {
+      "title": "4 Investing Goals Worth Setting Before January - Nasdaq",
+      "source": "Google News Wall Street (24h)",
+      "topic": "Mercados",
+      "published": "2026-12-18T08:50:00Z",
+      "age_minutes": 141,
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OZmtpVGFkNkpWN0FLM1RnSVVrUFBodnRNUERGMWlGM3hTSUYyM1VEZ2hOcmloV1BLX0U5ZHdoRXJBN01NT0lCR1JqVHZYbE84aXlIZ0RObG51MEVGTGdFcmRNSXpzMWJFNGhRaVJOaDdHZHVGWHVzNWljZw?oc=5",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "impact": "NORMAL",
+      "catalysts": [],
+      "matched_tickers": [
+        "NDAQ"
+      ]
+    },
+    {
       "title": "El precio del Bitcoin hoy, 18 de diciembre: el Bitcoin no logra mantener los 45.000 dólares",
       "source": "Expansión Mercados",
       "topic": "Cripto",
       "published": "2026-12-18T08:49:20Z",
-      "age_minutes": 132,
+      "age_minutes": 142,
       "link": "https://www.expansion.com/mercados/bitcoin/2026/12/18/precio-bitcoin-hoy-18-diciembre-bitcoin-logra-mantener-45-000-dolares.html",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -633,7 +795,7 @@
       "source": "Breaking MSI",
       "topic": "Empresas / Resultados",
       "published": "2026-12-18T08:48:40Z",
-      "age_minutes": 132,
+      "age_minutes": 142,
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1YbFB0Q0thUTI0WWZXWDUtTmxRSml2UTJEZGlodVJOTjRiSk5iVFc1SU5uLVlzSFVNT1AyTnRRYm85OXozZUhwcVZfQUxjdWh4dTdYdkdZdXBDcldNNURraENjV2pNcDhyMGNnbW1fX09pYXpBdGlJV3pB?oc=5",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -648,7 +810,7 @@
       "source": "Google News Bolsa España/Europa (24h)",
       "topic": "Mercados",
       "published": "2026-12-18T08:47:50Z",
-      "age_minutes": 133,
+      "age_minutes": 143,
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPeERZR3hST3dlaFNRMDJpV3U3VkFZeGprYWRxUW1kMElOMzl1Nkt2alV2WXhBakNyVmVQbm54M0VhR0F3MVdHaXBoM19hRmZza2Zob2t1NnJiWUJxbE8xUEhSOW5IUE44a3dtZGF0QTBmR25Wcjc1UkVrTml1eWhSekpremp5c3ZnVVJwUUIyZXQyX1RtamJHaEU5ek5XX0ExOGR0OW8zMlhGd045M3dyc09TdXJRZU1xMW1XQ3hvSWE1bEZ6Q1YwTHpKbndPLVBFd3QzdFFPQlRhZy1JeGpjRUROX1BoVk5xQVE?oc=5",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -657,11 +819,41 @@
       "matched_tickers": []
     },
     {
+      "title": "Asian Shares Follow Wall Street Higher In Cautious Trade - Nasdaq",
+      "source": "Google News Wall Street (24h)",
+      "topic": "Mercados",
+      "published": "2026-12-18T08:46:00Z",
+      "age_minutes": 145,
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRTRxd0J6bzVaWEdIVi1aWV9BTkh3ZUlkU2F3bld2VTFaT3dwdnZKU0dHUGNzcFpvRFdHeTVGNWdQUjBQdlJXLW5IZGoxOUN3eGVldUY5Rk5Jc3BIUjYzTFF6MEw0eWQ4Y1ZWN2ppcEVqeGcwQU9taDNDc2RxZWpZTGVvWU5hdkU2cUU1bnRB?oc=5",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "impact": "NORMAL",
+      "catalysts": [],
+      "matched_tickers": [
+        "NDAQ"
+      ]
+    },
+    {
+      "title": "India's ICICI Bank raises $60 million via dollar debt sale, term sheet shows - TradingView",
+      "source": "Breaking IBN",
+      "topic": "Empresas / Resultados",
+      "published": "2026-12-18T08:43:59Z",
+      "age_minutes": 147,
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZGF5eV9laU5iX2o0QXBLd1BJQ3pTWmg2WVE2Wm9iMzkwM0QxNnpVTHY1TGZsYzVzSVhjR1JVM2NZRGx3OENnMmwtTFpJbmNTWnY0SE5IcDdmMlNVTHl3YlZvczNVQk5IdzJIY093S2dKLURRMDlhRFpySDlZOGFQRmdXRWo4MUVlRFJSTnZjM3dTaVJCVm04ZWFjYVllcURvamVfTWh0dlhhSU5ScnBZZkNZSDhGTzM5elY0QXJXNnFwYVlMNWRVYXhRdkZFYjJWaHBqVzhESVMzRW5k?oc=5",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "impact": "NORMAL",
+      "catalysts": [],
+      "matched_tickers": [
+        "IBN"
+      ]
+    },
+    {
       "title": "El Ibex 35 abre a la baja y defiende los 18.800 puntos en la última cuádruple hora bruja del año - El Boletín",
       "source": "Google News Bolsa España/Europa (24h)",
       "topic": "Cripto",
       "published": "2026-12-18T08:36:22Z",
-      "age_minutes": 145,
+      "age_minutes": 155,
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNclhtcENRaGE1YTd3REk2QzZsMkh2SXdrVXBodW1CZFg2YlU4Z3RnRWhuV2dYcEVUWG9yNXZKTHJsOHNLeDZaQjVQck81aXpqc0NKeHhyNVRxbFVBYU1uSldyVWJfRDc0N0lzUUs0MTlVdVdYaXVNeU9jcDJEZjAwWE1DN0FYUlZWV0RKdVNwU3RMLUFWRHN5SlBJNUZieGFXcDhQeEFRWXhmWE93bnJjU2VlVXFuOUFTakdaSzcxV3k?oc=5",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -674,7 +866,7 @@
       "source": "Cinco Días",
       "topic": "Mercados",
       "published": "2026-12-18T08:35:27Z",
-      "age_minutes": 146,
+      "age_minutes": 156,
       "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-18/la-bolsa-y-el-ibex-35.html",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -683,24 +875,26 @@
       "matched_tickers": []
     },
     {
-      "title": "El IBEX 35 duda ante una cuádruple hora bruja de récord - Finanzas.com",
+      "title": "Los bancos y Telefónica meten al IBEX 35 en el filo de los 19.000 puntos - Finanzas.com",
       "source": "Google News Bolsa España/Europa (24h)",
       "topic": "Mercados",
       "published": "2026-12-18T08:13:16Z",
-      "age_minutes": 168,
+      "age_minutes": 178,
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeC1JMktVbS1yTkFEUDV6NEMtenoyZXp4b1pMZWxtQ0czRDJZbHpIWUgwSHRWbWhJSFBJemwtWUNsVzI4aXQ0dmJHanZYdnFDa1RzcTdqWWI0SzEtTVA3SUZ6T2JicVVJaHlJWlh2aE1INGtiVjJLUVZMZExpSXNXSHAzNmjSAYoBQVVfeXFMTTZNUlU1anVmZVRUSWgydkxMbXRLOWswZFBrdk96b01MT190UHhSWFpDbE4tVUdmSFQ4YjRCUHYwc1hQM1Z4MnJyUHg5dFlTYU5zeWJIV0JxdmlSaVZpRk1kX3ZSY0s2YTlIQ0w5aVVQTUNIczBNUW1WZUUxRkh3RldpS2NnVFlZblpn?oc=5",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "impact": "HIGH",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "impact": "NORMAL",
       "catalysts": [],
-      "matched_tickers": []
+      "matched_tickers": [
+        "TEF.MC"
+      ]
     },
     {
       "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
       "source": "BBC Business",
       "topic": "Macro / Fed / BCE",
       "published": "2026-12-18T08:12:12Z",
-      "age_minutes": 169,
+      "age_minutes": 179,
       "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
       "sentiment_score": -0.233,
       "sentiment_label": "Negativo",
@@ -715,7 +909,7 @@
       "source": "Cinco Días",
       "topic": "Empresas / Resultados",
       "published": "2026-12-18T08:11:59Z",
-      "age_minutes": 169,
+      "age_minutes": 179,
       "link": "https://elpais.com/economia/vivienda/2026-12-18/la-firma-de-hipotecas-cae-un-20-en-octubre-y-confirma-el-frenazo-del-mercado-inmobiliario.html",
       "sentiment_score": -0.3,
       "sentiment_label": "Negativo",
@@ -724,11 +918,39 @@
       "matched_tickers": []
     },
     {
+      "title": "ICICI Bank Forecasts Brent at $80 to $90 Through Most of 2027 - PrimeXBT",
+      "source": "Breaking IBN",
+      "topic": "Energía / Materias",
+      "published": "2026-12-18T08:02:01Z",
+      "age_minutes": 189,
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSVFDYUNnQ01jWERtc2pvQ3plaGRjS2ZOZTdGZzhTV3ZIdWJ3bHYtVG5sVER3WlI3ZkgwVW9VQUFjR2dnNFNtZWI1bWJfVE14czBhS3BDZEQyTXBXMmN2bHFteVlVcE91Wkx2bFdDNjZhcGlxLTVRYTBnVUNDN3FjU3dHOUJHT3hDWWlQd2ZCWQ?oc=5",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "impact": "NORMAL",
+      "catalysts": [],
+      "matched_tickers": [
+        "IBN"
+      ]
+    },
+    {
+      "title": "El Ibex 35 intenta salvar los 18.800 antes de la hora bruja; ArcelorMittal y Unicaja, principales lastres - Estrategias de Inversión",
+      "source": "Google News Bolsa España/Europa (24h)",
+      "topic": "Mercados",
+      "published": "2026-12-18T08:00:00Z",
+      "age_minutes": 191,
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQN3JPNGJoMGxWd2pib3hLZnJrLTQ5RWNYMGJnRkFOQndiMHRBZm5mNjNIVUNaajB4eXRhTnlRb3ZqVlBGeGdsbllMVVhxSnUxSTEyWDR3ci01dVQ3V1BkOE0zYXpTcjFEWkxWd0hMSU52TkVDdGJjc1FBbld5UjZfTDQtZ2FBX09SSTFYUzZoN01CVU01RHg0Rm52bzdYdGx5RF9Nei1ndlVockJJbUpqamFOeFoxUzFDT1FPa05rR0JHdGdlSi1Z0gGgAUFVX3lxTE8xSXRNZGdRNFRmTkQ2cUplMUpfYnlhcmp5ZExpcHh1VWM2b1ZUX1VFVFNRRmN4dF9KcEExVjFjOWNyUl9zajYxR25WeEV6Z0V5VkNWYnVzVk5ZeXotNE1neV96ZE1fdlNXUnM5ckFNUmNBZUVkOXQ1QTh2NzdUdmxQM2NIWTlQdlhZZ0RNVmlWaEFRNzQ1RWctdTRkQjYxUzI?oc=5",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "impact": "NORMAL",
+      "catalysts": [],
+      "matched_tickers": []
+    },
+    {
       "title": "Key facts: Wolters Kluwer bought back 851,492 shares; appoints Kevin Cohn Libra GM - TradingView",
       "source": "Breaking WKL.AS",
       "topic": "Empresas / Resultados",
       "published": "2026-12-18T08:00:00Z",
-      "age_minutes": 181,
+      "age_minutes": 191,
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPLS1Mc0JlUzBCVjN6RGxhTEJxUXhCWFc1Rjl4dWRObGVzdzJXSEJJUXFFZWRWeHFaSncybGxoSklnYl9EOGtmMWxZaVlmRzAwSTdKcjhrWUhRbUtSamYwNW5lVlUydTVrbGlPTmZ6SUQ3d2xRT1RYcG1HSDc0V2Nka0JZS1p5dXpXWW1uOTJ2UmVyTVFIVl9qU0tNem55My1FbnBlbm5PaFpXcm5VSDlaRjV1Mm4tVU1nSi1LbUVOMVVrN2Z6RTBNUkF4WFZpbUwxUkZxcjRkNlUyUQ?oc=5",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -739,24 +961,11 @@
       ]
     },
     {
-      "title": "El Ibex 35 intenta salvar los 18.800 antes de la hora bruja; ArcelorMittal y Unicaja, principales lastres - Estrategias de Inversión",
-      "source": "Google News Bolsa España/Europa (24h)",
-      "topic": "Mercados",
-      "published": "2026-12-18T08:00:00Z",
-      "age_minutes": 181,
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQN3JPNGJoMGxWd2pib3hLZnJrLTQ5RWNYMGJnRkFOQndiMHRBZm5mNjNIVUNaajB4eXRhTnlRb3ZqVlBGeGdsbllMVVhxSnUxSTEyWDR3ci01dVQ3V1BkOE0zYXpTcjFEWkxWd0hMSU52TkVDdGJjc1FBbld5UjZfTDQtZ2FBX09SSTFYUzZoN01CVU01RHg0Rm52bzdYdGx5RF9Nei1ndlVockJJbUpqamFOeFoxUzFDT1FPa05rR0JHdGdlSi1Z0gGgAUFVX3lxTE8xSXRNZGdRNFRmTkQ2cUplMUpfYnlhcmp5ZExpcHh1VWM2b1ZUX1VFVFNRRmN4dF9KcEExVjFjOWNyUl9zajYxR25WeEV6Z0V5VkNWYnVzVk5ZeXotNE1neV96ZE1fdlNXUnM5ckFNUmNBZUVkOXQ1QTh2NzdUdmxQM2NIWTlQdlhZZ0RNVmlWaEFRNzQ1RWctdTRkQjYxUzI?oc=5",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "impact": "NORMAL",
-      "catalysts": [],
-      "matched_tickers": []
-    },
-    {
       "title": "El nuevo CEO no logra salvar a Nike, que decepciona con sus beneficios por la caída récord de ventas en China",
       "source": "Cinco Días",
       "topic": "Geopolítica",
       "published": "2026-12-18T07:55:16Z",
-      "age_minutes": 186,
+      "age_minutes": 196,
       "link": "https://cincodias.elpais.com/companias/2026-12-18/el-nuevo-ceo-no-logra-salvar-a-nike-y-decepciona-con-sus-beneficios-por-la-caida-record-de-ventas-en-china.html",
       "sentiment_score": 0.133,
       "sentiment_label": "Neutral",
@@ -771,7 +980,7 @@
       "source": "Google News Macro & Geopolítica (24h)",
       "topic": "Macro / Fed / BCE",
       "published": "2026-12-18T07:52:07Z",
-      "age_minutes": 189,
+      "age_minutes": 199,
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSU5JVFA2SU91RklUclgtbUFCVFlUM1pQcV9TdHBzQVdRR2RvekhwWVJFbkd6a3hocUFBWUx5R3N5TDNhX2Q2ZVI5RzYydDdablhkX08xeWZvVGNTOVVwWExWZk1LaHZsYzlyd2lobFpfa05rNVVhUzJhUkVhQ2k3cFQ3Z0JmbHdQ?oc=5",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -784,194 +993,13 @@
       "source": "BBC Business",
       "topic": "Cripto",
       "published": "2026-12-18T07:48:21Z",
-      "age_minutes": 193,
+      "age_minutes": 203,
       "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
       "sentiment_score": -0.567,
       "sentiment_label": "Negativo",
       "impact": "CRITICAL",
       "catalysts": [],
       "matched_tickers": []
-    },
-    {
-      "title": "South Korea’s NHIS Ilsan Hospital explores Wolters Kluwer UpToDate Expert AI - Newswav",
-      "source": "Breaking WKL.AS",
-      "topic": "Empresas / Resultados",
-      "published": "2026-12-18T07:45:00Z",
-      "age_minutes": 196,
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaWZ2Qk56UzczMVFrRVFndGVRTHhEUW5ZSm5hMjNtM3BYbWxtZlVoOWVFc0dWS1FsTmZqakZJRWROd2g0WXRTTHRSVm5mYl9GY2tIMmNtOUY3S0prZ3VUSVgtVDNMQzZIM3Zic2F6NFpabURqU1lIZWptNm5kajRBbVB5ODhPaG1lLWlMbUR6X0dLcXoyVWVLM1diODJnYnZseGppcXdEQmZBTE5rSTNTSG1PelJKMkU?oc=5",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "impact": "NORMAL",
-      "catalysts": [],
-      "matched_tickers": [
-        "WKL.AS"
-      ]
-    },
-    {
-      "title": "Europe’s bank increases rates to contain inflation - Northwest Arkansas Democrat-Gazette",
-      "source": "Google News Macro & Geopolítica (24h)",
-      "topic": "Macro / Fed / BCE",
-      "published": "2026-12-18T07:45:00Z",
-      "age_minutes": 196,
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOXhGd2pOczUwZHdYZXgtaUVtZlh3UFN5RHlUNElEbnhEMXk0Mkw5VktsZ2FFM081UFUxSmk1Q1dSeUsxYVVXNF9STGFYREl0clEtV3R6NVY5LUZYZTJOWnJEa0NPNm9BRFJpd3dWaDlId3RjbTllblo0eWw1WnB0dlRfTFFkYnpVQm1HVUV3YTRxa3FCdHFWSA?oc=5",
-      "sentiment_score": -0.35,
-      "sentiment_label": "Negativo",
-      "impact": "HIGH",
-      "catalysts": [],
-      "matched_tickers": []
-    },
-    {
-      "title": "El Ibex 35 rebota ante el fin de la subida de tipos del BCE y apunta a los 19.000 puntos - Merca2.es",
-      "source": "Google News Bolsa España/Europa (24h)",
-      "topic": "Macro / Fed / BCE",
-      "published": "2026-12-18T07:44:40Z",
-      "age_minutes": 196,
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xTWltMzZ4TzRhZlJrRFI0YUhXRlJnTjVIZTlUWUpiVGJWSGE5MmRHdlhpYnhHNnpXOWZZeDc5SG9tbGZfMU1WUVZVZlhlVmZFWE01ZnV5bmRhaVVDbTFSLTNTLUh1WUxTZjhzdzI0d1VJQlBmdzJFbE53?oc=5",
-      "sentiment_score": -0.65,
-      "sentiment_label": "Negativo",
-      "impact": "CRITICAL",
-      "catalysts": [
-        "subida de tipos"
-      ],
-      "matched_tickers": []
-    },
-    {
-      "title": "Bank of England votes to keep interest rates at 4% - Northwest Arkansas Democrat-Gazette",
-      "source": "Google News Macro & Geopolítica (24h)",
-      "topic": "Macro / Fed / BCE",
-      "published": "2026-12-18T07:44:00Z",
-      "age_minutes": 197,
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcEx0Q1ZlS0xVWnRfbDdWTTdnNDBkdVFXWjdUNlhseWYweGRaYVhYa1AzaklhZmRNcE9HX0dfeGZGd3hfT2J3UnR3UWZ2cGtDcFlOY1NzTkJYMDdSVHB2amV3SFlSd0Iwa1BVTnRGVHRkOVA5LU9tcS03NnpNWXZpNngyRHBZamNUdFhyYktKUTk5WUxvOGROUg?oc=5",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "impact": "NORMAL",
-      "catalysts": [],
-      "matched_tickers": []
-    },
-    {
-      "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
-      "source": "Cointelegraph 24/7",
-      "topic": "Cripto",
-      "published": "2026-12-18T07:24:15Z",
-      "age_minutes": 217,
-      "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "sentiment_score": 0.3,
-      "sentiment_label": "Positivo",
-      "impact": "HIGH",
-      "catalysts": [],
-      "matched_tickers": []
-    },
-    {
-      "title": "ECB Interest Rates Still 'Very Moderate' After 2023 Hikes, Says Moulin - Global Banking & Finance Review",
-      "source": "Google News Macro & Geopolítica (24h)",
-      "topic": "Macro / Fed / BCE",
-      "published": "2026-12-18T07:21:55Z",
-      "age_minutes": 219,
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZkFucTBiNjc4R29KRm54dV9NX2JuLS0wRmdJdWRrZFB6RVBrTmVmXzY0VG45X2RpbDh3czNyaHBIa3ZsSTdpOVYtNElzLWM0YnFZbS1maHowaTVaS2h0SmxYSW8xelJoOUxkemlaSC1PbmZ5UHZyb25jS1FXenJtR05CbjA?oc=5",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "impact": "NORMAL",
-      "catalysts": [],
-      "matched_tickers": []
-    },
-    {
-      "title": "Coach Robert 'Bob' David Burton (December 13, 1940 - December 10, 2026) - Medina Gazette",
-      "source": "Breaking SHY",
-      "topic": "Empresas / Resultados",
-      "published": "2026-12-18T07:00:00Z",
-      "age_minutes": 241,
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaTRLUktTV1VXcG1oQXVIcS1reGRQWU12R2VCT3NhR0NOWnVaTGctY25JTTRvcVNjRkFmdnVJalRkQTNrdl9oSmRYQnN6WjdxN2d4OW5ZN28wOGlCT3lkaVNhVG13NTRWNnFWcGY1U3hZOVhQeURnaVJMLUdYNWEyVkFJUzJWdS11cUhOV1ZEODM3NVpGSDNhM2l0RWdLcDRKTjFsYWVn?oc=5",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "impact": "NORMAL",
-      "catalysts": [],
-      "matched_tickers": [
-        "SHY"
-      ]
-    },
-    {
-      "title": "La bolsa hoy: IBEX 35, Euro Dólar, resaca BCE, inflación y Banco de Japón - Investing.com España",
-      "source": "Google News Bolsa España/Europa (24h)",
-      "topic": "Macro / Fed / BCE",
-      "published": "2026-12-18T06:46:00Z",
-      "age_minutes": 255,
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWHBIZlN6eFQ2TjVlckppWl90YVotWHJoNHQxem4yal9BWFNoV0NWNFBIbFhTTDgzSzVqY3Zqa1huVzB0cUhBUG9BWjZYMWtrS1ZQRjlYTFZuVVBVYkNPYk5VV3pUODFad29iNlJSR2VFNlFpaTg1TElQWm43QlhUUmhUT2h2Rm1SaXBORjY3Q0txbHkyTHk2TXlBOU9zMkJ3WkR5OFJhS2FxRnFCSGV4UkN5TVRzNW5IZkJSVlNuS1VQVTQ?oc=5",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "impact": "NORMAL",
-      "catalysts": [],
-      "matched_tickers": []
-    },
-    {
-      "title": "La bolsa hoy: Claves y agenda económica del día - Bankinter",
-      "source": "Google News Bolsa España/Europa (24h)",
-      "topic": "Mercados",
-      "published": "2026-12-18T06:30:56Z",
-      "age_minutes": 270,
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01ckxPMVJvMVR5VWFYZXNkdU8ySXBEdE9fc0NXd3ZUMFZVT3VyazhkRzFZdXpGSmdIcXllLUN2cERBN2xIcE14NGlpVTFpeE1SZjA4RGU4ckZhOXBEMWxuWkxGZ2IxMVJIVmpWN1A0dU4?oc=5",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "impact": "NORMAL",
-      "catalysts": [],
-      "matched_tickers": []
-    },
-    {
-      "title": "Paul Freear (@paulfreear): \"A shy great white egret, amongst the winter reeds.\" - Substack",
-      "source": "Breaking SHY",
-      "topic": "Empresas / Resultados",
-      "published": "2026-12-18T06:26:00Z",
-      "age_minutes": 275,
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16S1d3ZG9zTVR3ZHA2UmVEUFU4Qms3ZVdZYmlFV3dWQ0FxbEIyaVJRbHRXNWlXWDBzUGFaMnltLWlzUGRONFNQclN5aDliLVVwRGFFTVBDZGIxMlhkUVE?oc=5",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "impact": "NORMAL",
-      "catalysts": [],
-      "matched_tickers": [
-        "SHY"
-      ]
-    },
-    {
-      "title": "El Banco de Japón eleva los tipos de interés al 1,5%, al nivel más alto en 31 años",
-      "source": "Cinco Días",
-      "topic": "Macro / Fed / BCE",
-      "published": "2026-12-18T06:24:21Z",
-      "age_minutes": 277,
-      "link": "https://elpais.com/economia/2026-12-18/el-banco-de-japon-sube-los-tipos-de-interes-al-15-al-nivel-mas-alto-en-31-anos.html",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "impact": "NORMAL",
-      "catalysts": [],
-      "matched_tickers": []
-    },
-    {
-      "title": "Holness urges professionals not to shy away from public service - Jamaica Gleaner",
-      "source": "Breaking SHY",
-      "topic": "Empresas / Resultados",
-      "published": "2026-12-18T06:06:07Z",
-      "age_minutes": 295,
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUTVsQUIwSk9EWE45c0wwcHQwWktoUGwxUGxaSDZYTGFZV21RZVpDRFhGenRCUXhvWVlOYzJmNERyVXBWaHBDRGRvdEtZQXFBV0hjMnJWby1XNkdtWUVISkRUODRsN0s2WG8yT2J3a3lSbXlqSEpua2k5WHM4QlVLdnhRN0ZJVG5PR3E4cHBRb3VTRWpoYmxPMlRuQkJQcG5zVEtSbllyNA?oc=5",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "impact": "NORMAL",
-      "catalysts": [],
-      "matched_tickers": [
-        "SHY"
-      ]
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "source": "Cointelegraph 24/7",
-      "topic": "Cripto",
-      "published": "2026-12-18T06:00:00Z",
-      "age_minutes": 301,
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "impact": "NORMAL",
-      "catalysts": [],
-      "matched_tickers": [
-        "XYZ"
-      ]
     }
   ]
 }

@@ -26,7 +26,7 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.4. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-18T23:41:02Z",
+  "last_updated": "2026-12-18T23:51:01Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (110 aptos) y 223 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 1.69,
       "weight_pct": 19.78,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.283,
+      "last_alpha_score": 0.282,
       "news_alert": null
     }
   ],
@@ -124,23 +124,6 @@
       "eligible": true
     },
     {
-      "ticker": "CBOE",
-      "name": "Cboe Global Markets",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 347.38,
-      "change_1d_pct": 1.78,
-      "ret_3m": 36.9,
-      "rel_strength_spy": 42.86,
-      "vol_20d": 28.74,
-      "rsi_14": 55.14,
-      "trend_r2": 0.676,
-      "news_sentiment": 0.16,
-      "news_veto": false,
-      "alpha_score": 0.757,
-      "eligible": true
-    },
-    {
       "ticker": "ADP",
       "name": "Automatic Data Processing",
       "sector": "Industrials",
@@ -158,6 +141,23 @@
       "eligible": true
     },
     {
+      "ticker": "CBOE",
+      "name": "Cboe Global Markets",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 347.38,
+      "change_1d_pct": 1.78,
+      "ret_3m": 36.9,
+      "rel_strength_spy": 42.86,
+      "vol_20d": 28.74,
+      "rsi_14": 55.14,
+      "trend_r2": 0.676,
+      "news_sentiment": 0.119,
+      "news_veto": false,
+      "alpha_score": 0.752,
+      "eligible": true
+    },
+    {
       "ticker": "MCK",
       "name": "McKesson",
       "sector": "Health Care",
@@ -169,9 +169,9 @@
       "vol_20d": 22.93,
       "rsi_14": 51.64,
       "trend_r2": 0.83,
-      "news_sentiment": 0.102,
+      "news_sentiment": 0.113,
       "news_veto": false,
-      "alpha_score": 0.748,
+      "alpha_score": 0.75,
       "eligible": true
     },
     {
@@ -179,14 +179,14 @@
       "name": "Visa Inc.",
       "sector": "Financials",
       "region": "US",
-      "price_eur": 401.76,
+      "price_eur": 401.28,
       "change_1d_pct": 1.08,
       "ret_3m": 15.96,
       "rel_strength_spy": 21.92,
       "vol_20d": 20.06,
       "rsi_14": 54.4,
       "trend_r2": 0.785,
-      "news_sentiment": 0.053,
+      "news_sentiment": 0.049,
       "news_veto": false,
       "alpha_score": 0.741,
       "eligible": true
@@ -220,7 +220,7 @@
       "vol_20d": 21.08,
       "rsi_14": 59.79,
       "trend_r2": 0.621,
-      "news_sentiment": 0.053,
+      "news_sentiment": 0.049,
       "news_veto": false,
       "alpha_score": 0.734,
       "eligible": true
@@ -237,9 +237,9 @@
       "vol_20d": 21.67,
       "rsi_14": 53.64,
       "trend_r2": 0.836,
-      "news_sentiment": 0.051,
+      "news_sentiment": 0.057,
       "news_veto": false,
-      "alpha_score": 0.732,
+      "alpha_score": 0.733,
       "eligible": true
     },
     {
@@ -254,7 +254,7 @@
       "vol_20d": 19.3,
       "rsi_14": 51.33,
       "trend_r2": 0.723,
-      "news_sentiment": 0.053,
+      "news_sentiment": 0.049,
       "news_veto": false,
       "alpha_score": 0.723,
       "eligible": true
@@ -264,7 +264,7 @@
       "name": "Procter & Gamble",
       "sector": "Consumer Staples",
       "region": "US",
-      "price_eur": 163.16,
+      "price_eur": 163.32,
       "change_1d_pct": 1.38,
       "ret_3m": 20.09,
       "rel_strength_spy": 26.05,
@@ -288,7 +288,7 @@
       "vol_20d": 17.85,
       "rsi_14": 51.4,
       "trend_r2": 0.765,
-      "news_sentiment": 0.053,
+      "news_sentiment": 0.049,
       "news_veto": false,
       "alpha_score": 0.711,
       "eligible": true
@@ -305,9 +305,9 @@
       "vol_20d": 20.0,
       "rsi_14": 64.32,
       "trend_r2": 0.626,
-      "news_sentiment": -0.067,
+      "news_sentiment": -0.082,
       "news_veto": false,
-      "alpha_score": 0.711,
+      "alpha_score": 0.709,
       "eligible": true
     },
     {
@@ -390,7 +390,7 @@
       "vol_20d": 14.52,
       "rsi_14": 56.82,
       "trend_r2": 0.801,
-      "news_sentiment": 0.053,
+      "news_sentiment": 0.049,
       "news_veto": false,
       "alpha_score": 0.689,
       "eligible": true
@@ -407,7 +407,7 @@
       "vol_20d": 18.44,
       "rsi_14": 52.72,
       "trend_r2": 0.653,
-      "news_sentiment": 0.053,
+      "news_sentiment": 0.049,
       "news_veto": false,
       "alpha_score": 0.689,
       "eligible": true
@@ -424,9 +424,9 @@
       "vol_20d": 31.59,
       "rsi_14": 51.46,
       "trend_r2": 0.862,
-      "news_sentiment": 0.051,
+      "news_sentiment": 0.057,
       "news_veto": false,
-      "alpha_score": 0.688,
+      "alpha_score": 0.689,
       "eligible": true
     },
     {
@@ -441,9 +441,9 @@
       "vol_20d": 18.65,
       "rsi_14": 63.46,
       "trend_r2": 0.649,
-      "news_sentiment": 0.051,
+      "news_sentiment": 0.057,
       "news_veto": false,
-      "alpha_score": 0.685,
+      "alpha_score": 0.686,
       "eligible": true
     },
     {
@@ -458,9 +458,9 @@
       "vol_20d": 18.32,
       "rsi_14": 59.07,
       "trend_r2": 0.625,
-      "news_sentiment": 0.051,
+      "news_sentiment": 0.057,
       "news_veto": false,
-      "alpha_score": 0.683,
+      "alpha_score": 0.684,
       "eligible": true
     },
     {
@@ -475,9 +475,9 @@
       "vol_20d": 23.42,
       "rsi_14": 47.78,
       "trend_r2": 0.724,
-      "news_sentiment": 0.051,
+      "news_sentiment": 0.057,
       "news_veto": false,
-      "alpha_score": 0.673,
+      "alpha_score": 0.674,
       "eligible": true
     },
     {
@@ -492,9 +492,9 @@
       "vol_20d": 27.28,
       "rsi_14": 62.08,
       "trend_r2": 0.612,
-      "news_sentiment": 0.051,
+      "news_sentiment": 0.057,
       "news_veto": false,
-      "alpha_score": 0.673,
+      "alpha_score": 0.674,
       "eligible": true
     },
     {
@@ -509,9 +509,9 @@
       "vol_20d": 41.0,
       "rsi_14": 58.62,
       "trend_r2": 0.58,
-      "news_sentiment": 0.051,
+      "news_sentiment": 0.057,
       "news_veto": false,
-      "alpha_score": 0.669,
+      "alpha_score": 0.67,
       "eligible": true
     },
     {
@@ -560,7 +560,7 @@
       "vol_20d": 24.47,
       "rsi_14": 58.7,
       "trend_r2": 0.618,
-      "news_sentiment": 0.104,
+      "news_sentiment": 0.102,
       "news_veto": true,
       "alpha_score": 0.66,
       "eligible": true
@@ -583,6 +583,23 @@
       "eligible": true
     },
     {
+      "ticker": "A",
+      "name": "Agilent Technologies",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 172.97,
+      "change_1d_pct": -0.33,
+      "ret_3m": 14.15,
+      "rel_strength_spy": 20.11,
+      "vol_20d": 34.12,
+      "rsi_14": 57.89,
+      "trend_r2": 0.76,
+      "news_sentiment": 0.057,
+      "news_veto": false,
+      "alpha_score": 0.658,
+      "eligible": true
+    },
+    {
       "ticker": "G",
       "name": "Genpact",
       "sector": "Industrials",
@@ -600,23 +617,6 @@
       "eligible": true
     },
     {
-      "ticker": "A",
-      "name": "Agilent Technologies",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 172.97,
-      "change_1d_pct": -0.33,
-      "ret_3m": 14.15,
-      "rel_strength_spy": 20.11,
-      "vol_20d": 34.12,
-      "rsi_14": 57.89,
-      "trend_r2": 0.76,
-      "news_sentiment": 0.051,
-      "news_veto": false,
-      "alpha_score": 0.657,
-      "eligible": true
-    },
-    {
       "ticker": "GKOS",
       "name": "Glaukos",
       "sector": "Health Care",
@@ -628,9 +628,9 @@
       "vol_20d": 34.86,
       "rsi_14": 62.14,
       "trend_r2": 0.632,
-      "news_sentiment": 0.051,
+      "news_sentiment": 0.057,
       "news_veto": false,
-      "alpha_score": 0.657,
+      "alpha_score": 0.658,
       "eligible": true
     },
     {
@@ -645,9 +645,9 @@
       "vol_20d": 25.07,
       "rsi_14": 51.11,
       "trend_r2": 0.673,
-      "news_sentiment": 0.051,
+      "news_sentiment": 0.057,
       "news_veto": false,
-      "alpha_score": 0.655,
+      "alpha_score": 0.656,
       "eligible": true
     },
     {
@@ -685,23 +685,6 @@
       "eligible": true
     },
     {
-      "ticker": "CAP.PA",
-      "name": "Capgemini SE",
-      "sector": "Information Technology",
-      "region": "Europe",
-      "price_eur": 123.2,
-      "change_1d_pct": 2.58,
-      "ret_3m": 16.78,
-      "rel_strength_spy": 22.74,
-      "vol_20d": 30.6,
-      "rsi_14": 50.01,
-      "trend_r2": 0.651,
-      "news_sentiment": -0.067,
-      "news_veto": false,
-      "alpha_score": 0.645,
-      "eligible": true
-    },
-    {
       "ticker": "MRK.DE",
       "name": "Merck KGaA",
       "sector": "Health Care",
@@ -713,9 +696,9 @@
       "vol_20d": 19.43,
       "rsi_14": 50.12,
       "trend_r2": 0.735,
-      "news_sentiment": 0.051,
+      "news_sentiment": 0.057,
       "news_veto": false,
-      "alpha_score": 0.645,
+      "alpha_score": 0.646,
       "eligible": true
     },
     {
@@ -730,9 +713,9 @@
       "vol_20d": 30.19,
       "rsi_14": 56.14,
       "trend_r2": 0.521,
-      "news_sentiment": 0.051,
+      "news_sentiment": 0.057,
       "news_veto": false,
-      "alpha_score": 0.644,
+      "alpha_score": 0.645,
       "eligible": true
     },
     {
@@ -747,7 +730,24 @@
       "vol_20d": 20.73,
       "rsi_14": 51.47,
       "trend_r2": 0.652,
-      "news_sentiment": 0.051,
+      "news_sentiment": 0.057,
+      "news_veto": false,
+      "alpha_score": 0.644,
+      "eligible": true
+    },
+    {
+      "ticker": "CAP.PA",
+      "name": "Capgemini SE",
+      "sector": "Information Technology",
+      "region": "Europe",
+      "price_eur": 123.2,
+      "change_1d_pct": 2.58,
+      "ret_3m": 16.78,
+      "rel_strength_spy": 22.74,
+      "vol_20d": 30.6,
+      "rsi_14": 50.01,
+      "trend_r2": 0.651,
+      "news_sentiment": -0.082,
       "news_veto": false,
       "alpha_score": 0.643,
       "eligible": true
@@ -815,9 +815,9 @@
       "vol_20d": 31.77,
       "rsi_14": 58.71,
       "trend_r2": 0.836,
-      "news_sentiment": 0.051,
+      "news_sentiment": 0.057,
       "news_veto": false,
-      "alpha_score": 0.639,
+      "alpha_score": 0.64,
       "eligible": true
     },
     {
@@ -832,7 +832,7 @@
       "vol_20d": 20.45,
       "rsi_14": 49.13,
       "trend_r2": 0.536,
-      "news_sentiment": 0.053,
+      "news_sentiment": 0.049,
       "news_veto": false,
       "alpha_score": 0.635,
       "eligible": true
@@ -855,23 +855,6 @@
       "eligible": true
     },
     {
-      "ticker": "BILL",
-      "name": "Bill Holdings",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 57.68,
-      "change_1d_pct": -0.47,
-      "ret_3m": 30.79,
-      "rel_strength_spy": 36.75,
-      "vol_20d": 15.56,
-      "rsi_14": 62.51,
-      "trend_r2": 0.556,
-      "news_sentiment": -0.067,
-      "news_veto": false,
-      "alpha_score": 0.629,
-      "eligible": true
-    },
-    {
       "ticker": "EW",
       "name": "Edwards Lifesciences",
       "sector": "Health Care",
@@ -883,7 +866,24 @@
       "vol_20d": 20.49,
       "rsi_14": 56.75,
       "trend_r2": 0.624,
-      "news_sentiment": 0.051,
+      "news_sentiment": 0.057,
+      "news_veto": false,
+      "alpha_score": 0.628,
+      "eligible": true
+    },
+    {
+      "ticker": "BILL",
+      "name": "Bill Holdings",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 57.68,
+      "change_1d_pct": -0.47,
+      "ret_3m": 30.79,
+      "rel_strength_spy": 36.75,
+      "vol_20d": 15.56,
+      "rsi_14": 62.51,
+      "trend_r2": 0.556,
+      "news_sentiment": -0.082,
       "news_veto": false,
       "alpha_score": 0.627,
       "eligible": true
@@ -906,23 +906,6 @@
       "eligible": true
     },
     {
-      "ticker": "VRSN",
-      "name": "Verisign",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 309.88,
-      "change_1d_pct": 2.08,
-      "ret_3m": 7.58,
-      "rel_strength_spy": 13.54,
-      "vol_20d": 26.59,
-      "rsi_14": 58.12,
-      "trend_r2": 0.822,
-      "news_sentiment": -0.067,
-      "news_veto": false,
-      "alpha_score": 0.618,
-      "eligible": true
-    },
-    {
       "ticker": "COST",
       "name": "Costco",
       "sector": "Consumer Staples",
@@ -940,20 +923,20 @@
       "eligible": true
     },
     {
-      "ticker": "TYL",
-      "name": "Tyler Technologies",
+      "ticker": "VRSN",
+      "name": "Verisign",
       "sector": "Information Technology",
       "region": "US",
-      "price_eur": 382.15,
-      "change_1d_pct": 1.94,
-      "ret_3m": 22.66,
-      "rel_strength_spy": 28.62,
-      "vol_20d": 22.6,
-      "rsi_14": 49.07,
-      "trend_r2": 0.611,
-      "news_sentiment": -0.067,
+      "price_eur": 309.88,
+      "change_1d_pct": 2.08,
+      "ret_3m": 7.58,
+      "rel_strength_spy": 13.54,
+      "vol_20d": 26.59,
+      "rsi_14": 58.12,
+      "trend_r2": 0.822,
+      "news_sentiment": -0.082,
       "news_veto": false,
-      "alpha_score": 0.609,
+      "alpha_score": 0.616,
       "eligible": true
     },
     {
@@ -969,6 +952,23 @@
       "rsi_14": 48.91,
       "trend_r2": 0.675,
       "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.607,
+      "eligible": true
+    },
+    {
+      "ticker": "TYL",
+      "name": "Tyler Technologies",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 382.15,
+      "change_1d_pct": 1.94,
+      "ret_3m": 22.66,
+      "rel_strength_spy": 28.62,
+      "vol_20d": 22.6,
+      "rsi_14": 49.07,
+      "trend_r2": 0.611,
+      "news_sentiment": -0.082,
       "news_veto": false,
       "alpha_score": 0.607,
       "eligible": true
@@ -1002,7 +1002,7 @@
       "vol_20d": 28.2,
       "rsi_14": 62.77,
       "trend_r2": 0.596,
-      "news_sentiment": 0.053,
+      "news_sentiment": 0.049,
       "news_veto": false,
       "alpha_score": 0.604,
       "eligible": true
@@ -1042,23 +1042,6 @@
       "eligible": true
     },
     {
-      "ticker": "AJG",
-      "name": "Arthur J. Gallagher & Co.",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 262.85,
-      "change_1d_pct": 1.89,
-      "ret_3m": 18.83,
-      "rel_strength_spy": 24.79,
-      "vol_20d": 26.88,
-      "rsi_14": 51.73,
-      "trend_r2": 0.393,
-      "news_sentiment": 0.053,
-      "news_veto": false,
-      "alpha_score": 0.597,
-      "eligible": true
-    },
-    {
       "ticker": "IDXX",
       "name": "Idexx Laboratories",
       "sector": "Health Care",
@@ -1070,7 +1053,24 @@
       "vol_20d": 23.53,
       "rsi_14": 57.98,
       "trend_r2": 0.692,
-      "news_sentiment": 0.051,
+      "news_sentiment": 0.057,
+      "news_veto": false,
+      "alpha_score": 0.598,
+      "eligible": true
+    },
+    {
+      "ticker": "AJG",
+      "name": "Arthur J. Gallagher & Co.",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 262.85,
+      "change_1d_pct": 1.89,
+      "ret_3m": 18.83,
+      "rel_strength_spy": 24.79,
+      "vol_20d": 26.88,
+      "rsi_14": 51.73,
+      "trend_r2": 0.393,
+      "news_sentiment": 0.049,
       "news_veto": false,
       "alpha_score": 0.597,
       "eligible": true

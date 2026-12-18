@@ -26,7 +26,7 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 20.4. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-18T05:11:00Z",
+  "last_updated": "2026-12-18T05:21:07Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (98 aptos) y 216 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 1.4,
       "weight_pct": 19.74,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.234,
+      "last_alpha_score": 0.233,
       "news_alert": null
     }
   ],
@@ -84,7 +84,7 @@
       "vol_20d": 20.07,
       "rsi_14": 61.6,
       "trend_r2": 0.61,
-      "news_sentiment": 0.197,
+      "news_sentiment": 0.201,
       "news_veto": false,
       "alpha_score": 0.782,
       "eligible": true
@@ -118,7 +118,7 @@
       "vol_20d": 22.98,
       "rsi_14": 53.93,
       "trend_r2": 0.758,
-      "news_sentiment": -0.078,
+      "news_sentiment": -0.079,
       "news_veto": false,
       "alpha_score": 0.772,
       "eligible": true
@@ -628,7 +628,7 @@
       "vol_20d": 25.9,
       "rsi_14": 52.96,
       "trend_r2": 0.82,
-      "news_sentiment": 0.056,
+      "news_sentiment": 0.062,
       "news_veto": false,
       "alpha_score": 0.639,
       "eligible": true
@@ -781,7 +781,7 @@
       "vol_20d": 19.72,
       "rsi_14": 65.73,
       "trend_r2": 0.516,
-      "news_sentiment": 0.056,
+      "news_sentiment": 0.062,
       "news_veto": false,
       "alpha_score": 0.6,
       "eligible": true
@@ -798,7 +798,7 @@
       "vol_20d": 3.57,
       "rsi_14": 63.73,
       "trend_r2": 0.635,
-      "news_sentiment": 0.056,
+      "news_sentiment": 0.062,
       "news_veto": false,
       "alpha_score": 0.599,
       "eligible": true
@@ -917,7 +917,7 @@
       "vol_20d": 22.09,
       "rsi_14": 43.14,
       "trend_r2": 0.62,
-      "news_sentiment": 0.056,
+      "news_sentiment": 0.062,
       "news_veto": false,
       "alpha_score": 0.592,
       "eligible": true

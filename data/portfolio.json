@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 20.4. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-18T03:21:01Z",
+  "last_updated": "2026-12-18T03:31:17Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (98 aptos) y 215 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (98 aptos) y 180 titulares en tiempo real de 17 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -135,9 +135,9 @@
       "vol_20d": 22.98,
       "rsi_14": 53.93,
       "trend_r2": 0.758,
-      "news_sentiment": -0.1,
+      "news_sentiment": -0.094,
       "news_veto": false,
-      "alpha_score": 0.769,
+      "alpha_score": 0.77,
       "eligible": true
     },
     {
@@ -169,7 +169,7 @@
       "vol_20d": 20.85,
       "rsi_14": 62.22,
       "trend_r2": 0.602,
-      "news_sentiment": 0.017,
+      "news_sentiment": 0.021,
       "news_veto": false,
       "alpha_score": 0.75,
       "eligible": true
@@ -220,9 +220,26 @@
       "vol_20d": 23.25,
       "rsi_14": 50.87,
       "trend_r2": 0.787,
-      "news_sentiment": 0.034,
+      "news_sentiment": 0.042,
       "news_veto": false,
-      "alpha_score": 0.721,
+      "alpha_score": 0.722,
+      "eligible": true
+    },
+    {
+      "ticker": "CBOE",
+      "name": "Cboe Global Markets",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 339.58,
+      "change_1d_pct": 0.18,
+      "ret_3m": 33.81,
+      "rel_strength_spy": 39.4,
+      "vol_20d": 28.26,
+      "rsi_14": 51.17,
+      "trend_r2": 0.668,
+      "news_sentiment": 0.042,
+      "news_veto": false,
+      "alpha_score": 0.716,
       "eligible": true
     },
     {
@@ -240,23 +257,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.716,
-      "eligible": true
-    },
-    {
-      "ticker": "CBOE",
-      "name": "Cboe Global Markets",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 339.58,
-      "change_1d_pct": 0.18,
-      "ret_3m": 33.81,
-      "rel_strength_spy": 39.4,
-      "vol_20d": 28.26,
-      "rsi_14": 51.17,
-      "trend_r2": 0.668,
-      "news_sentiment": 0.034,
-      "news_veto": false,
-      "alpha_score": 0.715,
       "eligible": true
     },
     {
@@ -288,7 +288,7 @@
       "vol_20d": 25.08,
       "rsi_14": 54.43,
       "trend_r2": 0.606,
-      "news_sentiment": 0.122,
+      "news_sentiment": 0.126,
       "news_veto": true,
       "alpha_score": 0.708,
       "eligible": true
@@ -515,6 +515,23 @@
       "eligible": true
     },
     {
+      "ticker": "BRK-B",
+      "name": "Berkshire Hathaway",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 527.87,
+      "change_1d_pct": 1.51,
+      "ret_3m": 11.15,
+      "rel_strength_spy": 16.74,
+      "vol_20d": 13.23,
+      "rsi_14": 49.77,
+      "trend_r2": 0.794,
+      "news_sentiment": 0.042,
+      "news_veto": false,
+      "alpha_score": 0.665,
+      "eligible": true
+    },
+    {
       "ticker": "WAT",
       "name": "Waters Corporation",
       "sector": "Health Care",
@@ -529,23 +546,6 @@
       "news_sentiment": 0.108,
       "news_veto": false,
       "alpha_score": 0.665,
-      "eligible": true
-    },
-    {
-      "ticker": "BRK-B",
-      "name": "Berkshire Hathaway",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 527.87,
-      "change_1d_pct": 1.51,
-      "ret_3m": 11.15,
-      "rel_strength_spy": 16.74,
-      "vol_20d": 13.23,
-      "rsi_14": 49.77,
-      "trend_r2": 0.794,
-      "news_sentiment": 0.034,
-      "news_veto": false,
-      "alpha_score": 0.664,
       "eligible": true
     },
     {
@@ -645,9 +645,9 @@
       "vol_20d": 21.25,
       "rsi_14": 46.2,
       "trend_r2": 0.726,
-      "news_sentiment": 0.034,
+      "news_sentiment": 0.042,
       "news_veto": false,
-      "alpha_score": 0.637,
+      "alpha_score": 0.638,
       "eligible": true
     },
     {
@@ -713,9 +713,9 @@
       "vol_20d": 16.19,
       "rsi_14": 46.13,
       "trend_r2": 0.77,
-      "news_sentiment": 0.034,
+      "news_sentiment": 0.042,
       "news_veto": false,
-      "alpha_score": 0.622,
+      "alpha_score": 0.623,
       "eligible": true
     },
     {
@@ -730,7 +730,7 @@
       "vol_20d": 28.13,
       "rsi_14": 63.58,
       "trend_r2": 0.577,
-      "news_sentiment": 0.017,
+      "news_sentiment": 0.021,
       "news_veto": false,
       "alpha_score": 0.612,
       "eligible": true
@@ -764,9 +764,9 @@
       "vol_20d": 17.3,
       "rsi_14": 43.98,
       "trend_r2": 0.77,
-      "news_sentiment": 0.034,
+      "news_sentiment": 0.042,
       "news_veto": false,
-      "alpha_score": 0.606,
+      "alpha_score": 0.607,
       "eligible": true
     },
     {
@@ -815,9 +815,9 @@
       "vol_20d": 18.07,
       "rsi_14": 48.13,
       "trend_r2": 0.654,
-      "news_sentiment": 0.034,
+      "news_sentiment": 0.042,
       "news_veto": false,
-      "alpha_score": 0.597,
+      "alpha_score": 0.598,
       "eligible": true
     },
     {
@@ -832,9 +832,9 @@
       "vol_20d": 20.27,
       "rsi_14": 45.81,
       "trend_r2": 0.521,
-      "news_sentiment": 0.034,
+      "news_sentiment": 0.042,
       "news_veto": false,
-      "alpha_score": 0.597,
+      "alpha_score": 0.598,
       "eligible": true
     },
     {

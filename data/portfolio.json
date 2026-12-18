@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 20.4. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-18T00:21:01Z",
+  "last_updated": "2026-12-18T00:30:56Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (96 aptos) y 216 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (96 aptos) y 210 titulares en tiempo real de 20 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -84,9 +84,9 @@
       "vol_20d": 20.07,
       "rsi_14": 61.6,
       "trend_r2": 0.61,
-      "news_sentiment": 0.247,
+      "news_sentiment": 0.227,
       "news_veto": false,
-      "alpha_score": 0.788,
+      "alpha_score": 0.785,
       "eligible": true
     },
     {
@@ -128,16 +128,16 @@
       "name": "Walt Disney Company (The)",
       "sector": "Communication Services",
       "region": "US",
-      "price_eur": 117.83,
+      "price_eur": 117.95,
       "change_1d_pct": 0.1,
       "ret_3m": 24.04,
       "rel_strength_spy": 29.63,
       "vol_20d": 22.98,
       "rsi_14": 53.93,
       "trend_r2": 0.758,
-      "news_sentiment": -0.111,
+      "news_sentiment": -0.1,
       "news_veto": false,
-      "alpha_score": 0.768,
+      "alpha_score": 0.769,
       "eligible": true
     },
     {
@@ -247,14 +247,14 @@
       "name": "Nasdaq, Inc.",
       "sector": "Financials",
       "region": "US",
-      "price_eur": 102.96,
+      "price_eur": 102.26,
       "change_1d_pct": 1.08,
       "ret_3m": 18.41,
       "rel_strength_spy": 24.0,
       "vol_20d": 25.08,
       "rsi_14": 54.43,
       "trend_r2": 0.606,
-      "news_sentiment": 0.189,
+      "news_sentiment": 0.191,
       "news_veto": true,
       "alpha_score": 0.716,
       "eligible": true
@@ -288,9 +288,9 @@
       "vol_20d": 25.45,
       "rsi_14": 51.85,
       "trend_r2": 0.842,
-      "news_sentiment": 0.121,
+      "news_sentiment": 0.108,
       "news_veto": false,
-      "alpha_score": 0.715,
+      "alpha_score": 0.713,
       "eligible": true
     },
     {
@@ -322,9 +322,9 @@
       "vol_20d": 30.69,
       "rsi_14": 54.02,
       "trend_r2": 0.513,
-      "news_sentiment": 0.121,
+      "news_sentiment": 0.108,
       "news_veto": false,
-      "alpha_score": 0.706,
+      "alpha_score": 0.704,
       "eligible": true
     },
     {
@@ -356,9 +356,9 @@
       "vol_20d": 18.37,
       "rsi_14": 61.07,
       "trend_r2": 0.613,
-      "news_sentiment": 0.121,
+      "news_sentiment": 0.108,
       "news_veto": false,
-      "alpha_score": 0.696,
+      "alpha_score": 0.694,
       "eligible": true
     },
     {
@@ -373,9 +373,9 @@
       "vol_20d": 34.43,
       "rsi_14": 58.87,
       "trend_r2": 0.763,
-      "news_sentiment": 0.121,
+      "news_sentiment": 0.108,
       "news_veto": false,
-      "alpha_score": 0.692,
+      "alpha_score": 0.69,
       "eligible": true
     },
     {
@@ -390,9 +390,9 @@
       "vol_20d": 32.23,
       "rsi_14": 49.83,
       "trend_r2": 0.867,
-      "news_sentiment": 0.121,
+      "news_sentiment": 0.108,
       "news_veto": false,
-      "alpha_score": 0.691,
+      "alpha_score": 0.689,
       "eligible": true
     },
     {
@@ -475,9 +475,9 @@
       "vol_20d": 29.18,
       "rsi_14": 60.79,
       "trend_r2": 0.598,
-      "news_sentiment": 0.121,
+      "news_sentiment": 0.108,
       "news_veto": false,
-      "alpha_score": 0.677,
+      "alpha_score": 0.675,
       "eligible": true
     },
     {
@@ -492,9 +492,9 @@
       "vol_20d": 18.73,
       "rsi_14": 62.92,
       "trend_r2": 0.636,
-      "news_sentiment": 0.121,
+      "news_sentiment": 0.108,
       "news_veto": false,
-      "alpha_score": 0.67,
+      "alpha_score": 0.668,
       "eligible": true
     },
     {
@@ -543,9 +543,9 @@
       "vol_20d": 32.83,
       "rsi_14": 59.42,
       "trend_r2": 0.83,
-      "news_sentiment": 0.121,
+      "news_sentiment": 0.108,
       "news_veto": false,
-      "alpha_score": 0.667,
+      "alpha_score": 0.665,
       "eligible": true
     },
     {
@@ -560,9 +560,9 @@
       "vol_20d": 23.96,
       "rsi_14": 46.85,
       "trend_r2": 0.725,
-      "news_sentiment": 0.121,
+      "news_sentiment": 0.108,
       "news_veto": false,
-      "alpha_score": 0.665,
+      "alpha_score": 0.663,
       "eligible": true
     },
     {
@@ -577,9 +577,9 @@
       "vol_20d": 22.0,
       "rsi_14": 48.97,
       "trend_r2": 0.652,
-      "news_sentiment": 0.121,
+      "news_sentiment": 0.108,
       "news_veto": false,
-      "alpha_score": 0.66,
+      "alpha_score": 0.658,
       "eligible": true
     },
     {
@@ -611,7 +611,7 @@
       "vol_20d": 25.9,
       "rsi_14": 52.96,
       "trend_r2": 0.82,
-      "news_sentiment": 0.091,
+      "news_sentiment": 0.09,
       "news_veto": false,
       "alpha_score": 0.643,
       "eligible": true
@@ -662,9 +662,9 @@
       "vol_20d": 35.0,
       "rsi_14": 59.18,
       "trend_r2": 0.612,
-      "news_sentiment": 0.121,
+      "news_sentiment": 0.108,
       "news_veto": false,
-      "alpha_score": 0.639,
+      "alpha_score": 0.637,
       "eligible": true
     },
     {
@@ -679,26 +679,9 @@
       "vol_20d": 21.02,
       "rsi_14": 58.41,
       "trend_r2": 0.6,
-      "news_sentiment": 0.121,
+      "news_sentiment": 0.108,
       "news_veto": false,
-      "alpha_score": 0.628,
-      "eligible": true
-    },
-    {
-      "ticker": "HCA",
-      "name": "HCA Healthcare",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 450.92,
-      "change_1d_pct": 0.99,
-      "ret_3m": 13.27,
-      "rel_strength_spy": 18.86,
-      "vol_20d": 33.57,
-      "rsi_14": 53.48,
-      "trend_r2": 0.755,
-      "news_sentiment": 0.121,
-      "news_veto": false,
-      "alpha_score": 0.627,
+      "alpha_score": 0.626,
       "eligible": true
     },
     {
@@ -714,6 +697,23 @@
       "rsi_14": 46.13,
       "trend_r2": 0.77,
       "news_sentiment": 0.058,
+      "news_veto": false,
+      "alpha_score": 0.625,
+      "eligible": true
+    },
+    {
+      "ticker": "HCA",
+      "name": "HCA Healthcare",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 450.92,
+      "change_1d_pct": 0.99,
+      "ret_3m": 13.27,
+      "rel_strength_spy": 18.86,
+      "vol_20d": 33.57,
+      "rsi_14": 53.48,
+      "trend_r2": 0.755,
+      "news_sentiment": 0.108,
       "news_veto": false,
       "alpha_score": 0.625,
       "eligible": true
@@ -781,7 +781,7 @@
       "vol_20d": 3.57,
       "rsi_14": 63.73,
       "trend_r2": 0.635,
-      "news_sentiment": 0.091,
+      "news_sentiment": 0.09,
       "news_veto": false,
       "alpha_score": 0.603,
       "eligible": true
@@ -821,6 +821,23 @@
       "eligible": true
     },
     {
+      "ticker": "TYL",
+      "name": "Tyler Technologies",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 372.9,
+      "change_1d_pct": -0.74,
+      "ret_3m": 18.52,
+      "rel_strength_spy": 24.11,
+      "vol_20d": 22.09,
+      "rsi_14": 43.14,
+      "trend_r2": 0.62,
+      "news_sentiment": 0.09,
+      "news_veto": false,
+      "alpha_score": 0.596,
+      "eligible": true
+    },
+    {
       "ticker": "IDXX",
       "name": "Idexx Laboratories",
       "sector": "Health Care",
@@ -832,9 +849,9 @@
       "vol_20d": 24.01,
       "rsi_14": 56.63,
       "trend_r2": 0.671,
-      "news_sentiment": 0.121,
+      "news_sentiment": 0.108,
       "news_veto": false,
-      "alpha_score": 0.597,
+      "alpha_score": 0.595,
       "eligible": true
     },
     {
@@ -849,9 +866,9 @@
       "vol_20d": 19.22,
       "rsi_14": 45.32,
       "trend_r2": 0.722,
-      "news_sentiment": 0.121,
+      "news_sentiment": 0.108,
       "news_veto": false,
-      "alpha_score": 0.596,
+      "alpha_score": 0.594,
       "eligible": true
     },
     {
@@ -866,26 +883,9 @@
       "vol_20d": 34.98,
       "rsi_14": 57.34,
       "trend_r2": 0.697,
-      "news_sentiment": 0.121,
+      "news_sentiment": 0.108,
       "news_veto": false,
-      "alpha_score": 0.596,
-      "eligible": true
-    },
-    {
-      "ticker": "TYL",
-      "name": "Tyler Technologies",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 372.9,
-      "change_1d_pct": -0.74,
-      "ret_3m": 18.52,
-      "rel_strength_spy": 24.11,
-      "vol_20d": 22.09,
-      "rsi_14": 43.14,
-      "trend_r2": 0.62,
-      "news_sentiment": 0.091,
-      "news_veto": false,
-      "alpha_score": 0.596,
+      "alpha_score": 0.594,
       "eligible": true
     },
     {
@@ -934,26 +934,9 @@
       "vol_20d": 25.43,
       "rsi_14": 44.74,
       "trend_r2": 0.671,
-      "news_sentiment": 0.121,
+      "news_sentiment": 0.108,
       "news_veto": false,
-      "alpha_score": 0.584,
-      "eligible": true
-    },
-    {
-      "ticker": "LIVN",
-      "name": "LivaNova",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 91.0,
-      "change_1d_pct": 0.9,
-      "ret_3m": 25.14,
-      "rel_strength_spy": 30.73,
-      "vol_20d": 21.02,
-      "rsi_14": 60.8,
-      "trend_r2": 0.614,
-      "news_sentiment": 0.121,
-      "news_veto": false,
-      "alpha_score": 0.576,
+      "alpha_score": 0.582,
       "eligible": true
     },
     {
@@ -968,7 +951,24 @@
       "vol_20d": 18.32,
       "rsi_14": 65.19,
       "trend_r2": 0.538,
-      "news_sentiment": 0.091,
+      "news_sentiment": 0.09,
+      "news_veto": false,
+      "alpha_score": 0.574,
+      "eligible": true
+    },
+    {
+      "ticker": "LIVN",
+      "name": "LivaNova",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 91.0,
+      "change_1d_pct": 0.9,
+      "ret_3m": 25.14,
+      "rel_strength_spy": 30.73,
+      "vol_20d": 21.02,
+      "rsi_14": 60.8,
+      "trend_r2": 0.614,
+      "news_sentiment": 0.108,
       "news_veto": false,
       "alpha_score": 0.574,
       "eligible": true
@@ -1025,23 +1025,6 @@
       "eligible": true
     },
     {
-      "ticker": "PHIA.AS",
-      "name": "Koninklijke Philips",
-      "sector": "Health Care",
-      "region": "Europe",
-      "price_eur": 26.08,
-      "change_1d_pct": 0.19,
-      "ret_3m": 20.74,
-      "rel_strength_spy": 26.33,
-      "vol_20d": 23.19,
-      "rsi_14": 44.77,
-      "trend_r2": 0.583,
-      "news_sentiment": 0.121,
-      "news_veto": false,
-      "alpha_score": 0.566,
-      "eligible": true
-    },
-    {
       "ticker": "CPAY",
       "name": "Corpay",
       "sector": "Financials",
@@ -1056,6 +1039,23 @@
       "news_sentiment": 0.058,
       "news_veto": false,
       "alpha_score": 0.565,
+      "eligible": true
+    },
+    {
+      "ticker": "PHIA.AS",
+      "name": "Koninklijke Philips",
+      "sector": "Health Care",
+      "region": "Europe",
+      "price_eur": 26.08,
+      "change_1d_pct": 0.19,
+      "ret_3m": 20.74,
+      "rel_strength_spy": 26.33,
+      "vol_20d": 23.19,
+      "rsi_14": 44.77,
+      "trend_r2": 0.583,
+      "news_sentiment": 0.108,
+      "news_veto": false,
+      "alpha_score": 0.564,
       "eligible": true
     },
     {

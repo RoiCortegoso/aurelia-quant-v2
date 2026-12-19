@@ -26,7 +26,7 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.4. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-19T03:00:58Z",
+  "last_updated": "2026-12-19T03:11:01Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (110 aptos) y 223 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
@@ -67,9 +67,9 @@
       "vol_20d": 29.41,
       "rsi_14": 55.3,
       "trend_r2": 0.747,
-      "news_sentiment": 0.261,
+      "news_sentiment": 0.268,
       "news_veto": false,
-      "alpha_score": 0.858,
+      "alpha_score": 0.859,
       "eligible": true
     },
     {
@@ -84,9 +84,9 @@
       "vol_20d": 24.28,
       "rsi_14": 61.72,
       "trend_r2": 0.837,
-      "news_sentiment": 0.018,
+      "news_sentiment": 0.025,
       "news_veto": false,
-      "alpha_score": 0.853,
+      "alpha_score": 0.854,
       "eligible": true
     },
     {
@@ -118,9 +118,26 @@
       "vol_20d": 28.74,
       "rsi_14": 55.14,
       "trend_r2": 0.676,
-      "news_sentiment": 0.119,
+      "news_sentiment": 0.127,
       "news_veto": false,
-      "alpha_score": 0.752,
+      "alpha_score": 0.753,
+      "eligible": true
+    },
+    {
+      "ticker": "ADP",
+      "name": "Automatic Data Processing",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 290.77,
+      "change_1d_pct": 1.47,
+      "ret_3m": 15.91,
+      "rel_strength_spy": 21.56,
+      "vol_20d": 21.56,
+      "rsi_14": 53.7,
+      "trend_r2": 0.671,
+      "news_sentiment": 0.108,
+      "news_veto": false,
+      "alpha_score": 0.75,
       "eligible": true
     },
     {
@@ -158,23 +175,6 @@
       "eligible": true
     },
     {
-      "ticker": "ADP",
-      "name": "Automatic Data Processing",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 290.77,
-      "change_1d_pct": 1.47,
-      "ret_3m": 15.91,
-      "rel_strength_spy": 21.56,
-      "vol_20d": 21.56,
-      "rsi_14": 53.7,
-      "trend_r2": 0.671,
-      "news_sentiment": 0.057,
-      "news_veto": false,
-      "alpha_score": 0.744,
-      "eligible": true
-    },
-    {
       "ticker": "IBN",
       "name": "ICICI Bank",
       "sector": "Financials",
@@ -209,6 +209,23 @@
       "eligible": true
     },
     {
+      "ticker": "PCTY",
+      "name": "Paylocity",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 164.15,
+      "change_1d_pct": 0.59,
+      "ret_3m": 21.29,
+      "rel_strength_spy": 26.94,
+      "vol_20d": 28.13,
+      "rsi_14": 46.96,
+      "trend_r2": 0.708,
+      "news_sentiment": 0.051,
+      "news_veto": false,
+      "alpha_score": 0.733,
+      "eligible": true
+    },
+    {
       "ticker": "EXEL",
       "name": "Exelixis",
       "sector": "Health Care",
@@ -223,23 +240,6 @@
       "news_sentiment": 0.051,
       "news_veto": false,
       "alpha_score": 0.732,
-      "eligible": true
-    },
-    {
-      "ticker": "PCTY",
-      "name": "Paylocity",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 164.15,
-      "change_1d_pct": 0.59,
-      "ret_3m": 21.29,
-      "rel_strength_spy": 26.94,
-      "vol_20d": 28.13,
-      "rsi_14": 46.96,
-      "trend_r2": 0.708,
-      "news_sentiment": 0.036,
-      "news_veto": false,
-      "alpha_score": 0.731,
       "eligible": true
     },
     {
@@ -339,9 +339,9 @@
       "vol_20d": 18.89,
       "rsi_14": 48.76,
       "trend_r2": 0.753,
-      "news_sentiment": 0.036,
+      "news_sentiment": 0.051,
       "news_veto": false,
-      "alpha_score": 0.698,
+      "alpha_score": 0.7,
       "eligible": true
     },
     {
@@ -356,9 +356,9 @@
       "vol_20d": 23.08,
       "rsi_14": 54.23,
       "trend_r2": 0.68,
-      "news_sentiment": 0.036,
+      "news_sentiment": 0.051,
       "news_veto": false,
-      "alpha_score": 0.697,
+      "alpha_score": 0.699,
       "eligible": true
     },
     {
@@ -396,6 +396,23 @@
       "eligible": true
     },
     {
+      "ticker": "FCN",
+      "name": "FTI Consulting",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 193.58,
+      "change_1d_pct": 0.18,
+      "ret_3m": 46.77,
+      "rel_strength_spy": 52.42,
+      "vol_20d": 18.6,
+      "rsi_14": 55.83,
+      "trend_r2": 0.662,
+      "news_sentiment": 0.051,
+      "news_veto": false,
+      "alpha_score": 0.689,
+      "eligible": true
+    },
+    {
       "ticker": "VTRS",
       "name": "Viatris",
       "sector": "Health Care",
@@ -410,23 +427,6 @@
       "news_sentiment": 0.051,
       "news_veto": false,
       "alpha_score": 0.688,
-      "eligible": true
-    },
-    {
-      "ticker": "FCN",
-      "name": "FTI Consulting",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 193.58,
-      "change_1d_pct": 0.18,
-      "ret_3m": 46.77,
-      "rel_strength_spy": 52.42,
-      "vol_20d": 18.6,
-      "rsi_14": 55.83,
-      "trend_r2": 0.662,
-      "news_sentiment": 0.036,
-      "news_veto": false,
-      "alpha_score": 0.687,
       "eligible": true
     },
     {
@@ -617,6 +617,23 @@
       "eligible": true
     },
     {
+      "ticker": "G",
+      "name": "Genpact",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 40.18,
+      "change_1d_pct": 3.98,
+      "ret_3m": 26.35,
+      "rel_strength_spy": 32.0,
+      "vol_20d": 29.92,
+      "rsi_14": 50.01,
+      "trend_r2": 0.653,
+      "news_sentiment": 0.051,
+      "news_veto": false,
+      "alpha_score": 0.656,
+      "eligible": true
+    },
+    {
       "ticker": "CAH",
       "name": "Cardinal Health",
       "sector": "Health Care",
@@ -631,23 +648,6 @@
       "news_sentiment": 0.051,
       "news_veto": false,
       "alpha_score": 0.655,
-      "eligible": true
-    },
-    {
-      "ticker": "G",
-      "name": "Genpact",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 40.18,
-      "change_1d_pct": 3.98,
-      "ret_3m": 26.35,
-      "rel_strength_spy": 32.0,
-      "vol_20d": 29.92,
-      "rsi_14": 50.01,
-      "trend_r2": 0.653,
-      "news_sentiment": 0.036,
-      "news_veto": false,
-      "alpha_score": 0.654,
       "eligible": true
     },
     {
@@ -832,9 +832,9 @@
       "vol_20d": 35.26,
       "rsi_14": 52.44,
       "trend_r2": 0.709,
-      "news_sentiment": 0.036,
+      "news_sentiment": 0.051,
       "news_veto": false,
-      "alpha_score": 0.637,
+      "alpha_score": 0.639,
       "eligible": true
     },
     {
@@ -1070,9 +1070,9 @@
       "vol_20d": 28.37,
       "rsi_14": 54.06,
       "trend_r2": 0.49,
-      "news_sentiment": 0.036,
+      "news_sentiment": 0.051,
       "news_veto": false,
-      "alpha_score": 0.595,
+      "alpha_score": 0.597,
       "eligible": true
     }
   ]

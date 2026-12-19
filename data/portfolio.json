@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.4. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-19T17:50:57Z",
+  "last_updated": "2026-12-19T18:01:13Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 222 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 216 titulares en tiempo real de 20 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -107,23 +107,6 @@
       "eligible": true
     },
     {
-      "ticker": "CBOE",
-      "name": "Cboe Global Markets",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 347.38,
-      "change_1d_pct": 1.78,
-      "ret_3m": 36.9,
-      "rel_strength_spy": 42.55,
-      "vol_20d": 28.74,
-      "rsi_14": 55.14,
-      "trend_r2": 0.676,
-      "news_sentiment": 0.052,
-      "news_veto": false,
-      "alpha_score": 0.744,
-      "eligible": true
-    },
-    {
       "ticker": "ADP",
       "name": "Automatic Data Processing",
       "sector": "Industrials",
@@ -138,6 +121,23 @@
       "news_sentiment": 0.054,
       "news_veto": false,
       "alpha_score": 0.743,
+      "eligible": true
+    },
+    {
+      "ticker": "CBOE",
+      "name": "Cboe Global Markets",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 347.38,
+      "change_1d_pct": 1.78,
+      "ret_3m": 36.9,
+      "rel_strength_spy": 42.55,
+      "vol_20d": 28.74,
+      "rsi_14": 55.14,
+      "trend_r2": 0.676,
+      "news_sentiment": 0.02,
+      "news_veto": false,
+      "alpha_score": 0.74,
       "eligible": true
     },
     {
@@ -220,7 +220,7 @@
       "vol_20d": 21.08,
       "rsi_14": 59.79,
       "trend_r2": 0.621,
-      "news_sentiment": 0.021,
+      "news_sentiment": 0.02,
       "news_veto": false,
       "alpha_score": 0.73,
       "eligible": true
@@ -254,7 +254,7 @@
       "vol_20d": 19.3,
       "rsi_14": 51.33,
       "trend_r2": 0.723,
-      "news_sentiment": 0.021,
+      "news_sentiment": 0.02,
       "news_veto": false,
       "alpha_score": 0.719,
       "eligible": true
@@ -305,7 +305,7 @@
       "vol_20d": 16.55,
       "rsi_14": 51.88,
       "trend_r2": 0.769,
-      "news_sentiment": 0.021,
+      "news_sentiment": 0.02,
       "news_veto": false,
       "alpha_score": 0.715,
       "eligible": true
@@ -339,7 +339,7 @@
       "vol_20d": 17.85,
       "rsi_14": 51.4,
       "trend_r2": 0.765,
-      "news_sentiment": 0.021,
+      "news_sentiment": 0.02,
       "news_veto": false,
       "alpha_score": 0.707,
       "eligible": true
@@ -441,7 +441,7 @@
       "vol_20d": 14.52,
       "rsi_14": 56.82,
       "trend_r2": 0.801,
-      "news_sentiment": 0.021,
+      "news_sentiment": 0.02,
       "news_veto": false,
       "alpha_score": 0.685,
       "eligible": true
@@ -458,7 +458,7 @@
       "vol_20d": 18.44,
       "rsi_14": 52.72,
       "trend_r2": 0.653,
-      "news_sentiment": 0.021,
+      "news_sentiment": 0.02,
       "news_veto": false,
       "alpha_score": 0.685,
       "eligible": true
@@ -594,7 +594,7 @@
       "vol_20d": 39.58,
       "rsi_14": 50.16,
       "trend_r2": 0.811,
-      "news_sentiment": 0.009,
+      "news_sentiment": 0.011,
       "news_veto": false,
       "alpha_score": 0.66,
       "eligible": true
@@ -730,7 +730,7 @@
       "vol_20d": 17.49,
       "rsi_14": 53.49,
       "trend_r2": 0.547,
-      "news_sentiment": 0.009,
+      "news_sentiment": 0.011,
       "news_veto": false,
       "alpha_score": 0.648,
       "eligible": true
@@ -883,7 +883,7 @@
       "vol_20d": 20.45,
       "rsi_14": 49.13,
       "trend_r2": 0.536,
-      "news_sentiment": 0.021,
+      "news_sentiment": 0.02,
       "news_veto": false,
       "alpha_score": 0.631,
       "eligible": true
@@ -1053,7 +1053,7 @@
       "vol_20d": 28.2,
       "rsi_14": 62.77,
       "trend_r2": 0.596,
-      "news_sentiment": 0.021,
+      "news_sentiment": 0.02,
       "news_veto": false,
       "alpha_score": 0.6,
       "eligible": true

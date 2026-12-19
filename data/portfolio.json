@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.4. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-19T18:51:02Z",
+  "last_updated": "2026-12-19T19:01:00Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 222 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
+  "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 195 titulares en tiempo real de 19 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -101,7 +101,7 @@
       "vol_20d": 24.32,
       "rsi_14": 65.24,
       "trend_r2": 0.842,
-      "news_sentiment": 0.006,
+      "news_sentiment": 0.007,
       "news_veto": false,
       "alpha_score": 0.812,
       "eligible": true
@@ -118,9 +118,26 @@
       "vol_20d": 28.74,
       "rsi_14": 55.14,
       "trend_r2": 0.676,
-      "news_sentiment": 0.13,
+      "news_sentiment": 0.131,
       "news_veto": false,
       "alpha_score": 0.754,
+      "eligible": true
+    },
+    {
+      "ticker": "ADP",
+      "name": "Automatic Data Processing",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 290.77,
+      "change_1d_pct": 1.47,
+      "ret_3m": 15.91,
+      "rel_strength_spy": 21.56,
+      "vol_20d": 21.56,
+      "rsi_14": 53.7,
+      "trend_r2": 0.671,
+      "news_sentiment": -0.004,
+      "news_veto": false,
+      "alpha_score": 0.737,
       "eligible": true
     },
     {
@@ -141,18 +158,18 @@
       "eligible": true
     },
     {
-      "ticker": "ADP",
-      "name": "Automatic Data Processing",
-      "sector": "Industrials",
+      "ticker": "MCK",
+      "name": "McKesson",
+      "sector": "Health Care",
       "region": "US",
-      "price_eur": 290.77,
-      "change_1d_pct": 1.47,
-      "ret_3m": 15.91,
-      "rel_strength_spy": 21.56,
-      "vol_20d": 21.56,
-      "rsi_14": 53.7,
-      "trend_r2": 0.671,
-      "news_sentiment": -0.007,
+      "price_eur": 992.38,
+      "change_1d_pct": 2.72,
+      "ret_3m": 19.56,
+      "rel_strength_spy": 25.21,
+      "vol_20d": 22.93,
+      "rsi_14": 51.64,
+      "trend_r2": 0.83,
+      "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.736,
       "eligible": true
@@ -175,23 +192,6 @@
       "eligible": true
     },
     {
-      "ticker": "MCK",
-      "name": "McKesson",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 992.38,
-      "change_1d_pct": 2.72,
-      "ret_3m": 19.56,
-      "rel_strength_spy": 25.21,
-      "vol_20d": 22.93,
-      "rsi_14": 51.64,
-      "trend_r2": 0.83,
-      "news_sentiment": -0.023,
-      "news_veto": true,
-      "alpha_score": 0.733,
-      "eligible": true
-    },
-    {
       "ticker": "IBN",
       "name": "ICICI Bank",
       "sector": "Financials",
@@ -203,7 +203,7 @@
       "vol_20d": 21.08,
       "rsi_14": 59.79,
       "trend_r2": 0.621,
-      "news_sentiment": 0.029,
+      "news_sentiment": 0.031,
       "news_veto": false,
       "alpha_score": 0.732,
       "eligible": true
@@ -220,9 +220,26 @@
       "vol_20d": 28.13,
       "rsi_14": 46.96,
       "trend_r2": 0.708,
-      "news_sentiment": 0.012,
+      "news_sentiment": 0.013,
       "news_veto": false,
-      "alpha_score": 0.728,
+      "alpha_score": 0.729,
+      "eligible": true
+    },
+    {
+      "ticker": "DIS",
+      "name": "Walt Disney Company (The)",
+      "sector": "Communication Services",
+      "region": "US",
+      "price_eur": 121.4,
+      "change_1d_pct": 2.18,
+      "ret_3m": 24.84,
+      "rel_strength_spy": 30.49,
+      "vol_20d": 22.79,
+      "rsi_14": 60.18,
+      "trend_r2": 0.763,
+      "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.727,
       "eligible": true
     },
     {
@@ -237,9 +254,9 @@
       "vol_20d": 21.67,
       "rsi_14": 53.64,
       "trend_r2": 0.836,
-      "news_sentiment": -0.009,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.725,
+      "alpha_score": 0.726,
       "eligible": true
     },
     {
@@ -254,7 +271,7 @@
       "vol_20d": 19.3,
       "rsi_14": 51.33,
       "trend_r2": 0.723,
-      "news_sentiment": 0.029,
+      "news_sentiment": 0.031,
       "news_veto": false,
       "alpha_score": 0.721,
       "eligible": true
@@ -271,7 +288,7 @@
       "vol_20d": 20.0,
       "rsi_14": 64.32,
       "trend_r2": 0.626,
-      "news_sentiment": -0.008,
+      "news_sentiment": -0.005,
       "news_veto": false,
       "alpha_score": 0.718,
       "eligible": true
@@ -288,7 +305,7 @@
       "vol_20d": 16.55,
       "rsi_14": 51.88,
       "trend_r2": 0.769,
-      "news_sentiment": 0.029,
+      "news_sentiment": 0.031,
       "news_veto": false,
       "alpha_score": 0.717,
       "eligible": true
@@ -339,26 +356,9 @@
       "vol_20d": 17.85,
       "rsi_14": 51.4,
       "trend_r2": 0.765,
-      "news_sentiment": 0.029,
+      "news_sentiment": 0.031,
       "news_veto": false,
       "alpha_score": 0.709,
-      "eligible": true
-    },
-    {
-      "ticker": "DIS",
-      "name": "Walt Disney Company (The)",
-      "sector": "Communication Services",
-      "region": "US",
-      "price_eur": 121.4,
-      "change_1d_pct": 2.18,
-      "ret_3m": 24.84,
-      "rel_strength_spy": 30.49,
-      "vol_20d": 22.79,
-      "rsi_14": 60.18,
-      "trend_r2": 0.763,
-      "news_sentiment": -0.163,
-      "news_veto": false,
-      "alpha_score": 0.708,
       "eligible": true
     },
     {
@@ -373,9 +373,9 @@
       "vol_20d": 18.89,
       "rsi_14": 48.76,
       "trend_r2": 0.753,
-      "news_sentiment": 0.012,
+      "news_sentiment": 0.013,
       "news_veto": false,
-      "alpha_score": 0.695,
+      "alpha_score": 0.696,
       "eligible": true
     },
     {
@@ -390,9 +390,26 @@
       "vol_20d": 23.08,
       "rsi_14": 54.23,
       "trend_r2": 0.68,
-      "news_sentiment": 0.012,
+      "news_sentiment": 0.013,
       "news_veto": false,
-      "alpha_score": 0.694,
+      "alpha_score": 0.695,
+      "eligible": true
+    },
+    {
+      "ticker": "SAN.PA",
+      "name": "Sanofi S.A.",
+      "sector": "Health Care",
+      "region": "Europe",
+      "price_eur": 96.92,
+      "change_1d_pct": 0.5,
+      "ret_3m": 30.29,
+      "rel_strength_spy": 35.94,
+      "vol_20d": 40.94,
+      "rsi_14": 59.99,
+      "trend_r2": 0.596,
+      "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.687,
       "eligible": true
     },
     {
@@ -407,7 +424,7 @@
       "vol_20d": 14.52,
       "rsi_14": 56.82,
       "trend_r2": 0.801,
-      "news_sentiment": 0.029,
+      "news_sentiment": 0.031,
       "news_veto": false,
       "alpha_score": 0.687,
       "eligible": true
@@ -424,26 +441,9 @@
       "vol_20d": 18.44,
       "rsi_14": 52.72,
       "trend_r2": 0.653,
-      "news_sentiment": 0.029,
+      "news_sentiment": 0.031,
       "news_veto": false,
       "alpha_score": 0.687,
-      "eligible": true
-    },
-    {
-      "ticker": "SAN.PA",
-      "name": "Sanofi S.A.",
-      "sector": "Health Care",
-      "region": "Europe",
-      "price_eur": 96.92,
-      "change_1d_pct": 0.5,
-      "ret_3m": 30.29,
-      "rel_strength_spy": 35.94,
-      "vol_20d": 40.94,
-      "rsi_14": 59.99,
-      "trend_r2": 0.596,
-      "news_sentiment": -0.009,
-      "news_veto": false,
-      "alpha_score": 0.686,
       "eligible": true
     },
     {
@@ -458,9 +458,9 @@
       "vol_20d": 18.6,
       "rsi_14": 55.83,
       "trend_r2": 0.662,
-      "news_sentiment": 0.012,
+      "news_sentiment": 0.013,
       "news_veto": false,
-      "alpha_score": 0.684,
+      "alpha_score": 0.685,
       "eligible": true
     },
     {
@@ -475,9 +475,9 @@
       "vol_20d": 31.59,
       "rsi_14": 51.46,
       "trend_r2": 0.862,
-      "news_sentiment": -0.009,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.681,
+      "alpha_score": 0.682,
       "eligible": true
     },
     {
@@ -492,9 +492,9 @@
       "vol_20d": 18.32,
       "rsi_14": 59.07,
       "trend_r2": 0.625,
-      "news_sentiment": -0.009,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.676,
+      "alpha_score": 0.677,
       "eligible": true
     },
     {
@@ -509,9 +509,9 @@
       "vol_20d": 18.65,
       "rsi_14": 63.46,
       "trend_r2": 0.649,
-      "news_sentiment": -0.009,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.674,
+      "alpha_score": 0.675,
       "eligible": true
     },
     {
@@ -526,9 +526,9 @@
       "vol_20d": 23.42,
       "rsi_14": 47.78,
       "trend_r2": 0.724,
-      "news_sentiment": -0.009,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.666,
+      "alpha_score": 0.667,
       "eligible": true
     },
     {
@@ -543,9 +543,9 @@
       "vol_20d": 27.28,
       "rsi_14": 62.08,
       "trend_r2": 0.612,
-      "news_sentiment": -0.009,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.666,
+      "alpha_score": 0.667,
       "eligible": true
     },
     {
@@ -611,9 +611,9 @@
       "vol_20d": 24.47,
       "rsi_14": 58.7,
       "trend_r2": 0.618,
-      "news_sentiment": 0.062,
+      "news_sentiment": 0.063,
       "news_veto": false,
-      "alpha_score": 0.655,
+      "alpha_score": 0.656,
       "eligible": true
     },
     {
@@ -628,7 +628,24 @@
       "vol_20d": 23.39,
       "rsi_14": 53.93,
       "trend_r2": 0.62,
-      "news_sentiment": -0.009,
+      "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.653,
+      "eligible": true
+    },
+    {
+      "ticker": "G",
+      "name": "Genpact",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 40.18,
+      "change_1d_pct": 3.98,
+      "ret_3m": 26.35,
+      "rel_strength_spy": 32.0,
+      "vol_20d": 29.92,
+      "rsi_14": 50.01,
+      "trend_r2": 0.653,
+      "news_sentiment": 0.013,
       "news_veto": false,
       "alpha_score": 0.652,
       "eligible": true
@@ -651,23 +668,6 @@
       "eligible": true
     },
     {
-      "ticker": "G",
-      "name": "Genpact",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 40.18,
-      "change_1d_pct": 3.98,
-      "ret_3m": 26.35,
-      "rel_strength_spy": 32.0,
-      "vol_20d": 29.92,
-      "rsi_14": 50.01,
-      "trend_r2": 0.653,
-      "news_sentiment": 0.012,
-      "news_veto": false,
-      "alpha_score": 0.651,
-      "eligible": true
-    },
-    {
       "ticker": "A",
       "name": "Agilent Technologies",
       "sector": "Health Care",
@@ -679,9 +679,9 @@
       "vol_20d": 34.12,
       "rsi_14": 57.89,
       "trend_r2": 0.76,
-      "news_sentiment": -0.009,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.65,
+      "alpha_score": 0.651,
       "eligible": true
     },
     {
@@ -696,9 +696,9 @@
       "vol_20d": 34.86,
       "rsi_14": 62.14,
       "trend_r2": 0.632,
-      "news_sentiment": -0.009,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.65,
+      "alpha_score": 0.651,
       "eligible": true
     },
     {
@@ -713,9 +713,9 @@
       "vol_20d": 25.07,
       "rsi_14": 51.11,
       "trend_r2": 0.673,
-      "news_sentiment": -0.009,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.648,
+      "alpha_score": 0.649,
       "eligible": true
     },
     {
@@ -747,9 +747,9 @@
       "vol_20d": 18.94,
       "rsi_14": 54.1,
       "trend_r2": 0.741,
-      "news_sentiment": -0.009,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.642,
+      "alpha_score": 0.643,
       "eligible": true
     },
     {
@@ -764,7 +764,7 @@
       "vol_20d": 32.84,
       "rsi_14": 57.41,
       "trend_r2": 0.657,
-      "news_sentiment": -0.008,
+      "news_sentiment": -0.005,
       "news_veto": false,
       "alpha_score": 0.641,
       "eligible": true
@@ -798,9 +798,9 @@
       "vol_20d": 30.19,
       "rsi_14": 56.14,
       "trend_r2": 0.521,
-      "news_sentiment": -0.009,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.637,
+      "alpha_score": 0.638,
       "eligible": true
     },
     {
@@ -815,7 +815,7 @@
       "vol_20d": 15.56,
       "rsi_14": 62.51,
       "trend_r2": 0.556,
-      "news_sentiment": -0.008,
+      "news_sentiment": -0.005,
       "news_veto": false,
       "alpha_score": 0.636,
       "eligible": true
@@ -832,26 +832,9 @@
       "vol_20d": 35.26,
       "rsi_14": 52.44,
       "trend_r2": 0.709,
-      "news_sentiment": 0.012,
+      "news_sentiment": 0.013,
       "news_veto": false,
-      "alpha_score": 0.634,
-      "eligible": true
-    },
-    {
-      "ticker": "MRSH",
-      "name": "Marsh McLennan",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 194.44,
-      "change_1d_pct": 0.89,
-      "ret_3m": 20.83,
-      "rel_strength_spy": 26.48,
-      "vol_20d": 20.45,
-      "rsi_14": 49.13,
-      "trend_r2": 0.536,
-      "news_sentiment": 0.029,
-      "news_veto": false,
-      "alpha_score": 0.633,
+      "alpha_score": 0.635,
       "eligible": true
     },
     {
@@ -866,9 +849,26 @@
       "vol_20d": 20.73,
       "rsi_14": 51.47,
       "trend_r2": 0.652,
-      "news_sentiment": -0.004,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.632,
+      "alpha_score": 0.633,
+      "eligible": true
+    },
+    {
+      "ticker": "MRSH",
+      "name": "Marsh McLennan",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 194.44,
+      "change_1d_pct": 0.89,
+      "ret_3m": 20.83,
+      "rel_strength_spy": 26.48,
+      "vol_20d": 20.45,
+      "rsi_14": 49.13,
+      "trend_r2": 0.536,
+      "news_sentiment": 0.031,
+      "news_veto": false,
+      "alpha_score": 0.633,
       "eligible": true
     },
     {
@@ -883,9 +883,9 @@
       "vol_20d": 31.77,
       "rsi_14": 58.71,
       "trend_r2": 0.836,
-      "news_sentiment": -0.009,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.632,
+      "alpha_score": 0.633,
       "eligible": true
     },
     {
@@ -934,7 +934,7 @@
       "vol_20d": 26.59,
       "rsi_14": 58.12,
       "trend_r2": 0.822,
-      "news_sentiment": -0.008,
+      "news_sentiment": -0.005,
       "news_veto": false,
       "alpha_score": 0.622,
       "eligible": true
@@ -951,9 +951,9 @@
       "vol_20d": 20.49,
       "rsi_14": 56.75,
       "trend_r2": 0.624,
-      "news_sentiment": -0.009,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.62,
+      "alpha_score": 0.621,
       "eligible": true
     },
     {
@@ -985,7 +985,7 @@
       "vol_20d": 22.6,
       "rsi_14": 49.07,
       "trend_r2": 0.611,
-      "news_sentiment": -0.008,
+      "news_sentiment": -0.005,
       "news_veto": false,
       "alpha_score": 0.616,
       "eligible": true
@@ -1053,7 +1053,7 @@
       "vol_20d": 28.2,
       "rsi_14": 62.77,
       "trend_r2": 0.596,
-      "news_sentiment": 0.029,
+      "news_sentiment": 0.031,
       "news_veto": false,
       "alpha_score": 0.602,
       "eligible": true
@@ -1070,7 +1070,7 @@
       "vol_20d": 26.88,
       "rsi_14": 51.73,
       "trend_r2": 0.393,
-      "news_sentiment": 0.029,
+      "news_sentiment": 0.031,
       "news_veto": false,
       "alpha_score": 0.595,
       "eligible": true

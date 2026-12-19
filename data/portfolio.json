@@ -26,7 +26,7 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.4. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-19T05:51:01Z",
+  "last_updated": "2026-12-19T06:01:02Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (110 aptos) y 223 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
@@ -118,9 +118,9 @@
       "vol_20d": 28.74,
       "rsi_14": 55.14,
       "trend_r2": 0.676,
-      "news_sentiment": 0.115,
+      "news_sentiment": 0.123,
       "news_veto": false,
-      "alpha_score": 0.752,
+      "alpha_score": 0.753,
       "eligible": true
     },
     {
@@ -135,7 +135,7 @@
       "vol_20d": 20.06,
       "rsi_14": 54.4,
       "trend_r2": 0.785,
-      "news_sentiment": 0.107,
+      "news_sentiment": 0.108,
       "news_veto": false,
       "alpha_score": 0.748,
       "eligible": true
@@ -175,6 +175,23 @@
       "eligible": true
     },
     {
+      "ticker": "IBN",
+      "name": "ICICI Bank",
+      "sector": "Financials",
+      "region": "Asia",
+      "price_eur": 34.55,
+      "change_1d_pct": -0.59,
+      "ret_3m": 30.19,
+      "rel_strength_spy": 35.84,
+      "vol_20d": 21.08,
+      "rsi_14": 59.79,
+      "trend_r2": 0.621,
+      "news_sentiment": 0.048,
+      "news_veto": false,
+      "alpha_score": 0.734,
+      "eligible": true
+    },
+    {
       "ticker": "IBE.MC",
       "name": "Iberdrola",
       "sector": "Utilities",
@@ -187,23 +204,6 @@
       "rsi_14": 57.36,
       "trend_r2": 0.918,
       "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.733,
-      "eligible": true
-    },
-    {
-      "ticker": "IBN",
-      "name": "ICICI Bank",
-      "sector": "Financials",
-      "region": "Asia",
-      "price_eur": 34.55,
-      "change_1d_pct": -0.59,
-      "ret_3m": 30.19,
-      "rel_strength_spy": 35.84,
-      "vol_20d": 21.08,
-      "rsi_14": 59.79,
-      "trend_r2": 0.621,
-      "news_sentiment": 0.045,
       "news_veto": false,
       "alpha_score": 0.733,
       "eligible": true
@@ -254,9 +254,9 @@
       "vol_20d": 19.3,
       "rsi_14": 51.33,
       "trend_r2": 0.723,
-      "news_sentiment": 0.045,
+      "news_sentiment": 0.048,
       "news_veto": false,
-      "alpha_score": 0.722,
+      "alpha_score": 0.723,
       "eligible": true
     },
     {
@@ -288,9 +288,9 @@
       "vol_20d": 20.0,
       "rsi_14": 64.32,
       "trend_r2": 0.626,
-      "news_sentiment": -0.045,
+      "news_sentiment": -0.051,
       "news_veto": false,
-      "alpha_score": 0.714,
+      "alpha_score": 0.713,
       "eligible": true
     },
     {
@@ -305,9 +305,9 @@
       "vol_20d": 17.85,
       "rsi_14": 51.4,
       "trend_r2": 0.765,
-      "news_sentiment": 0.045,
+      "news_sentiment": 0.048,
       "news_veto": false,
-      "alpha_score": 0.71,
+      "alpha_score": 0.711,
       "eligible": true
     },
     {
@@ -373,9 +373,9 @@
       "vol_20d": 14.52,
       "rsi_14": 56.82,
       "trend_r2": 0.801,
-      "news_sentiment": 0.045,
+      "news_sentiment": 0.048,
       "news_veto": false,
-      "alpha_score": 0.688,
+      "alpha_score": 0.689,
       "eligible": true
     },
     {
@@ -390,9 +390,9 @@
       "vol_20d": 18.44,
       "rsi_14": 52.72,
       "trend_r2": 0.653,
-      "news_sentiment": 0.045,
+      "news_sentiment": 0.048,
       "news_veto": false,
-      "alpha_score": 0.688,
+      "alpha_score": 0.689,
       "eligible": true
     },
     {
@@ -577,9 +577,9 @@
       "vol_20d": 24.47,
       "rsi_14": 58.7,
       "trend_r2": 0.618,
-      "news_sentiment": 0.085,
+      "news_sentiment": 0.09,
       "news_veto": true,
-      "alpha_score": 0.658,
+      "alpha_score": 0.659,
       "eligible": true
     },
     {
@@ -713,9 +713,9 @@
       "vol_20d": 30.6,
       "rsi_14": 50.01,
       "trend_r2": 0.651,
-      "news_sentiment": -0.045,
+      "news_sentiment": -0.051,
       "news_veto": false,
-      "alpha_score": 0.648,
+      "alpha_score": 0.647,
       "eligible": true
     },
     {
@@ -815,9 +815,9 @@
       "vol_20d": 20.45,
       "rsi_14": 49.13,
       "trend_r2": 0.536,
-      "news_sentiment": 0.045,
+      "news_sentiment": 0.048,
       "news_veto": false,
-      "alpha_score": 0.634,
+      "alpha_score": 0.635,
       "eligible": true
     },
     {
@@ -866,9 +866,9 @@
       "vol_20d": 15.56,
       "rsi_14": 62.51,
       "trend_r2": 0.556,
-      "news_sentiment": -0.045,
+      "news_sentiment": -0.051,
       "news_veto": false,
-      "alpha_score": 0.632,
+      "alpha_score": 0.631,
       "eligible": true
     },
     {
@@ -906,23 +906,6 @@
       "eligible": true
     },
     {
-      "ticker": "VRSN",
-      "name": "Verisign",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 309.88,
-      "change_1d_pct": 2.08,
-      "ret_3m": 7.58,
-      "rel_strength_spy": 13.23,
-      "vol_20d": 26.59,
-      "rsi_14": 58.12,
-      "trend_r2": 0.822,
-      "news_sentiment": -0.045,
-      "news_veto": false,
-      "alpha_score": 0.618,
-      "eligible": true
-    },
-    {
       "ticker": "COST",
       "name": "Costco",
       "sector": "Consumer Staples",
@@ -940,6 +923,23 @@
       "eligible": true
     },
     {
+      "ticker": "VRSN",
+      "name": "Verisign",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 309.88,
+      "change_1d_pct": 2.08,
+      "ret_3m": 7.58,
+      "rel_strength_spy": 13.23,
+      "vol_20d": 26.59,
+      "rsi_14": 58.12,
+      "trend_r2": 0.822,
+      "news_sentiment": -0.051,
+      "news_veto": false,
+      "alpha_score": 0.617,
+      "eligible": true
+    },
+    {
       "ticker": "TYL",
       "name": "Tyler Technologies",
       "sector": "Information Technology",
@@ -951,9 +951,9 @@
       "vol_20d": 22.6,
       "rsi_14": 49.07,
       "trend_r2": 0.611,
-      "news_sentiment": -0.045,
+      "news_sentiment": -0.051,
       "news_veto": false,
-      "alpha_score": 0.612,
+      "alpha_score": 0.611,
       "eligible": true
     },
     {
@@ -991,6 +991,23 @@
       "eligible": true
     },
     {
+      "ticker": "HDB",
+      "name": "HDFC Bank",
+      "sector": "Financials",
+      "region": "Asia",
+      "price_eur": 26.84,
+      "change_1d_pct": -0.21,
+      "ret_3m": 21.1,
+      "rel_strength_spy": 26.75,
+      "vol_20d": 28.2,
+      "rsi_14": 62.77,
+      "trend_r2": 0.596,
+      "news_sentiment": 0.048,
+      "news_veto": false,
+      "alpha_score": 0.604,
+      "eligible": true
+    },
+    {
       "ticker": "TSN",
       "name": "Tyson Foods",
       "sector": "Consumer Staples",
@@ -1008,23 +1025,6 @@
       "eligible": true
     },
     {
-      "ticker": "HDB",
-      "name": "HDFC Bank",
-      "sector": "Financials",
-      "region": "Asia",
-      "price_eur": 26.84,
-      "change_1d_pct": -0.21,
-      "ret_3m": 21.1,
-      "rel_strength_spy": 26.75,
-      "vol_20d": 28.2,
-      "rsi_14": 62.77,
-      "trend_r2": 0.596,
-      "news_sentiment": 0.045,
-      "news_veto": false,
-      "alpha_score": 0.603,
-      "eligible": true
-    },
-    {
       "ticker": "AJG",
       "name": "Arthur J. Gallagher & Co.",
       "sector": "Financials",
@@ -1036,9 +1036,9 @@
       "vol_20d": 26.88,
       "rsi_14": 51.73,
       "trend_r2": 0.393,
-      "news_sentiment": 0.045,
+      "news_sentiment": 0.048,
       "news_veto": false,
-      "alpha_score": 0.596,
+      "alpha_score": 0.597,
       "eligible": true
     },
     {

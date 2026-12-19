@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.4. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-19T03:20:55Z",
+  "last_updated": "2026-12-19T03:31:03Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (110 aptos) y 223 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (110 aptos) y 197 titulares en tiempo real de 19 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 1.76,
       "weight_pct": 19.8,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.257,
+      "last_alpha_score": 0.253,
       "news_alert": null
     }
   ],
@@ -84,7 +84,7 @@
       "vol_20d": 29.41,
       "rsi_14": 55.3,
       "trend_r2": 0.747,
-      "news_sentiment": 0.273,
+      "news_sentiment": 0.274,
       "news_veto": false,
       "alpha_score": 0.86,
       "eligible": true
@@ -118,9 +118,9 @@
       "vol_20d": 28.74,
       "rsi_14": 55.14,
       "trend_r2": 0.676,
-      "news_sentiment": 0.109,
+      "news_sentiment": 0.193,
       "news_veto": false,
-      "alpha_score": 0.751,
+      "alpha_score": 0.761,
       "eligible": true
     },
     {
@@ -135,9 +135,26 @@
       "vol_20d": 21.56,
       "rsi_14": 53.7,
       "trend_r2": 0.671,
-      "news_sentiment": 0.108,
+      "news_sentiment": 0.113,
       "news_veto": false,
-      "alpha_score": 0.75,
+      "alpha_score": 0.751,
+      "eligible": true
+    },
+    {
+      "ticker": "V",
+      "name": "Visa Inc.",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 402.73,
+      "change_1d_pct": 1.08,
+      "ret_3m": 15.96,
+      "rel_strength_spy": 21.61,
+      "vol_20d": 20.06,
+      "rsi_14": 54.4,
+      "trend_r2": 0.785,
+      "news_sentiment": 0.132,
+      "news_veto": false,
+      "alpha_score": 0.751,
       "eligible": true
     },
     {
@@ -158,23 +175,6 @@
       "eligible": true
     },
     {
-      "ticker": "V",
-      "name": "Visa Inc.",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 402.73,
-      "change_1d_pct": 1.08,
-      "ret_3m": 15.96,
-      "rel_strength_spy": 21.61,
-      "vol_20d": 20.06,
-      "rsi_14": 54.4,
-      "trend_r2": 0.785,
-      "news_sentiment": 0.12,
-      "news_veto": false,
-      "alpha_score": 0.749,
-      "eligible": true
-    },
-    {
       "ticker": "IBN",
       "name": "ICICI Bank",
       "sector": "Financials",
@@ -186,9 +186,9 @@
       "vol_20d": 21.08,
       "rsi_14": 59.79,
       "trend_r2": 0.621,
-      "news_sentiment": 0.052,
+      "news_sentiment": 0.066,
       "news_veto": false,
-      "alpha_score": 0.734,
+      "alpha_score": 0.736,
       "eligible": true
     },
     {
@@ -220,7 +220,7 @@
       "vol_20d": 28.13,
       "rsi_14": 46.96,
       "trend_r2": 0.708,
-      "news_sentiment": 0.06,
+      "news_sentiment": 0.061,
       "news_veto": false,
       "alpha_score": 0.734,
       "eligible": true
@@ -254,9 +254,9 @@
       "vol_20d": 19.3,
       "rsi_14": 51.33,
       "trend_r2": 0.723,
-      "news_sentiment": 0.052,
+      "news_sentiment": 0.066,
       "news_veto": false,
-      "alpha_score": 0.723,
+      "alpha_score": 0.725,
       "eligible": true
     },
     {
@@ -288,9 +288,9 @@
       "vol_20d": 17.85,
       "rsi_14": 51.4,
       "trend_r2": 0.765,
-      "news_sentiment": 0.052,
+      "news_sentiment": 0.066,
       "news_veto": false,
-      "alpha_score": 0.711,
+      "alpha_score": 0.713,
       "eligible": true
     },
     {
@@ -305,26 +305,9 @@
       "vol_20d": 20.0,
       "rsi_14": 64.32,
       "trend_r2": 0.626,
-      "news_sentiment": -0.099,
+      "news_sentiment": -0.107,
       "news_veto": false,
-      "alpha_score": 0.707,
-      "eligible": true
-    },
-    {
-      "ticker": "DIS",
-      "name": "Walt Disney Company (The)",
-      "sector": "Communication Services",
-      "region": "US",
-      "price_eur": 121.4,
-      "change_1d_pct": 2.18,
-      "ret_3m": 24.84,
-      "rel_strength_spy": 30.49,
-      "vol_20d": 22.79,
-      "rsi_14": 60.18,
-      "trend_r2": 0.763,
-      "news_sentiment": -0.191,
-      "news_veto": false,
-      "alpha_score": 0.704,
+      "alpha_score": 0.706,
       "eligible": true
     },
     {
@@ -339,7 +322,7 @@
       "vol_20d": 18.89,
       "rsi_14": 48.76,
       "trend_r2": 0.753,
-      "news_sentiment": 0.06,
+      "news_sentiment": 0.061,
       "news_veto": false,
       "alpha_score": 0.701,
       "eligible": true
@@ -356,9 +339,43 @@
       "vol_20d": 23.08,
       "rsi_14": 54.23,
       "trend_r2": 0.68,
-      "news_sentiment": 0.06,
+      "news_sentiment": 0.061,
       "news_veto": false,
       "alpha_score": 0.7,
+      "eligible": true
+    },
+    {
+      "ticker": "BRK-B",
+      "name": "Berkshire Hathaway",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 539.94,
+      "change_1d_pct": 1.69,
+      "ret_3m": 14.77,
+      "rel_strength_spy": 20.42,
+      "vol_20d": 14.52,
+      "rsi_14": 56.82,
+      "trend_r2": 0.801,
+      "news_sentiment": 0.066,
+      "news_veto": false,
+      "alpha_score": 0.691,
+      "eligible": true
+    },
+    {
+      "ticker": "ICE",
+      "name": "Intercontinental Exchange",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 165.22,
+      "change_1d_pct": 1.35,
+      "ret_3m": 13.81,
+      "rel_strength_spy": 19.46,
+      "vol_20d": 18.44,
+      "rsi_14": 52.72,
+      "trend_r2": 0.653,
+      "news_sentiment": 0.066,
+      "news_veto": false,
+      "alpha_score": 0.691,
       "eligible": true
     },
     {
@@ -390,43 +407,26 @@
       "vol_20d": 18.6,
       "rsi_14": 55.83,
       "trend_r2": 0.662,
-      "news_sentiment": 0.06,
+      "news_sentiment": 0.061,
       "news_veto": false,
       "alpha_score": 0.69,
       "eligible": true
     },
     {
-      "ticker": "BRK-B",
-      "name": "Berkshire Hathaway",
-      "sector": "Financials",
+      "ticker": "DIS",
+      "name": "Walt Disney Company (The)",
+      "sector": "Communication Services",
       "region": "US",
-      "price_eur": 539.94,
-      "change_1d_pct": 1.69,
-      "ret_3m": 14.77,
-      "rel_strength_spy": 20.42,
-      "vol_20d": 14.52,
-      "rsi_14": 56.82,
-      "trend_r2": 0.801,
-      "news_sentiment": 0.052,
+      "price_eur": 121.4,
+      "change_1d_pct": 2.18,
+      "ret_3m": 24.84,
+      "rel_strength_spy": 30.49,
+      "vol_20d": 22.79,
+      "rsi_14": 60.18,
+      "trend_r2": 0.763,
+      "news_sentiment": -0.325,
       "news_veto": false,
-      "alpha_score": 0.689,
-      "eligible": true
-    },
-    {
-      "ticker": "ICE",
-      "name": "Intercontinental Exchange",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 165.22,
-      "change_1d_pct": 1.35,
-      "ret_3m": 13.81,
-      "rel_strength_spy": 19.46,
-      "vol_20d": 18.44,
-      "rsi_14": 52.72,
-      "trend_r2": 0.653,
-      "news_sentiment": 0.052,
-      "news_veto": false,
-      "alpha_score": 0.689,
+      "alpha_score": 0.688,
       "eligible": true
     },
     {
@@ -543,9 +543,9 @@
       "vol_20d": 24.47,
       "rsi_14": 58.7,
       "trend_r2": 0.618,
-      "news_sentiment": 0.117,
+      "news_sentiment": 0.13,
       "news_veto": true,
-      "alpha_score": 0.662,
+      "alpha_score": 0.664,
       "eligible": true
     },
     {
@@ -645,7 +645,7 @@
       "vol_20d": 29.92,
       "rsi_14": 50.01,
       "trend_r2": 0.653,
-      "news_sentiment": 0.06,
+      "news_sentiment": 0.061,
       "news_veto": false,
       "alpha_score": 0.657,
       "eligible": true
@@ -753,23 +753,6 @@
       "eligible": true
     },
     {
-      "ticker": "CAP.PA",
-      "name": "Capgemini SE",
-      "sector": "Information Technology",
-      "region": "Europe",
-      "price_eur": 123.2,
-      "change_1d_pct": 2.58,
-      "ret_3m": 16.78,
-      "rel_strength_spy": 22.43,
-      "vol_20d": 30.6,
-      "rsi_14": 50.01,
-      "trend_r2": 0.651,
-      "news_sentiment": -0.099,
-      "news_veto": false,
-      "alpha_score": 0.641,
-      "eligible": true
-    },
-    {
       "ticker": "COR",
       "name": "Cencora",
       "sector": "Health Care",
@@ -821,6 +804,23 @@
       "eligible": true
     },
     {
+      "ticker": "CAP.PA",
+      "name": "Capgemini SE",
+      "sector": "Information Technology",
+      "region": "Europe",
+      "price_eur": 123.2,
+      "change_1d_pct": 2.58,
+      "ret_3m": 16.78,
+      "rel_strength_spy": 22.43,
+      "vol_20d": 30.6,
+      "rsi_14": 50.01,
+      "trend_r2": 0.651,
+      "news_sentiment": -0.107,
+      "news_veto": false,
+      "alpha_score": 0.64,
+      "eligible": true
+    },
+    {
       "ticker": "GXO",
       "name": "GXO Logistics",
       "sector": "Industrials",
@@ -832,7 +832,7 @@
       "vol_20d": 35.26,
       "rsi_14": 52.44,
       "trend_r2": 0.709,
-      "news_sentiment": 0.06,
+      "news_sentiment": 0.061,
       "news_veto": false,
       "alpha_score": 0.64,
       "eligible": true
@@ -849,9 +849,9 @@
       "vol_20d": 20.45,
       "rsi_14": 49.13,
       "trend_r2": 0.536,
-      "news_sentiment": 0.052,
+      "news_sentiment": 0.066,
       "news_veto": false,
-      "alpha_score": 0.635,
+      "alpha_score": 0.637,
       "eligible": true
     },
     {
@@ -900,9 +900,9 @@
       "vol_20d": 15.56,
       "rsi_14": 62.51,
       "trend_r2": 0.556,
-      "news_sentiment": -0.099,
+      "news_sentiment": -0.107,
       "news_veto": false,
-      "alpha_score": 0.625,
+      "alpha_score": 0.624,
       "eligible": true
     },
     {
@@ -934,9 +934,9 @@
       "vol_20d": 26.59,
       "rsi_14": 58.12,
       "trend_r2": 0.822,
-      "news_sentiment": -0.099,
+      "news_sentiment": -0.107,
       "news_veto": false,
-      "alpha_score": 0.611,
+      "alpha_score": 0.61,
       "eligible": true
     },
     {
@@ -954,6 +954,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.607,
+      "eligible": true
+    },
+    {
+      "ticker": "HDB",
+      "name": "HDFC Bank",
+      "sector": "Financials",
+      "region": "Asia",
+      "price_eur": 26.84,
+      "change_1d_pct": -0.21,
+      "ret_3m": 21.1,
+      "rel_strength_spy": 26.75,
+      "vol_20d": 28.2,
+      "rsi_14": 62.77,
+      "trend_r2": 0.596,
+      "news_sentiment": 0.066,
+      "news_veto": false,
+      "alpha_score": 0.606,
       "eligible": true
     },
     {
@@ -985,24 +1002,7 @@
       "vol_20d": 22.6,
       "rsi_14": 49.07,
       "trend_r2": 0.611,
-      "news_sentiment": -0.099,
-      "news_veto": false,
-      "alpha_score": 0.605,
-      "eligible": true
-    },
-    {
-      "ticker": "HDB",
-      "name": "HDFC Bank",
-      "sector": "Financials",
-      "region": "Asia",
-      "price_eur": 26.84,
-      "change_1d_pct": -0.21,
-      "ret_3m": 21.1,
-      "rel_strength_spy": 26.75,
-      "vol_20d": 28.2,
-      "rsi_14": 62.77,
-      "trend_r2": 0.596,
-      "news_sentiment": 0.052,
+      "news_sentiment": -0.107,
       "news_veto": false,
       "alpha_score": 0.604,
       "eligible": true
@@ -1022,6 +1022,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.604,
+      "eligible": true
+    },
+    {
+      "ticker": "AJG",
+      "name": "Arthur J. Gallagher & Co.",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 262.85,
+      "change_1d_pct": 1.89,
+      "ret_3m": 18.83,
+      "rel_strength_spy": 24.48,
+      "vol_20d": 26.88,
+      "rsi_14": 51.73,
+      "trend_r2": 0.393,
+      "news_sentiment": 0.066,
+      "news_veto": false,
+      "alpha_score": 0.599,
       "eligible": true
     },
     {
@@ -1053,26 +1070,9 @@
       "vol_20d": 28.37,
       "rsi_14": 54.06,
       "trend_r2": 0.49,
-      "news_sentiment": 0.06,
+      "news_sentiment": 0.061,
       "news_veto": false,
       "alpha_score": 0.598,
-      "eligible": true
-    },
-    {
-      "ticker": "AJG",
-      "name": "Arthur J. Gallagher & Co.",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 262.85,
-      "change_1d_pct": 1.89,
-      "ret_3m": 18.83,
-      "rel_strength_spy": 24.48,
-      "vol_20d": 26.88,
-      "rsi_14": 51.73,
-      "trend_r2": 0.393,
-      "news_sentiment": 0.052,
-      "news_veto": false,
-      "alpha_score": 0.597,
       "eligible": true
     }
   ]

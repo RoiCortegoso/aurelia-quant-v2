@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.4. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-19T00:31:00Z",
+  "last_updated": "2026-12-19T00:41:10Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (110 aptos) y 223 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (110 aptos) y 201 titulares en tiempo real de 20 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -67,9 +67,9 @@
       "vol_20d": 29.41,
       "rsi_14": 55.3,
       "trend_r2": 0.747,
-      "news_sentiment": 0.321,
+      "news_sentiment": 0.303,
       "news_veto": false,
-      "alpha_score": 0.866,
+      "alpha_score": 0.863,
       "eligible": true
     },
     {
@@ -84,7 +84,7 @@
       "vol_20d": 24.28,
       "rsi_14": 61.72,
       "trend_r2": 0.837,
-      "news_sentiment": 0.034,
+      "news_sentiment": 0.031,
       "news_veto": false,
       "alpha_score": 0.855,
       "eligible": true
@@ -135,7 +135,7 @@
       "vol_20d": 28.74,
       "rsi_14": 55.14,
       "trend_r2": 0.676,
-      "news_sentiment": 0.134,
+      "news_sentiment": 0.133,
       "news_veto": false,
       "alpha_score": 0.754,
       "eligible": true
@@ -152,7 +152,7 @@
       "vol_20d": 21.56,
       "rsi_14": 53.7,
       "trend_r2": 0.671,
-      "news_sentiment": 0.134,
+      "news_sentiment": 0.131,
       "news_veto": false,
       "alpha_score": 0.753,
       "eligible": true
@@ -188,7 +188,7 @@
       "trend_r2": 0.785,
       "news_sentiment": 0.054,
       "news_veto": false,
-      "alpha_score": 0.742,
+      "alpha_score": 0.741,
       "eligible": true
     },
     {
@@ -205,7 +205,7 @@
       "trend_r2": 0.621,
       "news_sentiment": 0.054,
       "news_veto": false,
-      "alpha_score": 0.735,
+      "alpha_score": 0.734,
       "eligible": true
     },
     {
@@ -220,9 +220,9 @@
       "vol_20d": 28.13,
       "rsi_14": 46.96,
       "trend_r2": 0.708,
-      "news_sentiment": 0.068,
+      "news_sentiment": 0.062,
       "news_veto": false,
-      "alpha_score": 0.735,
+      "alpha_score": 0.734,
       "eligible": true
     },
     {
@@ -243,6 +243,23 @@
       "eligible": true
     },
     {
+      "ticker": "DIS",
+      "name": "Walt Disney Company (The)",
+      "sector": "Communication Services",
+      "region": "US",
+      "price_eur": 121.4,
+      "change_1d_pct": 2.18,
+      "ret_3m": 24.84,
+      "rel_strength_spy": 30.8,
+      "vol_20d": 22.79,
+      "rsi_14": 60.18,
+      "trend_r2": 0.763,
+      "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.727,
+      "eligible": true
+    },
+    {
       "ticker": "MA",
       "name": "Mastercard",
       "sector": "Financials",
@@ -256,7 +273,7 @@
       "trend_r2": 0.723,
       "news_sentiment": 0.054,
       "news_veto": false,
-      "alpha_score": 0.724,
+      "alpha_score": 0.723,
       "eligible": true
     },
     {
@@ -277,23 +294,6 @@
       "eligible": true
     },
     {
-      "ticker": "DIS",
-      "name": "Walt Disney Company (The)",
-      "sector": "Communication Services",
-      "region": "US",
-      "price_eur": 120.97,
-      "change_1d_pct": 2.18,
-      "ret_3m": 24.84,
-      "rel_strength_spy": 30.8,
-      "vol_20d": 22.79,
-      "rsi_14": 60.18,
-      "trend_r2": 0.763,
-      "news_sentiment": -0.099,
-      "news_veto": false,
-      "alpha_score": 0.715,
-      "eligible": true
-    },
-    {
       "ticker": "CME",
       "name": "CME Group",
       "sector": "Financials",
@@ -307,7 +307,7 @@
       "trend_r2": 0.765,
       "news_sentiment": 0.054,
       "news_veto": false,
-      "alpha_score": 0.712,
+      "alpha_score": 0.711,
       "eligible": true
     },
     {
@@ -339,9 +339,9 @@
       "vol_20d": 18.89,
       "rsi_14": 48.76,
       "trend_r2": 0.753,
-      "news_sentiment": 0.068,
+      "news_sentiment": 0.062,
       "news_veto": false,
-      "alpha_score": 0.702,
+      "alpha_score": 0.701,
       "eligible": true
     },
     {
@@ -356,9 +356,9 @@
       "vol_20d": 23.08,
       "rsi_14": 54.23,
       "trend_r2": 0.68,
-      "news_sentiment": 0.068,
+      "news_sentiment": 0.062,
       "news_veto": false,
-      "alpha_score": 0.701,
+      "alpha_score": 0.7,
       "eligible": true
     },
     {
@@ -373,9 +373,9 @@
       "vol_20d": 18.6,
       "rsi_14": 55.83,
       "trend_r2": 0.662,
-      "news_sentiment": 0.068,
+      "news_sentiment": 0.062,
       "news_veto": false,
-      "alpha_score": 0.691,
+      "alpha_score": 0.69,
       "eligible": true
     },
     {
@@ -392,7 +392,7 @@
       "trend_r2": 0.801,
       "news_sentiment": 0.054,
       "news_veto": false,
-      "alpha_score": 0.69,
+      "alpha_score": 0.689,
       "eligible": true
     },
     {
@@ -409,7 +409,7 @@
       "trend_r2": 0.653,
       "news_sentiment": 0.054,
       "news_veto": false,
-      "alpha_score": 0.69,
+      "alpha_score": 0.689,
       "eligible": true
     },
     {
@@ -543,9 +543,9 @@
       "vol_20d": 24.47,
       "rsi_14": 58.7,
       "trend_r2": 0.618,
-      "news_sentiment": 0.117,
+      "news_sentiment": 0.112,
       "news_veto": true,
-      "alpha_score": 0.662,
+      "alpha_score": 0.661,
       "eligible": true
     },
     {
@@ -594,9 +594,9 @@
       "vol_20d": 29.92,
       "rsi_14": 50.01,
       "trend_r2": 0.653,
-      "news_sentiment": 0.068,
+      "news_sentiment": 0.062,
       "news_veto": false,
-      "alpha_score": 0.658,
+      "alpha_score": 0.657,
       "eligible": true
     },
     {
@@ -770,23 +770,6 @@
       "eligible": true
     },
     {
-      "ticker": "GXO",
-      "name": "GXO Logistics",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 52.48,
-      "change_1d_pct": 1.47,
-      "ret_3m": 23.35,
-      "rel_strength_spy": 29.31,
-      "vol_20d": 35.26,
-      "rsi_14": 52.44,
-      "trend_r2": 0.709,
-      "news_sentiment": 0.068,
-      "news_veto": false,
-      "alpha_score": 0.641,
-      "eligible": true
-    },
-    {
       "ticker": "OR.PA",
       "name": "L'Oréal S.A.",
       "sector": "Consumer Staples",
@@ -799,6 +782,23 @@
       "rsi_14": 47.37,
       "trend_r2": 0.812,
       "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.64,
+      "eligible": true
+    },
+    {
+      "ticker": "GXO",
+      "name": "GXO Logistics",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 52.48,
+      "change_1d_pct": 1.47,
+      "ret_3m": 23.35,
+      "rel_strength_spy": 29.31,
+      "vol_20d": 35.26,
+      "rsi_14": 52.44,
+      "trend_r2": 0.709,
+      "news_sentiment": 0.062,
       "news_veto": false,
       "alpha_score": 0.64,
       "eligible": true
@@ -834,7 +834,7 @@
       "trend_r2": 0.536,
       "news_sentiment": 0.054,
       "news_veto": false,
-      "alpha_score": 0.636,
+      "alpha_score": 0.635,
       "eligible": true
     },
     {
@@ -974,23 +974,6 @@
       "eligible": true
     },
     {
-      "ticker": "HDB",
-      "name": "HDFC Bank",
-      "sector": "Financials",
-      "region": "Asia",
-      "price_eur": 26.84,
-      "change_1d_pct": -0.21,
-      "ret_3m": 21.1,
-      "rel_strength_spy": 27.06,
-      "vol_20d": 28.2,
-      "rsi_14": 62.77,
-      "trend_r2": 0.596,
-      "news_sentiment": 0.054,
-      "news_veto": false,
-      "alpha_score": 0.605,
-      "eligible": true
-    },
-    {
       "ticker": "EXR",
       "name": "Extra Space Storage",
       "sector": "Real Estate",
@@ -1005,6 +988,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.605,
+      "eligible": true
+    },
+    {
+      "ticker": "HDB",
+      "name": "HDFC Bank",
+      "sector": "Financials",
+      "region": "Asia",
+      "price_eur": 26.84,
+      "change_1d_pct": -0.21,
+      "ret_3m": 21.1,
+      "rel_strength_spy": 27.06,
+      "vol_20d": 28.2,
+      "rsi_14": 62.77,
+      "trend_r2": 0.596,
+      "news_sentiment": 0.054,
+      "news_veto": false,
+      "alpha_score": 0.604,
       "eligible": true
     },
     {
@@ -1036,9 +1036,9 @@
       "vol_20d": 28.37,
       "rsi_14": 54.06,
       "trend_r2": 0.49,
-      "news_sentiment": 0.068,
+      "news_sentiment": 0.062,
       "news_veto": false,
-      "alpha_score": 0.599,
+      "alpha_score": 0.598,
       "eligible": true
     },
     {
@@ -1055,7 +1055,7 @@
       "trend_r2": 0.393,
       "news_sentiment": 0.054,
       "news_veto": false,
-      "alpha_score": 0.598,
+      "alpha_score": 0.597,
       "eligible": true
     },
     {

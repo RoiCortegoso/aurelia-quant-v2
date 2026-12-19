@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.4. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-19T16:21:02Z",
+  "last_updated": "2026-12-19T16:30:56Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 222 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 216 titulares en tiempo real de 20 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 1.76,
       "weight_pct": 19.8,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.26,
+      "last_alpha_score": 0.253,
       "news_alert": null
     }
   ],
@@ -84,7 +84,7 @@
       "vol_20d": 40.31,
       "rsi_14": 62.34,
       "trend_r2": 0.786,
-      "news_sentiment": 0.007,
+      "news_sentiment": 0.006,
       "news_veto": false,
       "alpha_score": 0.839,
       "eligible": true
@@ -118,9 +118,9 @@
       "vol_20d": 28.74,
       "rsi_14": 55.14,
       "trend_r2": 0.676,
-      "news_sentiment": 0.117,
+      "news_sentiment": 0.215,
       "news_veto": false,
-      "alpha_score": 0.752,
+      "alpha_score": 0.764,
       "eligible": true
     },
     {
@@ -135,9 +135,9 @@
       "vol_20d": 20.06,
       "rsi_14": 54.4,
       "trend_r2": 0.785,
-      "news_sentiment": 0.015,
+      "news_sentiment": 0.024,
       "news_veto": false,
-      "alpha_score": 0.737,
+      "alpha_score": 0.738,
       "eligible": true
     },
     {
@@ -155,6 +155,23 @@
       "news_sentiment": -0.007,
       "news_veto": false,
       "alpha_score": 0.736,
+      "eligible": true
+    },
+    {
+      "ticker": "IBN",
+      "name": "ICICI Bank",
+      "sector": "Financials",
+      "region": "Asia",
+      "price_eur": 34.55,
+      "change_1d_pct": -0.59,
+      "ret_3m": 30.19,
+      "rel_strength_spy": 35.84,
+      "vol_20d": 21.08,
+      "rsi_14": 59.79,
+      "trend_r2": 0.621,
+      "news_sentiment": 0.047,
+      "news_veto": false,
+      "alpha_score": 0.734,
       "eligible": true
     },
     {
@@ -189,23 +206,6 @@
       "news_sentiment": -0.022,
       "news_veto": true,
       "alpha_score": 0.733,
-      "eligible": true
-    },
-    {
-      "ticker": "IBN",
-      "name": "ICICI Bank",
-      "sector": "Financials",
-      "region": "Asia",
-      "price_eur": 34.55,
-      "change_1d_pct": -0.59,
-      "ret_3m": 30.19,
-      "rel_strength_spy": 35.84,
-      "vol_20d": 21.08,
-      "rsi_14": 59.79,
-      "trend_r2": 0.621,
-      "news_sentiment": 0.029,
-      "news_veto": false,
-      "alpha_score": 0.731,
       "eligible": true
     },
     {
@@ -254,9 +254,26 @@
       "vol_20d": 19.3,
       "rsi_14": 51.33,
       "trend_r2": 0.723,
-      "news_sentiment": 0.029,
+      "news_sentiment": 0.047,
       "news_veto": false,
-      "alpha_score": 0.72,
+      "alpha_score": 0.723,
+      "eligible": true
+    },
+    {
+      "ticker": "MUV2.DE",
+      "name": "Munich Re",
+      "sector": "Financials",
+      "region": "Europe",
+      "price_eur": 578.2,
+      "change_1d_pct": 1.69,
+      "ret_3m": 15.23,
+      "rel_strength_spy": 20.88,
+      "vol_20d": 16.55,
+      "rsi_14": 51.88,
+      "trend_r2": 0.769,
+      "news_sentiment": 0.047,
+      "news_veto": false,
+      "alpha_score": 0.719,
       "eligible": true
     },
     {
@@ -294,23 +311,6 @@
       "eligible": true
     },
     {
-      "ticker": "MUV2.DE",
-      "name": "Munich Re",
-      "sector": "Financials",
-      "region": "Europe",
-      "price_eur": 578.2,
-      "change_1d_pct": 1.69,
-      "ret_3m": 15.23,
-      "rel_strength_spy": 20.88,
-      "vol_20d": 16.55,
-      "rsi_14": 51.88,
-      "trend_r2": 0.769,
-      "news_sentiment": 0.029,
-      "news_veto": false,
-      "alpha_score": 0.716,
-      "eligible": true
-    },
-    {
       "ticker": "OR.PA",
       "name": "L'Oréal S.A.",
       "sector": "Consumer Staples",
@@ -339,9 +339,9 @@
       "vol_20d": 17.85,
       "rsi_14": 51.4,
       "trend_r2": 0.765,
-      "news_sentiment": 0.029,
+      "news_sentiment": 0.047,
       "news_veto": false,
-      "alpha_score": 0.708,
+      "alpha_score": 0.711,
       "eligible": true
     },
     {
@@ -379,6 +379,40 @@
       "eligible": true
     },
     {
+      "ticker": "BRK-B",
+      "name": "Berkshire Hathaway",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 539.94,
+      "change_1d_pct": 1.69,
+      "ret_3m": 14.77,
+      "rel_strength_spy": 20.42,
+      "vol_20d": 14.52,
+      "rsi_14": 56.82,
+      "trend_r2": 0.801,
+      "news_sentiment": 0.047,
+      "news_veto": false,
+      "alpha_score": 0.689,
+      "eligible": true
+    },
+    {
+      "ticker": "ICE",
+      "name": "Intercontinental Exchange",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 165.22,
+      "change_1d_pct": 1.35,
+      "ret_3m": 13.81,
+      "rel_strength_spy": 19.46,
+      "vol_20d": 18.44,
+      "rsi_14": 52.72,
+      "trend_r2": 0.653,
+      "news_sentiment": 0.047,
+      "news_veto": false,
+      "alpha_score": 0.689,
+      "eligible": true
+    },
+    {
       "ticker": "DIS",
       "name": "Walt Disney Company (The)",
       "sector": "Communication Services",
@@ -410,40 +444,6 @@
       "news_sentiment": -0.01,
       "news_veto": false,
       "alpha_score": 0.686,
-      "eligible": true
-    },
-    {
-      "ticker": "BRK-B",
-      "name": "Berkshire Hathaway",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 539.94,
-      "change_1d_pct": 1.69,
-      "ret_3m": 14.77,
-      "rel_strength_spy": 20.42,
-      "vol_20d": 14.52,
-      "rsi_14": 56.82,
-      "trend_r2": 0.801,
-      "news_sentiment": 0.029,
-      "news_veto": false,
-      "alpha_score": 0.686,
-      "eligible": true
-    },
-    {
-      "ticker": "ICE",
-      "name": "Intercontinental Exchange",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 165.22,
-      "change_1d_pct": 1.35,
-      "ret_3m": 13.81,
-      "rel_strength_spy": 19.46,
-      "vol_20d": 18.44,
-      "rsi_14": 52.72,
-      "trend_r2": 0.653,
-      "news_sentiment": 0.015,
-      "news_veto": false,
-      "alpha_score": 0.685,
       "eligible": true
     },
     {
@@ -611,9 +611,9 @@
       "vol_20d": 24.47,
       "rsi_14": 58.7,
       "trend_r2": 0.618,
-      "news_sentiment": 0.068,
+      "news_sentiment": 0.1,
       "news_veto": false,
-      "alpha_score": 0.656,
+      "alpha_score": 0.66,
       "eligible": true
     },
     {
@@ -821,6 +821,23 @@
       "eligible": true
     },
     {
+      "ticker": "MRSH",
+      "name": "Marsh McLennan",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 194.44,
+      "change_1d_pct": 0.89,
+      "ret_3m": 20.83,
+      "rel_strength_spy": 26.48,
+      "vol_20d": 20.45,
+      "rsi_14": 49.13,
+      "trend_r2": 0.536,
+      "news_sentiment": 0.047,
+      "news_veto": false,
+      "alpha_score": 0.635,
+      "eligible": true
+    },
+    {
       "ticker": "GXO",
       "name": "GXO Logistics",
       "sector": "Industrials",
@@ -850,23 +867,6 @@
       "rsi_14": 51.47,
       "trend_r2": 0.652,
       "news_sentiment": -0.01,
-      "news_veto": false,
-      "alpha_score": 0.632,
-      "eligible": true
-    },
-    {
-      "ticker": "MRSH",
-      "name": "Marsh McLennan",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 194.44,
-      "change_1d_pct": 0.89,
-      "ret_3m": 20.83,
-      "rel_strength_spy": 26.48,
-      "vol_20d": 20.45,
-      "rsi_14": 49.13,
-      "trend_r2": 0.536,
-      "news_sentiment": 0.029,
       "news_veto": false,
       "alpha_score": 0.632,
       "eligible": true
@@ -1025,6 +1025,23 @@
       "eligible": true
     },
     {
+      "ticker": "HDB",
+      "name": "HDFC Bank",
+      "sector": "Financials",
+      "region": "Asia",
+      "price_eur": 26.84,
+      "change_1d_pct": -0.21,
+      "ret_3m": 21.1,
+      "rel_strength_spy": 26.75,
+      "vol_20d": 28.2,
+      "rsi_14": 62.77,
+      "trend_r2": 0.596,
+      "news_sentiment": 0.047,
+      "news_veto": false,
+      "alpha_score": 0.604,
+      "eligible": true
+    },
+    {
       "ticker": "TSN",
       "name": "Tyson Foods",
       "sector": "Consumer Staples",
@@ -1042,23 +1059,6 @@
       "eligible": true
     },
     {
-      "ticker": "HDB",
-      "name": "HDFC Bank",
-      "sector": "Financials",
-      "region": "Asia",
-      "price_eur": 26.84,
-      "change_1d_pct": -0.21,
-      "ret_3m": 21.1,
-      "rel_strength_spy": 26.75,
-      "vol_20d": 28.2,
-      "rsi_14": 62.77,
-      "trend_r2": 0.596,
-      "news_sentiment": 0.029,
-      "news_veto": false,
-      "alpha_score": 0.601,
-      "eligible": true
-    },
-    {
       "ticker": "AJG",
       "name": "Arthur J. Gallagher & Co.",
       "sector": "Financials",
@@ -1070,9 +1070,9 @@
       "vol_20d": 26.88,
       "rsi_14": 51.73,
       "trend_r2": 0.393,
-      "news_sentiment": 0.029,
+      "news_sentiment": 0.047,
       "news_veto": false,
-      "alpha_score": 0.594,
+      "alpha_score": 0.597,
       "eligible": true
     }
   ]

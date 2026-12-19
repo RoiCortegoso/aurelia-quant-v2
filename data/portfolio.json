@@ -26,7 +26,7 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.4. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-19T00:10:53Z",
+  "last_updated": "2026-12-19T00:21:01Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (110 aptos) y 223 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 1.65,
       "weight_pct": 19.78,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.282,
+      "last_alpha_score": 0.286,
       "news_alert": null
     }
   ],
@@ -67,7 +67,7 @@
       "vol_20d": 29.41,
       "rsi_14": 55.3,
       "trend_r2": 0.747,
-      "news_sentiment": 0.321,
+      "news_sentiment": 0.317,
       "news_veto": false,
       "alpha_score": 0.865,
       "eligible": true
@@ -84,9 +84,9 @@
       "vol_20d": 24.28,
       "rsi_14": 61.72,
       "trend_r2": 0.837,
-      "news_sentiment": 0.077,
+      "news_sentiment": 0.029,
       "news_veto": false,
-      "alpha_score": 0.86,
+      "alpha_score": 0.855,
       "eligible": true
     },
     {
@@ -135,9 +135,9 @@
       "vol_20d": 28.74,
       "rsi_14": 55.14,
       "trend_r2": 0.676,
-      "news_sentiment": 0.126,
+      "news_sentiment": 0.179,
       "news_veto": false,
-      "alpha_score": 0.753,
+      "alpha_score": 0.759,
       "eligible": true
     },
     {
@@ -152,7 +152,7 @@
       "vol_20d": 21.56,
       "rsi_14": 53.7,
       "trend_r2": 0.671,
-      "news_sentiment": 0.127,
+      "news_sentiment": 0.129,
       "news_veto": false,
       "alpha_score": 0.752,
       "eligible": true
@@ -169,9 +169,9 @@
       "vol_20d": 22.93,
       "rsi_14": 51.64,
       "trend_r2": 0.83,
-      "news_sentiment": 0.114,
+      "news_sentiment": 0.076,
       "news_veto": false,
-      "alpha_score": 0.75,
+      "alpha_score": 0.745,
       "eligible": true
     },
     {
@@ -186,26 +186,9 @@
       "vol_20d": 20.06,
       "rsi_14": 54.4,
       "trend_r2": 0.785,
-      "news_sentiment": 0.053,
+      "news_sentiment": 0.058,
       "news_veto": false,
-      "alpha_score": 0.741,
-      "eligible": true
-    },
-    {
-      "ticker": "PCTY",
-      "name": "Paylocity",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 164.15,
-      "change_1d_pct": 0.59,
-      "ret_3m": 21.29,
-      "rel_strength_spy": 27.25,
-      "vol_20d": 28.13,
-      "rsi_14": 46.96,
-      "trend_r2": 0.708,
-      "news_sentiment": 0.067,
-      "news_veto": false,
-      "alpha_score": 0.735,
+      "alpha_score": 0.742,
       "eligible": true
     },
     {
@@ -220,7 +203,24 @@
       "vol_20d": 21.08,
       "rsi_14": 59.79,
       "trend_r2": 0.621,
-      "news_sentiment": 0.053,
+      "news_sentiment": 0.058,
+      "news_veto": false,
+      "alpha_score": 0.735,
+      "eligible": true
+    },
+    {
+      "ticker": "PCTY",
+      "name": "Paylocity",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 164.15,
+      "change_1d_pct": 0.59,
+      "ret_3m": 21.29,
+      "rel_strength_spy": 27.25,
+      "vol_20d": 28.13,
+      "rsi_14": 46.96,
+      "trend_r2": 0.708,
+      "news_sentiment": 0.059,
       "news_veto": false,
       "alpha_score": 0.734,
       "eligible": true
@@ -237,9 +237,9 @@
       "vol_20d": 21.67,
       "rsi_14": 53.64,
       "trend_r2": 0.836,
-      "news_sentiment": 0.048,
+      "news_sentiment": 0.026,
       "news_veto": false,
-      "alpha_score": 0.732,
+      "alpha_score": 0.729,
       "eligible": true
     },
     {
@@ -254,9 +254,9 @@
       "vol_20d": 19.3,
       "rsi_14": 51.33,
       "trend_r2": 0.723,
-      "news_sentiment": 0.053,
+      "news_sentiment": 0.058,
       "news_veto": false,
-      "alpha_score": 0.723,
+      "alpha_score": 0.724,
       "eligible": true
     },
     {
@@ -305,9 +305,9 @@
       "vol_20d": 17.85,
       "rsi_14": 51.4,
       "trend_r2": 0.765,
-      "news_sentiment": 0.053,
+      "news_sentiment": 0.058,
       "news_veto": false,
-      "alpha_score": 0.711,
+      "alpha_score": 0.712,
       "eligible": true
     },
     {
@@ -339,9 +339,9 @@
       "vol_20d": 18.89,
       "rsi_14": 48.76,
       "trend_r2": 0.753,
-      "news_sentiment": 0.067,
+      "news_sentiment": 0.059,
       "news_veto": false,
-      "alpha_score": 0.702,
+      "alpha_score": 0.701,
       "eligible": true
     },
     {
@@ -356,26 +356,9 @@
       "vol_20d": 23.08,
       "rsi_14": 54.23,
       "trend_r2": 0.68,
-      "news_sentiment": 0.067,
+      "news_sentiment": 0.059,
       "news_veto": false,
-      "alpha_score": 0.701,
-      "eligible": true
-    },
-    {
-      "ticker": "FCN",
-      "name": "FTI Consulting",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 193.58,
-      "change_1d_pct": 0.18,
-      "ret_3m": 46.77,
-      "rel_strength_spy": 52.73,
-      "vol_20d": 18.6,
-      "rsi_14": 55.83,
-      "trend_r2": 0.662,
-      "news_sentiment": 0.067,
-      "news_veto": false,
-      "alpha_score": 0.691,
+      "alpha_score": 0.7,
       "eligible": true
     },
     {
@@ -390,9 +373,9 @@
       "vol_20d": 14.52,
       "rsi_14": 56.82,
       "trend_r2": 0.801,
-      "news_sentiment": 0.053,
+      "news_sentiment": 0.058,
       "news_veto": false,
-      "alpha_score": 0.689,
+      "alpha_score": 0.69,
       "eligible": true
     },
     {
@@ -407,9 +390,26 @@
       "vol_20d": 18.44,
       "rsi_14": 52.72,
       "trend_r2": 0.653,
-      "news_sentiment": 0.053,
+      "news_sentiment": 0.058,
       "news_veto": false,
-      "alpha_score": 0.689,
+      "alpha_score": 0.69,
+      "eligible": true
+    },
+    {
+      "ticker": "FCN",
+      "name": "FTI Consulting",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 193.58,
+      "change_1d_pct": 0.18,
+      "ret_3m": 46.77,
+      "rel_strength_spy": 52.73,
+      "vol_20d": 18.6,
+      "rsi_14": 55.83,
+      "trend_r2": 0.662,
+      "news_sentiment": 0.059,
+      "news_veto": false,
+      "alpha_score": 0.69,
       "eligible": true
     },
     {
@@ -424,9 +424,9 @@
       "vol_20d": 31.59,
       "rsi_14": 51.46,
       "trend_r2": 0.862,
-      "news_sentiment": 0.048,
+      "news_sentiment": 0.026,
       "news_veto": false,
-      "alpha_score": 0.688,
+      "alpha_score": 0.685,
       "eligible": true
     },
     {
@@ -441,9 +441,9 @@
       "vol_20d": 18.65,
       "rsi_14": 63.46,
       "trend_r2": 0.649,
-      "news_sentiment": 0.048,
+      "news_sentiment": 0.026,
       "news_veto": false,
-      "alpha_score": 0.685,
+      "alpha_score": 0.682,
       "eligible": true
     },
     {
@@ -458,9 +458,9 @@
       "vol_20d": 18.32,
       "rsi_14": 59.07,
       "trend_r2": 0.625,
-      "news_sentiment": 0.048,
+      "news_sentiment": 0.026,
       "news_veto": false,
-      "alpha_score": 0.683,
+      "alpha_score": 0.68,
       "eligible": true
     },
     {
@@ -475,9 +475,9 @@
       "vol_20d": 23.42,
       "rsi_14": 47.78,
       "trend_r2": 0.724,
-      "news_sentiment": 0.048,
+      "news_sentiment": 0.026,
       "news_veto": false,
-      "alpha_score": 0.673,
+      "alpha_score": 0.67,
       "eligible": true
     },
     {
@@ -492,9 +492,9 @@
       "vol_20d": 27.28,
       "rsi_14": 62.08,
       "trend_r2": 0.612,
-      "news_sentiment": 0.048,
+      "news_sentiment": 0.026,
       "news_veto": false,
-      "alpha_score": 0.673,
+      "alpha_score": 0.67,
       "eligible": true
     },
     {
@@ -509,9 +509,9 @@
       "vol_20d": 41.0,
       "rsi_14": 58.62,
       "trend_r2": 0.58,
-      "news_sentiment": 0.048,
+      "news_sentiment": 0.026,
       "news_veto": false,
-      "alpha_score": 0.669,
+      "alpha_score": 0.666,
       "eligible": true
     },
     {
@@ -594,9 +594,9 @@
       "vol_20d": 29.92,
       "rsi_14": 50.01,
       "trend_r2": 0.653,
-      "news_sentiment": 0.067,
+      "news_sentiment": 0.059,
       "news_veto": false,
-      "alpha_score": 0.658,
+      "alpha_score": 0.657,
       "eligible": true
     },
     {
@@ -611,9 +611,9 @@
       "vol_20d": 34.12,
       "rsi_14": 57.89,
       "trend_r2": 0.76,
-      "news_sentiment": 0.048,
+      "news_sentiment": 0.026,
       "news_veto": false,
-      "alpha_score": 0.657,
+      "alpha_score": 0.654,
       "eligible": true
     },
     {
@@ -628,9 +628,9 @@
       "vol_20d": 34.86,
       "rsi_14": 62.14,
       "trend_r2": 0.632,
-      "news_sentiment": 0.048,
+      "news_sentiment": 0.026,
       "news_veto": false,
-      "alpha_score": 0.657,
+      "alpha_score": 0.654,
       "eligible": true
     },
     {
@@ -645,9 +645,9 @@
       "vol_20d": 25.07,
       "rsi_14": 51.11,
       "trend_r2": 0.673,
-      "news_sentiment": 0.048,
+      "news_sentiment": 0.026,
       "news_veto": false,
-      "alpha_score": 0.655,
+      "alpha_score": 0.652,
       "eligible": true
     },
     {
@@ -685,40 +685,6 @@
       "eligible": true
     },
     {
-      "ticker": "MRK.DE",
-      "name": "Merck KGaA",
-      "sector": "Health Care",
-      "region": "Europe",
-      "price_eur": 151.8,
-      "change_1d_pct": 1.2,
-      "ret_3m": 14.48,
-      "rel_strength_spy": 20.44,
-      "vol_20d": 19.43,
-      "rsi_14": 50.12,
-      "trend_r2": 0.735,
-      "news_sentiment": 0.048,
-      "news_veto": false,
-      "alpha_score": 0.645,
-      "eligible": true
-    },
-    {
-      "ticker": "AMGN",
-      "name": "Amgen",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 445.64,
-      "change_1d_pct": 0.76,
-      "ret_3m": 21.65,
-      "rel_strength_spy": 27.61,
-      "vol_20d": 30.19,
-      "rsi_14": 56.14,
-      "trend_r2": 0.521,
-      "news_sentiment": 0.048,
-      "news_veto": false,
-      "alpha_score": 0.644,
-      "eligible": true
-    },
-    {
       "ticker": "CAP.PA",
       "name": "Capgemini SE",
       "sector": "Information Technology",
@@ -731,23 +697,6 @@
       "rsi_14": 50.01,
       "trend_r2": 0.651,
       "news_sentiment": -0.085,
-      "news_veto": false,
-      "alpha_score": 0.643,
-      "eligible": true
-    },
-    {
-      "ticker": "COR",
-      "name": "Cencora",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 329.8,
-      "change_1d_pct": 0.74,
-      "ret_3m": 11.41,
-      "rel_strength_spy": 17.37,
-      "vol_20d": 20.73,
-      "rsi_14": 51.47,
-      "trend_r2": 0.652,
-      "news_sentiment": 0.048,
       "news_veto": false,
       "alpha_score": 0.643,
       "eligible": true
@@ -770,18 +719,35 @@
       "eligible": true
     },
     {
-      "ticker": "GXO",
-      "name": "GXO Logistics",
-      "sector": "Industrials",
+      "ticker": "MRK.DE",
+      "name": "Merck KGaA",
+      "sector": "Health Care",
+      "region": "Europe",
+      "price_eur": 151.8,
+      "change_1d_pct": 1.2,
+      "ret_3m": 14.48,
+      "rel_strength_spy": 20.44,
+      "vol_20d": 19.43,
+      "rsi_14": 50.12,
+      "trend_r2": 0.735,
+      "news_sentiment": 0.026,
+      "news_veto": false,
+      "alpha_score": 0.642,
+      "eligible": true
+    },
+    {
+      "ticker": "AMGN",
+      "name": "Amgen",
+      "sector": "Health Care",
       "region": "US",
-      "price_eur": 52.48,
-      "change_1d_pct": 1.47,
-      "ret_3m": 23.35,
-      "rel_strength_spy": 29.31,
-      "vol_20d": 35.26,
-      "rsi_14": 52.44,
-      "trend_r2": 0.709,
-      "news_sentiment": 0.067,
+      "price_eur": 445.64,
+      "change_1d_pct": 0.76,
+      "ret_3m": 21.65,
+      "rel_strength_spy": 27.61,
+      "vol_20d": 30.19,
+      "rsi_14": 56.14,
+      "trend_r2": 0.521,
+      "news_sentiment": 0.026,
       "news_veto": false,
       "alpha_score": 0.641,
       "eligible": true
@@ -804,20 +770,37 @@
       "eligible": true
     },
     {
-      "ticker": "WAT",
-      "name": "Waters Corporation",
+      "ticker": "COR",
+      "name": "Cencora",
       "sector": "Health Care",
       "region": "US",
-      "price_eur": 452.9,
-      "change_1d_pct": -0.23,
-      "ret_3m": 14.0,
-      "rel_strength_spy": 19.96,
-      "vol_20d": 31.77,
-      "rsi_14": 58.71,
-      "trend_r2": 0.836,
-      "news_sentiment": 0.048,
+      "price_eur": 329.8,
+      "change_1d_pct": 0.74,
+      "ret_3m": 11.41,
+      "rel_strength_spy": 17.37,
+      "vol_20d": 20.73,
+      "rsi_14": 51.47,
+      "trend_r2": 0.652,
+      "news_sentiment": 0.026,
       "news_veto": false,
-      "alpha_score": 0.639,
+      "alpha_score": 0.64,
+      "eligible": true
+    },
+    {
+      "ticker": "GXO",
+      "name": "GXO Logistics",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 52.48,
+      "change_1d_pct": 1.47,
+      "ret_3m": 23.35,
+      "rel_strength_spy": 29.31,
+      "vol_20d": 35.26,
+      "rsi_14": 52.44,
+      "trend_r2": 0.709,
+      "news_sentiment": 0.059,
+      "news_veto": false,
+      "alpha_score": 0.64,
       "eligible": true
     },
     {
@@ -832,9 +815,26 @@
       "vol_20d": 20.45,
       "rsi_14": 49.13,
       "trend_r2": 0.536,
-      "news_sentiment": 0.053,
+      "news_sentiment": 0.058,
       "news_veto": false,
-      "alpha_score": 0.635,
+      "alpha_score": 0.636,
+      "eligible": true
+    },
+    {
+      "ticker": "WAT",
+      "name": "Waters Corporation",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 452.9,
+      "change_1d_pct": -0.23,
+      "ret_3m": 14.0,
+      "rel_strength_spy": 19.96,
+      "vol_20d": 31.77,
+      "rsi_14": 58.71,
+      "trend_r2": 0.836,
+      "news_sentiment": 0.026,
+      "news_veto": false,
+      "alpha_score": 0.636,
       "eligible": true
     },
     {
@@ -852,23 +852,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.629,
-      "eligible": true
-    },
-    {
-      "ticker": "EW",
-      "name": "Edwards Lifesciences",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 99.24,
-      "change_1d_pct": -0.38,
-      "ret_3m": 19.88,
-      "rel_strength_spy": 25.84,
-      "vol_20d": 20.49,
-      "rsi_14": 56.75,
-      "trend_r2": 0.624,
-      "news_sentiment": 0.048,
-      "news_veto": false,
-      "alpha_score": 0.627,
       "eligible": true
     },
     {
@@ -903,6 +886,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.625,
+      "eligible": true
+    },
+    {
+      "ticker": "EW",
+      "name": "Edwards Lifesciences",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 99.24,
+      "change_1d_pct": -0.38,
+      "ret_3m": 19.88,
+      "rel_strength_spy": 25.84,
+      "vol_20d": 20.49,
+      "rsi_14": 56.75,
+      "trend_r2": 0.624,
+      "news_sentiment": 0.026,
+      "news_veto": false,
+      "alpha_score": 0.624,
       "eligible": true
     },
     {
@@ -974,6 +974,23 @@
       "eligible": true
     },
     {
+      "ticker": "HDB",
+      "name": "HDFC Bank",
+      "sector": "Financials",
+      "region": "Asia",
+      "price_eur": 26.84,
+      "change_1d_pct": -0.21,
+      "ret_3m": 21.1,
+      "rel_strength_spy": 27.06,
+      "vol_20d": 28.2,
+      "rsi_14": 62.77,
+      "trend_r2": 0.596,
+      "news_sentiment": 0.058,
+      "news_veto": false,
+      "alpha_score": 0.605,
+      "eligible": true
+    },
+    {
       "ticker": "EXR",
       "name": "Extra Space Storage",
       "sector": "Real Estate",
@@ -988,23 +1005,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.605,
-      "eligible": true
-    },
-    {
-      "ticker": "HDB",
-      "name": "HDFC Bank",
-      "sector": "Financials",
-      "region": "Asia",
-      "price_eur": 26.84,
-      "change_1d_pct": -0.21,
-      "ret_3m": 21.1,
-      "rel_strength_spy": 27.06,
-      "vol_20d": 28.2,
-      "rsi_14": 62.77,
-      "trend_r2": 0.596,
-      "news_sentiment": 0.053,
-      "news_veto": false,
-      "alpha_score": 0.604,
       "eligible": true
     },
     {
@@ -1025,23 +1025,6 @@
       "eligible": true
     },
     {
-      "ticker": "VRSK",
-      "name": "Verisk Analytics",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 193.9,
-      "change_1d_pct": 0.99,
-      "ret_3m": 20.57,
-      "rel_strength_spy": 26.53,
-      "vol_20d": 28.37,
-      "rsi_14": 54.06,
-      "trend_r2": 0.49,
-      "news_sentiment": 0.067,
-      "news_veto": false,
-      "alpha_score": 0.599,
-      "eligible": true
-    },
-    {
       "ticker": "AJG",
       "name": "Arthur J. Gallagher & Co.",
       "sector": "Financials",
@@ -1053,9 +1036,26 @@
       "vol_20d": 26.88,
       "rsi_14": 51.73,
       "trend_r2": 0.393,
-      "news_sentiment": 0.053,
+      "news_sentiment": 0.058,
       "news_veto": false,
-      "alpha_score": 0.597,
+      "alpha_score": 0.598,
+      "eligible": true
+    },
+    {
+      "ticker": "VRSK",
+      "name": "Verisk Analytics",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 193.9,
+      "change_1d_pct": 0.99,
+      "ret_3m": 20.57,
+      "rel_strength_spy": 26.53,
+      "vol_20d": 28.37,
+      "rsi_14": 54.06,
+      "trend_r2": 0.49,
+      "news_sentiment": 0.059,
+      "news_veto": false,
+      "alpha_score": 0.598,
       "eligible": true
     },
     {
@@ -1070,9 +1070,9 @@
       "vol_20d": 23.53,
       "rsi_14": 57.98,
       "trend_r2": 0.692,
-      "news_sentiment": 0.048,
+      "news_sentiment": 0.026,
       "news_veto": false,
-      "alpha_score": 0.597,
+      "alpha_score": 0.594,
       "eligible": true
     }
   ]

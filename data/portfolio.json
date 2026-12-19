@@ -26,7 +26,7 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.4. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-19T01:31:04Z",
+  "last_updated": "2026-12-19T01:40:59Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (97 aptos) y 227 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 1.76,
       "weight_pct": 19.8,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.254,
+      "last_alpha_score": 0.253,
       "news_alert": null
     }
   ],
@@ -135,7 +135,7 @@
       "vol_20d": 20.85,
       "rsi_14": 62.22,
       "trend_r2": 0.602,
-      "news_sentiment": 0.12,
+      "news_sentiment": 0.118,
       "news_veto": false,
       "alpha_score": 0.762,
       "eligible": true
@@ -152,9 +152,9 @@
       "vol_20d": 20.07,
       "rsi_14": 61.6,
       "trend_r2": 0.61,
-      "news_sentiment": -0.096,
+      "news_sentiment": -0.093,
       "news_veto": false,
-      "alpha_score": 0.746,
+      "alpha_score": 0.747,
       "eligible": true
     },
     {
@@ -186,9 +186,9 @@
       "vol_20d": 23.25,
       "rsi_14": 50.87,
       "trend_r2": 0.787,
-      "news_sentiment": 0.055,
+      "news_sentiment": 0.052,
       "news_veto": false,
-      "alpha_score": 0.724,
+      "alpha_score": 0.723,
       "eligible": true
     },
     {
@@ -203,9 +203,9 @@
       "vol_20d": 28.26,
       "rsi_14": 51.17,
       "trend_r2": 0.668,
-      "news_sentiment": 0.055,
+      "news_sentiment": 0.052,
       "news_veto": false,
-      "alpha_score": 0.718,
+      "alpha_score": 0.717,
       "eligible": true
     },
     {
@@ -254,9 +254,9 @@
       "vol_20d": 25.08,
       "rsi_14": 54.43,
       "trend_r2": 0.606,
-      "news_sentiment": 0.119,
+      "news_sentiment": 0.112,
       "news_veto": true,
-      "alpha_score": 0.707,
+      "alpha_score": 0.706,
       "eligible": true
     },
     {
@@ -424,9 +424,9 @@
       "vol_20d": 13.23,
       "rsi_14": 49.77,
       "trend_r2": 0.794,
-      "news_sentiment": 0.055,
+      "news_sentiment": 0.052,
       "news_veto": false,
-      "alpha_score": 0.667,
+      "alpha_score": 0.666,
       "eligible": true
     },
     {
@@ -560,7 +560,7 @@
       "vol_20d": 30.6,
       "rsi_14": 50.01,
       "trend_r2": 0.651,
-      "news_sentiment": -0.049,
+      "news_sentiment": -0.051,
       "news_veto": false,
       "alpha_score": 0.647,
       "eligible": true
@@ -617,23 +617,6 @@
       "eligible": true
     },
     {
-      "ticker": "MA",
-      "name": "Mastercard",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 605.16,
-      "change_1d_pct": 0.49,
-      "ret_3m": 14.42,
-      "rel_strength_spy": 20.01,
-      "vol_20d": 21.25,
-      "rsi_14": 46.2,
-      "trend_r2": 0.726,
-      "news_sentiment": 0.055,
-      "news_veto": false,
-      "alpha_score": 0.64,
-      "eligible": true
-    },
-    {
       "ticker": "MRK.DE",
       "name": "Merck KGaA",
       "sector": "Health Care",
@@ -668,6 +651,23 @@
       "eligible": true
     },
     {
+      "ticker": "MA",
+      "name": "Mastercard",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 605.16,
+      "change_1d_pct": 0.49,
+      "ret_3m": 14.42,
+      "rel_strength_spy": 20.01,
+      "vol_20d": 21.25,
+      "rsi_14": 46.2,
+      "trend_r2": 0.726,
+      "news_sentiment": 0.052,
+      "news_veto": false,
+      "alpha_score": 0.639,
+      "eligible": true
+    },
+    {
       "ticker": "VRSN",
       "name": "Verisign",
       "sector": "Information Technology",
@@ -679,7 +679,7 @@
       "vol_20d": 25.9,
       "rsi_14": 52.96,
       "trend_r2": 0.82,
-      "news_sentiment": -0.049,
+      "news_sentiment": -0.051,
       "news_veto": false,
       "alpha_score": 0.626,
       "eligible": true
@@ -730,9 +730,9 @@
       "vol_20d": 28.13,
       "rsi_14": 63.58,
       "trend_r2": 0.577,
-      "news_sentiment": 0.055,
+      "news_sentiment": 0.052,
       "news_veto": false,
-      "alpha_score": 0.617,
+      "alpha_score": 0.616,
       "eligible": true
     },
     {
@@ -781,9 +781,9 @@
       "vol_20d": 17.3,
       "rsi_14": 43.98,
       "trend_r2": 0.77,
-      "news_sentiment": 0.055,
+      "news_sentiment": 0.052,
       "news_veto": false,
-      "alpha_score": 0.609,
+      "alpha_score": 0.608,
       "eligible": true
     },
     {
@@ -798,9 +798,9 @@
       "vol_20d": 18.07,
       "rsi_14": 48.13,
       "trend_r2": 0.654,
-      "news_sentiment": 0.055,
+      "news_sentiment": 0.052,
       "news_veto": false,
-      "alpha_score": 0.6,
+      "alpha_score": 0.599,
       "eligible": true
     },
     {
@@ -815,9 +815,9 @@
       "vol_20d": 20.27,
       "rsi_14": 45.81,
       "trend_r2": 0.521,
-      "news_sentiment": 0.055,
+      "news_sentiment": 0.052,
       "news_veto": false,
-      "alpha_score": 0.6,
+      "alpha_score": 0.599,
       "eligible": true
     },
     {
@@ -883,7 +883,7 @@
       "vol_20d": 3.57,
       "rsi_14": 63.73,
       "trend_r2": 0.635,
-      "news_sentiment": -0.049,
+      "news_sentiment": -0.051,
       "news_veto": false,
       "alpha_score": 0.586,
       "eligible": true
@@ -934,7 +934,7 @@
       "vol_20d": 22.09,
       "rsi_14": 43.14,
       "trend_r2": 0.62,
-      "news_sentiment": -0.049,
+      "news_sentiment": -0.051,
       "news_veto": false,
       "alpha_score": 0.579,
       "eligible": true
@@ -1019,9 +1019,9 @@
       "vol_20d": 33.55,
       "rsi_14": 59.06,
       "trend_r2": 0.475,
-      "news_sentiment": 0.055,
+      "news_sentiment": 0.052,
       "news_veto": false,
-      "alpha_score": 0.565,
+      "alpha_score": 0.564,
       "eligible": true
     },
     {

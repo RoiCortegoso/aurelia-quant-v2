@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.4. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-19T14:51:03Z",
+  "last_updated": "2026-12-19T15:00:55Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 222 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 216 titulares en tiempo real de 20 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -118,9 +118,9 @@
       "vol_20d": 28.74,
       "rsi_14": 55.14,
       "trend_r2": 0.676,
-      "news_sentiment": 0.097,
+      "news_sentiment": 0.001,
       "news_veto": false,
-      "alpha_score": 0.75,
+      "alpha_score": 0.738,
       "eligible": true
     },
     {
@@ -152,9 +152,9 @@
       "vol_20d": 20.06,
       "rsi_14": 54.4,
       "trend_r2": 0.785,
-      "news_sentiment": 0.009,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.736,
+      "alpha_score": 0.735,
       "eligible": true
     },
     {
@@ -192,23 +192,6 @@
       "eligible": true
     },
     {
-      "ticker": "IBN",
-      "name": "ICICI Bank",
-      "sector": "Financials",
-      "region": "Asia",
-      "price_eur": 34.55,
-      "change_1d_pct": -0.59,
-      "ret_3m": 30.19,
-      "rel_strength_spy": 35.84,
-      "vol_20d": 21.08,
-      "rsi_14": 59.79,
-      "trend_r2": 0.621,
-      "news_sentiment": 0.018,
-      "news_veto": false,
-      "alpha_score": 0.73,
-      "eligible": true
-    },
-    {
       "ticker": "PCTY",
       "name": "Paylocity",
       "sector": "Industrials",
@@ -223,6 +206,23 @@
       "news_sentiment": 0.015,
       "news_veto": false,
       "alpha_score": 0.729,
+      "eligible": true
+    },
+    {
+      "ticker": "IBN",
+      "name": "ICICI Bank",
+      "sector": "Financials",
+      "region": "Asia",
+      "price_eur": 34.55,
+      "change_1d_pct": -0.59,
+      "ret_3m": 30.19,
+      "rel_strength_spy": 35.84,
+      "vol_20d": 21.08,
+      "rsi_14": 59.79,
+      "trend_r2": 0.621,
+      "news_sentiment": 0.001,
+      "news_veto": false,
+      "alpha_score": 0.728,
       "eligible": true
     },
     {
@@ -254,9 +254,9 @@
       "vol_20d": 19.3,
       "rsi_14": 51.33,
       "trend_r2": 0.723,
-      "news_sentiment": 0.018,
+      "news_sentiment": 0.001,
       "news_veto": false,
-      "alpha_score": 0.719,
+      "alpha_score": 0.717,
       "eligible": true
     },
     {
@@ -274,23 +274,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.717,
-      "eligible": true
-    },
-    {
-      "ticker": "MUV2.DE",
-      "name": "Munich Re",
-      "sector": "Financials",
-      "region": "Europe",
-      "price_eur": 578.2,
-      "change_1d_pct": 1.69,
-      "ret_3m": 15.23,
-      "rel_strength_spy": 20.88,
-      "vol_20d": 16.55,
-      "rsi_14": 51.88,
-      "trend_r2": 0.769,
-      "news_sentiment": 0.018,
-      "news_veto": false,
-      "alpha_score": 0.715,
       "eligible": true
     },
     {
@@ -328,6 +311,23 @@
       "eligible": true
     },
     {
+      "ticker": "MUV2.DE",
+      "name": "Munich Re",
+      "sector": "Financials",
+      "region": "Europe",
+      "price_eur": 578.2,
+      "change_1d_pct": 1.69,
+      "ret_3m": 15.23,
+      "rel_strength_spy": 20.88,
+      "vol_20d": 16.55,
+      "rsi_14": 51.88,
+      "trend_r2": 0.769,
+      "news_sentiment": 0.001,
+      "news_veto": false,
+      "alpha_score": 0.713,
+      "eligible": true
+    },
+    {
       "ticker": "CME",
       "name": "CME Group",
       "sector": "Financials",
@@ -339,9 +339,9 @@
       "vol_20d": 17.85,
       "rsi_14": 51.4,
       "trend_r2": 0.765,
-      "news_sentiment": 0.018,
+      "news_sentiment": 0.001,
       "news_veto": false,
-      "alpha_score": 0.707,
+      "alpha_score": 0.705,
       "eligible": true
     },
     {
@@ -413,40 +413,6 @@
       "eligible": true
     },
     {
-      "ticker": "BRK-B",
-      "name": "Berkshire Hathaway",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 539.94,
-      "change_1d_pct": 1.69,
-      "ret_3m": 14.77,
-      "rel_strength_spy": 20.42,
-      "vol_20d": 14.52,
-      "rsi_14": 56.82,
-      "trend_r2": 0.801,
-      "news_sentiment": 0.018,
-      "news_veto": false,
-      "alpha_score": 0.685,
-      "eligible": true
-    },
-    {
-      "ticker": "ICE",
-      "name": "Intercontinental Exchange",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 165.22,
-      "change_1d_pct": 1.35,
-      "ret_3m": 13.81,
-      "rel_strength_spy": 19.46,
-      "vol_20d": 18.44,
-      "rsi_14": 52.72,
-      "trend_r2": 0.653,
-      "news_sentiment": 0.018,
-      "news_veto": false,
-      "alpha_score": 0.685,
-      "eligible": true
-    },
-    {
       "ticker": "FCN",
       "name": "FTI Consulting",
       "sector": "Industrials",
@@ -461,6 +427,40 @@
       "news_sentiment": 0.015,
       "news_veto": false,
       "alpha_score": 0.685,
+      "eligible": true
+    },
+    {
+      "ticker": "BRK-B",
+      "name": "Berkshire Hathaway",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 539.94,
+      "change_1d_pct": 1.69,
+      "ret_3m": 14.77,
+      "rel_strength_spy": 20.42,
+      "vol_20d": 14.52,
+      "rsi_14": 56.82,
+      "trend_r2": 0.801,
+      "news_sentiment": 0.001,
+      "news_veto": false,
+      "alpha_score": 0.683,
+      "eligible": true
+    },
+    {
+      "ticker": "ICE",
+      "name": "Intercontinental Exchange",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 165.22,
+      "change_1d_pct": 1.35,
+      "ret_3m": 13.81,
+      "rel_strength_spy": 19.46,
+      "vol_20d": 18.44,
+      "rsi_14": 52.72,
+      "trend_r2": 0.653,
+      "news_sentiment": 0.001,
+      "news_veto": false,
+      "alpha_score": 0.683,
       "eligible": true
     },
     {
@@ -651,23 +651,6 @@
       "eligible": true
     },
     {
-      "ticker": "NDAQ",
-      "name": "Nasdaq, Inc.",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 105.2,
-      "change_1d_pct": 1.64,
-      "ret_3m": 18.89,
-      "rel_strength_spy": 24.54,
-      "vol_20d": 24.47,
-      "rsi_14": 58.7,
-      "trend_r2": 0.618,
-      "news_sentiment": 0.022,
-      "news_veto": true,
-      "alpha_score": 0.651,
-      "eligible": true
-    },
-    {
       "ticker": "A",
       "name": "Agilent Technologies",
       "sector": "Health Care",
@@ -733,6 +716,23 @@
       "news_sentiment": -0.009,
       "news_veto": false,
       "alpha_score": 0.648,
+      "eligible": true
+    },
+    {
+      "ticker": "NDAQ",
+      "name": "Nasdaq, Inc.",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 105.2,
+      "change_1d_pct": 1.64,
+      "ret_3m": 18.89,
+      "rel_strength_spy": 24.54,
+      "vol_20d": 24.47,
+      "rsi_14": 58.7,
+      "trend_r2": 0.618,
+      "news_sentiment": -0.009,
+      "news_veto": true,
+      "alpha_score": 0.647,
       "eligible": true
     },
     {
@@ -883,9 +883,9 @@
       "vol_20d": 20.45,
       "rsi_14": 49.13,
       "trend_r2": 0.536,
-      "news_sentiment": 0.018,
+      "news_sentiment": 0.001,
       "news_veto": false,
-      "alpha_score": 0.631,
+      "alpha_score": 0.629,
       "eligible": true
     },
     {
@@ -1053,24 +1053,24 @@
       "vol_20d": 28.2,
       "rsi_14": 62.77,
       "trend_r2": 0.596,
-      "news_sentiment": 0.018,
+      "news_sentiment": 0.001,
       "news_veto": false,
-      "alpha_score": 0.6,
+      "alpha_score": 0.598,
       "eligible": true
     },
     {
-      "ticker": "AJG",
-      "name": "Arthur J. Gallagher & Co.",
-      "sector": "Financials",
+      "ticker": "VRSK",
+      "name": "Verisk Analytics",
+      "sector": "Industrials",
       "region": "US",
-      "price_eur": 262.85,
-      "change_1d_pct": 1.89,
-      "ret_3m": 18.83,
-      "rel_strength_spy": 24.48,
-      "vol_20d": 26.88,
-      "rsi_14": 51.73,
-      "trend_r2": 0.393,
-      "news_sentiment": 0.018,
+      "price_eur": 193.9,
+      "change_1d_pct": 0.99,
+      "ret_3m": 20.57,
+      "rel_strength_spy": 26.22,
+      "vol_20d": 28.37,
+      "rsi_14": 54.06,
+      "trend_r2": 0.49,
+      "news_sentiment": 0.015,
       "news_veto": false,
       "alpha_score": 0.593,
       "eligible": true

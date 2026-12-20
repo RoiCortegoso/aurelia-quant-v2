@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.4. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-20T15:21:00Z",
+  "last_updated": "2026-12-20T15:31:03Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 198 titulares en tiempo real de 20 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 211 titulares en tiempo real de 20 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -56,6 +56,23 @@
   ],
   "top_screener": [
     {
+      "ticker": "SN",
+      "name": "SharkNinja",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 238.8,
+      "change_1d_pct": 1.84,
+      "ret_3m": 51.06,
+      "rel_strength_spy": 56.71,
+      "vol_20d": 40.31,
+      "rsi_14": 62.34,
+      "trend_r2": 0.786,
+      "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.838,
+      "eligible": true
+    },
+    {
       "ticker": "EXLS",
       "name": "EXL Service",
       "sector": "Industrials",
@@ -70,23 +87,6 @@
       "news_sentiment": 0.04,
       "news_veto": false,
       "alpha_score": 0.832,
-      "eligible": true
-    },
-    {
-      "ticker": "SN",
-      "name": "SharkNinja",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 238.8,
-      "change_1d_pct": 1.84,
-      "ret_3m": 51.06,
-      "rel_strength_spy": 56.71,
-      "vol_20d": 40.31,
-      "rsi_14": 62.34,
-      "trend_r2": 0.786,
-      "news_sentiment": -0.088,
-      "news_veto": true,
-      "alpha_score": 0.827,
       "eligible": true
     },
     {
@@ -135,7 +135,7 @@
       "vol_20d": 28.74,
       "rsi_14": 55.14,
       "trend_r2": 0.676,
-      "news_sentiment": 0.007,
+      "news_sentiment": 0.005,
       "news_veto": false,
       "alpha_score": 0.739,
       "eligible": true
@@ -152,7 +152,7 @@
       "vol_20d": 20.06,
       "rsi_14": 54.4,
       "trend_r2": 0.785,
-      "news_sentiment": 0.007,
+      "news_sentiment": 0.005,
       "news_veto": false,
       "alpha_score": 0.736,
       "eligible": true
@@ -203,9 +203,9 @@
       "vol_20d": 21.08,
       "rsi_14": 59.79,
       "trend_r2": 0.621,
-      "news_sentiment": 0.015,
+      "news_sentiment": 0.011,
       "news_veto": false,
-      "alpha_score": 0.73,
+      "alpha_score": 0.729,
       "eligible": true
     },
     {
@@ -237,9 +237,9 @@
       "vol_20d": 22.93,
       "rsi_14": 51.64,
       "trend_r2": 0.83,
-      "news_sentiment": -0.087,
+      "news_sentiment": -0.099,
       "news_veto": true,
-      "alpha_score": 0.726,
+      "alpha_score": 0.724,
       "eligible": true
     },
     {
@@ -271,7 +271,7 @@
       "vol_20d": 21.67,
       "rsi_14": 53.64,
       "trend_r2": 0.836,
-      "news_sentiment": -0.03,
+      "news_sentiment": -0.033,
       "news_veto": false,
       "alpha_score": 0.722,
       "eligible": true
@@ -288,9 +288,9 @@
       "vol_20d": 19.3,
       "rsi_14": 51.33,
       "trend_r2": 0.723,
-      "news_sentiment": 0.015,
+      "news_sentiment": 0.011,
       "news_veto": false,
-      "alpha_score": 0.719,
+      "alpha_score": 0.718,
       "eligible": true
     },
     {
@@ -305,9 +305,9 @@
       "vol_20d": 16.55,
       "rsi_14": 51.88,
       "trend_r2": 0.769,
-      "news_sentiment": 0.015,
+      "news_sentiment": 0.011,
       "news_veto": false,
-      "alpha_score": 0.715,
+      "alpha_score": 0.714,
       "eligible": true
     },
     {
@@ -328,23 +328,6 @@
       "eligible": true
     },
     {
-      "ticker": "CME",
-      "name": "CME Group",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 292.64,
-      "change_1d_pct": 1.83,
-      "ret_3m": 13.8,
-      "rel_strength_spy": 19.45,
-      "vol_20d": 17.85,
-      "rsi_14": 51.4,
-      "trend_r2": 0.765,
-      "news_sentiment": 0.015,
-      "news_veto": false,
-      "alpha_score": 0.707,
-      "eligible": true
-    },
-    {
       "ticker": "OR.PA",
       "name": "L'Oréal S.A.",
       "sector": "Consumer Staples",
@@ -357,6 +340,23 @@
       "rsi_14": 51.72,
       "trend_r2": 0.814,
       "news_sentiment": -0.057,
+      "news_veto": false,
+      "alpha_score": 0.706,
+      "eligible": true
+    },
+    {
+      "ticker": "CME",
+      "name": "CME Group",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 292.64,
+      "change_1d_pct": 1.83,
+      "ret_3m": 13.8,
+      "rel_strength_spy": 19.45,
+      "vol_20d": 17.85,
+      "rsi_14": 51.4,
+      "trend_r2": 0.765,
+      "news_sentiment": 0.011,
       "news_veto": false,
       "alpha_score": 0.706,
       "eligible": true
@@ -424,9 +424,9 @@
       "vol_20d": 14.52,
       "rsi_14": 56.82,
       "trend_r2": 0.801,
-      "news_sentiment": 0.015,
+      "news_sentiment": 0.011,
       "news_veto": false,
-      "alpha_score": 0.685,
+      "alpha_score": 0.684,
       "eligible": true
     },
     {
@@ -441,9 +441,9 @@
       "vol_20d": 18.44,
       "rsi_14": 52.72,
       "trend_r2": 0.653,
-      "news_sentiment": 0.015,
+      "news_sentiment": 0.011,
       "news_veto": false,
-      "alpha_score": 0.685,
+      "alpha_score": 0.684,
       "eligible": true
     },
     {
@@ -458,7 +458,7 @@
       "vol_20d": 40.94,
       "rsi_14": 59.99,
       "trend_r2": 0.596,
-      "news_sentiment": -0.03,
+      "news_sentiment": -0.033,
       "news_veto": false,
       "alpha_score": 0.683,
       "eligible": true
@@ -475,7 +475,7 @@
       "vol_20d": 31.59,
       "rsi_14": 51.46,
       "trend_r2": 0.862,
-      "news_sentiment": -0.03,
+      "news_sentiment": -0.033,
       "news_veto": false,
       "alpha_score": 0.678,
       "eligible": true
@@ -492,7 +492,7 @@
       "vol_20d": 18.32,
       "rsi_14": 59.07,
       "trend_r2": 0.625,
-      "news_sentiment": -0.03,
+      "news_sentiment": -0.033,
       "news_veto": false,
       "alpha_score": 0.673,
       "eligible": true
@@ -509,7 +509,7 @@
       "vol_20d": 18.65,
       "rsi_14": 63.46,
       "trend_r2": 0.649,
-      "news_sentiment": -0.03,
+      "news_sentiment": -0.033,
       "news_veto": false,
       "alpha_score": 0.671,
       "eligible": true
@@ -526,7 +526,7 @@
       "vol_20d": 23.42,
       "rsi_14": 47.78,
       "trend_r2": 0.724,
-      "news_sentiment": -0.03,
+      "news_sentiment": -0.033,
       "news_veto": false,
       "alpha_score": 0.663,
       "eligible": true
@@ -543,26 +543,9 @@
       "vol_20d": 27.28,
       "rsi_14": 62.08,
       "trend_r2": 0.612,
-      "news_sentiment": -0.03,
+      "news_sentiment": -0.033,
       "news_veto": false,
       "alpha_score": 0.663,
-      "eligible": true
-    },
-    {
-      "ticker": "NDAQ",
-      "name": "Nasdaq, Inc.",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 105.2,
-      "change_1d_pct": 1.64,
-      "ret_3m": 18.89,
-      "rel_strength_spy": 24.54,
-      "vol_20d": 24.47,
-      "rsi_14": 58.7,
-      "trend_r2": 0.618,
-      "news_sentiment": 0.12,
-      "news_veto": true,
-      "alpha_score": 0.662,
       "eligible": true
     },
     {
@@ -580,6 +563,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.66,
+      "eligible": true
+    },
+    {
+      "ticker": "ULTA",
+      "name": "Ulta Beauty",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 595.42,
+      "change_1d_pct": 2.44,
+      "ret_3m": 13.89,
+      "rel_strength_spy": 19.54,
+      "vol_20d": 39.58,
+      "rsi_14": 50.16,
+      "trend_r2": 0.811,
+      "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.659,
       "eligible": true
     },
     {
@@ -617,19 +617,19 @@
       "eligible": true
     },
     {
-      "ticker": "ULTA",
-      "name": "Ulta Beauty",
-      "sector": "Consumer Discretionary",
+      "ticker": "NDAQ",
+      "name": "Nasdaq, Inc.",
+      "sector": "Financials",
       "region": "US",
-      "price_eur": 595.42,
-      "change_1d_pct": 2.44,
-      "ret_3m": 13.89,
-      "rel_strength_spy": 19.54,
-      "vol_20d": 39.58,
-      "rsi_14": 50.16,
-      "trend_r2": 0.811,
-      "news_sentiment": -0.038,
-      "news_veto": false,
+      "price_eur": 105.2,
+      "change_1d_pct": 1.64,
+      "ret_3m": 18.89,
+      "rel_strength_spy": 24.54,
+      "vol_20d": 24.47,
+      "rsi_14": 58.7,
+      "trend_r2": 0.618,
+      "news_sentiment": 0.053,
+      "news_veto": true,
       "alpha_score": 0.654,
       "eligible": true
     },
@@ -645,7 +645,7 @@
       "vol_20d": 23.39,
       "rsi_14": 53.93,
       "trend_r2": 0.62,
-      "news_sentiment": -0.03,
+      "news_sentiment": -0.033,
       "news_veto": false,
       "alpha_score": 0.649,
       "eligible": true
@@ -662,9 +662,26 @@
       "vol_20d": 34.12,
       "rsi_14": 57.89,
       "trend_r2": 0.76,
-      "news_sentiment": -0.015,
+      "news_sentiment": -0.017,
       "news_veto": false,
       "alpha_score": 0.649,
+      "eligible": true
+    },
+    {
+      "ticker": "YUM",
+      "name": "Yum! Brands",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 155.23,
+      "change_1d_pct": 1.05,
+      "ret_3m": 19.43,
+      "rel_strength_spy": 25.08,
+      "vol_20d": 17.49,
+      "rsi_14": 53.49,
+      "trend_r2": 0.547,
+      "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.647,
       "eligible": true
     },
     {
@@ -679,7 +696,7 @@
       "vol_20d": 34.86,
       "rsi_14": 62.14,
       "trend_r2": 0.632,
-      "news_sentiment": -0.03,
+      "news_sentiment": -0.033,
       "news_veto": false,
       "alpha_score": 0.647,
       "eligible": true
@@ -713,7 +730,7 @@
       "vol_20d": 25.07,
       "rsi_14": 51.11,
       "trend_r2": 0.673,
-      "news_sentiment": -0.03,
+      "news_sentiment": -0.033,
       "news_veto": false,
       "alpha_score": 0.645,
       "eligible": true
@@ -733,23 +750,6 @@
       "news_sentiment": -0.057,
       "news_veto": false,
       "alpha_score": 0.644,
-      "eligible": true
-    },
-    {
-      "ticker": "YUM",
-      "name": "Yum! Brands",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 155.23,
-      "change_1d_pct": 1.05,
-      "ret_3m": 19.43,
-      "rel_strength_spy": 25.08,
-      "vol_20d": 17.49,
-      "rsi_14": 53.49,
-      "trend_r2": 0.547,
-      "news_sentiment": -0.038,
-      "news_veto": false,
-      "alpha_score": 0.642,
       "eligible": true
     },
     {
@@ -781,7 +781,7 @@
       "vol_20d": 18.94,
       "rsi_14": 54.1,
       "trend_r2": 0.741,
-      "news_sentiment": -0.03,
+      "news_sentiment": -0.033,
       "news_veto": false,
       "alpha_score": 0.639,
       "eligible": true
@@ -832,7 +832,7 @@
       "vol_20d": 30.19,
       "rsi_14": 56.14,
       "trend_r2": 0.521,
-      "news_sentiment": -0.03,
+      "news_sentiment": -0.033,
       "news_veto": false,
       "alpha_score": 0.634,
       "eligible": true
@@ -849,9 +849,9 @@
       "vol_20d": 20.45,
       "rsi_14": 49.13,
       "trend_r2": 0.536,
-      "news_sentiment": 0.015,
+      "news_sentiment": 0.011,
       "news_veto": false,
-      "alpha_score": 0.631,
+      "alpha_score": 0.63,
       "eligible": true
     },
     {
@@ -866,7 +866,7 @@
       "vol_20d": 20.73,
       "rsi_14": 51.47,
       "trend_r2": 0.652,
-      "news_sentiment": -0.03,
+      "news_sentiment": -0.033,
       "news_veto": false,
       "alpha_score": 0.629,
       "eligible": true
@@ -883,7 +883,7 @@
       "vol_20d": 31.77,
       "rsi_14": 58.71,
       "trend_r2": 0.836,
-      "news_sentiment": -0.03,
+      "news_sentiment": -0.033,
       "news_veto": false,
       "alpha_score": 0.629,
       "eligible": true
@@ -968,7 +968,7 @@
       "vol_20d": 20.49,
       "rsi_14": 56.75,
       "trend_r2": 0.624,
-      "news_sentiment": -0.03,
+      "news_sentiment": -0.033,
       "news_veto": false,
       "alpha_score": 0.617,
       "eligible": true
@@ -1008,23 +1008,6 @@
       "eligible": true
     },
     {
-      "ticker": "HDB",
-      "name": "HDFC Bank",
-      "sector": "Financials",
-      "region": "Asia",
-      "price_eur": 26.84,
-      "change_1d_pct": -0.21,
-      "ret_3m": 21.1,
-      "rel_strength_spy": 26.75,
-      "vol_20d": 28.2,
-      "rsi_14": 62.77,
-      "trend_r2": 0.596,
-      "news_sentiment": 0.015,
-      "news_veto": false,
-      "alpha_score": 0.6,
-      "eligible": true
-    },
-    {
       "ticker": "CHD",
       "name": "Church & Dwight",
       "sector": "Consumer Staples",
@@ -1039,6 +1022,23 @@
       "news_sentiment": -0.057,
       "news_veto": false,
       "alpha_score": 0.6,
+      "eligible": true
+    },
+    {
+      "ticker": "HDB",
+      "name": "HDFC Bank",
+      "sector": "Financials",
+      "region": "Asia",
+      "price_eur": 26.84,
+      "change_1d_pct": -0.21,
+      "ret_3m": 21.1,
+      "rel_strength_spy": 26.75,
+      "vol_20d": 28.2,
+      "rsi_14": 62.77,
+      "trend_r2": 0.596,
+      "news_sentiment": 0.011,
+      "news_veto": false,
+      "alpha_score": 0.599,
       "eligible": true
     },
     {

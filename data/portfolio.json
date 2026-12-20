@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.4. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-20T11:11:02Z",
+  "last_updated": "2026-12-20T11:21:01Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 219 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
+  "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 217 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
   "positions": [
     {
       "ticker": "SHY",
@@ -67,7 +67,7 @@
       "vol_20d": 40.31,
       "rsi_14": 62.34,
       "trend_r2": 0.786,
-      "news_sentiment": 0.005,
+      "news_sentiment": 0.004,
       "news_veto": false,
       "alpha_score": 0.839,
       "eligible": true
@@ -254,8 +254,25 @@
       "vol_20d": 22.93,
       "rsi_14": 51.64,
       "trend_r2": 0.83,
-      "news_sentiment": -0.148,
+      "news_sentiment": -0.14,
       "news_veto": true,
+      "alpha_score": 0.719,
+      "eligible": true
+    },
+    {
+      "ticker": "EXEL",
+      "name": "Exelixis",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 64.12,
+      "change_1d_pct": 0.62,
+      "ret_3m": 19.57,
+      "rel_strength_spy": 25.22,
+      "vol_20d": 21.67,
+      "rsi_14": 53.64,
+      "trend_r2": 0.836,
+      "news_sentiment": -0.064,
+      "news_veto": false,
       "alpha_score": 0.718,
       "eligible": true
     },
@@ -271,26 +288,9 @@
       "vol_20d": 20.0,
       "rsi_14": 64.32,
       "trend_r2": 0.626,
-      "news_sentiment": -0.011,
+      "news_sentiment": -0.018,
       "news_veto": false,
-      "alpha_score": 0.718,
-      "eligible": true
-    },
-    {
-      "ticker": "EXEL",
-      "name": "Exelixis",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 64.12,
-      "change_1d_pct": 0.62,
-      "ret_3m": 19.57,
-      "rel_strength_spy": 25.22,
-      "vol_20d": 21.67,
-      "rsi_14": 53.64,
-      "trend_r2": 0.836,
-      "news_sentiment": -0.067,
-      "news_veto": false,
-      "alpha_score": 0.718,
+      "alpha_score": 0.717,
       "eligible": true
     },
     {
@@ -458,7 +458,7 @@
       "vol_20d": 40.94,
       "rsi_14": 59.99,
       "trend_r2": 0.596,
-      "news_sentiment": -0.067,
+      "news_sentiment": -0.064,
       "news_veto": false,
       "alpha_score": 0.679,
       "eligible": true
@@ -475,7 +475,7 @@
       "vol_20d": 31.59,
       "rsi_14": 51.46,
       "trend_r2": 0.862,
-      "news_sentiment": -0.067,
+      "news_sentiment": -0.064,
       "news_veto": false,
       "alpha_score": 0.674,
       "eligible": true
@@ -492,7 +492,7 @@
       "vol_20d": 18.32,
       "rsi_14": 59.07,
       "trend_r2": 0.625,
-      "news_sentiment": -0.067,
+      "news_sentiment": -0.064,
       "news_veto": false,
       "alpha_score": 0.669,
       "eligible": true
@@ -509,7 +509,7 @@
       "vol_20d": 18.65,
       "rsi_14": 63.46,
       "trend_r2": 0.649,
-      "news_sentiment": -0.067,
+      "news_sentiment": -0.064,
       "news_veto": false,
       "alpha_score": 0.667,
       "eligible": true
@@ -560,7 +560,7 @@
       "vol_20d": 23.42,
       "rsi_14": 47.78,
       "trend_r2": 0.724,
-      "news_sentiment": -0.067,
+      "news_sentiment": -0.064,
       "news_veto": false,
       "alpha_score": 0.659,
       "eligible": true
@@ -577,7 +577,7 @@
       "vol_20d": 27.28,
       "rsi_14": 62.08,
       "trend_r2": 0.612,
-      "news_sentiment": -0.067,
+      "news_sentiment": -0.064,
       "news_veto": false,
       "alpha_score": 0.659,
       "eligible": true
@@ -645,7 +645,7 @@
       "vol_20d": 34.12,
       "rsi_14": 57.89,
       "trend_r2": 0.76,
-      "news_sentiment": -0.034,
+      "news_sentiment": -0.032,
       "news_veto": false,
       "alpha_score": 0.647,
       "eligible": true
@@ -679,7 +679,7 @@
       "vol_20d": 23.39,
       "rsi_14": 53.93,
       "trend_r2": 0.62,
-      "news_sentiment": -0.067,
+      "news_sentiment": -0.064,
       "news_veto": false,
       "alpha_score": 0.645,
       "eligible": true
@@ -696,26 +696,9 @@
       "vol_20d": 34.86,
       "rsi_14": 62.14,
       "trend_r2": 0.632,
-      "news_sentiment": -0.067,
+      "news_sentiment": -0.064,
       "news_veto": false,
       "alpha_score": 0.643,
-      "eligible": true
-    },
-    {
-      "ticker": "CAP.PA",
-      "name": "Capgemini SE",
-      "sector": "Information Technology",
-      "region": "Europe",
-      "price_eur": 127.9,
-      "change_1d_pct": 3.81,
-      "ret_3m": 20.32,
-      "rel_strength_spy": 25.97,
-      "vol_20d": 32.84,
-      "rsi_14": 57.41,
-      "trend_r2": 0.657,
-      "news_sentiment": -0.011,
-      "news_veto": false,
-      "alpha_score": 0.641,
       "eligible": true
     },
     {
@@ -730,26 +713,26 @@
       "vol_20d": 25.07,
       "rsi_14": 51.11,
       "trend_r2": 0.673,
-      "news_sentiment": -0.067,
+      "news_sentiment": -0.064,
       "news_veto": false,
       "alpha_score": 0.641,
       "eligible": true
     },
     {
-      "ticker": "BILL",
-      "name": "Bill Holdings",
+      "ticker": "CAP.PA",
+      "name": "Capgemini SE",
       "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 57.68,
-      "change_1d_pct": -0.47,
-      "ret_3m": 30.79,
-      "rel_strength_spy": 36.44,
-      "vol_20d": 15.56,
-      "rsi_14": 62.51,
-      "trend_r2": 0.556,
-      "news_sentiment": -0.011,
+      "region": "Europe",
+      "price_eur": 127.9,
+      "change_1d_pct": 3.81,
+      "ret_3m": 20.32,
+      "rel_strength_spy": 25.97,
+      "vol_20d": 32.84,
+      "rsi_14": 57.41,
+      "trend_r2": 0.657,
+      "news_sentiment": -0.018,
       "news_veto": false,
-      "alpha_score": 0.636,
+      "alpha_score": 0.64,
       "eligible": true
     },
     {
@@ -764,7 +747,24 @@
       "vol_20d": 18.94,
       "rsi_14": 54.1,
       "trend_r2": 0.741,
-      "news_sentiment": -0.067,
+      "news_sentiment": -0.064,
+      "news_veto": false,
+      "alpha_score": 0.635,
+      "eligible": true
+    },
+    {
+      "ticker": "BILL",
+      "name": "Bill Holdings",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 57.68,
+      "change_1d_pct": -0.47,
+      "ret_3m": 30.79,
+      "rel_strength_spy": 36.44,
+      "vol_20d": 15.56,
+      "rsi_14": 62.51,
+      "trend_r2": 0.556,
+      "news_sentiment": -0.018,
       "news_veto": false,
       "alpha_score": 0.635,
       "eligible": true
@@ -832,7 +832,7 @@
       "vol_20d": 30.19,
       "rsi_14": 56.14,
       "trend_r2": 0.521,
-      "news_sentiment": -0.067,
+      "news_sentiment": -0.064,
       "news_veto": false,
       "alpha_score": 0.63,
       "eligible": true
@@ -849,7 +849,7 @@
       "vol_20d": 20.73,
       "rsi_14": 51.47,
       "trend_r2": 0.652,
-      "news_sentiment": -0.067,
+      "news_sentiment": -0.064,
       "news_veto": false,
       "alpha_score": 0.625,
       "eligible": true
@@ -866,7 +866,7 @@
       "vol_20d": 31.77,
       "rsi_14": 58.71,
       "trend_r2": 0.836,
-      "news_sentiment": -0.067,
+      "news_sentiment": -0.064,
       "news_veto": false,
       "alpha_score": 0.625,
       "eligible": true
@@ -917,9 +917,9 @@
       "vol_20d": 26.59,
       "rsi_14": 58.12,
       "trend_r2": 0.822,
-      "news_sentiment": -0.011,
+      "news_sentiment": -0.018,
       "news_veto": false,
-      "alpha_score": 0.622,
+      "alpha_score": 0.621,
       "eligible": true
     },
     {
@@ -934,9 +934,9 @@
       "vol_20d": 22.6,
       "rsi_14": 49.07,
       "trend_r2": 0.611,
-      "news_sentiment": -0.011,
+      "news_sentiment": -0.018,
       "news_veto": false,
-      "alpha_score": 0.616,
+      "alpha_score": 0.615,
       "eligible": true
     },
     {
@@ -951,7 +951,7 @@
       "vol_20d": 20.49,
       "rsi_14": 56.75,
       "trend_r2": 0.624,
-      "news_sentiment": -0.067,
+      "news_sentiment": -0.064,
       "news_veto": false,
       "alpha_score": 0.613,
       "eligible": true
@@ -1042,23 +1042,6 @@
       "eligible": true
     },
     {
-      "ticker": "AMS.MC",
-      "name": "Amadeus IT Group",
-      "sector": "Information Technology",
-      "region": "Spain",
-      "price_eur": 61.82,
-      "change_1d_pct": 1.01,
-      "ret_3m": 12.48,
-      "rel_strength_spy": 18.13,
-      "vol_20d": 18.3,
-      "rsi_14": 52.71,
-      "trend_r2": 0.45,
-      "news_sentiment": -0.011,
-      "news_veto": false,
-      "alpha_score": 0.591,
-      "eligible": true
-    },
-    {
       "ticker": "VRSK",
       "name": "Verisk Analytics",
       "sector": "Industrials",
@@ -1073,6 +1056,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.591,
+      "eligible": true
+    },
+    {
+      "ticker": "AMS.MC",
+      "name": "Amadeus IT Group",
+      "sector": "Information Technology",
+      "region": "Spain",
+      "price_eur": 61.82,
+      "change_1d_pct": 1.01,
+      "ret_3m": 12.48,
+      "rel_strength_spy": 18.13,
+      "vol_20d": 18.3,
+      "rsi_14": 52.71,
+      "trend_r2": 0.45,
+      "news_sentiment": -0.018,
+      "news_veto": false,
+      "alpha_score": 0.59,
       "eligible": true
     }
   ]

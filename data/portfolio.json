@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.4. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-20T15:50:58Z",
+  "last_updated": "2026-12-20T16:01:04Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 218 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 200 titulares en tiempo real de 18 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -50,28 +50,11 @@
       "unrealized_pnl_pct": 1.76,
       "weight_pct": 19.8,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.265,
+      "last_alpha_score": 0.253,
       "news_alert": null
     }
   ],
   "top_screener": [
-    {
-      "ticker": "EXLS",
-      "name": "EXL Service",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 41.79,
-      "change_1d_pct": 3.63,
-      "ret_3m": 26.46,
-      "rel_strength_spy": 32.11,
-      "vol_20d": 29.41,
-      "rsi_14": 55.3,
-      "trend_r2": 0.747,
-      "news_sentiment": 0.04,
-      "news_veto": false,
-      "alpha_score": 0.832,
-      "eligible": true
-    },
     {
       "ticker": "SN",
       "name": "SharkNinja",
@@ -84,9 +67,26 @@
       "vol_20d": 40.31,
       "rsi_14": 62.34,
       "trend_r2": 0.786,
-      "news_sentiment": -0.088,
-      "news_veto": true,
-      "alpha_score": 0.827,
+      "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.838,
+      "eligible": true
+    },
+    {
+      "ticker": "EXLS",
+      "name": "EXL Service",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 41.79,
+      "change_1d_pct": 3.63,
+      "ret_3m": 26.46,
+      "rel_strength_spy": 32.11,
+      "vol_20d": 29.41,
+      "rsi_14": 55.3,
+      "trend_r2": 0.747,
+      "news_sentiment": 0.051,
+      "news_veto": false,
+      "alpha_score": 0.833,
       "eligible": true
     },
     {
@@ -101,9 +101,9 @@
       "vol_20d": 24.32,
       "rsi_14": 65.24,
       "trend_r2": 0.842,
-      "news_sentiment": 0.02,
+      "news_sentiment": 0.025,
       "news_veto": false,
-      "alpha_score": 0.813,
+      "alpha_score": 0.814,
       "eligible": true
     },
     {
@@ -118,7 +118,7 @@
       "vol_20d": 21.56,
       "rsi_14": 53.7,
       "trend_r2": 0.671,
-      "news_sentiment": 0.098,
+      "news_sentiment": 0.103,
       "news_veto": false,
       "alpha_score": 0.749,
       "eligible": true
@@ -135,9 +135,9 @@
       "vol_20d": 28.74,
       "rsi_14": 55.14,
       "trend_r2": 0.676,
-      "news_sentiment": 0.005,
+      "news_sentiment": 0.018,
       "news_veto": false,
-      "alpha_score": 0.739,
+      "alpha_score": 0.74,
       "eligible": true
     },
     {
@@ -152,7 +152,7 @@
       "vol_20d": 20.06,
       "rsi_14": 54.4,
       "trend_r2": 0.785,
-      "news_sentiment": 0.005,
+      "news_sentiment": 0.009,
       "news_veto": false,
       "alpha_score": 0.736,
       "eligible": true
@@ -186,9 +186,9 @@
       "vol_20d": 28.13,
       "rsi_14": 46.96,
       "trend_r2": 0.708,
-      "news_sentiment": 0.04,
+      "news_sentiment": 0.051,
       "news_veto": false,
-      "alpha_score": 0.732,
+      "alpha_score": 0.733,
       "eligible": true
     },
     {
@@ -203,9 +203,9 @@
       "vol_20d": 21.08,
       "rsi_14": 59.79,
       "trend_r2": 0.621,
-      "news_sentiment": 0.011,
+      "news_sentiment": 0.018,
       "news_veto": false,
-      "alpha_score": 0.729,
+      "alpha_score": 0.73,
       "eligible": true
     },
     {
@@ -254,7 +254,7 @@
       "vol_20d": 20.0,
       "rsi_14": 64.32,
       "trend_r2": 0.626,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.028,
       "news_veto": false,
       "alpha_score": 0.722,
       "eligible": true
@@ -288,9 +288,9 @@
       "vol_20d": 19.3,
       "rsi_14": 51.33,
       "trend_r2": 0.723,
-      "news_sentiment": 0.011,
+      "news_sentiment": 0.018,
       "news_veto": false,
-      "alpha_score": 0.718,
+      "alpha_score": 0.719,
       "eligible": true
     },
     {
@@ -322,9 +322,9 @@
       "vol_20d": 16.55,
       "rsi_14": 51.88,
       "trend_r2": 0.769,
-      "news_sentiment": 0.011,
+      "news_sentiment": 0.018,
       "news_veto": false,
-      "alpha_score": 0.714,
+      "alpha_score": 0.715,
       "eligible": true
     },
     {
@@ -356,9 +356,9 @@
       "vol_20d": 17.85,
       "rsi_14": 51.4,
       "trend_r2": 0.765,
-      "news_sentiment": 0.011,
+      "news_sentiment": 0.018,
       "news_veto": false,
-      "alpha_score": 0.706,
+      "alpha_score": 0.707,
       "eligible": true
     },
     {
@@ -373,9 +373,9 @@
       "vol_20d": 18.89,
       "rsi_14": 48.76,
       "trend_r2": 0.753,
-      "news_sentiment": 0.04,
+      "news_sentiment": 0.051,
       "news_veto": false,
-      "alpha_score": 0.699,
+      "alpha_score": 0.7,
       "eligible": true
     },
     {
@@ -390,9 +390,9 @@
       "vol_20d": 23.08,
       "rsi_14": 54.23,
       "trend_r2": 0.68,
-      "news_sentiment": 0.04,
+      "news_sentiment": 0.051,
       "news_veto": false,
-      "alpha_score": 0.698,
+      "alpha_score": 0.699,
       "eligible": true
     },
     {
@@ -407,9 +407,9 @@
       "vol_20d": 18.6,
       "rsi_14": 55.83,
       "trend_r2": 0.662,
-      "news_sentiment": 0.04,
+      "news_sentiment": 0.051,
       "news_veto": false,
-      "alpha_score": 0.688,
+      "alpha_score": 0.689,
       "eligible": true
     },
     {
@@ -424,9 +424,9 @@
       "vol_20d": 14.52,
       "rsi_14": 56.82,
       "trend_r2": 0.801,
-      "news_sentiment": 0.011,
+      "news_sentiment": 0.018,
       "news_veto": false,
-      "alpha_score": 0.684,
+      "alpha_score": 0.685,
       "eligible": true
     },
     {
@@ -441,9 +441,9 @@
       "vol_20d": 18.44,
       "rsi_14": 52.72,
       "trend_r2": 0.653,
-      "news_sentiment": 0.011,
+      "news_sentiment": 0.018,
       "news_veto": false,
-      "alpha_score": 0.684,
+      "alpha_score": 0.685,
       "eligible": true
     },
     {
@@ -594,26 +594,9 @@
       "vol_20d": 24.47,
       "rsi_14": 58.7,
       "trend_r2": 0.618,
-      "news_sentiment": 0.066,
+      "news_sentiment": 0.103,
       "news_veto": true,
-      "alpha_score": 0.656,
-      "eligible": true
-    },
-    {
-      "ticker": "G",
-      "name": "Genpact",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 40.18,
-      "change_1d_pct": 3.98,
-      "ret_3m": 26.35,
-      "rel_strength_spy": 32.0,
-      "vol_20d": 29.92,
-      "rsi_14": 50.01,
-      "trend_r2": 0.653,
-      "news_sentiment": 0.04,
-      "news_veto": false,
-      "alpha_score": 0.655,
+      "alpha_score": 0.66,
       "eligible": true
     },
     {
@@ -628,9 +611,26 @@
       "vol_20d": 39.58,
       "rsi_14": 50.16,
       "trend_r2": 0.811,
-      "news_sentiment": -0.038,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.654,
+      "alpha_score": 0.659,
+      "eligible": true
+    },
+    {
+      "ticker": "G",
+      "name": "Genpact",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 40.18,
+      "change_1d_pct": 3.98,
+      "ret_3m": 26.35,
+      "rel_strength_spy": 32.0,
+      "vol_20d": 29.92,
+      "rsi_14": 50.01,
+      "trend_r2": 0.653,
+      "news_sentiment": 0.051,
+      "news_veto": false,
+      "alpha_score": 0.656,
       "eligible": true
     },
     {
@@ -685,6 +685,23 @@
       "eligible": true
     },
     {
+      "ticker": "YUM",
+      "name": "Yum! Brands",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 155.23,
+      "change_1d_pct": 1.05,
+      "ret_3m": 19.43,
+      "rel_strength_spy": 25.08,
+      "vol_20d": 17.49,
+      "rsi_14": 53.49,
+      "trend_r2": 0.547,
+      "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.647,
+      "eligible": true
+    },
+    {
       "ticker": "GKOS",
       "name": "Glaukos",
       "sector": "Health Care",
@@ -713,7 +730,7 @@
       "vol_20d": 32.84,
       "rsi_14": 57.41,
       "trend_r2": 0.657,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.028,
       "news_veto": false,
       "alpha_score": 0.645,
       "eligible": true
@@ -733,23 +750,6 @@
       "news_sentiment": -0.035,
       "news_veto": false,
       "alpha_score": 0.645,
-      "eligible": true
-    },
-    {
-      "ticker": "YUM",
-      "name": "Yum! Brands",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 155.23,
-      "change_1d_pct": 1.05,
-      "ret_3m": 19.43,
-      "rel_strength_spy": 25.08,
-      "vol_20d": 17.49,
-      "rsi_14": 53.49,
-      "trend_r2": 0.547,
-      "news_sentiment": -0.038,
-      "news_veto": false,
-      "alpha_score": 0.642,
       "eligible": true
     },
     {
@@ -781,7 +781,7 @@
       "vol_20d": 15.56,
       "rsi_14": 62.51,
       "trend_r2": 0.556,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.028,
       "news_veto": false,
       "alpha_score": 0.64,
       "eligible": true
@@ -815,9 +815,9 @@
       "vol_20d": 35.26,
       "rsi_14": 52.44,
       "trend_r2": 0.709,
-      "news_sentiment": 0.04,
+      "news_sentiment": 0.051,
       "news_veto": false,
-      "alpha_score": 0.638,
+      "alpha_score": 0.639,
       "eligible": true
     },
     {
@@ -849,9 +849,9 @@
       "vol_20d": 20.45,
       "rsi_14": 49.13,
       "trend_r2": 0.536,
-      "news_sentiment": 0.011,
+      "news_sentiment": 0.018,
       "news_veto": false,
-      "alpha_score": 0.63,
+      "alpha_score": 0.631,
       "eligible": true
     },
     {
@@ -917,7 +917,7 @@
       "vol_20d": 26.59,
       "rsi_14": 58.12,
       "trend_r2": 0.822,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.028,
       "news_veto": false,
       "alpha_score": 0.626,
       "eligible": true
@@ -951,7 +951,7 @@
       "vol_20d": 22.6,
       "rsi_14": 49.07,
       "trend_r2": 0.611,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.028,
       "news_veto": false,
       "alpha_score": 0.62,
       "eligible": true
@@ -1053,9 +1053,9 @@
       "vol_20d": 28.2,
       "rsi_14": 62.77,
       "trend_r2": 0.596,
-      "news_sentiment": 0.011,
+      "news_sentiment": 0.018,
       "news_veto": false,
-      "alpha_score": 0.599,
+      "alpha_score": 0.6,
       "eligible": true
     },
     {
@@ -1070,9 +1070,9 @@
       "vol_20d": 28.37,
       "rsi_14": 54.06,
       "trend_r2": 0.49,
-      "news_sentiment": 0.04,
+      "news_sentiment": 0.051,
       "news_veto": false,
-      "alpha_score": 0.596,
+      "alpha_score": 0.597,
       "eligible": true
     }
   ]

@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.4. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-20T20:01:02Z",
+  "last_updated": "2026-12-20T20:11:01Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 199 titulares en tiempo real de 17 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 217 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -50,8 +50,8 @@
       "unrealized_pnl_pct": 1.76,
       "weight_pct": 19.8,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.253,
-      "news_alert": null
+      "last_alpha_score": 0.235,
+      "news_alert": "Breaking SHY: Driver, 40, Killed In Crash With Box Truck On Route 34 In Marlboro - NewsBreak: Local News & Alerts"
     }
   ],
   "top_screener": [
@@ -84,9 +84,9 @@
       "vol_20d": 29.41,
       "rsi_14": 55.3,
       "trend_r2": 0.747,
-      "news_sentiment": 0.0,
+      "news_sentiment": 0.038,
       "news_veto": false,
-      "alpha_score": 0.827,
+      "alpha_score": 0.832,
       "eligible": true
     },
     {
@@ -101,26 +101,9 @@
       "vol_20d": 24.32,
       "rsi_14": 65.24,
       "trend_r2": 0.842,
-      "news_sentiment": 0.0,
+      "news_sentiment": 0.019,
       "news_veto": false,
-      "alpha_score": 0.811,
-      "eligible": true
-    },
-    {
-      "ticker": "CBOE",
-      "name": "Cboe Global Markets",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 347.38,
-      "change_1d_pct": 1.78,
-      "ret_3m": 36.9,
-      "rel_strength_spy": 42.55,
-      "vol_20d": 28.74,
-      "rsi_14": 55.14,
-      "trend_r2": 0.676,
-      "news_sentiment": 0.005,
-      "news_veto": false,
-      "alpha_score": 0.739,
+      "alpha_score": 0.813,
       "eligible": true
     },
     {
@@ -135,9 +118,26 @@
       "vol_20d": 21.56,
       "rsi_14": 53.7,
       "trend_r2": 0.671,
-      "news_sentiment": 0.0,
+      "news_sentiment": 0.077,
       "news_veto": false,
-      "alpha_score": 0.737,
+      "alpha_score": 0.746,
+      "eligible": true
+    },
+    {
+      "ticker": "CBOE",
+      "name": "Cboe Global Markets",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 347.38,
+      "change_1d_pct": 1.78,
+      "ret_3m": 36.9,
+      "rel_strength_spy": 42.55,
+      "vol_20d": 28.74,
+      "rsi_14": 55.14,
+      "trend_r2": 0.676,
+      "news_sentiment": 0.004,
+      "news_veto": false,
+      "alpha_score": 0.738,
       "eligible": true
     },
     {
@@ -152,9 +152,9 @@
       "vol_20d": 20.06,
       "rsi_14": 54.4,
       "trend_r2": 0.785,
-      "news_sentiment": 0.005,
+      "news_sentiment": 0.004,
       "news_veto": false,
-      "alpha_score": 0.736,
+      "alpha_score": 0.735,
       "eligible": true
     },
     {
@@ -175,6 +175,23 @@
       "eligible": true
     },
     {
+      "ticker": "PCTY",
+      "name": "Paylocity",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 164.15,
+      "change_1d_pct": 0.59,
+      "ret_3m": 21.29,
+      "rel_strength_spy": 26.94,
+      "vol_20d": 28.13,
+      "rsi_14": 46.96,
+      "trend_r2": 0.708,
+      "news_sentiment": 0.038,
+      "news_veto": false,
+      "alpha_score": 0.732,
+      "eligible": true
+    },
+    {
       "ticker": "IBN",
       "name": "ICICI Bank",
       "sector": "Financials",
@@ -186,7 +203,7 @@
       "vol_20d": 21.08,
       "rsi_14": 59.79,
       "trend_r2": 0.621,
-      "news_sentiment": 0.009,
+      "news_sentiment": 0.008,
       "news_veto": false,
       "alpha_score": 0.729,
       "eligible": true
@@ -203,9 +220,9 @@
       "vol_20d": 22.93,
       "rsi_14": 51.64,
       "trend_r2": 0.83,
-      "news_sentiment": -0.079,
+      "news_sentiment": -0.069,
       "news_veto": true,
-      "alpha_score": 0.727,
+      "alpha_score": 0.728,
       "eligible": true
     },
     {
@@ -226,23 +243,6 @@
       "eligible": true
     },
     {
-      "ticker": "PCTY",
-      "name": "Paylocity",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 164.15,
-      "change_1d_pct": 0.59,
-      "ret_3m": 21.29,
-      "rel_strength_spy": 26.94,
-      "vol_20d": 28.13,
-      "rsi_14": 46.96,
-      "trend_r2": 0.708,
-      "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.727,
-      "eligible": true
-    },
-    {
       "ticker": "EXEL",
       "name": "Exelixis",
       "sector": "Health Care",
@@ -254,7 +254,7 @@
       "vol_20d": 21.67,
       "rsi_14": 53.64,
       "trend_r2": 0.836,
-      "news_sentiment": -0.028,
+      "news_sentiment": -0.025,
       "news_veto": false,
       "alpha_score": 0.723,
       "eligible": true
@@ -288,7 +288,7 @@
       "vol_20d": 19.3,
       "rsi_14": 51.33,
       "trend_r2": 0.723,
-      "news_sentiment": 0.009,
+      "news_sentiment": 0.008,
       "news_veto": false,
       "alpha_score": 0.718,
       "eligible": true
@@ -322,7 +322,7 @@
       "vol_20d": 16.55,
       "rsi_14": 51.88,
       "trend_r2": 0.769,
-      "news_sentiment": 0.009,
+      "news_sentiment": 0.008,
       "news_veto": false,
       "alpha_score": 0.714,
       "eligible": true
@@ -356,7 +356,7 @@
       "vol_20d": 17.85,
       "rsi_14": 51.4,
       "trend_r2": 0.765,
-      "news_sentiment": 0.009,
+      "news_sentiment": 0.008,
       "news_veto": false,
       "alpha_score": 0.706,
       "eligible": true
@@ -373,9 +373,9 @@
       "vol_20d": 18.89,
       "rsi_14": 48.76,
       "trend_r2": 0.753,
-      "news_sentiment": 0.0,
+      "news_sentiment": 0.038,
       "news_veto": false,
-      "alpha_score": 0.694,
+      "alpha_score": 0.699,
       "eligible": true
     },
     {
@@ -390,9 +390,26 @@
       "vol_20d": 23.08,
       "rsi_14": 54.23,
       "trend_r2": 0.68,
-      "news_sentiment": 0.0,
+      "news_sentiment": 0.038,
       "news_veto": false,
-      "alpha_score": 0.693,
+      "alpha_score": 0.698,
+      "eligible": true
+    },
+    {
+      "ticker": "FCN",
+      "name": "FTI Consulting",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 193.58,
+      "change_1d_pct": 0.18,
+      "ret_3m": 46.77,
+      "rel_strength_spy": 52.42,
+      "vol_20d": 18.6,
+      "rsi_14": 55.83,
+      "trend_r2": 0.662,
+      "news_sentiment": 0.038,
+      "news_veto": false,
+      "alpha_score": 0.688,
       "eligible": true
     },
     {
@@ -407,7 +424,7 @@
       "vol_20d": 40.94,
       "rsi_14": 59.99,
       "trend_r2": 0.596,
-      "news_sentiment": -0.028,
+      "news_sentiment": -0.025,
       "news_veto": false,
       "alpha_score": 0.684,
       "eligible": true
@@ -424,7 +441,7 @@
       "vol_20d": 14.52,
       "rsi_14": 56.82,
       "trend_r2": 0.801,
-      "news_sentiment": 0.009,
+      "news_sentiment": 0.008,
       "news_veto": false,
       "alpha_score": 0.684,
       "eligible": true
@@ -441,26 +458,9 @@
       "vol_20d": 18.44,
       "rsi_14": 52.72,
       "trend_r2": 0.653,
-      "news_sentiment": 0.009,
+      "news_sentiment": 0.008,
       "news_veto": false,
       "alpha_score": 0.684,
-      "eligible": true
-    },
-    {
-      "ticker": "FCN",
-      "name": "FTI Consulting",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 193.58,
-      "change_1d_pct": 0.18,
-      "ret_3m": 46.77,
-      "rel_strength_spy": 52.42,
-      "vol_20d": 18.6,
-      "rsi_14": 55.83,
-      "trend_r2": 0.662,
-      "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.683,
       "eligible": true
     },
     {
@@ -475,7 +475,7 @@
       "vol_20d": 31.59,
       "rsi_14": 51.46,
       "trend_r2": 0.862,
-      "news_sentiment": -0.028,
+      "news_sentiment": -0.025,
       "news_veto": false,
       "alpha_score": 0.679,
       "eligible": true
@@ -492,7 +492,7 @@
       "vol_20d": 18.32,
       "rsi_14": 59.07,
       "trend_r2": 0.625,
-      "news_sentiment": -0.028,
+      "news_sentiment": -0.025,
       "news_veto": false,
       "alpha_score": 0.674,
       "eligible": true
@@ -509,7 +509,7 @@
       "vol_20d": 18.65,
       "rsi_14": 63.46,
       "trend_r2": 0.649,
-      "news_sentiment": -0.028,
+      "news_sentiment": -0.025,
       "news_veto": false,
       "alpha_score": 0.672,
       "eligible": true
@@ -543,7 +543,7 @@
       "vol_20d": 23.42,
       "rsi_14": 47.78,
       "trend_r2": 0.724,
-      "news_sentiment": -0.028,
+      "news_sentiment": -0.025,
       "news_veto": false,
       "alpha_score": 0.664,
       "eligible": true
@@ -560,7 +560,7 @@
       "vol_20d": 27.28,
       "rsi_14": 62.08,
       "trend_r2": 0.612,
-      "news_sentiment": -0.028,
+      "news_sentiment": -0.025,
       "news_veto": false,
       "alpha_score": 0.664,
       "eligible": true
@@ -600,6 +600,23 @@
       "eligible": true
     },
     {
+      "ticker": "G",
+      "name": "Genpact",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 40.18,
+      "change_1d_pct": 3.98,
+      "ret_3m": 26.35,
+      "rel_strength_spy": 32.0,
+      "vol_20d": 29.92,
+      "rsi_14": 50.01,
+      "trend_r2": 0.653,
+      "news_sentiment": 0.038,
+      "news_veto": false,
+      "alpha_score": 0.655,
+      "eligible": true
+    },
+    {
       "ticker": "NDAQ",
       "name": "Nasdaq, Inc.",
       "sector": "Financials",
@@ -611,9 +628,9 @@
       "vol_20d": 24.47,
       "rsi_14": 58.7,
       "trend_r2": 0.618,
-      "news_sentiment": 0.069,
+      "news_sentiment": 0.046,
       "news_veto": true,
-      "alpha_score": 0.656,
+      "alpha_score": 0.654,
       "eligible": true
     },
     {
@@ -645,24 +662,7 @@
       "vol_20d": 23.39,
       "rsi_14": 53.93,
       "trend_r2": 0.62,
-      "news_sentiment": -0.028,
-      "news_veto": false,
-      "alpha_score": 0.65,
-      "eligible": true
-    },
-    {
-      "ticker": "G",
-      "name": "Genpact",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 40.18,
-      "change_1d_pct": 3.98,
-      "ret_3m": 26.35,
-      "rel_strength_spy": 32.0,
-      "vol_20d": 29.92,
-      "rsi_14": 50.01,
-      "trend_r2": 0.653,
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.025,
       "news_veto": false,
       "alpha_score": 0.65,
       "eligible": true
@@ -679,7 +679,7 @@
       "vol_20d": 34.12,
       "rsi_14": 57.89,
       "trend_r2": 0.76,
-      "news_sentiment": -0.014,
+      "news_sentiment": -0.013,
       "news_veto": false,
       "alpha_score": 0.649,
       "eligible": true
@@ -696,7 +696,7 @@
       "vol_20d": 34.86,
       "rsi_14": 62.14,
       "trend_r2": 0.632,
-      "news_sentiment": -0.028,
+      "news_sentiment": -0.025,
       "news_veto": false,
       "alpha_score": 0.648,
       "eligible": true
@@ -730,7 +730,7 @@
       "vol_20d": 25.07,
       "rsi_14": 51.11,
       "trend_r2": 0.673,
-      "news_sentiment": -0.028,
+      "news_sentiment": -0.025,
       "news_veto": false,
       "alpha_score": 0.646,
       "eligible": true
@@ -781,7 +781,7 @@
       "vol_20d": 18.94,
       "rsi_14": 54.1,
       "trend_r2": 0.741,
-      "news_sentiment": -0.028,
+      "news_sentiment": -0.025,
       "news_veto": false,
       "alpha_score": 0.64,
       "eligible": true
@@ -804,23 +804,6 @@
       "eligible": true
     },
     {
-      "ticker": "AMGN",
-      "name": "Amgen",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 445.64,
-      "change_1d_pct": 0.76,
-      "ret_3m": 21.65,
-      "rel_strength_spy": 27.3,
-      "vol_20d": 30.19,
-      "rsi_14": 56.14,
-      "trend_r2": 0.521,
-      "news_sentiment": -0.028,
-      "news_veto": false,
-      "alpha_score": 0.635,
-      "eligible": true
-    },
-    {
       "ticker": "GXO",
       "name": "GXO Logistics",
       "sector": "Industrials",
@@ -832,9 +815,26 @@
       "vol_20d": 35.26,
       "rsi_14": 52.44,
       "trend_r2": 0.709,
-      "news_sentiment": 0.0,
+      "news_sentiment": 0.038,
       "news_veto": false,
-      "alpha_score": 0.633,
+      "alpha_score": 0.638,
+      "eligible": true
+    },
+    {
+      "ticker": "AMGN",
+      "name": "Amgen",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 445.64,
+      "change_1d_pct": 0.76,
+      "ret_3m": 21.65,
+      "rel_strength_spy": 27.3,
+      "vol_20d": 30.19,
+      "rsi_14": 56.14,
+      "trend_r2": 0.521,
+      "news_sentiment": -0.025,
+      "news_veto": false,
+      "alpha_score": 0.635,
       "eligible": true
     },
     {
@@ -849,7 +849,7 @@
       "vol_20d": 20.73,
       "rsi_14": 51.47,
       "trend_r2": 0.652,
-      "news_sentiment": -0.028,
+      "news_sentiment": -0.025,
       "news_veto": false,
       "alpha_score": 0.63,
       "eligible": true
@@ -866,7 +866,7 @@
       "vol_20d": 20.45,
       "rsi_14": 49.13,
       "trend_r2": 0.536,
-      "news_sentiment": 0.009,
+      "news_sentiment": 0.008,
       "news_veto": false,
       "alpha_score": 0.63,
       "eligible": true
@@ -883,7 +883,7 @@
       "vol_20d": 31.77,
       "rsi_14": 58.71,
       "trend_r2": 0.836,
-      "news_sentiment": -0.028,
+      "news_sentiment": -0.025,
       "news_veto": false,
       "alpha_score": 0.63,
       "eligible": true
@@ -968,7 +968,7 @@
       "vol_20d": 20.49,
       "rsi_14": 56.75,
       "trend_r2": 0.624,
-      "news_sentiment": -0.028,
+      "news_sentiment": -0.025,
       "news_veto": false,
       "alpha_score": 0.618,
       "eligible": true
@@ -1053,26 +1053,26 @@
       "vol_20d": 28.2,
       "rsi_14": 62.77,
       "trend_r2": 0.596,
-      "news_sentiment": 0.009,
+      "news_sentiment": 0.008,
       "news_veto": false,
       "alpha_score": 0.599,
       "eligible": true
     },
     {
-      "ticker": "AMS.MC",
-      "name": "Amadeus IT Group",
-      "sector": "Information Technology",
-      "region": "Spain",
-      "price_eur": 61.82,
-      "change_1d_pct": 1.01,
-      "ret_3m": 12.48,
-      "rel_strength_spy": 18.13,
-      "vol_20d": 18.3,
-      "rsi_14": 52.71,
-      "trend_r2": 0.45,
-      "news_sentiment": 0.013,
+      "ticker": "VRSK",
+      "name": "Verisk Analytics",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 193.9,
+      "change_1d_pct": 0.99,
+      "ret_3m": 20.57,
+      "rel_strength_spy": 26.22,
+      "vol_20d": 28.37,
+      "rsi_14": 54.06,
+      "trend_r2": 0.49,
+      "news_sentiment": 0.038,
       "news_veto": false,
-      "alpha_score": 0.594,
+      "alpha_score": 0.596,
       "eligible": true
     }
   ]

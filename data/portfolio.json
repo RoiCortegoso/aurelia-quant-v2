@@ -26,7 +26,7 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.4. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-20T05:21:02Z",
+  "last_updated": "2026-12-20T05:30:56Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 221 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
   "positions": [
@@ -84,7 +84,7 @@
       "vol_20d": 40.31,
       "rsi_14": 62.34,
       "trend_r2": 0.786,
-      "news_sentiment": -0.109,
+      "news_sentiment": -0.107,
       "news_veto": true,
       "alpha_score": 0.825,
       "eligible": true
@@ -118,9 +118,9 @@
       "vol_20d": 28.74,
       "rsi_14": 55.14,
       "trend_r2": 0.676,
-      "news_sentiment": 0.08,
+      "news_sentiment": 0.075,
       "news_veto": false,
-      "alpha_score": 0.748,
+      "alpha_score": 0.747,
       "eligible": true
     },
     {
@@ -192,23 +192,6 @@
       "eligible": true
     },
     {
-      "ticker": "MCK",
-      "name": "McKesson",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 992.38,
-      "change_1d_pct": 2.72,
-      "ret_3m": 19.56,
-      "rel_strength_spy": 25.21,
-      "vol_20d": 22.93,
-      "rsi_14": 51.64,
-      "trend_r2": 0.83,
-      "news_sentiment": -0.077,
-      "news_veto": false,
-      "alpha_score": 0.727,
-      "eligible": true
-    },
-    {
       "ticker": "DIS",
       "name": "Walt Disney Company (The)",
       "sector": "Communication Services",
@@ -240,6 +223,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.727,
+      "eligible": true
+    },
+    {
+      "ticker": "MCK",
+      "name": "McKesson",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 992.38,
+      "change_1d_pct": 2.72,
+      "ret_3m": 19.56,
+      "rel_strength_spy": 25.21,
+      "vol_20d": 22.93,
+      "rsi_14": 51.64,
+      "trend_r2": 0.83,
+      "news_sentiment": -0.082,
+      "news_veto": false,
+      "alpha_score": 0.726,
       "eligible": true
     },
     {
@@ -594,7 +594,7 @@
       "vol_20d": 39.58,
       "rsi_14": 50.16,
       "trend_r2": 0.811,
-      "news_sentiment": -0.035,
+      "news_sentiment": -0.031,
       "news_veto": false,
       "alpha_score": 0.655,
       "eligible": true
@@ -651,23 +651,6 @@
       "eligible": true
     },
     {
-      "ticker": "A",
-      "name": "Agilent Technologies",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 172.97,
-      "change_1d_pct": -0.33,
-      "ret_3m": 14.15,
-      "rel_strength_spy": 19.8,
-      "vol_20d": 34.12,
-      "rsi_14": 57.89,
-      "trend_r2": 0.76,
-      "news_sentiment": -0.012,
-      "news_veto": false,
-      "alpha_score": 0.65,
-      "eligible": true
-    },
-    {
       "ticker": "G",
       "name": "Genpact",
       "sector": "Industrials",
@@ -682,6 +665,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.65,
+      "eligible": true
+    },
+    {
+      "ticker": "A",
+      "name": "Agilent Technologies",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 172.97,
+      "change_1d_pct": -0.33,
+      "ret_3m": 14.15,
+      "rel_strength_spy": 19.8,
+      "vol_20d": 34.12,
+      "rsi_14": 57.89,
+      "trend_r2": 0.76,
+      "news_sentiment": -0.013,
+      "news_veto": false,
+      "alpha_score": 0.649,
       "eligible": true
     },
     {
@@ -730,7 +730,7 @@
       "vol_20d": 17.49,
       "rsi_14": 53.49,
       "trend_r2": 0.547,
-      "news_sentiment": -0.035,
+      "news_sentiment": -0.031,
       "news_veto": false,
       "alpha_score": 0.643,
       "eligible": true

@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.4. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-20T04:31:01Z",
+  "last_updated": "2026-12-20T04:40:58Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 216 titulares en tiempo real de 20 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 220 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
   "positions": [
     {
       "ticker": "SHY",
@@ -56,23 +56,6 @@
   ],
   "top_screener": [
     {
-      "ticker": "SN",
-      "name": "SharkNinja",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 238.8,
-      "change_1d_pct": 1.84,
-      "ret_3m": 51.06,
-      "rel_strength_spy": 56.71,
-      "vol_20d": 40.31,
-      "rsi_14": 62.34,
-      "trend_r2": 0.786,
-      "news_sentiment": 0.004,
-      "news_veto": false,
-      "alpha_score": 0.838,
-      "eligible": true
-    },
-    {
       "ticker": "EXLS",
       "name": "EXL Service",
       "sector": "Industrials",
@@ -87,6 +70,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.827,
+      "eligible": true
+    },
+    {
+      "ticker": "SN",
+      "name": "SharkNinja",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 238.8,
+      "change_1d_pct": 1.84,
+      "ret_3m": 51.06,
+      "rel_strength_spy": 56.71,
+      "vol_20d": 40.31,
+      "rsi_14": 62.34,
+      "trend_r2": 0.786,
+      "news_sentiment": -0.117,
+      "news_veto": true,
+      "alpha_score": 0.824,
       "eligible": true
     },
     {
@@ -118,9 +118,9 @@
       "vol_20d": 28.74,
       "rsi_14": 55.14,
       "trend_r2": 0.676,
-      "news_sentiment": 0.075,
+      "news_sentiment": 0.079,
       "news_veto": false,
-      "alpha_score": 0.747,
+      "alpha_score": 0.748,
       "eligible": true
     },
     {
@@ -152,7 +152,7 @@
       "vol_20d": 20.06,
       "rsi_14": 54.4,
       "trend_r2": 0.785,
-      "news_sentiment": 0.011,
+      "news_sentiment": 0.01,
       "news_veto": false,
       "alpha_score": 0.736,
       "eligible": true
@@ -188,7 +188,7 @@
       "trend_r2": 0.621,
       "news_sentiment": 0.021,
       "news_veto": false,
-      "alpha_score": 0.731,
+      "alpha_score": 0.73,
       "eligible": true
     },
     {
@@ -203,7 +203,7 @@
       "vol_20d": 22.93,
       "rsi_14": 51.64,
       "trend_r2": 0.83,
-      "news_sentiment": -0.075,
+      "news_sentiment": -0.079,
       "news_veto": false,
       "alpha_score": 0.727,
       "eligible": true
@@ -254,9 +254,9 @@
       "vol_20d": 21.67,
       "rsi_14": 53.64,
       "trend_r2": 0.836,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.019,
       "news_veto": false,
-      "alpha_score": 0.723,
+      "alpha_score": 0.724,
       "eligible": true
     },
     {
@@ -273,7 +273,7 @@
       "trend_r2": 0.723,
       "news_sentiment": 0.021,
       "news_veto": false,
-      "alpha_score": 0.72,
+      "alpha_score": 0.719,
       "eligible": true
     },
     {
@@ -324,7 +324,7 @@
       "trend_r2": 0.769,
       "news_sentiment": 0.021,
       "news_veto": false,
-      "alpha_score": 0.716,
+      "alpha_score": 0.715,
       "eligible": true
     },
     {
@@ -358,7 +358,7 @@
       "trend_r2": 0.765,
       "news_sentiment": 0.021,
       "news_veto": false,
-      "alpha_score": 0.708,
+      "alpha_score": 0.707,
       "eligible": true
     },
     {
@@ -396,6 +396,23 @@
       "eligible": true
     },
     {
+      "ticker": "SAN.PA",
+      "name": "Sanofi S.A.",
+      "sector": "Health Care",
+      "region": "Europe",
+      "price_eur": 96.92,
+      "change_1d_pct": 0.5,
+      "ret_3m": 30.29,
+      "rel_strength_spy": 35.94,
+      "vol_20d": 40.94,
+      "rsi_14": 59.99,
+      "trend_r2": 0.596,
+      "news_sentiment": -0.019,
+      "news_veto": false,
+      "alpha_score": 0.685,
+      "eligible": true
+    },
+    {
       "ticker": "BRK-B",
       "name": "Berkshire Hathaway",
       "sector": "Financials",
@@ -409,7 +426,7 @@
       "trend_r2": 0.801,
       "news_sentiment": 0.021,
       "news_veto": false,
-      "alpha_score": 0.686,
+      "alpha_score": 0.685,
       "eligible": true
     },
     {
@@ -426,24 +443,7 @@
       "trend_r2": 0.653,
       "news_sentiment": 0.021,
       "news_veto": false,
-      "alpha_score": 0.686,
-      "eligible": true
-    },
-    {
-      "ticker": "SAN.PA",
-      "name": "Sanofi S.A.",
-      "sector": "Health Care",
-      "region": "Europe",
-      "price_eur": 96.92,
-      "change_1d_pct": 0.5,
-      "ret_3m": 30.29,
-      "rel_strength_spy": 35.94,
-      "vol_20d": 40.94,
-      "rsi_14": 59.99,
-      "trend_r2": 0.596,
-      "news_sentiment": -0.022,
-      "news_veto": false,
-      "alpha_score": 0.684,
+      "alpha_score": 0.685,
       "eligible": true
     },
     {
@@ -475,9 +475,9 @@
       "vol_20d": 31.59,
       "rsi_14": 51.46,
       "trend_r2": 0.862,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.019,
       "news_veto": false,
-      "alpha_score": 0.679,
+      "alpha_score": 0.68,
       "eligible": true
     },
     {
@@ -492,9 +492,9 @@
       "vol_20d": 18.32,
       "rsi_14": 59.07,
       "trend_r2": 0.625,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.019,
       "news_veto": false,
-      "alpha_score": 0.674,
+      "alpha_score": 0.675,
       "eligible": true
     },
     {
@@ -509,9 +509,26 @@
       "vol_20d": 18.65,
       "rsi_14": 63.46,
       "trend_r2": 0.649,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.019,
       "news_veto": false,
-      "alpha_score": 0.672,
+      "alpha_score": 0.673,
+      "eligible": true
+    },
+    {
+      "ticker": "BDX",
+      "name": "Becton Dickinson",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 194.86,
+      "change_1d_pct": 0.3,
+      "ret_3m": 15.65,
+      "rel_strength_spy": 21.3,
+      "vol_20d": 23.42,
+      "rsi_14": 47.78,
+      "trend_r2": 0.724,
+      "news_sentiment": -0.019,
+      "news_veto": false,
+      "alpha_score": 0.665,
       "eligible": true
     },
     {
@@ -532,23 +549,6 @@
       "eligible": true
     },
     {
-      "ticker": "BDX",
-      "name": "Becton Dickinson",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 194.86,
-      "change_1d_pct": 0.3,
-      "ret_3m": 15.65,
-      "rel_strength_spy": 21.3,
-      "vol_20d": 23.42,
-      "rsi_14": 47.78,
-      "trend_r2": 0.724,
-      "news_sentiment": -0.022,
-      "news_veto": false,
-      "alpha_score": 0.664,
-      "eligible": true
-    },
-    {
       "ticker": "REGN",
       "name": "Regeneron Pharmaceuticals",
       "sector": "Health Care",
@@ -560,9 +560,9 @@
       "vol_20d": 27.28,
       "rsi_14": 62.08,
       "trend_r2": 0.612,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.019,
       "news_veto": false,
-      "alpha_score": 0.664,
+      "alpha_score": 0.665,
       "eligible": true
     },
     {
@@ -594,9 +594,9 @@
       "vol_20d": 39.58,
       "rsi_14": 50.16,
       "trend_r2": 0.811,
-      "news_sentiment": 0.008,
+      "news_sentiment": -0.042,
       "news_veto": false,
-      "alpha_score": 0.66,
+      "alpha_score": 0.654,
       "eligible": true
     },
     {
@@ -611,9 +611,26 @@
       "vol_20d": 24.47,
       "rsi_14": 58.7,
       "trend_r2": 0.618,
-      "news_sentiment": 0.062,
+      "news_sentiment": 0.043,
       "news_veto": false,
-      "alpha_score": 0.655,
+      "alpha_score": 0.653,
+      "eligible": true
+    },
+    {
+      "ticker": "PHIA.AS",
+      "name": "Koninklijke Philips",
+      "sector": "Health Care",
+      "region": "Europe",
+      "price_eur": 26.79,
+      "change_1d_pct": 1.86,
+      "ret_3m": 22.61,
+      "rel_strength_spy": 28.26,
+      "vol_20d": 23.39,
+      "rsi_14": 53.93,
+      "trend_r2": 0.62,
+      "news_sentiment": -0.019,
+      "news_veto": false,
+      "alpha_score": 0.651,
       "eligible": true
     },
     {
@@ -634,23 +651,6 @@
       "eligible": true
     },
     {
-      "ticker": "PHIA.AS",
-      "name": "Koninklijke Philips",
-      "sector": "Health Care",
-      "region": "Europe",
-      "price_eur": 26.79,
-      "change_1d_pct": 1.86,
-      "ret_3m": 22.61,
-      "rel_strength_spy": 28.26,
-      "vol_20d": 23.39,
-      "rsi_14": 53.93,
-      "trend_r2": 0.62,
-      "news_sentiment": -0.022,
-      "news_veto": false,
-      "alpha_score": 0.65,
-      "eligible": true
-    },
-    {
       "ticker": "A",
       "name": "Agilent Technologies",
       "sector": "Health Care",
@@ -662,7 +662,7 @@
       "vol_20d": 34.12,
       "rsi_14": 57.89,
       "trend_r2": 0.76,
-      "news_sentiment": -0.011,
+      "news_sentiment": -0.01,
       "news_veto": false,
       "alpha_score": 0.65,
       "eligible": true
@@ -685,23 +685,6 @@
       "eligible": true
     },
     {
-      "ticker": "YUM",
-      "name": "Yum! Brands",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 155.23,
-      "change_1d_pct": 1.05,
-      "ret_3m": 19.43,
-      "rel_strength_spy": 25.08,
-      "vol_20d": 17.49,
-      "rsi_14": 53.49,
-      "trend_r2": 0.547,
-      "news_sentiment": 0.008,
-      "news_veto": false,
-      "alpha_score": 0.648,
-      "eligible": true
-    },
-    {
       "ticker": "GKOS",
       "name": "Glaukos",
       "sector": "Health Care",
@@ -713,9 +696,9 @@
       "vol_20d": 34.86,
       "rsi_14": 62.14,
       "trend_r2": 0.632,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.019,
       "news_veto": false,
-      "alpha_score": 0.648,
+      "alpha_score": 0.649,
       "eligible": true
     },
     {
@@ -730,9 +713,26 @@
       "vol_20d": 25.07,
       "rsi_14": 51.11,
       "trend_r2": 0.673,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.019,
       "news_veto": false,
-      "alpha_score": 0.646,
+      "alpha_score": 0.647,
+      "eligible": true
+    },
+    {
+      "ticker": "YUM",
+      "name": "Yum! Brands",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 155.23,
+      "change_1d_pct": 1.05,
+      "ret_3m": 19.43,
+      "rel_strength_spy": 25.08,
+      "vol_20d": 17.49,
+      "rsi_14": 53.49,
+      "trend_r2": 0.547,
+      "news_sentiment": -0.042,
+      "news_veto": false,
+      "alpha_score": 0.642,
       "eligible": true
     },
     {
@@ -748,6 +748,23 @@
       "rsi_14": 57.41,
       "trend_r2": 0.657,
       "news_sentiment": -0.011,
+      "news_veto": false,
+      "alpha_score": 0.641,
+      "eligible": true
+    },
+    {
+      "ticker": "MRK.DE",
+      "name": "Merck KGaA",
+      "sector": "Health Care",
+      "region": "Europe",
+      "price_eur": 153.45,
+      "change_1d_pct": 1.09,
+      "ret_3m": 15.25,
+      "rel_strength_spy": 20.9,
+      "vol_20d": 18.94,
+      "rsi_14": 54.1,
+      "trend_r2": 0.741,
+      "news_sentiment": -0.019,
       "news_veto": false,
       "alpha_score": 0.641,
       "eligible": true
@@ -770,20 +787,20 @@
       "eligible": true
     },
     {
-      "ticker": "MRK.DE",
-      "name": "Merck KGaA",
+      "ticker": "AMGN",
+      "name": "Amgen",
       "sector": "Health Care",
-      "region": "Europe",
-      "price_eur": 153.45,
-      "change_1d_pct": 1.09,
-      "ret_3m": 15.25,
-      "rel_strength_spy": 20.9,
-      "vol_20d": 18.94,
-      "rsi_14": 54.1,
-      "trend_r2": 0.741,
-      "news_sentiment": -0.022,
+      "region": "US",
+      "price_eur": 445.64,
+      "change_1d_pct": 0.76,
+      "ret_3m": 21.65,
+      "rel_strength_spy": 27.3,
+      "vol_20d": 30.19,
+      "rsi_14": 56.14,
+      "trend_r2": 0.521,
+      "news_sentiment": -0.019,
       "news_veto": false,
-      "alpha_score": 0.64,
+      "alpha_score": 0.636,
       "eligible": true
     },
     {
@@ -804,23 +821,6 @@
       "eligible": true
     },
     {
-      "ticker": "AMGN",
-      "name": "Amgen",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 445.64,
-      "change_1d_pct": 0.76,
-      "ret_3m": 21.65,
-      "rel_strength_spy": 27.3,
-      "vol_20d": 30.19,
-      "rsi_14": 56.14,
-      "trend_r2": 0.521,
-      "news_sentiment": -0.022,
-      "news_veto": false,
-      "alpha_score": 0.635,
-      "eligible": true
-    },
-    {
       "ticker": "GXO",
       "name": "GXO Logistics",
       "sector": "Industrials",
@@ -838,6 +838,23 @@
       "eligible": true
     },
     {
+      "ticker": "COR",
+      "name": "Cencora",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 329.8,
+      "change_1d_pct": 0.74,
+      "ret_3m": 11.41,
+      "rel_strength_spy": 17.06,
+      "vol_20d": 20.73,
+      "rsi_14": 51.47,
+      "trend_r2": 0.652,
+      "news_sentiment": -0.019,
+      "news_veto": false,
+      "alpha_score": 0.631,
+      "eligible": true
+    },
+    {
       "ticker": "MRSH",
       "name": "Marsh McLennan",
       "sector": "Financials",
@@ -851,24 +868,7 @@
       "trend_r2": 0.536,
       "news_sentiment": 0.021,
       "news_veto": false,
-      "alpha_score": 0.632,
-      "eligible": true
-    },
-    {
-      "ticker": "COR",
-      "name": "Cencora",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 329.8,
-      "change_1d_pct": 0.74,
-      "ret_3m": 11.41,
-      "rel_strength_spy": 17.06,
-      "vol_20d": 20.73,
-      "rsi_14": 51.47,
-      "trend_r2": 0.652,
-      "news_sentiment": -0.022,
-      "news_veto": false,
-      "alpha_score": 0.63,
+      "alpha_score": 0.631,
       "eligible": true
     },
     {
@@ -883,9 +883,9 @@
       "vol_20d": 31.77,
       "rsi_14": 58.71,
       "trend_r2": 0.836,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.019,
       "news_veto": false,
-      "alpha_score": 0.63,
+      "alpha_score": 0.631,
       "eligible": true
     },
     {
@@ -951,9 +951,9 @@
       "vol_20d": 20.49,
       "rsi_14": 56.75,
       "trend_r2": 0.624,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.019,
       "news_veto": false,
-      "alpha_score": 0.618,
+      "alpha_score": 0.619,
       "eligible": true
     },
     {
@@ -1055,7 +1055,7 @@
       "trend_r2": 0.596,
       "news_sentiment": 0.021,
       "news_veto": false,
-      "alpha_score": 0.601,
+      "alpha_score": 0.6,
       "eligible": true
     },
     {
@@ -1072,7 +1072,7 @@
       "trend_r2": 0.393,
       "news_sentiment": 0.021,
       "news_veto": false,
-      "alpha_score": 0.594,
+      "alpha_score": 0.593,
       "eligible": true
     }
   ]

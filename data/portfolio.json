@@ -26,7 +26,7 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.4. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-20T05:30:56Z",
+  "last_updated": "2026-12-20T05:41:03Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 221 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
   "positions": [
@@ -56,6 +56,23 @@
   ],
   "top_screener": [
     {
+      "ticker": "SN",
+      "name": "SharkNinja",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 238.8,
+      "change_1d_pct": 1.84,
+      "ret_3m": 51.06,
+      "rel_strength_spy": 56.71,
+      "vol_20d": 40.31,
+      "rsi_14": 62.34,
+      "trend_r2": 0.786,
+      "news_sentiment": 0.004,
+      "news_veto": false,
+      "alpha_score": 0.838,
+      "eligible": true
+    },
+    {
       "ticker": "EXLS",
       "name": "EXL Service",
       "sector": "Industrials",
@@ -70,23 +87,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.827,
-      "eligible": true
-    },
-    {
-      "ticker": "SN",
-      "name": "SharkNinja",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 238.8,
-      "change_1d_pct": 1.84,
-      "ret_3m": 51.06,
-      "rel_strength_spy": 56.71,
-      "vol_20d": 40.31,
-      "rsi_14": 62.34,
-      "trend_r2": 0.786,
-      "news_sentiment": -0.107,
-      "news_veto": true,
-      "alpha_score": 0.825,
       "eligible": true
     },
     {
@@ -288,9 +288,9 @@
       "vol_20d": 20.0,
       "rsi_14": 64.32,
       "trend_r2": 0.626,
-      "news_sentiment": -0.013,
+      "news_sentiment": -0.009,
       "news_veto": false,
-      "alpha_score": 0.717,
+      "alpha_score": 0.718,
       "eligible": true
     },
     {
@@ -594,9 +594,9 @@
       "vol_20d": 39.58,
       "rsi_14": 50.16,
       "trend_r2": 0.811,
-      "news_sentiment": -0.031,
+      "news_sentiment": 0.007,
       "news_veto": false,
-      "alpha_score": 0.655,
+      "alpha_score": 0.66,
       "eligible": true
     },
     {
@@ -685,6 +685,23 @@
       "eligible": true
     },
     {
+      "ticker": "YUM",
+      "name": "Yum! Brands",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 155.23,
+      "change_1d_pct": 1.05,
+      "ret_3m": 19.43,
+      "rel_strength_spy": 25.08,
+      "vol_20d": 17.49,
+      "rsi_14": 53.49,
+      "trend_r2": 0.547,
+      "news_sentiment": 0.007,
+      "news_veto": false,
+      "alpha_score": 0.648,
+      "eligible": true
+    },
+    {
       "ticker": "GKOS",
       "name": "Glaukos",
       "sector": "Health Care",
@@ -719,20 +736,20 @@
       "eligible": true
     },
     {
-      "ticker": "YUM",
-      "name": "Yum! Brands",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 155.23,
-      "change_1d_pct": 1.05,
-      "ret_3m": 19.43,
-      "rel_strength_spy": 25.08,
-      "vol_20d": 17.49,
-      "rsi_14": 53.49,
-      "trend_r2": 0.547,
-      "news_sentiment": -0.031,
+      "ticker": "CAP.PA",
+      "name": "Capgemini SE",
+      "sector": "Information Technology",
+      "region": "Europe",
+      "price_eur": 127.9,
+      "change_1d_pct": 3.81,
+      "ret_3m": 20.32,
+      "rel_strength_spy": 25.97,
+      "vol_20d": 32.84,
+      "rsi_14": 57.41,
+      "trend_r2": 0.657,
+      "news_sentiment": -0.009,
       "news_veto": false,
-      "alpha_score": 0.643,
+      "alpha_score": 0.641,
       "eligible": true
     },
     {
@@ -753,23 +770,6 @@
       "eligible": true
     },
     {
-      "ticker": "CAP.PA",
-      "name": "Capgemini SE",
-      "sector": "Information Technology",
-      "region": "Europe",
-      "price_eur": 127.9,
-      "change_1d_pct": 3.81,
-      "ret_3m": 20.32,
-      "rel_strength_spy": 25.97,
-      "vol_20d": 32.84,
-      "rsi_14": 57.41,
-      "trend_r2": 0.657,
-      "news_sentiment": -0.013,
-      "news_veto": false,
-      "alpha_score": 0.64,
-      "eligible": true
-    },
-    {
       "ticker": "MRK.DE",
       "name": "Merck KGaA",
       "sector": "Health Care",
@@ -787,6 +787,23 @@
       "eligible": true
     },
     {
+      "ticker": "BILL",
+      "name": "Bill Holdings",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 57.68,
+      "change_1d_pct": -0.47,
+      "ret_3m": 30.79,
+      "rel_strength_spy": 36.44,
+      "vol_20d": 15.56,
+      "rsi_14": 62.51,
+      "trend_r2": 0.556,
+      "news_sentiment": -0.009,
+      "news_veto": false,
+      "alpha_score": 0.636,
+      "eligible": true
+    },
+    {
       "ticker": "AMGN",
       "name": "Amgen",
       "sector": "Health Care",
@@ -799,23 +816,6 @@
       "rsi_14": 56.14,
       "trend_r2": 0.521,
       "news_sentiment": -0.025,
-      "news_veto": false,
-      "alpha_score": 0.635,
-      "eligible": true
-    },
-    {
-      "ticker": "BILL",
-      "name": "Bill Holdings",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 57.68,
-      "change_1d_pct": -0.47,
-      "ret_3m": 30.79,
-      "rel_strength_spy": 36.44,
-      "vol_20d": 15.56,
-      "rsi_14": 62.51,
-      "trend_r2": 0.556,
-      "news_sentiment": -0.013,
       "news_veto": false,
       "alpha_score": 0.635,
       "eligible": true
@@ -934,9 +934,9 @@
       "vol_20d": 26.59,
       "rsi_14": 58.12,
       "trend_r2": 0.822,
-      "news_sentiment": -0.013,
+      "news_sentiment": -0.009,
       "news_veto": false,
-      "alpha_score": 0.621,
+      "alpha_score": 0.622,
       "eligible": true
     },
     {
@@ -985,9 +985,9 @@
       "vol_20d": 22.6,
       "rsi_14": 49.07,
       "trend_r2": 0.611,
-      "news_sentiment": -0.013,
+      "news_sentiment": -0.009,
       "news_veto": false,
-      "alpha_score": 0.615,
+      "alpha_score": 0.616,
       "eligible": true
     },
     {

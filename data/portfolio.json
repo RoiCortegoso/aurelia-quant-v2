@@ -26,7 +26,7 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.4. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-20T12:10:55Z",
+  "last_updated": "2026-12-20T12:20:57Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 218 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
   "positions": [
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 1.76,
       "weight_pct": 19.8,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.268,
+      "last_alpha_score": 0.266,
       "news_alert": null
     }
   ],
@@ -67,9 +67,9 @@
       "vol_20d": 40.31,
       "rsi_14": 62.34,
       "trend_r2": 0.786,
-      "news_sentiment": -0.081,
-      "news_veto": true,
-      "alpha_score": 0.828,
+      "news_sentiment": 0.004,
+      "news_veto": false,
+      "alpha_score": 0.839,
       "eligible": true
     },
     {
@@ -118,9 +118,9 @@
       "vol_20d": 28.74,
       "rsi_14": 55.14,
       "trend_r2": 0.676,
-      "news_sentiment": 0.079,
+      "news_sentiment": 0.08,
       "news_veto": false,
-      "alpha_score": 0.747,
+      "alpha_score": 0.748,
       "eligible": true
     },
     {
@@ -152,7 +152,7 @@
       "vol_20d": 20.06,
       "rsi_14": 54.4,
       "trend_r2": 0.785,
-      "news_sentiment": 0.01,
+      "news_sentiment": 0.011,
       "news_veto": false,
       "alpha_score": 0.736,
       "eligible": true
@@ -186,9 +186,9 @@
       "vol_20d": 21.08,
       "rsi_14": 59.79,
       "trend_r2": 0.621,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.021,
       "news_veto": false,
-      "alpha_score": 0.73,
+      "alpha_score": 0.731,
       "eligible": true
     },
     {
@@ -243,6 +243,23 @@
       "eligible": true
     },
     {
+      "ticker": "MA",
+      "name": "Mastercard",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 613.63,
+      "change_1d_pct": 1.4,
+      "ret_3m": 15.53,
+      "rel_strength_spy": 21.18,
+      "vol_20d": 19.3,
+      "rsi_14": 51.33,
+      "trend_r2": 0.723,
+      "news_sentiment": 0.021,
+      "news_veto": false,
+      "alpha_score": 0.72,
+      "eligible": true
+    },
+    {
       "ticker": "EXEL",
       "name": "Exelixis",
       "sector": "Health Care",
@@ -260,23 +277,6 @@
       "eligible": true
     },
     {
-      "ticker": "MA",
-      "name": "Mastercard",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 613.63,
-      "change_1d_pct": 1.4,
-      "ret_3m": 15.53,
-      "rel_strength_spy": 21.18,
-      "vol_20d": 19.3,
-      "rsi_14": 51.33,
-      "trend_r2": 0.723,
-      "news_sentiment": 0.019,
-      "news_veto": false,
-      "alpha_score": 0.719,
-      "eligible": true
-    },
-    {
       "ticker": "MSI",
       "name": "Motorola Solutions",
       "sector": "Information Technology",
@@ -288,7 +288,7 @@
       "vol_20d": 20.0,
       "rsi_14": 64.32,
       "trend_r2": 0.626,
-      "news_sentiment": -0.009,
+      "news_sentiment": -0.011,
       "news_veto": false,
       "alpha_score": 0.718,
       "eligible": true
@@ -305,9 +305,9 @@
       "vol_20d": 16.55,
       "rsi_14": 51.88,
       "trend_r2": 0.769,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.021,
       "news_veto": false,
-      "alpha_score": 0.715,
+      "alpha_score": 0.716,
       "eligible": true
     },
     {
@@ -322,9 +322,9 @@
       "vol_20d": 17.85,
       "rsi_14": 51.4,
       "trend_r2": 0.765,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.021,
       "news_veto": false,
-      "alpha_score": 0.707,
+      "alpha_score": 0.708,
       "eligible": true
     },
     {
@@ -407,9 +407,9 @@
       "vol_20d": 14.52,
       "rsi_14": 56.82,
       "trend_r2": 0.801,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.021,
       "news_veto": false,
-      "alpha_score": 0.685,
+      "alpha_score": 0.686,
       "eligible": true
     },
     {
@@ -424,9 +424,9 @@
       "vol_20d": 18.44,
       "rsi_14": 52.72,
       "trend_r2": 0.653,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.021,
       "news_veto": false,
-      "alpha_score": 0.685,
+      "alpha_score": 0.686,
       "eligible": true
     },
     {
@@ -577,9 +577,9 @@
       "vol_20d": 39.58,
       "rsi_14": 50.16,
       "trend_r2": 0.811,
-      "news_sentiment": -0.023,
+      "news_sentiment": 0.009,
       "news_veto": false,
-      "alpha_score": 0.656,
+      "alpha_score": 0.66,
       "eligible": true
     },
     {
@@ -594,7 +594,7 @@
       "vol_20d": 24.47,
       "rsi_14": 58.7,
       "trend_r2": 0.618,
-      "news_sentiment": 0.057,
+      "news_sentiment": 0.058,
       "news_veto": false,
       "alpha_score": 0.655,
       "eligible": true
@@ -651,6 +651,23 @@
       "eligible": true
     },
     {
+      "ticker": "YUM",
+      "name": "Yum! Brands",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 155.23,
+      "change_1d_pct": 1.05,
+      "ret_3m": 19.43,
+      "rel_strength_spy": 25.08,
+      "vol_20d": 17.49,
+      "rsi_14": 53.49,
+      "trend_r2": 0.547,
+      "news_sentiment": 0.009,
+      "news_veto": false,
+      "alpha_score": 0.648,
+      "eligible": true
+    },
+    {
       "ticker": "PHIA.AS",
       "name": "Koninklijke Philips",
       "sector": "Health Care",
@@ -685,23 +702,6 @@
       "eligible": true
     },
     {
-      "ticker": "YUM",
-      "name": "Yum! Brands",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 155.23,
-      "change_1d_pct": 1.05,
-      "ret_3m": 19.43,
-      "rel_strength_spy": 25.08,
-      "vol_20d": 17.49,
-      "rsi_14": 53.49,
-      "trend_r2": 0.547,
-      "news_sentiment": -0.023,
-      "news_veto": false,
-      "alpha_score": 0.644,
-      "eligible": true
-    },
-    {
       "ticker": "CAH",
       "name": "Cardinal Health",
       "sector": "Health Care",
@@ -730,7 +730,7 @@
       "vol_20d": 32.84,
       "rsi_14": 57.41,
       "trend_r2": 0.657,
-      "news_sentiment": -0.009,
+      "news_sentiment": -0.011,
       "news_veto": false,
       "alpha_score": 0.641,
       "eligible": true
@@ -781,7 +781,7 @@
       "vol_20d": 15.56,
       "rsi_14": 62.51,
       "trend_r2": 0.556,
-      "news_sentiment": -0.009,
+      "news_sentiment": -0.011,
       "news_veto": false,
       "alpha_score": 0.636,
       "eligible": true
@@ -832,9 +832,9 @@
       "vol_20d": 20.45,
       "rsi_14": 49.13,
       "trend_r2": 0.536,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.021,
       "news_veto": false,
-      "alpha_score": 0.631,
+      "alpha_score": 0.632,
       "eligible": true
     },
     {
@@ -917,7 +917,7 @@
       "vol_20d": 26.59,
       "rsi_14": 58.12,
       "trend_r2": 0.822,
-      "news_sentiment": -0.009,
+      "news_sentiment": -0.011,
       "news_veto": false,
       "alpha_score": 0.622,
       "eligible": true
@@ -934,7 +934,7 @@
       "vol_20d": 22.6,
       "rsi_14": 49.07,
       "trend_r2": 0.611,
-      "news_sentiment": -0.009,
+      "news_sentiment": -0.011,
       "news_veto": false,
       "alpha_score": 0.616,
       "eligible": true
@@ -1019,9 +1019,9 @@
       "vol_20d": 28.2,
       "rsi_14": 62.77,
       "trend_r2": 0.596,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.021,
       "news_veto": false,
-      "alpha_score": 0.6,
+      "alpha_score": 0.601,
       "eligible": true
     },
     {
@@ -1036,9 +1036,9 @@
       "vol_20d": 26.88,
       "rsi_14": 51.73,
       "trend_r2": 0.393,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.021,
       "news_veto": false,
-      "alpha_score": 0.593,
+      "alpha_score": 0.594,
       "eligible": true
     },
     {
@@ -1070,7 +1070,7 @@
       "vol_20d": 18.3,
       "rsi_14": 52.71,
       "trend_r2": 0.45,
-      "news_sentiment": -0.009,
+      "news_sentiment": -0.011,
       "news_veto": false,
       "alpha_score": 0.591,
       "eligible": true

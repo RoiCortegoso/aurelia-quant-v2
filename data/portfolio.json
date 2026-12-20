@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.4. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-20T01:51:00Z",
+  "last_updated": "2026-12-20T02:01:04Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 220 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 199 titulares en tiempo real de 20 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -118,7 +118,7 @@
       "vol_20d": 28.74,
       "rsi_14": 55.14,
       "trend_r2": 0.676,
-      "news_sentiment": 0.082,
+      "news_sentiment": 0.086,
       "news_veto": false,
       "alpha_score": 0.748,
       "eligible": true
@@ -152,7 +152,7 @@
       "vol_20d": 20.06,
       "rsi_14": 54.4,
       "trend_r2": 0.785,
-      "news_sentiment": 0.013,
+      "news_sentiment": 0.017,
       "news_veto": false,
       "alpha_score": 0.737,
       "eligible": true
@@ -186,9 +186,9 @@
       "vol_20d": 21.08,
       "rsi_14": 59.79,
       "trend_r2": 0.621,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.034,
       "news_veto": false,
-      "alpha_score": 0.731,
+      "alpha_score": 0.732,
       "eligible": true
     },
     {
@@ -237,9 +237,26 @@
       "vol_20d": 19.3,
       "rsi_14": 51.33,
       "trend_r2": 0.723,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.034,
       "news_veto": false,
-      "alpha_score": 0.72,
+      "alpha_score": 0.721,
+      "eligible": true
+    },
+    {
+      "ticker": "MUV2.DE",
+      "name": "Munich Re",
+      "sector": "Financials",
+      "region": "Europe",
+      "price_eur": 578.2,
+      "change_1d_pct": 1.69,
+      "ret_3m": 15.23,
+      "rel_strength_spy": 20.88,
+      "vol_20d": 16.55,
+      "rsi_14": 51.88,
+      "trend_r2": 0.769,
+      "news_sentiment": 0.034,
+      "news_veto": false,
+      "alpha_score": 0.717,
       "eligible": true
     },
     {
@@ -294,23 +311,6 @@
       "eligible": true
     },
     {
-      "ticker": "MUV2.DE",
-      "name": "Munich Re",
-      "sector": "Financials",
-      "region": "Europe",
-      "price_eur": 578.2,
-      "change_1d_pct": 1.69,
-      "ret_3m": 15.23,
-      "rel_strength_spy": 20.88,
-      "vol_20d": 16.55,
-      "rsi_14": 51.88,
-      "trend_r2": 0.769,
-      "news_sentiment": 0.025,
-      "news_veto": false,
-      "alpha_score": 0.716,
-      "eligible": true
-    },
-    {
       "ticker": "MCK",
       "name": "McKesson",
       "sector": "Health Care",
@@ -356,9 +356,9 @@
       "vol_20d": 17.85,
       "rsi_14": 51.4,
       "trend_r2": 0.765,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.034,
       "news_veto": false,
-      "alpha_score": 0.708,
+      "alpha_score": 0.709,
       "eligible": true
     },
     {
@@ -407,9 +407,9 @@
       "vol_20d": 14.52,
       "rsi_14": 56.82,
       "trend_r2": 0.801,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.034,
       "news_veto": false,
-      "alpha_score": 0.686,
+      "alpha_score": 0.687,
       "eligible": true
     },
     {
@@ -424,9 +424,9 @@
       "vol_20d": 18.44,
       "rsi_14": 52.72,
       "trend_r2": 0.653,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.034,
       "news_veto": false,
-      "alpha_score": 0.686,
+      "alpha_score": 0.687,
       "eligible": true
     },
     {
@@ -611,9 +611,9 @@
       "vol_20d": 24.47,
       "rsi_14": 58.7,
       "trend_r2": 0.618,
-      "news_sentiment": 0.067,
+      "news_sentiment": 0.072,
       "news_veto": false,
-      "alpha_score": 0.656,
+      "alpha_score": 0.657,
       "eligible": true
     },
     {
@@ -804,6 +804,23 @@
       "eligible": true
     },
     {
+      "ticker": "MRSH",
+      "name": "Marsh McLennan",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 194.44,
+      "change_1d_pct": 0.89,
+      "ret_3m": 20.83,
+      "rel_strength_spy": 26.48,
+      "vol_20d": 20.45,
+      "rsi_14": 49.13,
+      "trend_r2": 0.536,
+      "news_sentiment": 0.034,
+      "news_veto": false,
+      "alpha_score": 0.633,
+      "eligible": true
+    },
+    {
       "ticker": "GXO",
       "name": "GXO Logistics",
       "sector": "Industrials",
@@ -818,23 +835,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.633,
-      "eligible": true
-    },
-    {
-      "ticker": "MRSH",
-      "name": "Marsh McLennan",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 194.44,
-      "change_1d_pct": 0.89,
-      "ret_3m": 20.83,
-      "rel_strength_spy": 26.48,
-      "vol_20d": 20.45,
-      "rsi_14": 49.13,
-      "trend_r2": 0.536,
-      "news_sentiment": 0.025,
-      "news_veto": false,
-      "alpha_score": 0.632,
       "eligible": true
     },
     {
@@ -1053,9 +1053,9 @@
       "vol_20d": 28.2,
       "rsi_14": 62.77,
       "trend_r2": 0.596,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.034,
       "news_veto": false,
-      "alpha_score": 0.601,
+      "alpha_score": 0.602,
       "eligible": true
     },
     {
@@ -1070,9 +1070,9 @@
       "vol_20d": 26.88,
       "rsi_14": 51.73,
       "trend_r2": 0.393,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.034,
       "news_veto": false,
-      "alpha_score": 0.594,
+      "alpha_score": 0.595,
       "eligible": true
     }
   ]

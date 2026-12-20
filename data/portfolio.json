@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.4. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-20T23:21:02Z",
+  "last_updated": "2026-12-20T23:31:01Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 217 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 190 titulares en tiempo real de 19 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 1.76,
       "weight_pct": 19.8,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.265,
+      "last_alpha_score": 0.266,
       "news_alert": null
     }
   ],
@@ -135,7 +135,7 @@
       "vol_20d": 28.74,
       "rsi_14": 55.14,
       "trend_r2": 0.676,
-      "news_sentiment": 0.001,
+      "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.738,
       "eligible": true
@@ -152,7 +152,7 @@
       "vol_20d": 20.06,
       "rsi_14": 54.4,
       "trend_r2": 0.785,
-      "news_sentiment": 0.001,
+      "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.735,
       "eligible": true
@@ -186,7 +186,7 @@
       "vol_20d": 21.08,
       "rsi_14": 59.79,
       "trend_r2": 0.621,
-      "news_sentiment": 0.002,
+      "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.728,
       "eligible": true
@@ -288,7 +288,7 @@
       "vol_20d": 19.3,
       "rsi_14": 51.33,
       "trend_r2": 0.723,
-      "news_sentiment": 0.002,
+      "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.717,
       "eligible": true
@@ -339,7 +339,7 @@
       "vol_20d": 16.55,
       "rsi_14": 51.88,
       "trend_r2": 0.769,
-      "news_sentiment": 0.002,
+      "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.713,
       "eligible": true
@@ -356,7 +356,7 @@
       "vol_20d": 17.85,
       "rsi_14": 51.4,
       "trend_r2": 0.765,
-      "news_sentiment": 0.002,
+      "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.705,
       "eligible": true
@@ -424,7 +424,7 @@
       "vol_20d": 14.52,
       "rsi_14": 56.82,
       "trend_r2": 0.801,
-      "news_sentiment": 0.002,
+      "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.683,
       "eligible": true
@@ -441,7 +441,7 @@
       "vol_20d": 18.44,
       "rsi_14": 52.72,
       "trend_r2": 0.653,
-      "news_sentiment": 0.002,
+      "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.683,
       "eligible": true
@@ -634,23 +634,6 @@
       "eligible": true
     },
     {
-      "ticker": "NDAQ",
-      "name": "Nasdaq, Inc.",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 105.2,
-      "change_1d_pct": 1.64,
-      "ret_3m": 18.89,
-      "rel_strength_spy": 24.54,
-      "vol_20d": 24.47,
-      "rsi_14": 58.7,
-      "trend_r2": 0.618,
-      "news_sentiment": 0.013,
-      "news_veto": true,
-      "alpha_score": 0.65,
-      "eligible": true
-    },
-    {
       "ticker": "A",
       "name": "Agilent Technologies",
       "sector": "Health Care",
@@ -682,6 +665,23 @@
       "news_sentiment": -0.011,
       "news_veto": false,
       "alpha_score": 0.649,
+      "eligible": true
+    },
+    {
+      "ticker": "NDAQ",
+      "name": "Nasdaq, Inc.",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 105.2,
+      "change_1d_pct": 1.64,
+      "ret_3m": 18.89,
+      "rel_strength_spy": 24.54,
+      "vol_20d": 24.47,
+      "rsi_14": 58.7,
+      "trend_r2": 0.618,
+      "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.648,
       "eligible": true
     },
     {
@@ -883,7 +883,7 @@
       "vol_20d": 20.45,
       "rsi_14": 49.13,
       "trend_r2": 0.536,
-      "news_sentiment": 0.002,
+      "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.629,
       "eligible": true
@@ -1053,7 +1053,7 @@
       "vol_20d": 28.2,
       "rsi_14": 62.77,
       "trend_r2": 0.596,
-      "news_sentiment": 0.002,
+      "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.598,
       "eligible": true

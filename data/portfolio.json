@@ -26,7 +26,7 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.4. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-21T03:11:01Z",
+  "last_updated": "2026-12-21T03:21:04Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 215 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
@@ -118,9 +118,9 @@
       "vol_20d": 21.56,
       "rsi_14": 53.7,
       "trend_r2": 0.671,
-      "news_sentiment": 0.043,
+      "news_sentiment": 0.034,
       "news_veto": false,
-      "alpha_score": 0.742,
+      "alpha_score": 0.741,
       "eligible": true
     },
     {
@@ -339,9 +339,9 @@
       "vol_20d": 20.0,
       "rsi_14": 64.32,
       "trend_r2": 0.626,
-      "news_sentiment": -0.056,
+      "news_sentiment": -0.075,
       "news_veto": false,
-      "alpha_score": 0.712,
+      "alpha_score": 0.71,
       "eligible": true
     },
     {
@@ -770,23 +770,6 @@
       "eligible": true
     },
     {
-      "ticker": "CAP.PA",
-      "name": "Capgemini SE",
-      "sector": "Information Technology",
-      "region": "Europe",
-      "price_eur": 127.9,
-      "change_1d_pct": 3.81,
-      "ret_3m": 20.32,
-      "rel_strength_spy": 25.97,
-      "vol_20d": 32.84,
-      "rsi_14": 57.41,
-      "trend_r2": 0.657,
-      "news_sentiment": -0.056,
-      "news_veto": false,
-      "alpha_score": 0.635,
-      "eligible": true
-    },
-    {
       "ticker": "AMGN",
       "name": "Amgen",
       "sector": "Health Care",
@@ -804,6 +787,23 @@
       "eligible": true
     },
     {
+      "ticker": "CAP.PA",
+      "name": "Capgemini SE",
+      "sector": "Information Technology",
+      "region": "Europe",
+      "price_eur": 127.9,
+      "change_1d_pct": 3.81,
+      "ret_3m": 20.32,
+      "rel_strength_spy": 25.97,
+      "vol_20d": 32.84,
+      "rsi_14": 57.41,
+      "trend_r2": 0.657,
+      "news_sentiment": -0.075,
+      "news_veto": false,
+      "alpha_score": 0.633,
+      "eligible": true
+    },
+    {
       "ticker": "GXO",
       "name": "GXO Logistics",
       "sector": "Industrials",
@@ -818,23 +818,6 @@
       "news_sentiment": 0.004,
       "news_veto": false,
       "alpha_score": 0.633,
-      "eligible": true
-    },
-    {
-      "ticker": "BILL",
-      "name": "Bill Holdings",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 57.61,
-      "change_1d_pct": -0.47,
-      "ret_3m": 30.79,
-      "rel_strength_spy": 36.44,
-      "vol_20d": 15.56,
-      "rsi_14": 62.51,
-      "trend_r2": 0.556,
-      "news_sentiment": -0.056,
-      "news_veto": false,
-      "alpha_score": 0.63,
       "eligible": true
     },
     {
@@ -886,6 +869,23 @@
       "news_sentiment": -0.031,
       "news_veto": false,
       "alpha_score": 0.629,
+      "eligible": true
+    },
+    {
+      "ticker": "BILL",
+      "name": "Bill Holdings",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 57.61,
+      "change_1d_pct": -0.47,
+      "ret_3m": 30.79,
+      "rel_strength_spy": 36.44,
+      "vol_20d": 15.56,
+      "rsi_14": 62.51,
+      "trend_r2": 0.556,
+      "news_sentiment": -0.075,
+      "news_veto": false,
+      "alpha_score": 0.628,
       "eligible": true
     },
     {
@@ -968,9 +968,9 @@
       "vol_20d": 26.59,
       "rsi_14": 58.12,
       "trend_r2": 0.822,
-      "news_sentiment": -0.056,
+      "news_sentiment": -0.075,
       "news_veto": false,
-      "alpha_score": 0.616,
+      "alpha_score": 0.614,
       "eligible": true
     },
     {
@@ -985,9 +985,9 @@
       "vol_20d": 22.6,
       "rsi_14": 49.07,
       "trend_r2": 0.611,
-      "news_sentiment": -0.056,
+      "news_sentiment": -0.075,
       "news_veto": false,
-      "alpha_score": 0.61,
+      "alpha_score": 0.608,
       "eligible": true
     },
     {

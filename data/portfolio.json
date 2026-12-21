@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.4. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-21T07:31:00Z",
+  "last_updated": "2026-12-21T07:41:02Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 206 titulares en tiempo real de 19 fuentes. Régimen: BEAR · Mercados: Cripto 24/7, Europa.",
+  "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 218 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7, Europa.",
   "positions": [
     {
       "ticker": "SHY",
@@ -67,9 +67,9 @@
       "vol_20d": 40.31,
       "rsi_14": 62.34,
       "trend_r2": 0.786,
-      "news_sentiment": -0.065,
+      "news_sentiment": -0.009,
       "news_veto": false,
-      "alpha_score": 0.83,
+      "alpha_score": 0.837,
       "eligible": true
     },
     {
@@ -118,7 +118,7 @@
       "vol_20d": 21.56,
       "rsi_14": 53.7,
       "trend_r2": 0.671,
-      "news_sentiment": 0.04,
+      "news_sentiment": 0.042,
       "news_veto": false,
       "alpha_score": 0.742,
       "eligible": true
@@ -169,7 +169,7 @@
       "vol_20d": 28.74,
       "rsi_14": 55.14,
       "trend_r2": 0.676,
-      "news_sentiment": -0.059,
+      "news_sentiment": -0.056,
       "news_veto": false,
       "alpha_score": 0.731,
       "eligible": true
@@ -339,9 +339,9 @@
       "vol_20d": 20.0,
       "rsi_14": 64.32,
       "trend_r2": 0.626,
-      "news_sentiment": -0.057,
+      "news_sentiment": -0.065,
       "news_veto": false,
-      "alpha_score": 0.712,
+      "alpha_score": 0.711,
       "eligible": true
     },
     {
@@ -583,6 +583,23 @@
       "eligible": true
     },
     {
+      "ticker": "ULTA",
+      "name": "Ulta Beauty",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 594.69,
+      "change_1d_pct": 2.44,
+      "ret_3m": 13.89,
+      "rel_strength_spy": 19.54,
+      "vol_20d": 39.58,
+      "rsi_14": 50.16,
+      "trend_r2": 0.811,
+      "news_sentiment": -0.019,
+      "news_veto": false,
+      "alpha_score": 0.657,
+      "eligible": true
+    },
+    {
       "ticker": "UNA.AS",
       "name": "Unilever PLC",
       "sector": "Consumer Staples",
@@ -595,23 +612,6 @@
       "rsi_14": 49.67,
       "trend_r2": 0.778,
       "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.651,
-      "eligible": true
-    },
-    {
-      "ticker": "ULTA",
-      "name": "Ulta Beauty",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 594.69,
-      "change_1d_pct": 2.44,
-      "ret_3m": 13.89,
-      "rel_strength_spy": 19.54,
-      "vol_20d": 39.58,
-      "rsi_14": 50.16,
-      "trend_r2": 0.811,
-      "news_sentiment": -0.065,
       "news_veto": false,
       "alpha_score": 0.651,
       "eligible": true
@@ -702,6 +702,23 @@
       "eligible": true
     },
     {
+      "ticker": "YUM",
+      "name": "Yum! Brands",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 155.04,
+      "change_1d_pct": 1.05,
+      "ret_3m": 19.43,
+      "rel_strength_spy": 25.08,
+      "vol_20d": 17.49,
+      "rsi_14": 53.49,
+      "trend_r2": 0.547,
+      "news_sentiment": -0.019,
+      "news_veto": false,
+      "alpha_score": 0.645,
+      "eligible": true
+    },
+    {
       "ticker": "NDAQ",
       "name": "Nasdaq, Inc.",
       "sector": "Financials",
@@ -753,23 +770,6 @@
       "eligible": true
     },
     {
-      "ticker": "YUM",
-      "name": "Yum! Brands",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 155.04,
-      "change_1d_pct": 1.05,
-      "ret_3m": 19.43,
-      "rel_strength_spy": 25.08,
-      "vol_20d": 17.49,
-      "rsi_14": 53.49,
-      "trend_r2": 0.547,
-      "news_sentiment": -0.065,
-      "news_veto": false,
-      "alpha_score": 0.639,
-      "eligible": true
-    },
-    {
       "ticker": "CAP.PA",
       "name": "Capgemini SE",
       "sector": "Information Technology",
@@ -781,9 +781,9 @@
       "vol_20d": 32.84,
       "rsi_14": 57.41,
       "trend_r2": 0.657,
-      "news_sentiment": -0.057,
+      "news_sentiment": -0.065,
       "news_veto": false,
-      "alpha_score": 0.635,
+      "alpha_score": 0.634,
       "eligible": true
     },
     {
@@ -855,23 +855,6 @@
       "eligible": true
     },
     {
-      "ticker": "BILL",
-      "name": "Bill Holdings",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 57.61,
-      "change_1d_pct": -0.47,
-      "ret_3m": 30.79,
-      "rel_strength_spy": 36.44,
-      "vol_20d": 15.56,
-      "rsi_14": 62.51,
-      "trend_r2": 0.556,
-      "news_sentiment": -0.057,
-      "news_veto": false,
-      "alpha_score": 0.63,
-      "eligible": true
-    },
-    {
       "ticker": "COR",
       "name": "Cencora",
       "sector": "Health Care",
@@ -901,6 +884,23 @@
       "rsi_14": 58.71,
       "trend_r2": 0.836,
       "news_sentiment": -0.03,
+      "news_veto": false,
+      "alpha_score": 0.629,
+      "eligible": true
+    },
+    {
+      "ticker": "BILL",
+      "name": "Bill Holdings",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 57.61,
+      "change_1d_pct": -0.47,
+      "ret_3m": 30.79,
+      "rel_strength_spy": 36.44,
+      "vol_20d": 15.56,
+      "rsi_14": 62.51,
+      "trend_r2": 0.556,
+      "news_sentiment": -0.065,
       "news_veto": false,
       "alpha_score": 0.629,
       "eligible": true
@@ -968,9 +968,9 @@
       "vol_20d": 26.59,
       "rsi_14": 58.12,
       "trend_r2": 0.822,
-      "news_sentiment": -0.057,
+      "news_sentiment": -0.065,
       "news_veto": false,
-      "alpha_score": 0.616,
+      "alpha_score": 0.615,
       "eligible": true
     },
     {
@@ -985,9 +985,9 @@
       "vol_20d": 22.6,
       "rsi_14": 49.07,
       "trend_r2": 0.611,
-      "news_sentiment": -0.057,
+      "news_sentiment": -0.065,
       "news_veto": false,
-      "alpha_score": 0.61,
+      "alpha_score": 0.609,
       "eligible": true
     },
     {

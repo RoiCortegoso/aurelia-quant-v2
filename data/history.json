@@ -16946,6 +16946,15 @@
       "benchmark_value": 1000.0,
       "return_pct": 0.14,
       "regime": "BEAR"
+    },
+    {
+      "timestamp": "2026-12-21T14:31:01Z",
+      "total_value": 1000.47,
+      "cash": 608.0,
+      "positions_value": 392.47,
+      "benchmark_value": 1000.0,
+      "return_pct": 0.05,
+      "regime": "CAUTIOUS"
     }
   ],
   "trades": [
@@ -16965,6 +16974,23 @@
       "realized_pnl_pct": null,
       "reason": "Líder Multi-Factor [BEAR] (Alpha +0.22): Ret 3M +0.2%, RS vs SPY +5.4%, R² 0.12, Vol 2.7%, RSI 48.4. Stop ATR inicial: 71.00 €.",
       "score": 0.22
+    },
+    {
+      "id": "AQ2-0002",
+      "timestamp": "2026-12-21T14:31:01Z",
+      "type": "COMPRA",
+      "ticker": "SN",
+      "name": "SharkNinja",
+      "sector": "Consumer Discretionary",
+      "quantity": 0.822322,
+      "price": 237.1335,
+      "gross_amount": 195.0,
+      "commission": 1.0,
+      "net_cash_flow": -196.0,
+      "realized_pnl_eur": null,
+      "realized_pnl_pct": null,
+      "reason": "Líder Multi-Factor [CAUTIOUS] (Alpha +0.87): Ret 3M +50.9%, RS vs SPY +55.8%, R² 0.81, Vol 39.0%, RSI 63.5, Noticias -0.00. Stop ATR inicial: 216.98 €.",
+      "score": 0.869
     }
   ]
 }

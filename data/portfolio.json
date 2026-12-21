@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.4. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-21T06:20:59Z",
+  "last_updated": "2026-12-21T06:30:56Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 216 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 182 titulares en tiempo real de 17 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -101,7 +101,7 @@
       "vol_20d": 24.32,
       "rsi_14": 65.24,
       "trend_r2": 0.842,
-      "news_sentiment": 0.002,
+      "news_sentiment": 0.004,
       "news_veto": false,
       "alpha_score": 0.811,
       "eligible": true
@@ -124,23 +124,6 @@
       "eligible": true
     },
     {
-      "ticker": "V",
-      "name": "Visa Inc.",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 402.16,
-      "change_1d_pct": 1.08,
-      "ret_3m": 15.96,
-      "rel_strength_spy": 21.61,
-      "vol_20d": 20.06,
-      "rsi_14": 54.4,
-      "trend_r2": 0.785,
-      "news_sentiment": -0.006,
-      "news_veto": false,
-      "alpha_score": 0.734,
-      "eligible": true
-    },
-    {
       "ticker": "IBE.MC",
       "name": "Iberdrola",
       "sector": "Utilities",
@@ -158,6 +141,23 @@
       "eligible": true
     },
     {
+      "ticker": "V",
+      "name": "Visa Inc.",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 402.16,
+      "change_1d_pct": 1.08,
+      "ret_3m": 15.96,
+      "rel_strength_spy": 21.61,
+      "vol_20d": 20.06,
+      "rsi_14": 54.4,
+      "trend_r2": 0.785,
+      "news_sentiment": -0.017,
+      "news_veto": false,
+      "alpha_score": 0.733,
+      "eligible": true
+    },
+    {
       "ticker": "CBOE",
       "name": "Cboe Global Markets",
       "sector": "Financials",
@@ -169,9 +169,26 @@
       "vol_20d": 28.74,
       "rsi_14": 55.14,
       "trend_r2": 0.676,
-      "news_sentiment": -0.069,
+      "news_sentiment": -0.075,
       "news_veto": false,
-      "alpha_score": 0.73,
+      "alpha_score": 0.729,
+      "eligible": true
+    },
+    {
+      "ticker": "MCK",
+      "name": "McKesson",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 990.99,
+      "change_1d_pct": 2.72,
+      "ret_3m": 19.56,
+      "rel_strength_spy": 25.21,
+      "vol_20d": 22.93,
+      "rsi_14": 51.64,
+      "trend_r2": 0.83,
+      "news_sentiment": -0.077,
+      "news_veto": false,
+      "alpha_score": 0.727,
       "eligible": true
     },
     {
@@ -220,26 +237,9 @@
       "vol_20d": 21.08,
       "rsi_14": 59.79,
       "trend_r2": 0.621,
-      "news_sentiment": -0.013,
+      "news_sentiment": -0.017,
       "news_veto": false,
       "alpha_score": 0.726,
-      "eligible": true
-    },
-    {
-      "ticker": "MCK",
-      "name": "McKesson",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 990.99,
-      "change_1d_pct": 2.72,
-      "ret_3m": 19.56,
-      "rel_strength_spy": 25.21,
-      "vol_20d": 22.93,
-      "rsi_14": 51.64,
-      "trend_r2": 0.83,
-      "news_sentiment": -0.092,
-      "news_veto": false,
-      "alpha_score": 0.725,
       "eligible": true
     },
     {
@@ -254,7 +254,7 @@
       "vol_20d": 21.67,
       "rsi_14": 53.64,
       "trend_r2": 0.836,
-      "news_sentiment": -0.033,
+      "news_sentiment": -0.035,
       "news_veto": false,
       "alpha_score": 0.722,
       "eligible": true
@@ -288,7 +288,7 @@
       "vol_20d": 19.3,
       "rsi_14": 51.33,
       "trend_r2": 0.723,
-      "news_sentiment": -0.013,
+      "news_sentiment": -0.017,
       "news_veto": false,
       "alpha_score": 0.715,
       "eligible": true
@@ -322,7 +322,7 @@
       "vol_20d": 16.55,
       "rsi_14": 51.88,
       "trend_r2": 0.769,
-      "news_sentiment": -0.006,
+      "news_sentiment": -0.009,
       "news_veto": false,
       "alpha_score": 0.712,
       "eligible": true
@@ -339,9 +339,9 @@
       "vol_20d": 20.0,
       "rsi_14": 64.32,
       "trend_r2": 0.626,
-      "news_sentiment": -0.126,
+      "news_sentiment": -0.076,
       "news_veto": false,
-      "alpha_score": 0.704,
+      "alpha_score": 0.71,
       "eligible": true
     },
     {
@@ -356,7 +356,7 @@
       "vol_20d": 17.85,
       "rsi_14": 51.4,
       "trend_r2": 0.765,
-      "news_sentiment": -0.013,
+      "news_sentiment": -0.017,
       "news_veto": false,
       "alpha_score": 0.703,
       "eligible": true
@@ -407,7 +407,7 @@
       "vol_20d": 40.94,
       "rsi_14": 59.99,
       "trend_r2": 0.596,
-      "news_sentiment": -0.033,
+      "news_sentiment": -0.035,
       "news_veto": false,
       "alpha_score": 0.683,
       "eligible": true
@@ -441,7 +441,7 @@
       "vol_20d": 14.52,
       "rsi_14": 56.82,
       "trend_r2": 0.801,
-      "news_sentiment": -0.013,
+      "news_sentiment": -0.017,
       "news_veto": false,
       "alpha_score": 0.681,
       "eligible": true
@@ -458,7 +458,7 @@
       "vol_20d": 18.44,
       "rsi_14": 52.72,
       "trend_r2": 0.653,
-      "news_sentiment": -0.013,
+      "news_sentiment": -0.017,
       "news_veto": false,
       "alpha_score": 0.681,
       "eligible": true
@@ -475,7 +475,7 @@
       "vol_20d": 31.59,
       "rsi_14": 51.46,
       "trend_r2": 0.862,
-      "news_sentiment": -0.033,
+      "news_sentiment": -0.035,
       "news_veto": false,
       "alpha_score": 0.678,
       "eligible": true
@@ -492,7 +492,7 @@
       "vol_20d": 18.32,
       "rsi_14": 59.07,
       "trend_r2": 0.625,
-      "news_sentiment": -0.033,
+      "news_sentiment": -0.035,
       "news_veto": false,
       "alpha_score": 0.673,
       "eligible": true
@@ -509,7 +509,7 @@
       "vol_20d": 18.65,
       "rsi_14": 63.46,
       "trend_r2": 0.649,
-      "news_sentiment": -0.033,
+      "news_sentiment": -0.035,
       "news_veto": false,
       "alpha_score": 0.671,
       "eligible": true
@@ -543,7 +543,7 @@
       "vol_20d": 23.42,
       "rsi_14": 47.78,
       "trend_r2": 0.724,
-      "news_sentiment": -0.033,
+      "news_sentiment": -0.035,
       "news_veto": false,
       "alpha_score": 0.663,
       "eligible": true
@@ -560,7 +560,7 @@
       "vol_20d": 27.28,
       "rsi_14": 62.08,
       "trend_r2": 0.612,
-      "news_sentiment": -0.033,
+      "news_sentiment": -0.035,
       "news_veto": false,
       "alpha_score": 0.663,
       "eligible": true
@@ -645,7 +645,7 @@
       "vol_20d": 23.39,
       "rsi_14": 53.93,
       "trend_r2": 0.62,
-      "news_sentiment": -0.033,
+      "news_sentiment": -0.035,
       "news_veto": false,
       "alpha_score": 0.649,
       "eligible": true
@@ -662,9 +662,9 @@
       "vol_20d": 34.12,
       "rsi_14": 57.89,
       "trend_r2": 0.76,
-      "news_sentiment": -0.016,
+      "news_sentiment": -0.035,
       "news_veto": false,
-      "alpha_score": 0.649,
+      "alpha_score": 0.647,
       "eligible": true
     },
     {
@@ -679,7 +679,7 @@
       "vol_20d": 34.86,
       "rsi_14": 62.14,
       "trend_r2": 0.632,
-      "news_sentiment": -0.033,
+      "news_sentiment": -0.035,
       "news_veto": false,
       "alpha_score": 0.647,
       "eligible": true
@@ -696,7 +696,7 @@
       "vol_20d": 25.07,
       "rsi_14": 51.11,
       "trend_r2": 0.673,
-      "news_sentiment": -0.033,
+      "news_sentiment": -0.035,
       "news_veto": false,
       "alpha_score": 0.645,
       "eligible": true
@@ -713,7 +713,7 @@
       "vol_20d": 24.47,
       "rsi_14": 58.7,
       "trend_r2": 0.618,
-      "news_sentiment": -0.027,
+      "news_sentiment": -0.028,
       "news_veto": false,
       "alpha_score": 0.645,
       "eligible": true
@@ -764,7 +764,7 @@
       "vol_20d": 18.94,
       "rsi_14": 54.1,
       "trend_r2": 0.741,
-      "news_sentiment": -0.033,
+      "news_sentiment": -0.035,
       "news_veto": false,
       "alpha_score": 0.639,
       "eligible": true
@@ -781,9 +781,26 @@
       "vol_20d": 30.19,
       "rsi_14": 56.14,
       "trend_r2": 0.521,
-      "news_sentiment": -0.033,
+      "news_sentiment": -0.035,
       "news_veto": false,
       "alpha_score": 0.634,
+      "eligible": true
+    },
+    {
+      "ticker": "CAP.PA",
+      "name": "Capgemini SE",
+      "sector": "Information Technology",
+      "region": "Europe",
+      "price_eur": 127.9,
+      "change_1d_pct": 3.81,
+      "ret_3m": 20.32,
+      "rel_strength_spy": 25.97,
+      "vol_20d": 32.84,
+      "rsi_14": 57.41,
+      "trend_r2": 0.657,
+      "news_sentiment": -0.076,
+      "news_veto": false,
+      "alpha_score": 0.633,
       "eligible": true
     },
     {
@@ -815,7 +832,7 @@
       "vol_20d": 20.73,
       "rsi_14": 51.47,
       "trend_r2": 0.652,
-      "news_sentiment": -0.033,
+      "news_sentiment": -0.035,
       "news_veto": false,
       "alpha_score": 0.629,
       "eligible": true
@@ -832,26 +849,26 @@
       "vol_20d": 31.77,
       "rsi_14": 58.71,
       "trend_r2": 0.836,
-      "news_sentiment": -0.033,
+      "news_sentiment": -0.035,
       "news_veto": false,
       "alpha_score": 0.629,
       "eligible": true
     },
     {
-      "ticker": "CAP.PA",
-      "name": "Capgemini SE",
+      "ticker": "BILL",
+      "name": "Bill Holdings",
       "sector": "Information Technology",
-      "region": "Europe",
-      "price_eur": 127.9,
-      "change_1d_pct": 3.81,
-      "ret_3m": 20.32,
-      "rel_strength_spy": 25.97,
-      "vol_20d": 32.84,
-      "rsi_14": 57.41,
-      "trend_r2": 0.657,
-      "news_sentiment": -0.126,
+      "region": "US",
+      "price_eur": 57.6,
+      "change_1d_pct": -0.47,
+      "ret_3m": 30.79,
+      "rel_strength_spy": 36.44,
+      "vol_20d": 15.56,
+      "rsi_14": 62.51,
+      "trend_r2": 0.556,
+      "news_sentiment": -0.076,
       "news_veto": false,
-      "alpha_score": 0.627,
+      "alpha_score": 0.628,
       "eligible": true
     },
     {
@@ -866,7 +883,7 @@
       "vol_20d": 20.45,
       "rsi_14": 49.13,
       "trend_r2": 0.536,
-      "news_sentiment": -0.013,
+      "news_sentiment": -0.017,
       "news_veto": false,
       "alpha_score": 0.627,
       "eligible": true
@@ -906,23 +923,6 @@
       "eligible": true
     },
     {
-      "ticker": "BILL",
-      "name": "Bill Holdings",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 57.6,
-      "change_1d_pct": -0.47,
-      "ret_3m": 30.79,
-      "rel_strength_spy": 36.44,
-      "vol_20d": 15.56,
-      "rsi_14": 62.51,
-      "trend_r2": 0.556,
-      "news_sentiment": -0.126,
-      "news_veto": false,
-      "alpha_score": 0.622,
-      "eligible": true
-    },
-    {
       "ticker": "COST",
       "name": "Costco",
       "sector": "Consumer Staples",
@@ -951,7 +951,7 @@
       "vol_20d": 20.49,
       "rsi_14": 56.75,
       "trend_r2": 0.624,
-      "news_sentiment": -0.033,
+      "news_sentiment": -0.035,
       "news_veto": false,
       "alpha_score": 0.617,
       "eligible": true
@@ -968,7 +968,24 @@
       "vol_20d": 26.59,
       "rsi_14": 58.12,
       "trend_r2": 0.822,
-      "news_sentiment": -0.126,
+      "news_sentiment": -0.076,
+      "news_veto": false,
+      "alpha_score": 0.614,
+      "eligible": true
+    },
+    {
+      "ticker": "TYL",
+      "name": "Tyler Technologies",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 381.61,
+      "change_1d_pct": 1.94,
+      "ret_3m": 22.66,
+      "rel_strength_spy": 28.31,
+      "vol_20d": 22.6,
+      "rsi_14": 49.07,
+      "trend_r2": 0.611,
+      "news_sentiment": -0.076,
       "news_veto": false,
       "alpha_score": 0.608,
       "eligible": true
@@ -1025,23 +1042,6 @@
       "eligible": true
     },
     {
-      "ticker": "TYL",
-      "name": "Tyler Technologies",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 381.61,
-      "change_1d_pct": 1.94,
-      "ret_3m": 22.66,
-      "rel_strength_spy": 28.31,
-      "vol_20d": 22.6,
-      "rsi_14": 49.07,
-      "trend_r2": 0.611,
-      "news_sentiment": -0.126,
-      "news_veto": false,
-      "alpha_score": 0.602,
-      "eligible": true
-    },
-    {
       "ticker": "HDB",
       "name": "HDFC Bank",
       "sector": "Financials",
@@ -1053,7 +1053,7 @@
       "vol_20d": 28.2,
       "rsi_14": 62.77,
       "trend_r2": 0.596,
-      "news_sentiment": -0.013,
+      "news_sentiment": -0.017,
       "news_veto": false,
       "alpha_score": 0.596,
       "eligible": true

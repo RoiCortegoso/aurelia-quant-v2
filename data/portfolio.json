@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.4. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-21T06:30:56Z",
+  "last_updated": "2026-12-21T06:41:05Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 182 titulares en tiempo real de 17 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 196 titulares en tiempo real de 20 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -101,7 +101,7 @@
       "vol_20d": 24.32,
       "rsi_14": 65.24,
       "trend_r2": 0.842,
-      "news_sentiment": 0.004,
+      "news_sentiment": 0.002,
       "news_veto": false,
       "alpha_score": 0.811,
       "eligible": true
@@ -124,6 +124,23 @@
       "eligible": true
     },
     {
+      "ticker": "V",
+      "name": "Visa Inc.",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 402.16,
+      "change_1d_pct": 1.08,
+      "ret_3m": 15.96,
+      "rel_strength_spy": 21.61,
+      "vol_20d": 20.06,
+      "rsi_14": 54.4,
+      "trend_r2": 0.785,
+      "news_sentiment": -0.009,
+      "news_veto": false,
+      "alpha_score": 0.734,
+      "eligible": true
+    },
+    {
       "ticker": "IBE.MC",
       "name": "Iberdrola",
       "sector": "Utilities",
@@ -141,23 +158,6 @@
       "eligible": true
     },
     {
-      "ticker": "V",
-      "name": "Visa Inc.",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 402.16,
-      "change_1d_pct": 1.08,
-      "ret_3m": 15.96,
-      "rel_strength_spy": 21.61,
-      "vol_20d": 20.06,
-      "rsi_14": 54.4,
-      "trend_r2": 0.785,
-      "news_sentiment": -0.017,
-      "news_veto": false,
-      "alpha_score": 0.733,
-      "eligible": true
-    },
-    {
       "ticker": "CBOE",
       "name": "Cboe Global Markets",
       "sector": "Financials",
@@ -169,9 +169,9 @@
       "vol_20d": 28.74,
       "rsi_14": 55.14,
       "trend_r2": 0.676,
-      "news_sentiment": -0.075,
+      "news_sentiment": -0.071,
       "news_veto": false,
-      "alpha_score": 0.729,
+      "alpha_score": 0.73,
       "eligible": true
     },
     {
@@ -186,7 +186,7 @@
       "vol_20d": 22.93,
       "rsi_14": 51.64,
       "trend_r2": 0.83,
-      "news_sentiment": -0.077,
+      "news_sentiment": -0.079,
       "news_veto": false,
       "alpha_score": 0.727,
       "eligible": true
@@ -254,9 +254,9 @@
       "vol_20d": 21.67,
       "rsi_14": 53.64,
       "trend_r2": 0.836,
-      "news_sentiment": -0.035,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.722,
+      "alpha_score": 0.723,
       "eligible": true
     },
     {
@@ -407,9 +407,9 @@
       "vol_20d": 40.94,
       "rsi_14": 59.99,
       "trend_r2": 0.596,
-      "news_sentiment": -0.035,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.683,
+      "alpha_score": 0.684,
       "eligible": true
     },
     {
@@ -475,9 +475,9 @@
       "vol_20d": 31.59,
       "rsi_14": 51.46,
       "trend_r2": 0.862,
-      "news_sentiment": -0.035,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.678,
+      "alpha_score": 0.679,
       "eligible": true
     },
     {
@@ -492,9 +492,9 @@
       "vol_20d": 18.32,
       "rsi_14": 59.07,
       "trend_r2": 0.625,
-      "news_sentiment": -0.035,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.673,
+      "alpha_score": 0.674,
       "eligible": true
     },
     {
@@ -509,9 +509,9 @@
       "vol_20d": 18.65,
       "rsi_14": 63.46,
       "trend_r2": 0.649,
-      "news_sentiment": -0.035,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.671,
+      "alpha_score": 0.672,
       "eligible": true
     },
     {
@@ -543,9 +543,9 @@
       "vol_20d": 23.42,
       "rsi_14": 47.78,
       "trend_r2": 0.724,
-      "news_sentiment": -0.035,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.663,
+      "alpha_score": 0.664,
       "eligible": true
     },
     {
@@ -560,9 +560,9 @@
       "vol_20d": 27.28,
       "rsi_14": 62.08,
       "trend_r2": 0.612,
-      "news_sentiment": -0.035,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.663,
+      "alpha_score": 0.664,
       "eligible": true
     },
     {
@@ -594,7 +594,7 @@
       "vol_20d": 39.58,
       "rsi_14": 50.16,
       "trend_r2": 0.811,
-      "news_sentiment": -0.024,
+      "news_sentiment": -0.025,
       "news_veto": false,
       "alpha_score": 0.656,
       "eligible": true
@@ -617,6 +617,23 @@
       "eligible": true
     },
     {
+      "ticker": "PHIA.AS",
+      "name": "Koninklijke Philips",
+      "sector": "Health Care",
+      "region": "Europe",
+      "price_eur": 26.79,
+      "change_1d_pct": 1.86,
+      "ret_3m": 22.61,
+      "rel_strength_spy": 28.26,
+      "vol_20d": 23.39,
+      "rsi_14": 53.93,
+      "trend_r2": 0.62,
+      "news_sentiment": -0.029,
+      "news_veto": false,
+      "alpha_score": 0.65,
+      "eligible": true
+    },
+    {
       "ticker": "G",
       "name": "Genpact",
       "sector": "Industrials",
@@ -634,23 +651,6 @@
       "eligible": true
     },
     {
-      "ticker": "PHIA.AS",
-      "name": "Koninklijke Philips",
-      "sector": "Health Care",
-      "region": "Europe",
-      "price_eur": 26.79,
-      "change_1d_pct": 1.86,
-      "ret_3m": 22.61,
-      "rel_strength_spy": 28.26,
-      "vol_20d": 23.39,
-      "rsi_14": 53.93,
-      "trend_r2": 0.62,
-      "news_sentiment": -0.035,
-      "news_veto": false,
-      "alpha_score": 0.649,
-      "eligible": true
-    },
-    {
       "ticker": "A",
       "name": "Agilent Technologies",
       "sector": "Health Care",
@@ -662,9 +662,9 @@
       "vol_20d": 34.12,
       "rsi_14": 57.89,
       "trend_r2": 0.76,
-      "news_sentiment": -0.035,
+      "news_sentiment": -0.015,
       "news_veto": false,
-      "alpha_score": 0.647,
+      "alpha_score": 0.649,
       "eligible": true
     },
     {
@@ -679,9 +679,9 @@
       "vol_20d": 34.86,
       "rsi_14": 62.14,
       "trend_r2": 0.632,
-      "news_sentiment": -0.035,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.647,
+      "alpha_score": 0.648,
       "eligible": true
     },
     {
@@ -696,26 +696,9 @@
       "vol_20d": 25.07,
       "rsi_14": 51.11,
       "trend_r2": 0.673,
-      "news_sentiment": -0.035,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.645,
-      "eligible": true
-    },
-    {
-      "ticker": "NDAQ",
-      "name": "Nasdaq, Inc.",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 105.05,
-      "change_1d_pct": 1.64,
-      "ret_3m": 18.89,
-      "rel_strength_spy": 24.54,
-      "vol_20d": 24.47,
-      "rsi_14": 58.7,
-      "trend_r2": 0.618,
-      "news_sentiment": -0.028,
-      "news_veto": false,
-      "alpha_score": 0.645,
+      "alpha_score": 0.646,
       "eligible": true
     },
     {
@@ -730,9 +713,26 @@
       "vol_20d": 17.49,
       "rsi_14": 53.49,
       "trend_r2": 0.547,
-      "news_sentiment": -0.024,
+      "news_sentiment": -0.025,
       "news_veto": false,
       "alpha_score": 0.644,
+      "eligible": true
+    },
+    {
+      "ticker": "NDAQ",
+      "name": "Nasdaq, Inc.",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 105.05,
+      "change_1d_pct": 1.64,
+      "ret_3m": 18.89,
+      "rel_strength_spy": 24.54,
+      "vol_20d": 24.47,
+      "rsi_14": 58.7,
+      "trend_r2": 0.618,
+      "news_sentiment": -0.038,
+      "news_veto": false,
+      "alpha_score": 0.643,
       "eligible": true
     },
     {
@@ -764,9 +764,9 @@
       "vol_20d": 18.94,
       "rsi_14": 54.1,
       "trend_r2": 0.741,
-      "news_sentiment": -0.035,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.639,
+      "alpha_score": 0.64,
       "eligible": true
     },
     {
@@ -781,9 +781,9 @@
       "vol_20d": 30.19,
       "rsi_14": 56.14,
       "trend_r2": 0.521,
-      "news_sentiment": -0.035,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.634,
+      "alpha_score": 0.635,
       "eligible": true
     },
     {
@@ -832,9 +832,9 @@
       "vol_20d": 20.73,
       "rsi_14": 51.47,
       "trend_r2": 0.652,
-      "news_sentiment": -0.035,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.629,
+      "alpha_score": 0.63,
       "eligible": true
     },
     {
@@ -849,9 +849,9 @@
       "vol_20d": 31.77,
       "rsi_14": 58.71,
       "trend_r2": 0.836,
-      "news_sentiment": -0.035,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.629,
+      "alpha_score": 0.63,
       "eligible": true
     },
     {
@@ -923,6 +923,23 @@
       "eligible": true
     },
     {
+      "ticker": "EW",
+      "name": "Edwards Lifesciences",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 99.1,
+      "change_1d_pct": -0.38,
+      "ret_3m": 19.88,
+      "rel_strength_spy": 25.53,
+      "vol_20d": 20.49,
+      "rsi_14": 56.75,
+      "trend_r2": 0.624,
+      "news_sentiment": -0.029,
+      "news_veto": false,
+      "alpha_score": 0.618,
+      "eligible": true
+    },
+    {
       "ticker": "COST",
       "name": "Costco",
       "sector": "Consumer Staples",
@@ -935,23 +952,6 @@
       "rsi_14": 47.43,
       "trend_r2": 0.721,
       "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.617,
-      "eligible": true
-    },
-    {
-      "ticker": "EW",
-      "name": "Edwards Lifesciences",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 99.1,
-      "change_1d_pct": -0.38,
-      "ret_3m": 19.88,
-      "rel_strength_spy": 25.53,
-      "vol_20d": 20.49,
-      "rsi_14": 56.75,
-      "trend_r2": 0.624,
-      "news_sentiment": -0.035,
       "news_veto": false,
       "alpha_score": 0.617,
       "eligible": true

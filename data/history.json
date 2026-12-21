@@ -17018,6 +17018,15 @@
       "benchmark_value": 1000.0,
       "return_pct": 0.1,
       "regime": "BEAR"
+    },
+    {
+      "timestamp": "2026-12-21T15:48:59Z",
+      "total_value": 1000.69,
+      "cash": 412.0,
+      "positions_value": 588.69,
+      "benchmark_value": 1000.0,
+      "return_pct": 0.07,
+      "regime": "CAUTIOUS"
     }
   ],
   "trades": [
@@ -17054,6 +17063,23 @@
       "realized_pnl_pct": null,
       "reason": "Líder Multi-Factor [CAUTIOUS] (Alpha +0.87): Ret 3M +50.9%, RS vs SPY +55.8%, R² 0.81, Vol 39.0%, RSI 63.5, Noticias -0.00. Stop ATR inicial: 216.98 €.",
       "score": 0.869
+    },
+    {
+      "id": "AQ2-0003",
+      "timestamp": "2026-12-21T15:48:59Z",
+      "type": "COMPRA",
+      "ticker": "EXPO",
+      "name": "Exponent, Inc.",
+      "sector": "Industrials",
+      "quantity": 2.233516,
+      "price": 87.3063,
+      "gross_amount": 195.0,
+      "commission": 1.0,
+      "net_cash_flow": -196.0,
+      "realized_pnl_eur": null,
+      "realized_pnl_pct": null,
+      "reason": "Líder Multi-Factor [CAUTIOUS] (Alpha +0.86): Ret 3M +41.7%, RS vs SPY +46.7%, R² 0.83, Vol 18.8%, RSI 63.7, Noticias -0.00. Stop ATR inicial: 81.90 €.",
+      "score": 0.856
     }
   ]
 }

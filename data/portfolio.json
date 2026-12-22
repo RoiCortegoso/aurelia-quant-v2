@@ -26,7 +26,7 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.4. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-22T21:31:01Z",
+  "last_updated": "2026-12-22T21:41:03Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (112 aptos) y 218 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
@@ -151,7 +151,7 @@
       "name": "Walt Disney Company (The)",
       "sector": "Communication Services",
       "region": "US",
-      "price_eur": 123.47,
+      "price_eur": 123.48,
       "change_1d_pct": 1.09,
       "ret_3m": 28.72,
       "rel_strength_spy": 33.5,
@@ -389,7 +389,7 @@
       "name": "Berkshire Hathaway",
       "sector": "Financials",
       "region": "US",
-      "price_eur": 546.58,
+      "price_eur": 546.42,
       "change_1d_pct": 1.11,
       "ret_3m": 15.18,
       "rel_strength_spy": 19.96,
@@ -413,9 +413,9 @@
       "vol_20d": 12.52,
       "rsi_14": 57.29,
       "trend_r2": 0.916,
-      "news_sentiment": 0.022,
+      "news_sentiment": 0.004,
       "news_veto": false,
-      "alpha_score": 0.703,
+      "alpha_score": 0.7,
       "eligible": true
     },
     {
@@ -515,7 +515,7 @@
       "vol_20d": 5.33,
       "rsi_14": 62.59,
       "trend_r2": 0.606,
-      "news_sentiment": -0.028,
+      "news_sentiment": -0.029,
       "news_veto": false,
       "alpha_score": 0.68,
       "eligible": true
@@ -555,23 +555,6 @@
       "eligible": true
     },
     {
-      "ticker": "UNA.AS",
-      "name": "Unilever PLC",
-      "sector": "Consumer Staples",
-      "region": "Europe",
-      "price_eur": 60.68,
-      "change_1d_pct": 1.1,
-      "ret_3m": 11.65,
-      "rel_strength_spy": 16.43,
-      "vol_20d": 15.11,
-      "rsi_14": 54.16,
-      "trend_r2": 0.771,
-      "news_sentiment": 0.022,
-      "news_veto": false,
-      "alpha_score": 0.669,
-      "eligible": true
-    },
-    {
       "ticker": "WAT",
       "name": "Waters Corporation",
       "sector": "Health Care",
@@ -589,18 +572,18 @@
       "eligible": true
     },
     {
-      "ticker": "KR",
-      "name": "Kroger",
+      "ticker": "UNA.AS",
+      "name": "Unilever PLC",
       "sector": "Consumer Staples",
-      "region": "US",
-      "price_eur": 63.75,
-      "change_1d_pct": 1.25,
-      "ret_3m": 19.03,
-      "rel_strength_spy": 23.81,
-      "vol_20d": 33.19,
-      "rsi_14": 51.66,
-      "trend_r2": 0.834,
-      "news_sentiment": 0.022,
+      "region": "Europe",
+      "price_eur": 60.68,
+      "change_1d_pct": 1.1,
+      "ret_3m": 11.65,
+      "rel_strength_spy": 16.43,
+      "vol_20d": 15.11,
+      "rsi_14": 54.16,
+      "trend_r2": 0.771,
+      "news_sentiment": 0.004,
       "news_veto": false,
       "alpha_score": 0.666,
       "eligible": true
@@ -640,6 +623,23 @@
       "eligible": true
     },
     {
+      "ticker": "KR",
+      "name": "Kroger",
+      "sector": "Consumer Staples",
+      "region": "US",
+      "price_eur": 63.75,
+      "change_1d_pct": 1.25,
+      "ret_3m": 19.03,
+      "rel_strength_spy": 23.81,
+      "vol_20d": 33.19,
+      "rsi_14": 51.66,
+      "trend_r2": 0.834,
+      "news_sentiment": 0.004,
+      "news_veto": false,
+      "alpha_score": 0.663,
+      "eligible": true
+    },
+    {
       "ticker": "G",
       "name": "Genpact",
       "sector": "Industrials",
@@ -654,23 +654,6 @@
       "news_sentiment": 0.036,
       "news_veto": false,
       "alpha_score": 0.663,
-      "eligible": true
-    },
-    {
-      "ticker": "OR.PA",
-      "name": "L'Oréal S.A.",
-      "sector": "Consumer Staples",
-      "region": "Europe",
-      "price_eur": 450.15,
-      "change_1d_pct": -0.13,
-      "ret_3m": 17.03,
-      "rel_strength_spy": 21.81,
-      "vol_20d": 13.98,
-      "rsi_14": 50.17,
-      "trend_r2": 0.809,
-      "news_sentiment": 0.022,
-      "news_veto": false,
-      "alpha_score": 0.66,
       "eligible": true
     },
     {
@@ -708,6 +691,23 @@
       "eligible": true
     },
     {
+      "ticker": "OR.PA",
+      "name": "L'Oréal S.A.",
+      "sector": "Consumer Staples",
+      "region": "Europe",
+      "price_eur": 450.15,
+      "change_1d_pct": -0.13,
+      "ret_3m": 17.03,
+      "rel_strength_spy": 21.81,
+      "vol_20d": 13.98,
+      "rsi_14": 50.17,
+      "trend_r2": 0.809,
+      "news_sentiment": 0.004,
+      "news_veto": false,
+      "alpha_score": 0.657,
+      "eligible": true
+    },
+    {
       "ticker": "HEN3.DE",
       "name": "Henkel AG",
       "sector": "Consumer Staples",
@@ -719,9 +719,9 @@
       "vol_20d": 10.69,
       "rsi_14": 45.68,
       "trend_r2": 0.766,
-      "news_sentiment": 0.022,
+      "news_sentiment": 0.004,
       "news_veto": false,
-      "alpha_score": 0.658,
+      "alpha_score": 0.655,
       "eligible": true
     },
     {
@@ -872,7 +872,7 @@
       "vol_20d": 32.05,
       "rsi_14": 56.52,
       "trend_r2": 0.661,
-      "news_sentiment": -0.028,
+      "news_sentiment": -0.029,
       "news_veto": false,
       "alpha_score": 0.639,
       "eligible": true
@@ -963,23 +963,6 @@
       "eligible": true
     },
     {
-      "ticker": "COST",
-      "name": "Costco",
-      "sector": "Consumer Staples",
-      "region": "US",
-      "price_eur": 978.88,
-      "change_1d_pct": 1.66,
-      "ret_3m": 19.24,
-      "rel_strength_spy": 24.02,
-      "vol_20d": 21.01,
-      "rsi_14": 50.09,
-      "trend_r2": 0.739,
-      "news_sentiment": 0.022,
-      "news_veto": false,
-      "alpha_score": 0.627,
-      "eligible": true
-    },
-    {
       "ticker": "BR",
       "name": "Broadridge Financial Solutions",
       "sector": "Industrials",
@@ -994,6 +977,23 @@
       "news_sentiment": 0.036,
       "news_veto": false,
       "alpha_score": 0.626,
+      "eligible": true
+    },
+    {
+      "ticker": "COST",
+      "name": "Costco",
+      "sector": "Consumer Staples",
+      "region": "US",
+      "price_eur": 978.88,
+      "change_1d_pct": 1.66,
+      "ret_3m": 19.24,
+      "rel_strength_spy": 24.02,
+      "vol_20d": 21.01,
+      "rsi_14": 50.09,
+      "trend_r2": 0.739,
+      "news_sentiment": 0.004,
+      "news_veto": false,
+      "alpha_score": 0.624,
       "eligible": true
     },
     {
@@ -1076,9 +1076,9 @@
       "vol_20d": 38.58,
       "rsi_14": 58.58,
       "trend_r2": 0.725,
-      "news_sentiment": 0.022,
+      "news_sentiment": 0.004,
       "news_veto": false,
-      "alpha_score": 0.613,
+      "alpha_score": 0.61,
       "eligible": true
     },
     {

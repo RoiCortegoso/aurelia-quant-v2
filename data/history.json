@@ -17522,6 +17522,15 @@
       "benchmark_value": 1000.0,
       "return_pct": 0.25,
       "regime": "BEAR"
+    },
+    {
+      "timestamp": "2026-12-22T00:50:54Z",
+      "total_value": 1002.41,
+      "cash": 412.0,
+      "positions_value": 590.41,
+      "benchmark_value": 1000.0,
+      "return_pct": 0.24,
+      "regime": "BEAR"
     }
   ],
   "trades": [

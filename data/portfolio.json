@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.0. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-22T00:30:58Z",
+  "last_updated": "2026-12-22T00:40:59Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (110 aptos) y 192 titulares en tiempo real de 18 fuentes. Régimen: BEAR · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
+  "last_run_summary": "Escaneados 999/1000 activos (110 aptos) y 222 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
   "positions": [
     {
       "ticker": "SHY",
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 1.32,
       "weight_pct": 19.71,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.309,
+      "last_alpha_score": 0.293,
       "news_alert": null
     },
     {
@@ -96,7 +96,7 @@
       "unrealized_pnl_pct": -0.19,
       "weight_pct": 19.42,
       "opened_at": "2026-12-21T15:48:59Z",
-      "last_alpha_score": 0.861,
+      "last_alpha_score": 0.852,
       "news_alert": null
     }
   ],
@@ -130,9 +130,9 @@
       "vol_20d": 18.96,
       "rsi_14": 62.42,
       "trend_r2": 0.831,
-      "news_sentiment": 0.086,
+      "news_sentiment": 0.011,
       "news_veto": false,
-      "alpha_score": 0.861,
+      "alpha_score": 0.852,
       "eligible": true
     },
     {
@@ -147,9 +147,9 @@
       "vol_20d": 29.35,
       "rsi_14": 54.17,
       "trend_r2": 0.748,
-      "news_sentiment": 0.015,
+      "news_sentiment": 0.008,
       "news_veto": false,
-      "alpha_score": 0.831,
+      "alpha_score": 0.83,
       "eligible": true
     },
     {
@@ -164,43 +164,9 @@
       "vol_20d": 24.32,
       "rsi_14": 65.24,
       "trend_r2": 0.842,
-      "news_sentiment": 0.07,
+      "news_sentiment": 0.063,
       "news_veto": false,
       "alpha_score": 0.819,
-      "eligible": true
-    },
-    {
-      "ticker": "DIS",
-      "name": "Walt Disney Company (The)",
-      "sector": "Communication Services",
-      "region": "US",
-      "price_eur": 122.15,
-      "change_1d_pct": 1.25,
-      "ret_3m": 26.9,
-      "rel_strength_spy": 32.01,
-      "vol_20d": 21.28,
-      "rsi_14": 63.32,
-      "trend_r2": 0.772,
-      "news_sentiment": 0.15,
-      "news_veto": false,
-      "alpha_score": 0.776,
-      "eligible": true
-    },
-    {
-      "ticker": "MA",
-      "name": "Mastercard",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 615.83,
-      "change_1d_pct": 0.64,
-      "ret_3m": 18.73,
-      "rel_strength_spy": 23.84,
-      "vol_20d": 19.3,
-      "rsi_14": 53.55,
-      "trend_r2": 0.723,
-      "news_sentiment": -0.007,
-      "news_veto": false,
-      "alpha_score": 0.752,
       "eligible": true
     },
     {
@@ -215,9 +181,43 @@
       "vol_20d": 17.87,
       "rsi_14": 53.21,
       "trend_r2": 0.763,
-      "news_sentiment": -0.007,
+      "news_sentiment": 0.096,
       "news_veto": false,
-      "alpha_score": 0.751,
+      "alpha_score": 0.764,
+      "eligible": true
+    },
+    {
+      "ticker": "DIS",
+      "name": "Walt Disney Company (The)",
+      "sector": "Communication Services",
+      "region": "US",
+      "price_eur": 122.15,
+      "change_1d_pct": 1.25,
+      "ret_3m": 26.9,
+      "rel_strength_spy": 32.01,
+      "vol_20d": 21.28,
+      "rsi_14": 63.32,
+      "trend_r2": 0.772,
+      "news_sentiment": 0.009,
+      "news_veto": false,
+      "alpha_score": 0.759,
+      "eligible": true
+    },
+    {
+      "ticker": "MA",
+      "name": "Mastercard",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 615.83,
+      "change_1d_pct": 0.64,
+      "ret_3m": 18.73,
+      "rel_strength_spy": 23.84,
+      "vol_20d": 19.3,
+      "rsi_14": 53.55,
+      "trend_r2": 0.723,
+      "news_sentiment": 0.005,
+      "news_veto": false,
+      "alpha_score": 0.754,
       "eligible": true
     },
     {
@@ -232,9 +232,9 @@
       "vol_20d": 28.92,
       "rsi_14": 53.3,
       "trend_r2": 0.685,
-      "news_sentiment": -0.014,
+      "news_sentiment": 0.009,
       "news_veto": false,
-      "alpha_score": 0.746,
+      "alpha_score": 0.749,
       "eligible": true
     },
     {
@@ -272,6 +272,23 @@
       "eligible": true
     },
     {
+      "ticker": "IBN",
+      "name": "ICICI Bank",
+      "sector": "Financials",
+      "region": "Asia",
+      "price_eur": 34.29,
+      "change_1d_pct": -0.49,
+      "ret_3m": 30.85,
+      "rel_strength_spy": 35.96,
+      "vol_20d": 20.62,
+      "rsi_14": 57.81,
+      "trend_r2": 0.636,
+      "news_sentiment": 0.009,
+      "news_veto": false,
+      "alpha_score": 0.734,
+      "eligible": true
+    },
+    {
       "ticker": "MSI",
       "name": "Motorola Solutions",
       "sector": "Information Technology",
@@ -306,23 +323,6 @@
       "eligible": true
     },
     {
-      "ticker": "IBN",
-      "name": "ICICI Bank",
-      "sector": "Financials",
-      "region": "Asia",
-      "price_eur": 34.29,
-      "change_1d_pct": -0.49,
-      "ret_3m": 30.85,
-      "rel_strength_spy": 35.96,
-      "vol_20d": 20.62,
-      "rsi_14": 57.81,
-      "trend_r2": 0.636,
-      "news_sentiment": -0.014,
-      "news_veto": false,
-      "alpha_score": 0.731,
-      "eligible": true
-    },
-    {
       "ticker": "V",
       "name": "Visa Inc.",
       "sector": "Financials",
@@ -334,9 +334,9 @@
       "vol_20d": 20.16,
       "rsi_14": 57.63,
       "trend_r2": 0.787,
-      "news_sentiment": -0.014,
+      "news_sentiment": 0.009,
       "news_veto": false,
-      "alpha_score": 0.722,
+      "alpha_score": 0.725,
       "eligible": true
     },
     {
@@ -351,9 +351,9 @@
       "vol_20d": 18.25,
       "rsi_14": 55.99,
       "trend_r2": 0.675,
-      "news_sentiment": 0.03,
+      "news_sentiment": 0.017,
       "news_veto": false,
-      "alpha_score": 0.717,
+      "alpha_score": 0.715,
       "eligible": true
     },
     {
@@ -368,9 +368,9 @@
       "vol_20d": 16.55,
       "rsi_14": 51.88,
       "trend_r2": 0.769,
-      "news_sentiment": -0.014,
+      "news_sentiment": 0.009,
       "news_veto": false,
-      "alpha_score": 0.711,
+      "alpha_score": 0.714,
       "eligible": true
     },
     {
@@ -402,9 +402,9 @@
       "vol_20d": 18.33,
       "rsi_14": 54.9,
       "trend_r2": 0.658,
-      "news_sentiment": -0.014,
+      "news_sentiment": 0.009,
       "news_veto": false,
-      "alpha_score": 0.704,
+      "alpha_score": 0.707,
       "eligible": true
     },
     {
@@ -470,9 +470,9 @@
       "vol_20d": 18.82,
       "rsi_14": 49.58,
       "trend_r2": 0.756,
-      "news_sentiment": 0.03,
+      "news_sentiment": 0.017,
       "news_veto": false,
-      "alpha_score": 0.698,
+      "alpha_score": 0.696,
       "eligible": true
     },
     {
@@ -490,6 +490,23 @@
       "news_sentiment": -0.346,
       "news_veto": false,
       "alpha_score": 0.691,
+      "eligible": true
+    },
+    {
+      "ticker": "BRK-B",
+      "name": "Berkshire Hathaway",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 539.89,
+      "change_1d_pct": 0.27,
+      "ret_3m": 14.75,
+      "rel_strength_spy": 19.86,
+      "vol_20d": 14.46,
+      "rsi_14": 57.87,
+      "trend_r2": 0.806,
+      "news_sentiment": 0.009,
+      "news_veto": false,
+      "alpha_score": 0.688,
       "eligible": true
     },
     {
@@ -527,23 +544,6 @@
       "eligible": true
     },
     {
-      "ticker": "BRK-B",
-      "name": "Berkshire Hathaway",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 539.89,
-      "change_1d_pct": 0.27,
-      "ret_3m": 14.75,
-      "rel_strength_spy": 19.86,
-      "vol_20d": 14.46,
-      "rsi_14": 57.87,
-      "trend_r2": 0.806,
-      "news_sentiment": -0.014,
-      "news_veto": false,
-      "alpha_score": 0.685,
-      "eligible": true
-    },
-    {
       "ticker": "REGN",
       "name": "Regeneron Pharmaceuticals",
       "sector": "Health Care",
@@ -572,9 +572,9 @@
       "vol_20d": 23.19,
       "rsi_14": 52.11,
       "trend_r2": 0.681,
-      "news_sentiment": 0.03,
+      "news_sentiment": 0.017,
       "news_veto": false,
-      "alpha_score": 0.684,
+      "alpha_score": 0.682,
       "eligible": true
     },
     {
@@ -674,9 +674,9 @@
       "vol_20d": 22.01,
       "rsi_14": 50.13,
       "trend_r2": 0.676,
-      "news_sentiment": 0.03,
+      "news_sentiment": 0.017,
       "news_veto": false,
-      "alpha_score": 0.661,
+      "alpha_score": 0.659,
       "eligible": true
     },
     {
@@ -697,6 +697,23 @@
       "eligible": true
     },
     {
+      "ticker": "NDAQ",
+      "name": "Nasdaq, Inc.",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 104.92,
+      "change_1d_pct": 0.01,
+      "ret_3m": 19.14,
+      "rel_strength_spy": 24.25,
+      "vol_20d": 23.96,
+      "rsi_14": 58.72,
+      "trend_r2": 0.636,
+      "news_sentiment": -0.077,
+      "news_veto": false,
+      "alpha_score": 0.654,
+      "eligible": true
+    },
+    {
       "ticker": "G",
       "name": "Genpact",
       "sector": "Industrials",
@@ -708,24 +725,7 @@
       "vol_20d": 29.71,
       "rsi_14": 48.28,
       "trend_r2": 0.651,
-      "news_sentiment": 0.03,
-      "news_veto": false,
-      "alpha_score": 0.655,
-      "eligible": true
-    },
-    {
-      "ticker": "GXO",
-      "name": "GXO Logistics",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 52.47,
-      "change_1d_pct": 0.27,
-      "ret_3m": 22.68,
-      "rel_strength_spy": 27.79,
-      "vol_20d": 32.83,
-      "rsi_14": 53.01,
-      "trend_r2": 0.727,
-      "news_sentiment": 0.03,
+      "news_sentiment": 0.017,
       "news_veto": false,
       "alpha_score": 0.653,
       "eligible": true
@@ -748,20 +748,37 @@
       "eligible": true
     },
     {
-      "ticker": "NDAQ",
-      "name": "Nasdaq, Inc.",
+      "ticker": "GXO",
+      "name": "GXO Logistics",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 52.47,
+      "change_1d_pct": 0.27,
+      "ret_3m": 22.68,
+      "rel_strength_spy": 27.79,
+      "vol_20d": 32.83,
+      "rsi_14": 53.01,
+      "trend_r2": 0.727,
+      "news_sentiment": 0.017,
+      "news_veto": false,
+      "alpha_score": 0.651,
+      "eligible": true
+    },
+    {
+      "ticker": "CPAY",
+      "name": "Corpay",
       "sector": "Financials",
       "region": "US",
-      "price_eur": 104.92,
-      "change_1d_pct": 0.01,
-      "ret_3m": 19.14,
-      "rel_strength_spy": 24.25,
-      "vol_20d": 23.96,
-      "rsi_14": 58.72,
-      "trend_r2": 0.636,
-      "news_sentiment": -0.095,
+      "price_eur": 428.59,
+      "change_1d_pct": -2.73,
+      "ret_3m": 16.71,
+      "rel_strength_spy": 21.82,
+      "vol_20d": 30.84,
+      "rsi_14": 55.03,
+      "trend_r2": 0.53,
+      "news_sentiment": 0.009,
       "news_veto": false,
-      "alpha_score": 0.652,
+      "alpha_score": 0.647,
       "eligible": true
     },
     {
@@ -782,20 +799,20 @@
       "eligible": true
     },
     {
-      "ticker": "CPAY",
-      "name": "Corpay",
+      "ticker": "MRSH",
+      "name": "Marsh McLennan",
       "sector": "Financials",
       "region": "US",
-      "price_eur": 428.59,
-      "change_1d_pct": -2.73,
-      "ret_3m": 16.71,
-      "rel_strength_spy": 21.82,
-      "vol_20d": 30.84,
-      "rsi_14": 55.03,
-      "trend_r2": 0.53,
-      "news_sentiment": -0.014,
+      "price_eur": 193.95,
+      "change_1d_pct": 0.03,
+      "ret_3m": 22.79,
+      "rel_strength_spy": 27.9,
+      "vol_20d": 20.29,
+      "rsi_14": 49.24,
+      "trend_r2": 0.55,
+      "news_sentiment": 0.009,
       "news_veto": false,
-      "alpha_score": 0.644,
+      "alpha_score": 0.639,
       "eligible": true
     },
     {
@@ -811,23 +828,6 @@
       "rsi_14": 56.53,
       "trend_r2": 0.647,
       "news_sentiment": 0.103,
-      "news_veto": false,
-      "alpha_score": 0.636,
-      "eligible": true
-    },
-    {
-      "ticker": "MRSH",
-      "name": "Marsh McLennan",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 193.95,
-      "change_1d_pct": 0.03,
-      "ret_3m": 22.79,
-      "rel_strength_spy": 27.9,
-      "vol_20d": 20.29,
-      "rsi_14": 49.24,
-      "trend_r2": 0.55,
-      "news_sentiment": -0.014,
       "news_veto": false,
       "alpha_score": 0.636,
       "eligible": true
@@ -901,23 +901,6 @@
       "eligible": true
     },
     {
-      "ticker": "NXST",
-      "name": "Nexstar Media Group",
-      "sector": "Communication Services",
-      "region": "US",
-      "price_eur": 193.45,
-      "change_1d_pct": 1.14,
-      "ret_3m": 24.69,
-      "rel_strength_spy": 29.8,
-      "vol_20d": 35.69,
-      "rsi_14": 54.59,
-      "trend_r2": 0.389,
-      "news_sentiment": 0.15,
-      "news_veto": false,
-      "alpha_score": 0.625,
-      "eligible": true
-    },
-    {
       "ticker": "COKE",
       "name": "Coca-Cola Consolidated",
       "sector": "Consumer Staples",
@@ -932,23 +915,6 @@
       "news_sentiment": -0.108,
       "news_veto": false,
       "alpha_score": 0.62,
-      "eligible": true
-    },
-    {
-      "ticker": "SIRI",
-      "name": "SiriusXM",
-      "sector": "Communication Services",
-      "region": "US",
-      "price_eur": 30.23,
-      "change_1d_pct": 2.24,
-      "ret_3m": 22.94,
-      "rel_strength_spy": 28.05,
-      "vol_20d": 22.42,
-      "rsi_14": 55.95,
-      "trend_r2": 0.44,
-      "news_sentiment": 0.15,
-      "news_veto": false,
-      "alpha_score": 0.619,
       "eligible": true
     },
     {
@@ -980,9 +946,26 @@
       "vol_20d": 25.38,
       "rsi_14": 54.71,
       "trend_r2": 0.417,
-      "news_sentiment": -0.014,
+      "news_sentiment": 0.009,
       "news_veto": false,
-      "alpha_score": 0.611,
+      "alpha_score": 0.614,
+      "eligible": true
+    },
+    {
+      "ticker": "NXST",
+      "name": "Nexstar Media Group",
+      "sector": "Communication Services",
+      "region": "US",
+      "price_eur": 193.45,
+      "change_1d_pct": 1.14,
+      "ret_3m": 24.69,
+      "rel_strength_spy": 29.8,
+      "vol_20d": 35.69,
+      "rsi_14": 54.59,
+      "trend_r2": 0.389,
+      "news_sentiment": 0.018,
+      "news_veto": false,
+      "alpha_score": 0.609,
       "eligible": true
     },
     {
@@ -997,9 +980,9 @@
       "vol_20d": 26.81,
       "rsi_14": 51.62,
       "trend_r2": 0.403,
-      "news_sentiment": -0.014,
+      "news_sentiment": 0.009,
       "news_veto": false,
-      "alpha_score": 0.605,
+      "alpha_score": 0.608,
       "eligible": true
     },
     {
@@ -1014,9 +997,9 @@
       "vol_20d": 23.89,
       "rsi_14": 61.65,
       "trend_r2": 0.613,
-      "news_sentiment": -0.014,
+      "news_sentiment": 0.009,
       "news_veto": false,
-      "alpha_score": 0.604,
+      "alpha_score": 0.607,
       "eligible": true
     },
     {
@@ -1037,6 +1020,23 @@
       "eligible": true
     },
     {
+      "ticker": "SIRI",
+      "name": "SiriusXM",
+      "sector": "Communication Services",
+      "region": "US",
+      "price_eur": 30.23,
+      "change_1d_pct": 2.24,
+      "ret_3m": 22.94,
+      "rel_strength_spy": 28.05,
+      "vol_20d": 22.42,
+      "rsi_14": 55.95,
+      "trend_r2": 0.44,
+      "news_sentiment": 0.018,
+      "news_veto": false,
+      "alpha_score": 0.603,
+      "eligible": true
+    },
+    {
       "ticker": "BR",
       "name": "Broadridge Financial Solutions",
       "sector": "Industrials",
@@ -1048,9 +1048,9 @@
       "vol_20d": 28.19,
       "rsi_14": 57.58,
       "trend_r2": 0.403,
-      "news_sentiment": 0.03,
+      "news_sentiment": 0.017,
       "news_veto": false,
-      "alpha_score": 0.602,
+      "alpha_score": 0.6,
       "eligible": true
     },
     {
@@ -1105,20 +1105,20 @@
       "eligible": true
     },
     {
-      "ticker": "VRSK",
-      "name": "Verisk Analytics",
-      "sector": "Industrials",
+      "ticker": "CHD",
+      "name": "Church & Dwight",
+      "sector": "Consumer Staples",
       "region": "US",
-      "price_eur": 193.15,
-      "change_1d_pct": -0.11,
-      "ret_3m": 20.49,
-      "rel_strength_spy": 25.6,
-      "vol_20d": 28.29,
-      "rsi_14": 53.74,
-      "trend_r2": 0.506,
-      "news_sentiment": 0.03,
+      "price_eur": 103.11,
+      "change_1d_pct": -0.06,
+      "ret_3m": 15.11,
+      "rel_strength_spy": 20.22,
+      "vol_20d": 12.68,
+      "rsi_14": 48.61,
+      "trend_r2": 0.686,
+      "news_sentiment": -0.108,
       "news_veto": false,
-      "alpha_score": 0.593,
+      "alpha_score": 0.591,
       "eligible": true
     }
   ]

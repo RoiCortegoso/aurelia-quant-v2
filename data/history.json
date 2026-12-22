@@ -18566,6 +18566,15 @@
       "benchmark_value": 1000.0,
       "return_pct": -1.08,
       "regime": "BEAR"
+    },
+    {
+      "timestamp": "2026-12-22T19:40:59Z",
+      "total_value": 984.61,
+      "cash": 589.44,
+      "positions_value": 395.17,
+      "benchmark_value": 1000.0,
+      "return_pct": -1.54,
+      "regime": "BEAR"
     }
   ],
   "trades": [
@@ -18619,6 +18628,23 @@
       "realized_pnl_pct": null,
       "reason": "Líder Multi-Factor [CAUTIOUS] (Alpha +0.86): Ret 3M +41.7%, RS vs SPY +46.7%, R² 0.83, Vol 18.8%, RSI 63.7, Noticias -0.00. Stop ATR inicial: 81.90 €.",
       "score": 0.856
+    },
+    {
+      "id": "AQ2-0004",
+      "timestamp": "2026-12-22T19:40:59Z",
+      "type": "VENTA",
+      "ticker": "SN",
+      "name": "SharkNinja",
+      "sector": "Consumer Discretionary",
+      "quantity": 0.822322,
+      "price": 216.9967,
+      "gross_amount": 178.44,
+      "commission": 1.0,
+      "net_cash_flow": 177.44,
+      "realized_pnl_eur": -17.56,
+      "realized_pnl_pct": -9.01,
+      "reason": "ATR Trailing Stop activado (217.00 € <= stop 221.07 €, máximo 241.61 €, P&L -8.49%): protección dinámica de capital/beneficios.",
+      "score": 0.732
     }
   ]
 }

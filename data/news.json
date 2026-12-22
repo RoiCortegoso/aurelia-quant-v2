@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-22T18:50:57Z",
-  "overall_sentiment": 0.019,
+  "last_updated": "2026-12-22T19:01:02Z",
+  "overall_sentiment": 0.021,
   "overall_sentiment_label": "Neutral",
-  "sources_checked": 20,
+  "sources_checked": 18,
   "sources_total": 22,
-  "total_headlines_scanned": 218,
+  "total_headlines_scanned": 191,
   "macro_shock_active": true,
   "macro_shock_count": 2,
   "breaking_alerts": [
@@ -13,7 +13,7 @@
       "source": "Google News Wall Street (24h)",
       "topic": "Geopolítica",
       "published": "2026-12-22T18:24:00Z",
-      "age_minutes": 27,
+      "age_minutes": 37,
       "sentiment_score": -0.55,
       "sentiment_label": "Negativo",
       "matched_tickers": [
@@ -27,7 +27,7 @@
       "source": "Google News Wall Street (24h)",
       "topic": "Empresas / Resultados",
       "published": "2026-12-22T18:07:00Z",
-      "age_minutes": 44,
+      "age_minutes": 54,
       "sentiment_score": -0.65,
       "sentiment_label": "Negativo",
       "matched_tickers": [
@@ -36,49 +36,36 @@
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNW1McVhOQTR4ZFJBWmVMeXJTNWxyanZlLUtYSEZpZm1oc1g4WF9ESFZ3SmpPMWEwMk9lUXo1QTVpZXEzNmFnY2FNU0ZfdUhYTFpJY096NlplU21xWDh0ODhrR3p4Wm9VZWczaXhCbG1haU1YdTdXRWdmRXhwdERiRGpweXFEejg1U3B2X0U2T3ptbEFodGhyeVdRbkF2SzlybFVqY0taZXVLdw?oc=5"
     },
     {
+      "title": "American Airlines Stock Flashing Bearish Sentiment Signal - Schaeffer's Investment Research",
+      "source": "Breaking CBOE",
+      "topic": "Empresas / Resultados",
+      "published": "2026-12-22T17:07:02Z",
+      "age_minutes": 114,
+      "sentiment_score": -0.55,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "CBOE",
+        "AAL"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSVB6UTlmSmhsTVUwV3NyNW9tcU5xMlY0bmtJWWhoZWZGbUYxYk5HNWhlbTNsXzFVNkYxYjBYNmJJdVhCbEFUZzhkRW1tXzVUM3RaZVdJcGFjbWRKVGhidW1BMm1LTTlZTkU4dU53aXpFN2JBU2Y0MFdVMzBlR3dFTnRTSjFPMkg1TF9MS1JzMENjNnE4M0RpUmU5c19JSWJ0bTIyX0xaSWFjMkNqRFVGQ2tmd1B0S0k5dk0taA?oc=5"
+    },
+    {
       "title": "Scams are still big business: How to prevent fraud and put a wall around your assets",
       "source": "MarketWatch Top Stories",
       "topic": "Mercados",
       "published": "2026-12-22T17:02:00Z",
-      "age_minutes": 109,
+      "age_minutes": 119,
       "sentiment_score": -0.567,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "link": "https://www.marketwatch.com/story/scams-are-still-big-business-how-to-prevent-fraud-and-put-a-wall-around-your-assets-c70cafbb?mod=mw_rss_topstories"
     },
     {
-      "title": "Gilead Sciences Stock Rebounds on FDA Approval - Schaeffer's Investment Research",
-      "source": "Breaking CBOE",
-      "topic": "Empresas / Resultados",
-      "published": "2026-12-22T15:28:20Z",
-      "age_minutes": 203,
-      "sentiment_score": 0.772,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "CBOE",
-        "GILD"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdHBHbWY5Z3BsdVhIR0g5TUZJMnNuSjM0bTE2Mm1fdjN5T0tuNmM1SUwzUEZDTXpCMVpCMExUS2daak9RNnRaTHRPUElyUDlBWlk5NVNkZ3J0bmVfbjZmSllvTlFhaHJ6TXY5WjltWGdqSTBWMjdRNkFzNGJCblpBN1pHeEliWnMyTEV6NFdoUjdnUmtULWNWbF9vaktoOTBYdVdRdnZ0Y1Y?oc=5"
-    },
-    {
-      "title": "Wall Street is Betting On a January Fed Rate Hike. Moody's Warns Americans' Financial Resilience 'Is Not Infinite.' - International Business Times",
-      "source": "Google News Macro & Geopolítica (24h)",
-      "topic": "Macro / Fed / BCE",
-      "published": "2026-12-22T14:28:26Z",
-      "age_minutes": 263,
-      "sentiment_score": -0.55,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "MCO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXZ1BHOVhtTWY3aDlKYkxxR04zNmI4c2c0aFNHM0NGcFZMLVJybWVJY1VmOUZORXdDdWdzdXNpMWdSVVRrMDNuUzJRQzlEUmRJOWZ3NlhVY0VSQU5lR0lFMWJyVjZ3S1lmcmlKNmlYNUxpa0x4X2xSMFJwcENCODg?oc=5"
-    },
-    {
       "title": "The Stock Market Is Flashing a Warning Signal for Only the 2nd Time in 156 Years, and History Says 2 Things Are Certain Right Now - Nasdaq",
       "source": "Google News Wall Street (24h)",
       "topic": "Geopolítica",
       "published": "2026-12-22T12:20:00Z",
-      "age_minutes": 391,
+      "age_minutes": 401,
       "sentiment_score": -0.55,
       "sentiment_label": "Negativo",
       "matched_tickers": [
@@ -90,156 +77,15 @@
   "vetoed_tickers": [
     "NDAQ",
     "NVDA",
-    "MCO"
+    "CBOE",
+    "AAL"
   ],
   "items": [
-    {
-      "title": "Directiva de Dollar General vende acciones por 642.638 dólares",
-      "source": "Investing.com España",
-      "topic": "Mercados",
-      "published": "2026-12-22T18:50:57Z",
-      "age_minutes": 0,
-      "link": "https://es.investing.com/news/insider-trading-news/directiva-de-dollar-general-vende-acciones-por-642638-dolares-93CH-3972955",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "impact": "NORMAL",
-      "catalysts": [],
-      "matched_tickers": [
-        "DG"
-      ]
-    },
-    {
-      "title": "Wells Fargo elige sus principales valores biotecnológicos para 2027",
-      "source": "Investing.com España",
-      "topic": "Mercados",
-      "published": "2026-12-22T18:50:57Z",
-      "age_minutes": 0,
-      "link": "https://es.investing.com/news/stock-market-news/wells-fargo-elige-sus-principales-valores-biotecnologicos-para-2027-3972954",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "impact": "NORMAL",
-      "catalysts": [],
-      "matched_tickers": [
-        "WFC"
-      ]
-    },
-    {
-      "title": "Las acciones de Prosperity Bancshares alcanzan mínimos de 52 semanas",
-      "source": "Investing.com España",
-      "topic": "Mercados",
-      "published": "2026-12-22T18:50:57Z",
-      "age_minutes": 0,
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-prosperity-bancshares-alcanzan-minimos-de-52-semanas-93CH-3972950",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "impact": "NORMAL",
-      "catalysts": [],
-      "matched_tickers": [
-        "PB"
-      ]
-    },
-    {
-      "title": "Cleveland-Cliffs ratifica nuevos acuerdos laborales con USW hasta 2030",
-      "source": "Investing.com España",
-      "topic": "Mercados",
-      "published": "2026-12-22T18:50:57Z",
-      "age_minutes": 0,
-      "link": "https://es.investing.com/news/company-news/clevelandcliffs-ratifica-nuevos-acuerdos-laborales-con-usw-hasta-2030-93CH-3972949",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "impact": "NORMAL",
-      "catalysts": [],
-      "matched_tickers": [
-        "CLF"
-      ]
-    },
-    {
-      "title": "Directivo de Dollar General Roderick West vende acciones por 169.155 dólares",
-      "source": "Investing.com España",
-      "topic": "Mercados",
-      "published": "2026-12-22T18:50:57Z",
-      "age_minutes": 0,
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-dollar-general-roderick-west-vende-acciones-por-169155-dolares-93CH-3972948",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "impact": "NORMAL",
-      "catalysts": [],
-      "matched_tickers": [
-        "DG"
-      ]
-    },
-    {
-      "title": "Piper Sandler elige sus valores favoritos en biotecnología para 2027",
-      "source": "Investing.com España",
-      "topic": "Mercados",
-      "published": "2026-12-22T18:50:57Z",
-      "age_minutes": 0,
-      "link": "https://es.investing.com/news/stock-market-news/piper-sandler-elige-sus-valores-favoritos-en-biotecnologia-para-2027-3972945",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "impact": "NORMAL",
-      "catalysts": [],
-      "matched_tickers": []
-    },
-    {
-      "title": "Accionista de ATN International Cornelius Prior vende 88.350 dólares en acciones",
-      "source": "Investing.com España",
-      "topic": "Mercados",
-      "published": "2026-12-22T18:50:57Z",
-      "age_minutes": 0,
-      "link": "https://es.investing.com/news/insider-trading-news/accionista-de-atn-international-cornelius-prior-vende-88350-dolares-en-acciones-93CH-3972944",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "impact": "NORMAL",
-      "catalysts": [],
-      "matched_tickers": []
-    },
-    {
-      "title": "Coastlands Capital compra 670.496 dólares en acciones de Pasithea Therapeutics",
-      "source": "Investing.com España",
-      "topic": "Mercados",
-      "published": "2026-12-22T18:50:57Z",
-      "age_minutes": 0,
-      "link": "https://es.investing.com/news/insider-trading-news/coastlands-capital-compra-670496-dolares-en-acciones-de-pasithea-therapeutics-93CH-3972942",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "impact": "NORMAL",
-      "catalysts": [],
-      "matched_tickers": []
-    },
-    {
-      "title": "Perma-Fix Environmental recibe su primera orden de trabajo de Hanford por 5,3 millones de dólares",
-      "source": "Investing.com España",
-      "topic": "Mercados",
-      "published": "2026-12-22T18:50:57Z",
-      "age_minutes": 0,
-      "link": "https://es.investing.com/news/sec-filings/permafix-environmental-recibe-su-primera-orden-de-trabajo-de-hanford-por-53-millones-de-dolares-93CH-3972941",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "impact": "NORMAL",
-      "catalysts": [],
-      "matched_tickers": []
-    },
-    {
-      "title": "Las acciones de American Healthcare REIT alcanzan máximos históricos a 64,67 dólares",
-      "source": "Investing.com España",
-      "topic": "Mercados",
-      "published": "2026-12-22T18:50:57Z",
-      "age_minutes": 0,
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-american-healthcare-reit-alcanzan-maximos-historicos-a-6467-dolares-93CH-3972940",
-      "sentiment_score": 0.333,
-      "sentiment_label": "Positivo",
-      "impact": "HIGH",
-      "catalysts": [],
-      "matched_tickers": [
-        "AHR"
-      ]
-    },
     {
       "title": "Stocks slide as AI sentiment falters again, Middle East attacks push up oil prices",
       "source": "Investing.com Global",
       "topic": "Geopolítica",
-      "published": "2026-12-22T18:50:57Z",
+      "published": "2026-12-22T19:01:02Z",
       "age_minutes": 0,
       "link": "https://www.investing.com/news/economy-news/asian-shares-drift-as-us-chip-curb-sours-ai-mood-5099298",
       "sentiment_score": 0.0,
@@ -252,7 +98,7 @@
       "title": "Hurco Companies amends credit agreement to extend maturity and add investment rules",
       "source": "Investing.com Global",
       "topic": "Mercados",
-      "published": "2026-12-22T18:50:57Z",
+      "published": "2026-12-22T19:01:02Z",
       "age_minutes": 0,
       "link": "https://www.investing.com/news/sec-filings/hurco-companies-amends-credit-agreement-to-extend-maturity-and-add-investment-rules-93CH-5100820",
       "sentiment_score": 0.0,
@@ -265,7 +111,7 @@
       "title": "Chastened by the US midterms, data center industry tries to win over wary Americans",
       "source": "Investing.com Global",
       "topic": "Geopolítica",
-      "published": "2026-12-22T18:50:57Z",
+      "published": "2026-12-22T19:01:02Z",
       "age_minutes": 0,
       "link": "https://www.investing.com/news/stock-market-news/analysischastened-by-the-us-midterms-data-center-industry-tries-to-win-over-wary-americans-5099958",
       "sentiment_score": 0.0,
@@ -278,7 +124,7 @@
       "title": "Casey’s General Stores stock price target raised to $820 by Stifel on pizza sales growth",
       "source": "Investing.com Global",
       "topic": "Mercados",
-      "published": "2026-12-22T18:50:57Z",
+      "published": "2026-12-22T19:01:02Z",
       "age_minutes": 0,
       "link": "https://www.investing.com/news/analyst-ratings/caseys-general-stores-stock-price-target-raised-to-820-by-stifel-on-pizza-sales-growth-93CH-5100818",
       "sentiment_score": 0.267,
@@ -294,7 +140,7 @@
       "title": "Chile files criminal complaint against Anglo American executives for environmental damage",
       "source": "Investing.com Global",
       "topic": "Mercados",
-      "published": "2026-12-22T18:50:57Z",
+      "published": "2026-12-22T19:01:02Z",
       "age_minutes": 0,
       "link": "https://www.investing.com/news/stock-market-news/chile-files-criminal-complaint-against-anglo-american-for-environmental-damage-5100525",
       "sentiment_score": 0.0,
@@ -307,7 +153,7 @@
       "title": "Dollar General officer sells $642,638 in common stock",
       "source": "Investing.com Global",
       "topic": "Mercados",
-      "published": "2026-12-22T18:50:57Z",
+      "published": "2026-12-22T19:01:02Z",
       "age_minutes": 0,
       "link": "https://www.investing.com/news/insider-trading-news/dollar-general-officer-sells-642638-in-common-stock-93CH-5100806",
       "sentiment_score": 0.0,
@@ -322,7 +168,7 @@
       "title": "Court orders US to reconsider 2024 Washington DC flight award to Alaska Airlines",
       "source": "Investing.com Global",
       "topic": "Geopolítica",
-      "published": "2026-12-22T18:50:57Z",
+      "published": "2026-12-22T19:01:02Z",
       "age_minutes": 0,
       "link": "https://www.investing.com/news/stock-market-news/court-orders-us-to-reconsider-2024-washington-dc-flight-award-to-alaska-airlines-5100800",
       "sentiment_score": 0.0,
@@ -337,7 +183,7 @@
       "title": "Wells Fargo Names Top Biotech Picks for 2027",
       "source": "Investing.com Global",
       "topic": "Mercados",
-      "published": "2026-12-22T18:50:57Z",
+      "published": "2026-12-22T19:01:02Z",
       "age_minutes": 0,
       "link": "https://www.investing.com/news/stock-market-news/wells-fargo-names-top-biotech-picks-for-2027-5100786",
       "sentiment_score": 0.0,
@@ -352,7 +198,7 @@
       "title": "Oil prices jump 3% on escalating Middle East attacks",
       "source": "Investing.com Global",
       "topic": "Geopolítica",
-      "published": "2026-12-22T18:50:57Z",
+      "published": "2026-12-22T19:01:02Z",
       "age_minutes": 0,
       "link": "https://www.investing.com/news/commodities-news/oil-holds-steady-as-middle-east-risks-offset-rising-supply-5099288",
       "sentiment_score": 0.333,
@@ -365,7 +211,7 @@
       "title": "Prosperity Bancshares stock hits 52-week low at 61.27 USD",
       "source": "Investing.com Global",
       "topic": "Mercados",
-      "published": "2026-12-22T18:50:57Z",
+      "published": "2026-12-22T19:01:02Z",
       "age_minutes": 0,
       "link": "https://www.investing.com/news/company-news/prosperity-bancshares-stock-hits-52week-low-at-6127-usd-93CH-5100783",
       "sentiment_score": 0.0,
@@ -377,11 +223,153 @@
       ]
     },
     {
+      "title": "Directiva de Dollar General vende acciones por 642.638 dólares",
+      "source": "Investing.com España",
+      "topic": "Mercados",
+      "published": "2026-12-22T19:01:02Z",
+      "age_minutes": 0,
+      "link": "https://es.investing.com/news/insider-trading-news/directiva-de-dollar-general-vende-acciones-por-642638-dolares-93CH-3972955",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "impact": "NORMAL",
+      "catalysts": [],
+      "matched_tickers": [
+        "DG"
+      ]
+    },
+    {
+      "title": "Wells Fargo elige sus principales valores biotecnológicos para 2027",
+      "source": "Investing.com España",
+      "topic": "Mercados",
+      "published": "2026-12-22T19:01:02Z",
+      "age_minutes": 0,
+      "link": "https://es.investing.com/news/stock-market-news/wells-fargo-elige-sus-principales-valores-biotecnologicos-para-2027-3972954",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "impact": "NORMAL",
+      "catalysts": [],
+      "matched_tickers": [
+        "WFC"
+      ]
+    },
+    {
+      "title": "Las acciones de Prosperity Bancshares alcanzan mínimos de 52 semanas",
+      "source": "Investing.com España",
+      "topic": "Mercados",
+      "published": "2026-12-22T19:01:02Z",
+      "age_minutes": 0,
+      "link": "https://es.investing.com/news/company-news/las-acciones-de-prosperity-bancshares-alcanzan-minimos-de-52-semanas-93CH-3972950",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "impact": "NORMAL",
+      "catalysts": [],
+      "matched_tickers": [
+        "PB"
+      ]
+    },
+    {
+      "title": "Cleveland-Cliffs ratifica nuevos acuerdos laborales con USW hasta 2030",
+      "source": "Investing.com España",
+      "topic": "Mercados",
+      "published": "2026-12-22T19:01:02Z",
+      "age_minutes": 0,
+      "link": "https://es.investing.com/news/company-news/clevelandcliffs-ratifica-nuevos-acuerdos-laborales-con-usw-hasta-2030-93CH-3972949",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "impact": "NORMAL",
+      "catalysts": [],
+      "matched_tickers": [
+        "CLF"
+      ]
+    },
+    {
+      "title": "Directivo de Dollar General Roderick West vende acciones por 169.155 dólares",
+      "source": "Investing.com España",
+      "topic": "Mercados",
+      "published": "2026-12-22T19:01:02Z",
+      "age_minutes": 0,
+      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-dollar-general-roderick-west-vende-acciones-por-169155-dolares-93CH-3972948",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "impact": "NORMAL",
+      "catalysts": [],
+      "matched_tickers": [
+        "DG"
+      ]
+    },
+    {
+      "title": "Piper Sandler elige sus valores favoritos en biotecnología para 2027",
+      "source": "Investing.com España",
+      "topic": "Mercados",
+      "published": "2026-12-22T19:01:02Z",
+      "age_minutes": 0,
+      "link": "https://es.investing.com/news/stock-market-news/piper-sandler-elige-sus-valores-favoritos-en-biotecnologia-para-2027-3972945",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "impact": "NORMAL",
+      "catalysts": [],
+      "matched_tickers": []
+    },
+    {
+      "title": "Accionista de ATN International Cornelius Prior vende 88.350 dólares en acciones",
+      "source": "Investing.com España",
+      "topic": "Mercados",
+      "published": "2026-12-22T19:01:02Z",
+      "age_minutes": 0,
+      "link": "https://es.investing.com/news/insider-trading-news/accionista-de-atn-international-cornelius-prior-vende-88350-dolares-en-acciones-93CH-3972944",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "impact": "NORMAL",
+      "catalysts": [],
+      "matched_tickers": []
+    },
+    {
+      "title": "Coastlands Capital compra 670.496 dólares en acciones de Pasithea Therapeutics",
+      "source": "Investing.com España",
+      "topic": "Mercados",
+      "published": "2026-12-22T19:01:02Z",
+      "age_minutes": 0,
+      "link": "https://es.investing.com/news/insider-trading-news/coastlands-capital-compra-670496-dolares-en-acciones-de-pasithea-therapeutics-93CH-3972942",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "impact": "NORMAL",
+      "catalysts": [],
+      "matched_tickers": []
+    },
+    {
+      "title": "Perma-Fix Environmental recibe su primera orden de trabajo de Hanford por 5,3 millones de dólares",
+      "source": "Investing.com España",
+      "topic": "Mercados",
+      "published": "2026-12-22T19:01:02Z",
+      "age_minutes": 0,
+      "link": "https://es.investing.com/news/sec-filings/permafix-environmental-recibe-su-primera-orden-de-trabajo-de-hanford-por-53-millones-de-dolares-93CH-3972941",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "impact": "NORMAL",
+      "catalysts": [],
+      "matched_tickers": []
+    },
+    {
+      "title": "Las acciones de American Healthcare REIT alcanzan máximos históricos a 64,67 dólares",
+      "source": "Investing.com España",
+      "topic": "Mercados",
+      "published": "2026-12-22T19:01:02Z",
+      "age_minutes": 0,
+      "link": "https://es.investing.com/news/company-news/las-acciones-de-american-healthcare-reit-alcanzan-maximos-historicos-a-6467-dolares-93CH-3972940",
+      "sentiment_score": 0.333,
+      "sentiment_label": "Positivo",
+      "impact": "HIGH",
+      "catalysts": [],
+      "matched_tickers": [
+        "AHR"
+      ]
+    },
+    {
       "title": "Los accionistas tienen una oportunidad para evitar más escándalos como el de Nvidia",
       "source": "Expansión Mercados",
       "topic": "Mercados",
       "published": "2026-12-22T18:31:50Z",
-      "age_minutes": 19,
+      "age_minutes": 29,
       "link": "https://www.expansion.com/economia/financial-times/2026/12/22/accionistas-oportunidad-evitar-escandalos-nvidia.html",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -396,7 +384,7 @@
       "source": "Google News Wall Street (24h)",
       "topic": "Geopolítica",
       "published": "2026-12-22T18:24:00Z",
-      "age_minutes": 27,
+      "age_minutes": 37,
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQejRpRFE2YktENXdPem9PeEZtUTBCRzZ5Njh5R0lBZ3FUUkxlcld1WHk1QW1sQ201T2lFSHdfOGNBS2piYnpQeE1TX2Q5UldXRlBCRHZWZ2M5LTBHWUI3ck1sX3lCbk1pV3JGZ1E5VGxvQ1JGZy1SLVBLMV9LT1BDQl95cDJjZU9PQ3FzRm5DMGFOWFFOOWs3Sy1fY20tUGJ5NHBWV0k1RWRia2NOQXBxLTA3OFpncHpHZWZR?oc=5",
       "sentiment_score": -0.55,
       "sentiment_label": "Negativo",
@@ -412,7 +400,7 @@
       "source": "MarketWatch Top Stories",
       "topic": "Empresas / Resultados",
       "published": "2026-12-22T18:21:00Z",
-      "age_minutes": 30,
+      "age_minutes": 40,
       "link": "https://www.marketwatch.com/story/3-undervalued-dividend-stocks-where-mergers-or-spinoffs-could-pay-off-for-investors-f77c7360?mod=mw_rss_topstories",
       "sentiment_score": 0.233,
       "sentiment_label": "Positivo",
@@ -423,26 +411,11 @@
       ]
     },
     {
-      "title": "Global Hiring Launch Change The Bull Case For ADP Stock? - Simply Wall St",
-      "source": "Breaking ADP",
-      "topic": "Empresas / Resultados",
-      "published": "2026-12-22T18:11:50Z",
-      "age_minutes": 39,
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMnYxWDE4ODZYMTJNZ0JPWnVUbU9fRm9VNUVLV0dEcy1nUnFpOGlER2ZYbEZnRDF2TGhsUzY3WElWZVlDalR6R3drRmVDdTcwMXFTYUlLejJHdHFBZnZFb2IyVGk4eWY5UVI4MHpqODJkMjg4QlFCUWFyODZ2RGFtMllSTHZlcXlLQllheDhQRGJDVXNQZ0NmVWk4SHRfSXpuUU80QkZWLTVrRUt4Q25sTjJXUm9jTndjYVRBc0llQ1VzNzhIZjJtOFp5REdVWWFGVVFGUVMxOXhQUjJuU2lKaTJQQdIB6AFBVV95cUxPWTFIa0RVbnRVMWhLUExTakxVWkZpaE5lQXpfOTZUeFBFOTV2VXdnTWQzVnRDaWpILTlJNDcybjFjbUFqMkpQOFRWMndxWFJFSzd4dWNDNzlZZXBHamNOWXh3bWZuUGpJQ25LMG1MWTFrNnRSWTFfRnZHNS1qNXY1VVotRlczc1BaY1ZXVktDNHFNSEdySDlUdWNGMUUwRGg0OXc2TnlwSjFOVGtBX2RKVUtvelZMNnM2T01CNzZVNlctbHVONTdwaWlUelFaSzlCaDF5a24zM19Jb3Y4WkFxbjU0cjA2ME85?oc=5",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "impact": "NORMAL",
-      "catalysts": [],
-      "matched_tickers": [
-        "ADP"
-      ]
-    },
-    {
       "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
       "source": "MarketWatch Top Stories",
       "topic": "Geopolítica",
       "published": "2026-12-22T18:10:00Z",
-      "age_minutes": 41,
+      "age_minutes": 51,
       "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -457,7 +430,7 @@
       "source": "Google News Wall Street (24h)",
       "topic": "Empresas / Resultados",
       "published": "2026-12-22T18:07:00Z",
-      "age_minutes": 44,
+      "age_minutes": 54,
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNW1McVhOQTR4ZFJBWmVMeXJTNWxyanZlLUtYSEZpZm1oc1g4WF9ESFZ3SmpPMWEwMk9lUXo1QTVpZXEzNmFnY2FNU0ZfdUhYTFpJY096NlplU21xWDh0ODhrR3p4Wm9VZWczaXhCbG1haU1YdTdXRWdmRXhwdERiRGpweXFEejg1U3B2X0U2T3ptbEFodGhyeVdRbkF2SzlybFVqY0taZXVLdw?oc=5",
       "sentiment_score": -0.65,
       "sentiment_label": "Negativo",
@@ -472,7 +445,7 @@
       "source": "MarketWatch Top Stories",
       "topic": "Geopolítica",
       "published": "2026-12-22T18:05:00Z",
-      "age_minutes": 46,
+      "age_minutes": 56,
       "link": "https://www.marketwatch.com/story/what-trump-accounts-can-teach-children-about-investing-095cbbce?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -485,7 +458,7 @@
       "source": "Breaking SHY",
       "topic": "Empresas / Resultados",
       "published": "2026-12-22T17:55:07Z",
-      "age_minutes": 56,
+      "age_minutes": 66,
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONERDTS1waHZudzJnbG4wcm5XOWJFV0NIczBKdTMwLU9HU1doeXRRa09GbTNaSExjeEVwT0g1QWh5QWJjbUh4ZXpSdVNpdTFyaG9ZNlJZVmlCQy1iVk5GQXNZNTJFdW1XSjFqRmlrSVdkMTV6YzY0VEZjX0dJNnpBWmtVb0ZwaVhkOXF0c1ZlMW85MWk3?oc=5",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -496,11 +469,24 @@
       ]
     },
     {
+      "title": "December is usually a strong month for stocks. This year, it may hinge on a Santa Claus rally - Chase Bank",
+      "source": "Google News Wall Street (24h)",
+      "topic": "Mercados",
+      "published": "2026-12-22T17:54:49Z",
+      "age_minutes": 66,
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaG1JNjBXbk5tNWhQNXlfa0tBc0NZNDdSQjFWMkZSUW1oRXpEanV4djg5MndsTkRNYVdSeDl5Y3A4dUMzeEx0WWdiVjZlbGpXRjZBX1ZJNm9Pc0VFLWZuZ3VoRWplSkU2Y1FURG1sbGZsbnNUa3R4dGNmaGxuZWVzNEhXY1B4ZEphbjJYeHNFT1lDblQtNlBkZWRpRmZFSWNIVWktOTk3b3BGSkZpUHRBZEtnamlYbHBNaTk5LXFYNWVYOHBWQVI5UXV3bmF5OTY3ZzNERUhPbw?oc=5",
+      "sentiment_score": 0.475,
+      "sentiment_label": "Positivo",
+      "impact": "HIGH",
+      "catalysts": [],
+      "matched_tickers": []
+    },
+    {
       "title": "EXPO Ferroviaria 2027 in Milan: 28–30 September - Railway Supply",
       "source": "Breaking EXPO",
       "topic": "Empresas / Resultados",
       "published": "2026-12-22T17:53:00Z",
-      "age_minutes": 58,
+      "age_minutes": 68,
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5dXNZRlRJR1hLMDRUakp0UTVxek90MDJka3ZaelNWNTg2dkJVV3piYzdVa2ZhdDNKallfc0RfNVJscndOM1A2X3NQTmdGME94Wi0zZVBiWklnbXk5UkItVnFLM2ZLUQ?oc=5",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -515,7 +501,7 @@
       "source": "Google News Wall Street (24h)",
       "topic": "Geopolítica",
       "published": "2026-12-22T17:43:15Z",
-      "age_minutes": 68,
+      "age_minutes": 78,
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMEFfVlBPVkFSZmlQbjdhRW5zWDBBeEZDNHpnVGpRNy1id0JzUV9TU19EZ3JDODhsaWRFOVpWbGVvVURveXc5akFvZFg0d1cxQmR2OXNLZEFjdUw0OGtnRUxoRzBvV0tzRjNEMWNGUmgzMVJqZExiV01GVHBpTkVzVThxZmpESFkwWjYwZEYtUXh5aTROMVE?oc=5",
       "sentiment_score": 0.025,
       "sentiment_label": "Neutral",
@@ -528,7 +514,7 @@
       "source": "Cinco Días",
       "topic": "Mercados",
       "published": "2026-12-22T17:40:39Z",
-      "age_minutes": 70,
+      "age_minutes": 80,
       "link": "https://elpais.com/economia/2026-12-22/jensen-huang-confirma-que-nvidia-ha-creado-un-plan-de-sucesion-para-situaciones-de-emergencia.html",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -543,7 +529,7 @@
       "source": "Expansión Mercados",
       "topic": "Macro / Fed / BCE",
       "published": "2026-12-22T17:38:00Z",
-      "age_minutes": 73,
+      "age_minutes": 83,
       "link": "https://www.expansion.com/economia/financial-times/2026/12/22/euro-encamina-mayor-caida-anual-decada.html",
       "sentiment_score": -0.333,
       "sentiment_label": "Negativo",
@@ -554,40 +540,12 @@
       ]
     },
     {
-      "title": "Fed Rate Hikes Could Rattle Stocks in 2027. Here's What History Says Investors Should Do. - Nasdaq",
-      "source": "Google News Macro & Geopolítica (24h)",
-      "topic": "Macro / Fed / BCE",
-      "published": "2026-12-22T17:33:00Z",
-      "age_minutes": 78,
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTVctX2p0V1Y4SndBcWxSWkNFQVlyMUtfSDJHYTVRV1haV1JfVnpnd3R0WVFGUFloRUJQQ1lSajA2dHhLTDFYUFJ2S181dEhtYXZHY3hBMWs2RG1iLU9HQ2FmLWFQNDl4N0Z0bEJzTV9xdTY5WWhaWnlDYTczN0FCVmVqU2dUTXNybmhyV0k0elltNnhFLXdQdHNKMW1wRGxiT25yczlDR0dTcEVQazA4eEdjMERJZw?oc=5",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "impact": "NORMAL",
-      "catalysts": [],
-      "matched_tickers": [
-        "NDAQ"
-      ]
-    },
-    {
       "title": "Buy-now-pay-later may push teens to overspend. Here’s how to prepare them.",
       "source": "MarketWatch Top Stories",
       "topic": "Mercados",
       "published": "2026-12-22T17:29:00Z",
-      "age_minutes": 82,
+      "age_minutes": 92,
       "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "impact": "NORMAL",
-      "catalysts": [],
-      "matched_tickers": []
-    },
-    {
-      "title": "Global Economy 2026: Interest Rates, Conflict and Debt Put Markets to the Test - BigGo Finance",
-      "source": "Google News Macro & Geopolítica (24h)",
-      "topic": "Macro / Fed / BCE",
-      "published": "2026-12-22T17:26:00Z",
-      "age_minutes": 85,
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HdnB4SDhLVks4bGxScEJpSjJIanBjbGU2WGJ1cGtGallPclppV2ZqS1VuWUhiLVBzYUNjNDIwVXYzZzJvOEh3SVl1b2VDWEs1bmdXOXc2aXBPU0hDUWt3cTR2aURUc0d6Y1p0b2FuUGt1Z0NrQnc?oc=5",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "impact": "NORMAL",
@@ -599,7 +557,7 @@
       "source": "Google News Bolsa España/Europa (24h)",
       "topic": "Energía / Materias",
       "published": "2026-12-22T17:23:07Z",
-      "age_minutes": 88,
+      "age_minutes": 98,
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOXRpYnpjcjZtUGlnT0JSS083dFNTVXFkVjJrczM5T19lU25iQ1VOUmVNM2ljaFgwd0d0Uk1UMDhRVkxndUcyUGJkSnd0WDRkNzBuMDBxVmYycDBvMnRLY1BqUGlRdDdPaWZKZmN2T0JyUWZTYXFqQlllNnpCblJrTzM2dWpsZG1NOWlXWldUX3Nuanp2RzV1SmlCX2J2cGs5ck0wSzRhQjRHUnZvZzV5M3pLUUNCVHNIcWxLWXZ30gHDAUFVX3lxTE9FdTFMMERJbE9jWWNHN1ZYb204bmFoQ2ZEU2xQNHduUkh6MFI5T1VWLXl2ZzlsMDZmZVpTUWFhc1VZaFE0RmFIZTdoYlE0NkVtZVBBdkcxVlp6X1Nybkl5SzRxeXFDaGI5aDNmMWVZTWZMV1c5YXJ3WjczX1E0ODVLUGFQNEhKbXpVZTQxM2I3bkFqQWROcHVrWk82V0FlZ1B2bHlSUXpweTdTM3pTVDd6SlJsdTU4eGp3LXA2YVFyWS1XUQ?oc=5",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -612,7 +570,7 @@
       "source": "Google News Wall Street (24h)",
       "topic": "Mercados",
       "published": "2026-12-22T17:16:18Z",
-      "age_minutes": 95,
+      "age_minutes": 105,
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
       "sentiment_score": 0.55,
       "sentiment_label": "Positivo",
@@ -625,53 +583,10 @@
       "source": "Cointelegraph 24/7",
       "topic": "Macro / Fed / BCE",
       "published": "2026-12-22T17:15:35Z",
-      "age_minutes": 95,
+      "age_minutes": 105,
       "link": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "sentiment_score": -0.375,
       "sentiment_label": "Negativo",
-      "impact": "HIGH",
-      "catalysts": [],
-      "matched_tickers": []
-    },
-    {
-      "title": "From crowded highways to busy airports: A Southern Utah holiday travel survival guide - St. George News",
-      "source": "Breaking SHY",
-      "topic": "Empresas / Resultados",
-      "published": "2026-12-22T17:15:00Z",
-      "age_minutes": 96,
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxONzVpZFVNdFM0VFRPYmVPcGgzZnRxai05SEtfa25BaXhqSjBPNzNQVldnMGF1alM3TTVQYkFRRjJyUkZjMVg5LUJVTWdTTDJySTRCbUJXUU8waGpxblJEOVd1Zkl4VDVRcW83TkNab0JKRmFTNGVkdEN4X0NYTzgzSTlLRmpCNjllWktKeDNuTEcyOEl1M0FBYnFhdTZ1cUZvLXQyby10OFRaUGxRQVZuYmJPZ0d3N1NEeE9xQm1BdGYyYnctT2toUzhSUE5sWF84UmVRdFFhRzkzRDdzT2xpZFI1TzdwNDkwZmlLSXRGYkpwem5ZUGlDN19TLWk?oc=5",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "impact": "NORMAL",
-      "catalysts": [],
-      "matched_tickers": [
-        "SHY"
-      ]
-    },
-    {
-      "title": "ADP Gains 45% in 6 Months: Should Investors Chase the Rally? - Zacks Investment Research",
-      "source": "Breaking ADP",
-      "topic": "Empresas / Resultados",
-      "published": "2026-12-22T17:15:00Z",
-      "age_minutes": 96,
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNEs2Q3dSV3drZ1NtdmpPT0U1M1pPZUtXMFdwM0RLdVF2MnRhVktuMENlY2NkcmxzQ0xuTTlJREFTR29Xa0duOGhUNlpWZHZmNGdBY19MUDVxZktMVzlJZFZlNll5M0I3dnZ2dUJNMzNVWUZFR0JKNjJ2aFRoN0lpenk4SVdoZU5idk5aOWJwb3VZUVEtQ1o4WHJzMzROem1ZWmNoTlhUZktBeng4dGZ5ellPZXZTQ3lrck9fcXkwcUU4Q0pYSFJXRXUzdm1YNFZEbEVSNU5wcUFnNVhjM0E?oc=5",
-      "sentiment_score": 0.475,
-      "sentiment_label": "Positivo",
-      "impact": "HIGH",
-      "catalysts": [],
-      "matched_tickers": [
-        "ADP"
-      ]
-    },
-    {
-      "title": "Wall St retreats as chip export curbs halt AI rally - Yahoo Finance",
-      "source": "Google News Wall Street (24h)",
-      "topic": "Mercados",
-      "published": "2026-12-22T17:14:32Z",
-      "age_minutes": 96,
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ2hRWG1FWndSeHA1R0RFUVVOeTRmMF96YXgzSnFSZWJNTEt2ZE9KcGFsYjltcGRnSWhieXd1ajlib09xU1NhZGo4c1NBcFNSMnJ1ZXdOeWVUVFZxQWJuZEM5dFFGNXVHdEU2UWpqc1lZdmtsQ1Z1NktFY1RpVjRFT3NFNkVRMlJjeG1ibXhVTE81eFk?oc=5",
-      "sentiment_score": 0.55,
-      "sentiment_label": "Positivo",
       "impact": "HIGH",
       "catalysts": [],
       "matched_tickers": []
@@ -681,7 +596,7 @@
       "source": "MarketWatch Top Stories",
       "topic": "Mercados",
       "published": "2026-12-22T17:12:00Z",
-      "age_minutes": 99,
+      "age_minutes": 109,
       "link": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -696,7 +611,7 @@
       "source": "Cinco Días",
       "topic": "Mercados",
       "published": "2026-12-22T17:10:55Z",
-      "age_minutes": 100,
+      "age_minutes": 110,
       "link": "https://cincodias.elpais.com/companias/2026-12-22/amper-se-adjudica-contratos-por-105-millones-para-el-eurofighter-y-acelera-la-recuperacion-en-bolsa.html",
       "sentiment_score": 0.3,
       "sentiment_label": "Positivo",
@@ -709,7 +624,7 @@
       "source": "Cinco Días",
       "topic": "Mercados",
       "published": "2026-12-22T17:07:37Z",
-      "age_minutes": 103,
+      "age_minutes": 113,
       "link": "https://cincodias.elpais.com/companias/2026-12-22/sap-negocia-la-compra-de-pigment-por-2800-millones-para-hacer-frente-al-riesgo-de-la-ia.html",
       "sentiment_score": -0.233,
       "sentiment_label": "Negativo",
@@ -718,11 +633,27 @@
       "matched_tickers": []
     },
     {
+      "title": "American Airlines Stock Flashing Bearish Sentiment Signal - Schaeffer's Investment Research",
+      "source": "Breaking CBOE",
+      "topic": "Empresas / Resultados",
+      "published": "2026-12-22T17:07:02Z",
+      "age_minutes": 114,
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSVB6UTlmSmhsTVUwV3NyNW9tcU5xMlY0bmtJWWhoZWZGbUYxYk5HNWhlbTNsXzFVNkYxYjBYNmJJdVhCbEFUZzhkRW1tXzVUM3RaZVdJcGFjbWRKVGhidW1BMm1LTTlZTkU4dU53aXpFN2JBU2Y0MFdVMzBlR3dFTnRTSjFPMkg1TF9MS1JzMENjNnE4M0RpUmU5c19JSWJ0bTIyX0xaSWFjMkNqRFVGQ2tmd1B0S0k5dk0taA?oc=5",
+      "sentiment_score": -0.55,
+      "sentiment_label": "Negativo",
+      "impact": "CRITICAL",
+      "catalysts": [],
+      "matched_tickers": [
+        "CBOE",
+        "AAL"
+      ]
+    },
+    {
       "title": "Scams are still big business: How to prevent fraud and put a wall around your assets",
       "source": "MarketWatch Top Stories",
       "topic": "Mercados",
       "published": "2026-12-22T17:02:00Z",
-      "age_minutes": 109,
+      "age_minutes": 119,
       "link": "https://www.marketwatch.com/story/scams-are-still-big-business-how-to-prevent-fraud-and-put-a-wall-around-your-assets-c70cafbb?mod=mw_rss_topstories",
       "sentiment_score": -0.567,
       "sentiment_label": "Negativo",
@@ -735,7 +666,7 @@
       "source": "Google News Wall Street (24h)",
       "topic": "Mercados",
       "published": "2026-12-22T17:01:00Z",
-      "age_minutes": 110,
+      "age_minutes": 120,
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQM1c1OXdldVhCaE9CRDdZblprMXRZd0JDdTJ4QVp1bjN1RmNUdHNsWGNsQU5jeHdYcUIxQ3hVT09Ic3BXX0x4Wm9VNkc0SF96SGVaTXNHdlBxNjItNUpycXhnVXI0WGsxSUhDYmNTbHg1aUtkOURVaEhUdnZOTk41OS1zbTFUSXJiMTNqVWFudnNnMW1ISGw3M0Y1ODViMVExanNfZDdhMEdZOVE3VWtGYWJ6eHROLVdWd3c?oc=5",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -751,7 +682,7 @@
       "source": "Breaking CBOE",
       "topic": "Empresas / Resultados",
       "published": "2026-12-22T16:59:06Z",
-      "age_minutes": 112,
+      "age_minutes": 122,
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13VjZjR2lYejl2T2ZMTHlQM2k2bThDanRlZFNrYzlVbm52bXc3SmYtMHBYUGFHRGk1RmI3a1hNdngxR0ZJd0RCMXNCNDFkTy1UbzJFVzQ1TVg3V0lCTjY2ajFta2hzV2RXYUN6R29rbmNEOUVl?oc=5",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -766,7 +697,7 @@
       "source": "Breaking IBE.MC",
       "topic": "Empresas / Resultados",
       "published": "2026-12-22T16:55:20Z",
-      "age_minutes": 116,
+      "age_minutes": 126,
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTEhoaklvamZHR2pHS0RldnVER1FtYzZJdktDSVI5d1ozeW5pdE8tUDk0SGx6aHN0NXdVRnl2cmhPX056alBMT25rTDhJUnAzd2NpSENadU9XYld1cnU4R3lSb0VtYWx6ODJuaGczd1ZmWDZyRG05ZHJueFpyb3d4dG5OY0hPckRu?oc=5",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -777,24 +708,11 @@
       ]
     },
     {
-      "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks - Bloomberg.com",
-      "source": "Google News Macro & Geopolítica (24h)",
-      "topic": "Macro / Fed / BCE",
-      "published": "2026-12-22T16:51:22Z",
-      "age_minutes": 120,
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjZ3QWgyTU9pU3FtMHFCODREQThKempoNFBEZlBOc19vZHdNdnBmajg1X1BMX0NOcHF1MjRsVGVud0w3b01UUENhWE5xUGFKZ3B6c2d6OEZpNkUtNUpKNUVFQ3ItTUVidkJQdUJmbDR0RVRzeXlPRHE1YWEzcHYtdkFUYnE5N2xJSDRUakxLanZzYTk2MGdMQXlROHpNQzdOVEg0UVB4djc5X3RrXzMzWHN3?oc=5",
-      "sentiment_score": -0.1,
-      "sentiment_label": "Neutral",
-      "impact": "NORMAL",
-      "catalysts": [],
-      "matched_tickers": []
-    },
-    {
       "title": "Buydepa SpA (BUYDEPAX.SN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
       "source": "Breaking SN",
       "topic": "Empresas / Resultados",
       "published": "2026-12-22T16:47:11Z",
-      "age_minutes": 124,
+      "age_minutes": 134,
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LbmJQM25NSDh4T2hWLTFwTDhCc0U5SnNKakpCYWh1VGNSREJ1b1Q0bXZwek9VUUJUUFBJbVZEamZIQ0gyQzZ4Z0RKbkpTcFl1VHppR1M0N2VIemc?oc=5",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -809,7 +727,7 @@
       "source": "MarketWatch Top Stories",
       "topic": "Mercados",
       "published": "2026-12-22T16:40:00Z",
-      "age_minutes": 131,
+      "age_minutes": 141,
       "link": "https://www.marketwatch.com/story/cybersecurity-is-turning-into-the-next-big-ai-trade-after-an-unprecedented-wave-of-attacks-529e807c?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -822,7 +740,7 @@
       "source": "Cinco Días",
       "topic": "Geopolítica",
       "published": "2026-12-22T16:33:14Z",
-      "age_minutes": 138,
+      "age_minutes": 148,
       "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-22/la-bolsa-y-el-ibex-35.html",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -838,7 +756,7 @@
       "source": "Google News Bolsa España/Europa (24h)",
       "topic": "Geopolítica",
       "published": "2026-12-22T16:30:00Z",
-      "age_minutes": 141,
+      "age_minutes": 151,
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUEZhNkNHcWJHTy1Telo0TFhOM0hpdi1qYjdab0R5bXd0aWxZYl9jaXU1RU9jOHdMN3NTbnpiTjR1a1NwclNDTnJNYlVJM3dVM3FOV3c0RWk3amdZNzhMUFlfWC1wejcyY0JPY25kMXZobjNaTUNsRGRyMXpKOEV1QndBcUxHd1VzYkVkMmtGVDBfUER2YVIxMmpnN0JqcHpTcl9lS0RSYUtuVV9oWFhNazM0NlR2TDhvdHJMN3N2TFBwTXFL0gGeAUFVX3lxTFA5clBhcTNSc05STXdrVllSNWVTWndTLXlGVHh0aU5zckZsMDBRNXlGWGNYYkdPaW9Hc3RfVmlaTW9YdThyNjU3Yi1rRlBCUlRURVpSS1BBVUFoUXg2dVdQeGlubTNlbDV4eFpDbUtqV1RiNXBsd3Y4VGhMLTFXOEZLeTNXZWZOMlpNMGFkY2M0WlZIaGJJSk8yZ1o2b0p3?oc=5",
       "sentiment_score": 0.45,
       "sentiment_label": "Positivo",
@@ -853,7 +771,7 @@
       "source": "MarketWatch Top Stories",
       "topic": "Mercados",
       "published": "2026-12-22T16:25:00Z",
-      "age_minutes": 146,
+      "age_minutes": 156,
       "link": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -868,7 +786,7 @@
       "source": "Google News Wall Street (24h)",
       "topic": "Mercados",
       "published": "2026-12-22T16:22:00Z",
-      "age_minutes": 149,
+      "age_minutes": 159,
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcmlORVFqTmo0LUMzd1MxZEN2Q1ozZmJzUmFCM3RxWlhXRjZvRzJ5dnNKcmZxSWV2MWQ3ZHVXWkpJMEZyV3FiUTBmbUtDX3VnWVBGZ244RVhKd3d0Zml3QVBPdm92WU5mb3JzNEpDRndWUzZUZ0FjbjRUQjNUcFc5WHdtNWxwWWpK?oc=5",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -879,26 +797,11 @@
       ]
     },
     {
-      "title": "Interest Rate Forecast 2027: 22 of 32 Central Banks Raised Rates - Coinpaper",
-      "source": "Google News Macro & Geopolítica (24h)",
-      "topic": "Macro / Fed / BCE",
-      "published": "2026-12-22T16:20:44Z",
-      "age_minutes": 150,
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLWg0V1d5SkJHRGx4M2hmTDVkbVNZT2JCSlRWNXFJNlRxSHRLUmN6bEFoZWE0NnQtS0lGVWllQ1NrVjFYQkRSd1ZkMkcyRlRJaXI4WWtaSjdrMXp4LUFwVzYwaDR2aHpUUXl2cDNTSkZNdDFVVlA1MmNzQUJZZk5oYWdtd1o3ZWdiU2JtdDJJRTBQNng1Tmc?oc=5",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "impact": "NORMAL",
-      "catalysts": [],
-      "matched_tickers": [
-        "IP"
-      ]
-    },
-    {
       "title": "I’m 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio?",
       "source": "MarketWatch Top Stories",
       "topic": "Mercados",
       "published": "2026-12-22T16:11:00Z",
-      "age_minutes": 160,
+      "age_minutes": 170,
       "link": "https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -911,7 +814,7 @@
       "source": "MarketWatch Top Stories",
       "topic": "Mercados",
       "published": "2026-12-22T16:10:00Z",
-      "age_minutes": 161,
+      "age_minutes": 171,
       "link": "https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -920,24 +823,26 @@
       "matched_tickers": []
     },
     {
-      "title": "US Inflation Keeps Federal Reserve Rate Expectations in Focus - kalkine.ca",
-      "source": "Google News Macro & Geopolítica (24h)",
-      "topic": "Macro / Fed / BCE",
-      "published": "2026-12-22T15:42:00Z",
-      "age_minutes": 189,
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPazBWVXlUa1l1ZFBoNkxPNGdtRjl4VDZSR1BhMDk4djdMUC1HUUc3bm93ZzJKRlk5YWNnUHdGUEFlVU9Cay1TcmRja0JSY2RZdkcyM1JsazR4VU12ZlFOaHNqQ3RRNUJZaWpLMG9Xc0s1cFdCZmVyXy0xb05sVFdJVm9JRlRfZk8zV01CZW54RklvUzVxODkzV1ZNQUVnUXlv?oc=5",
-      "sentiment_score": -0.35,
-      "sentiment_label": "Negativo",
-      "impact": "HIGH",
+      "title": "Chip Export Crackdown Weighs on Marvell Stock - Schaeffer's Investment Research",
+      "source": "Breaking CBOE",
+      "topic": "Empresas / Resultados",
+      "published": "2026-12-22T15:58:47Z",
+      "age_minutes": 182,
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVDd4c01SSWdiNk90TmxOR0wyMC0zMEp4QzlWSUdKWTVSODdGNXRGVV9wdkl1ZWZ5SXlCUGREbEp3ODhyRDUySmdORlJCcmdJMkE5WDNHVFh4YWR5VzNtcHRsY3JqSlk2STJoWENfWk5Qa0V4RWFfS2xaNUotQ0x6NW05QkRfazE4UTN6TUlDcV8ydWZmT01IeXBXMVBOUTFlblh2czUzbw?oc=5",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "impact": "NORMAL",
       "catalysts": [],
-      "matched_tickers": []
+      "matched_tickers": [
+        "CBOE"
+      ]
     },
     {
       "title": "Sorteo de Lotería de Navidad 2026, en directo | 11076, el Gordo de la Lotería de Navidad",
       "source": "Cinco Días",
       "topic": "Mercados",
       "published": "2026-12-22T15:36:00Z",
-      "age_minutes": 195,
+      "age_minutes": 205,
       "link": "https://elpais.com/loteria-de-navidad/2026-12-22/sorteo-del-gordo-de-la-loteria-de-navidad-en-directo-decimos-premios-y-pedreas-en-la-lista-oficial.html",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -950,7 +855,7 @@
       "source": "Cinco Días",
       "topic": "Mercados",
       "published": "2026-12-22T15:35:47Z",
-      "age_minutes": 195,
+      "age_minutes": 205,
       "link": "https://elpais.com/economia/2026-12-22/bruselas-descuenta-1555-millones-de-euros-del-ultimo-pago-del-plan-de-recuperacion-a-espana.html",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -963,7 +868,7 @@
       "source": "Google News Wall Street (24h)",
       "topic": "Mercados",
       "published": "2026-12-22T15:34:00Z",
-      "age_minutes": 197,
+      "age_minutes": 207,
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yMlZhOFhEdEc2MnAtaEdYTk85VUZTaWlYbDRrZWtTbjA0RHZTWmM1SlJreDBtY0U2dk00czdmOEk2QkY0TzNXck1mR3hqLU5jSEN3TEFmelI2LUxFYnZVTlZWTlBTVDVqNnl6aHZmLUxRUFlS?oc=5",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -972,21 +877,34 @@
       "matched_tickers": []
     },
     {
-      "title": "Gilead Sciences Stock Rebounds on FDA Approval - Schaeffer's Investment Research",
-      "source": "Breaking CBOE",
+      "title": "Nic Claxton effective in loss Monday - FantasyPros",
+      "source": "Breaking SHY",
       "topic": "Empresas / Resultados",
-      "published": "2026-12-22T15:28:20Z",
-      "age_minutes": 203,
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdHBHbWY5Z3BsdVhIR0g5TUZJMnNuSjM0bTE2Mm1fdjN5T0tuNmM1SUwzUEZDTXpCMVpCMExUS2daak9RNnRaTHRPUElyUDlBWlk5NVNkZ3J0bmVfbjZmSllvTlFhaHJ6TXY5WjltWGdqSTBWMjdRNkFzNGJCblpBN1pHeEliWnMyTEV6NFdoUjdnUmtULWNWbF9vaktoOTBYdVdRdnZ0Y1Y?oc=5",
-      "sentiment_score": 0.772,
-      "sentiment_label": "Positivo",
-      "impact": "CRITICAL",
-      "catalysts": [
-        "fda approval"
-      ],
+      "published": "2026-12-22T15:25:14Z",
+      "age_minutes": 216,
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcmlMVjlIUjZkN3ByT2NlLWlPay1XcDdFaE9GcFZiTnZTYXFyYlp1Q0NYSjhUWDF4QkJQc3k1d0V5STFVQVdoX0ZCSXg3X0JZU2hFVjM4bkp1eU5TalpGQVUtN0lYc29vX2RHcXlfQW1jUU1oVG5Ic0g5NXZTakE4NzdEdE9qaU9a0gGOAUFVX3lxTE96azUxUHZYcWliVkMzTWlKNzcwUS1oNzVBeEJXQVpaTFk4V3JvTkxmTHV3MTJKODBNa3NBOGZ4RXAwUFpid0JjYW5xMW1Tam9MOFRaaldhR2tQXzI2VFdzeTRfNmxrYUM1MG02cEVYemJGcG5aSkdsTU14eGV3Ukdad3BYenBoYzJkd21XeEE?oc=5",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "impact": "HIGH",
+      "catalysts": [],
       "matched_tickers": [
-        "CBOE",
-        "GILD"
+        "SHY"
+      ]
+    },
+    {
+      "title": "SharkNinja stock Buy rating reiterated by Stifel on strong holiday sales - Investing.com Nigeria",
+      "source": "Breaking SN",
+      "topic": "Empresas / Resultados",
+      "published": "2026-12-22T15:23:24Z",
+      "age_minutes": 218,
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdUdfeWlrYjJpS1dBV0lCOUthUHZieVlDbVpTVDQ1bkZrRkhYZTk0SzZ4RHl4TUNVQTc1MWd0dGUwaWlldXF1REVaTEprNUd6V2RwQ0pBM19PWjAxcS1lSTY1N2xEMmxORlI3OExUdjRYaFBaUFJ0clM4Qk16UVJfM2RGOTFKN0ZKc1ltT3VZdmtsdW1DX1hqYUQ1aUQ3YVh3SkY3OHBwNjI5cG9USENqeXlYdngtSnpZT1czSGJ3dms0ZXpZZkI3bFkzaGhXQQ?oc=5",
+      "sentiment_score": 0.4,
+      "sentiment_label": "Positivo",
+      "impact": "HIGH",
+      "catalysts": [],
+      "matched_tickers": [
+        "SN",
+        "SF"
       ]
     },
     {
@@ -994,7 +912,7 @@
       "source": "Google News Wall Street (24h)",
       "topic": "Energía / Materias",
       "published": "2026-12-22T15:21:38Z",
-      "age_minutes": 209,
+      "age_minutes": 219,
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5",
       "sentiment_score": 0.55,
       "sentiment_label": "Positivo",
@@ -1007,7 +925,7 @@
       "source": "Breaking EXPO",
       "topic": "Empresas / Resultados",
       "published": "2026-12-22T15:13:00Z",
-      "age_minutes": 218,
+      "age_minutes": 228,
       "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNNjFUN1NGZ2VoNWV4bEozQmYtZ09JbjhsOUhSR2ZaUEdkSVlJN0VrSzZmb3FYSjMzc0xld2c2RlFpODdvb0g2bUZzRHc5WUNNU0JGakh3UTMtRGppT3pBdThxUm55YWxBbE5QSkZSX0F5SkNBVGF3dGRCZzNFQm5reXNiMml1MHdMMTNfeHVnNml1UDh1Skt5TzNEQ1I2Z0dEX0lJX3p4T2lBZmhwWUNpN2NrVVZpTXVpSFpBRFJ3dnl3T1RsUUhPUGFyZTAweC1BSG5CdWtPZVpOREFqVjNoaXdaaWFacE52VW9LS0Q3ckd5YXRBWF9IcW5UaDXSAYICQVVfeXFMUG5KdE5kQUZYY3B0eHZDR2NPY1RidWlnaDcwb1dQN0JZU3p3S1lQek1uVzNsUk1xYUROSXkzZWV4RlhkNjVYVU8ybW01UkREeWQ4a1FmR0E4OEhZVVZwWTZwejIyRXpHNUtyT0pWR0JRUzFmblJRcFBXZ2owR01TUU5RMWVtbV9OenF5UFY2blNONVNZT2ZTYzBPMEcybWczOF9zRndhNFZac3BEMTJMRkxmZTRoRENRNnotZ0w5SlRNZDNEOXJGTE5oYktsckhMUFdKNGl5ZGFnandJeS1fS0ZjTEVJT2Njbmg4ZVJwckp1a2R1QkVlV1Rzc3dkckpJdzB3?oc=5",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -1015,6 +933,77 @@
       "catalysts": [],
       "matched_tickers": [
         "EXPO"
+      ]
+    },
+    {
+      "title": "SharkNinja, Inc. Market Cap – NYSE:SN - TradingView",
+      "source": "Breaking SN",
+      "topic": "Empresas / Resultados",
+      "published": "2026-12-22T15:05:18Z",
+      "age_minutes": 236,
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBXZ0QtZnVVOUpSTmNSbTNYaDVXczZvSlFKY3F6ZjhKQVlCMVB5MDNyZVhER1ZFMXFzbWRWSHZoQnc1NUdDdm9lMV85TjY2OXFQU01SVmNHTjVHLUZEUDBIMHhqMXZGVDhsa2JqUk1QZV9FQWEw?oc=5",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "impact": "NORMAL",
+      "catalysts": [],
+      "matched_tickers": [
+        "SN"
+      ]
+    },
+    {
+      "title": "Festive 1p supermarket veg sale causes farmer fury",
+      "source": "BBC Business",
+      "topic": "Macro / Fed / BCE",
+      "published": "2026-12-22T15:02:11Z",
+      "age_minutes": 239,
+      "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "impact": "NORMAL",
+      "catalysts": [],
+      "matched_tickers": []
+    },
+    {
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "source": "BBC Business",
+      "topic": "Geopolítica",
+      "published": "2026-12-22T14:38:28Z",
+      "age_minutes": 263,
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "impact": "NORMAL",
+      "catalysts": [],
+      "matched_tickers": []
+    },
+    {
+      "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell - Yahoo Finance",
+      "source": "Google News Wall Street (24h)",
+      "topic": "Mercados",
+      "published": "2026-12-22T14:24:35Z",
+      "age_minutes": 276,
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRkNRb09aMVNiZlBVdUo5eGpOdUxyZGNsMG81M2QxTFNoVXhPbUM2bUozMEdmemk0ZktMMDhaMTRqdnFEenYxR0hjTlE5YUlQaUdpMkhGY3gzaEZPeVcwdWZBQmdWU08xVXA5dVU3V09mY2tPRTVXLXNZS2t4QUxac1Axd29wTkVIcW5nWlhnc3FZR2c?oc=5",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "impact": "NORMAL",
+      "catalysts": [],
+      "matched_tickers": [
+        "NDAQ"
+      ]
+    },
+    {
+      "title": "CBOE Feb 2027 250.000 put (CBOE270219P00250000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "source": "Breaking CBOE",
+      "topic": "Empresas / Resultados",
+      "published": "2026-12-22T14:24:35Z",
+      "age_minutes": 276,
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qd09UalVSbWdqM3lFbzVOOUNLSTJUWUdla1VvUUdOZmFSeXRqMWtOai1UbW5uQUotcThVbDU2RVlITnpNZzNDclVJWDdfTUZMcHl1TnJ0aGthR3pucEc0Y182YkhnQQ?oc=5",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "impact": "NORMAL",
+      "catalysts": [],
+      "matched_tickers": [
+        "CBOE"
       ]
     }
   ]

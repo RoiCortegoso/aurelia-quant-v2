@@ -19817,6 +19817,15 @@
       "benchmark_value": 1000.0,
       "return_pct": -1.58,
       "regime": "BEAR"
+    },
+    {
+      "timestamp": "2026-12-23T18:30:55Z",
+      "total_value": 983.2,
+      "cash": 393.44,
+      "positions_value": 589.76,
+      "benchmark_value": 1000.0,
+      "return_pct": -1.68,
+      "regime": "CAUTIOUS"
     }
   ],
   "trades": [
@@ -19887,6 +19896,23 @@
       "realized_pnl_pct": -9.01,
       "reason": "ATR Trailing Stop activado (217.00 € <= stop 221.07 €, máximo 241.61 €, P&L -8.49%): protección dinámica de capital/beneficios.",
       "score": 0.732
+    },
+    {
+      "id": "AQ2-0005",
+      "timestamp": "2026-12-23T18:30:55Z",
+      "type": "COMPRA",
+      "ticker": "VRSN",
+      "name": "Verisign",
+      "sector": "Information Technology",
+      "quantity": 0.61498,
+      "price": 317.0834,
+      "gross_amount": 195.0,
+      "commission": 1.0,
+      "net_cash_flow": -196.0,
+      "realized_pnl_eur": null,
+      "realized_pnl_pct": null,
+      "reason": "Líder Multi-Factor [CAUTIOUS] (Alpha +0.76): Ret 3M +15.7%, RS vs SPY +20.1%, R² 0.83, Vol 26.1%, RSI 63.5, Noticias +0.04. Stop ATR inicial: 294.27 €.",
+      "score": 0.763
     }
   ]
 }

@@ -26,7 +26,7 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.4. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-23T01:30:56Z",
+  "last_updated": "2026-12-23T01:40:57Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (109 aptos) y 222 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
   "positions": [
@@ -158,7 +158,7 @@
       "vol_20d": 21.28,
       "rsi_14": 63.32,
       "trend_r2": 0.772,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.02,
       "news_veto": false,
       "alpha_score": 0.76,
       "eligible": true
@@ -192,9 +192,9 @@
       "vol_20d": 28.92,
       "rsi_14": 53.3,
       "trend_r2": 0.685,
-      "news_sentiment": -0.064,
+      "news_sentiment": -0.056,
       "news_veto": false,
-      "alpha_score": 0.74,
+      "alpha_score": 0.741,
       "eligible": true
     },
     {
@@ -209,7 +209,7 @@
       "vol_20d": 17.87,
       "rsi_14": 53.21,
       "trend_r2": 0.763,
-      "news_sentiment": -0.102,
+      "news_sentiment": -0.098,
       "news_veto": false,
       "alpha_score": 0.74,
       "eligible": true
@@ -226,7 +226,7 @@
       "vol_20d": 19.3,
       "rsi_14": 53.55,
       "trend_r2": 0.723,
-      "news_sentiment": -0.111,
+      "news_sentiment": -0.106,
       "news_veto": false,
       "alpha_score": 0.74,
       "eligible": true
@@ -283,6 +283,23 @@
       "eligible": true
     },
     {
+      "ticker": "IBN",
+      "name": "ICICI Bank",
+      "sector": "Financials",
+      "region": "Asia",
+      "price_eur": 34.4,
+      "change_1d_pct": -0.49,
+      "ret_3m": 30.85,
+      "rel_strength_spy": 35.96,
+      "vol_20d": 20.62,
+      "rsi_14": 57.81,
+      "trend_r2": 0.636,
+      "news_sentiment": -0.056,
+      "news_veto": false,
+      "alpha_score": 0.726,
+      "eligible": true
+    },
+    {
       "ticker": "OR.PA",
       "name": "L'Oréal S.A.",
       "sector": "Consumer Staples",
@@ -295,23 +312,6 @@
       "rsi_14": 50.8,
       "trend_r2": 0.811,
       "news_sentiment": -0.041,
-      "news_veto": false,
-      "alpha_score": 0.725,
-      "eligible": true
-    },
-    {
-      "ticker": "IBN",
-      "name": "ICICI Bank",
-      "sector": "Financials",
-      "region": "Asia",
-      "price_eur": 34.4,
-      "change_1d_pct": -0.49,
-      "ret_3m": 30.85,
-      "rel_strength_spy": 35.96,
-      "vol_20d": 20.62,
-      "rsi_14": 57.81,
-      "trend_r2": 0.636,
-      "news_sentiment": -0.064,
       "news_veto": false,
       "alpha_score": 0.725,
       "eligible": true
@@ -345,9 +345,9 @@
       "vol_20d": 20.16,
       "rsi_14": 57.63,
       "trend_r2": 0.787,
-      "news_sentiment": -0.064,
+      "news_sentiment": -0.056,
       "news_veto": false,
-      "alpha_score": 0.716,
+      "alpha_score": 0.717,
       "eligible": true
     },
     {
@@ -396,9 +396,9 @@
       "vol_20d": 16.57,
       "rsi_14": 53.89,
       "trend_r2": 0.773,
-      "news_sentiment": -0.064,
+      "news_sentiment": -0.056,
       "news_veto": false,
-      "alpha_score": 0.711,
+      "alpha_score": 0.712,
       "eligible": true
     },
     {
@@ -430,9 +430,9 @@
       "vol_20d": 18.33,
       "rsi_14": 54.9,
       "trend_r2": 0.658,
-      "news_sentiment": -0.064,
+      "news_sentiment": -0.056,
       "news_veto": false,
-      "alpha_score": 0.698,
+      "alpha_score": 0.699,
       "eligible": true
     },
     {
@@ -538,6 +538,23 @@
       "eligible": true
     },
     {
+      "ticker": "BRK-B",
+      "name": "Berkshire Hathaway",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 539.94,
+      "change_1d_pct": 0.27,
+      "ret_3m": 14.75,
+      "rel_strength_spy": 19.86,
+      "vol_20d": 14.46,
+      "rsi_14": 57.87,
+      "trend_r2": 0.806,
+      "news_sentiment": -0.056,
+      "news_veto": false,
+      "alpha_score": 0.68,
+      "eligible": true
+    },
+    {
       "ticker": "CTAS",
       "name": "Cintas",
       "sector": "Industrials",
@@ -552,23 +569,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.68,
-      "eligible": true
-    },
-    {
-      "ticker": "BRK-B",
-      "name": "Berkshire Hathaway",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 539.94,
-      "change_1d_pct": 0.27,
-      "ret_3m": 14.75,
-      "rel_strength_spy": 19.86,
-      "vol_20d": 14.46,
-      "rsi_14": 57.87,
-      "trend_r2": 0.806,
-      "news_sentiment": -0.064,
-      "news_veto": false,
-      "alpha_score": 0.679,
       "eligible": true
     },
     {
@@ -725,6 +725,23 @@
       "eligible": true
     },
     {
+      "ticker": "NDAQ",
+      "name": "Nasdaq, Inc.",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 104.93,
+      "change_1d_pct": 0.01,
+      "ret_3m": 19.14,
+      "rel_strength_spy": 24.25,
+      "vol_20d": 23.96,
+      "rsi_14": 58.72,
+      "trend_r2": 0.636,
+      "news_sentiment": -0.138,
+      "news_veto": true,
+      "alpha_score": 0.646,
+      "eligible": true
+    },
+    {
       "ticker": "HEN3.DE",
       "name": "Henkel AG",
       "sector": "Consumer Staples",
@@ -739,23 +756,6 @@
       "news_sentiment": -0.041,
       "news_veto": false,
       "alpha_score": 0.644,
-      "eligible": true
-    },
-    {
-      "ticker": "NDAQ",
-      "name": "Nasdaq, Inc.",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 104.93,
-      "change_1d_pct": 0.01,
-      "ret_3m": 19.14,
-      "rel_strength_spy": 24.25,
-      "vol_20d": 23.96,
-      "rsi_14": 58.72,
-      "trend_r2": 0.636,
-      "news_sentiment": -0.169,
-      "news_veto": true,
-      "alpha_score": 0.643,
       "eligible": true
     },
     {
@@ -804,9 +804,9 @@
       "vol_20d": 30.84,
       "rsi_14": 55.03,
       "trend_r2": 0.53,
-      "news_sentiment": -0.064,
+      "news_sentiment": -0.056,
       "news_veto": false,
-      "alpha_score": 0.638,
+      "alpha_score": 0.639,
       "eligible": true
     },
     {
@@ -821,9 +821,9 @@
       "vol_20d": 20.29,
       "rsi_14": 49.24,
       "trend_r2": 0.55,
-      "news_sentiment": -0.064,
+      "news_sentiment": -0.056,
       "news_veto": false,
-      "alpha_score": 0.63,
+      "alpha_score": 0.631,
       "eligible": true
     },
     {
@@ -906,26 +906,9 @@
       "vol_20d": 35.69,
       "rsi_14": 54.59,
       "trend_r2": 0.389,
-      "news_sentiment": 0.038,
+      "news_sentiment": 0.04,
       "news_veto": false,
       "alpha_score": 0.612,
-      "eligible": true
-    },
-    {
-      "ticker": "SIRI",
-      "name": "SiriusXM",
-      "sector": "Communication Services",
-      "region": "US",
-      "price_eur": 30.23,
-      "change_1d_pct": 2.24,
-      "ret_3m": 22.94,
-      "rel_strength_spy": 28.05,
-      "vol_20d": 22.42,
-      "rsi_14": 55.95,
-      "trend_r2": 0.44,
-      "news_sentiment": 0.038,
-      "news_veto": false,
-      "alpha_score": 0.606,
       "eligible": true
     },
     {
@@ -940,9 +923,26 @@
       "vol_20d": 25.38,
       "rsi_14": 54.71,
       "trend_r2": 0.417,
-      "news_sentiment": -0.064,
+      "news_sentiment": -0.056,
       "news_veto": false,
-      "alpha_score": 0.605,
+      "alpha_score": 0.606,
+      "eligible": true
+    },
+    {
+      "ticker": "SIRI",
+      "name": "SiriusXM",
+      "sector": "Communication Services",
+      "region": "US",
+      "price_eur": 30.23,
+      "change_1d_pct": 2.24,
+      "ret_3m": 22.94,
+      "rel_strength_spy": 28.05,
+      "vol_20d": 22.42,
+      "rsi_14": 55.95,
+      "trend_r2": 0.44,
+      "news_sentiment": 0.04,
+      "news_veto": false,
+      "alpha_score": 0.606,
       "eligible": true
     },
     {
@@ -974,7 +974,24 @@
       "vol_20d": 26.81,
       "rsi_14": 51.62,
       "trend_r2": 0.403,
-      "news_sentiment": -0.064,
+      "news_sentiment": -0.056,
+      "news_veto": false,
+      "alpha_score": 0.6,
+      "eligible": true
+    },
+    {
+      "ticker": "HDB",
+      "name": "HDFC Bank",
+      "sector": "Financials",
+      "region": "Asia",
+      "price_eur": 26.69,
+      "change_1d_pct": -0.28,
+      "ret_3m": 22.0,
+      "rel_strength_spy": 27.11,
+      "vol_20d": 23.89,
+      "rsi_14": 61.65,
+      "trend_r2": 0.613,
+      "news_sentiment": -0.056,
       "news_veto": false,
       "alpha_score": 0.599,
       "eligible": true
@@ -1011,23 +1028,6 @@
       "news_sentiment": -0.076,
       "news_veto": false,
       "alpha_score": 0.599,
-      "eligible": true
-    },
-    {
-      "ticker": "HDB",
-      "name": "HDFC Bank",
-      "sector": "Financials",
-      "region": "Asia",
-      "price_eur": 26.69,
-      "change_1d_pct": -0.28,
-      "ret_3m": 22.0,
-      "rel_strength_spy": 27.11,
-      "vol_20d": 23.89,
-      "rsi_14": 61.65,
-      "trend_r2": 0.613,
-      "news_sentiment": -0.064,
-      "news_veto": false,
-      "alpha_score": 0.598,
       "eligible": true
     },
     {

@@ -26,9 +26,9 @@
     "exposure_cap_pct": 65.0,
     "description": "Régimen CAUTELOSO: SPY > SMA200 pero < SMA50 (VIX 15.7). Exposición máx. 65%."
   },
-  "last_updated": "2026-12-24T05:40:55Z",
+  "last_updated": "2026-12-24T05:51:01Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (118 aptos) y 223 titulares en tiempo real de 21 fuentes. Régimen: CAUTIOUS · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (118 aptos) y 224 titulares en tiempo real de 21 fuentes. Régimen: CAUTIOUS · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -96,7 +96,7 @@
       "unrealized_pnl_pct": -0.28,
       "weight_pct": 19.84,
       "opened_at": "2026-12-23T18:30:55Z",
-      "last_alpha_score": 0.751,
+      "last_alpha_score": 0.75,
       "news_alert": null
     }
   ],
@@ -147,7 +147,7 @@
       "vol_20d": 20.21,
       "rsi_14": 54.84,
       "trend_r2": 0.68,
-      "news_sentiment": 0.029,
+      "news_sentiment": 0.031,
       "news_veto": false,
       "alpha_score": 0.771,
       "eligible": true
@@ -164,9 +164,9 @@
       "vol_20d": 17.04,
       "rsi_14": 59.61,
       "trend_r2": 0.764,
-      "news_sentiment": 0.053,
+      "news_sentiment": 0.056,
       "news_veto": false,
-      "alpha_score": 0.761,
+      "alpha_score": 0.762,
       "eligible": true
     },
     {
@@ -181,9 +181,9 @@
       "vol_20d": 15.28,
       "rsi_14": 61.24,
       "trend_r2": 0.925,
-      "news_sentiment": 0.022,
+      "news_sentiment": 0.093,
       "news_veto": false,
-      "alpha_score": 0.751,
+      "alpha_score": 0.759,
       "eligible": true
     },
     {
@@ -198,9 +198,9 @@
       "vol_20d": 25.91,
       "rsi_14": 63.16,
       "trend_r2": 0.831,
-      "news_sentiment": -0.003,
+      "news_sentiment": -0.006,
       "news_veto": false,
-      "alpha_score": 0.751,
+      "alpha_score": 0.75,
       "eligible": true
     },
     {
@@ -334,7 +334,7 @@
       "vol_20d": 11.31,
       "rsi_14": 60.25,
       "trend_r2": 0.916,
-      "news_sentiment": -0.046,
+      "news_sentiment": -0.054,
       "news_veto": false,
       "alpha_score": 0.726,
       "eligible": true
@@ -459,23 +459,6 @@
       "eligible": true
     },
     {
-      "ticker": "BILL",
-      "name": "Bill Holdings",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 57.67,
-      "change_1d_pct": -0.19,
-      "ret_3m": 34.28,
-      "rel_strength_spy": 38.24,
-      "vol_20d": 5.33,
-      "rsi_14": 62.59,
-      "trend_r2": 0.606,
-      "news_sentiment": -0.006,
-      "news_veto": false,
-      "alpha_score": 0.682,
-      "eligible": true
-    },
-    {
       "ticker": "GXO",
       "name": "GXO Logistics",
       "sector": "Industrials",
@@ -505,6 +488,23 @@
       "rsi_14": 59.86,
       "trend_r2": 0.671,
       "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.681,
+      "eligible": true
+    },
+    {
+      "ticker": "BILL",
+      "name": "Bill Holdings",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 57.67,
+      "change_1d_pct": -0.19,
+      "ret_3m": 34.28,
+      "rel_strength_spy": 38.24,
+      "vol_20d": 5.33,
+      "rsi_14": 62.59,
+      "trend_r2": 0.606,
+      "news_sentiment": -0.013,
       "news_veto": false,
       "alpha_score": 0.681,
       "eligible": true
@@ -640,7 +640,7 @@
       "vol_20d": 29.0,
       "rsi_14": 51.83,
       "trend_r2": 0.827,
-      "news_sentiment": -0.023,
+      "news_sentiment": -0.027,
       "news_veto": false,
       "alpha_score": 0.657,
       "eligible": true
@@ -674,7 +674,7 @@
       "vol_20d": 15.11,
       "rsi_14": 54.16,
       "trend_r2": 0.771,
-      "news_sentiment": -0.046,
+      "news_sentiment": -0.054,
       "news_veto": false,
       "alpha_score": 0.651,
       "eligible": true
@@ -691,7 +691,7 @@
       "vol_20d": 13.98,
       "rsi_14": 50.17,
       "trend_r2": 0.809,
-      "news_sentiment": -0.046,
+      "news_sentiment": -0.054,
       "news_veto": false,
       "alpha_score": 0.651,
       "eligible": true
@@ -731,6 +731,23 @@
       "eligible": true
     },
     {
+      "ticker": "OGE",
+      "name": "OGE Energy",
+      "sector": "Utilities",
+      "region": "US",
+      "price_eur": 46.96,
+      "change_1d_pct": 0.44,
+      "ret_3m": 14.48,
+      "rel_strength_spy": 18.44,
+      "vol_20d": 14.31,
+      "rsi_14": 49.19,
+      "trend_r2": 0.715,
+      "news_sentiment": 0.043,
+      "news_veto": false,
+      "alpha_score": 0.65,
+      "eligible": true
+    },
+    {
       "ticker": "HEN3.DE",
       "name": "Henkel AG",
       "sector": "Consumer Staples",
@@ -742,7 +759,7 @@
       "vol_20d": 10.69,
       "rsi_14": 45.68,
       "trend_r2": 0.766,
-      "news_sentiment": -0.046,
+      "news_sentiment": -0.054,
       "news_veto": false,
       "alpha_score": 0.649,
       "eligible": true
@@ -760,23 +777,6 @@
       "rsi_14": 52.95,
       "trend_r2": 0.713,
       "news_sentiment": 0.005,
-      "news_veto": false,
-      "alpha_score": 0.646,
-      "eligible": true
-    },
-    {
-      "ticker": "OGE",
-      "name": "OGE Energy",
-      "sector": "Utilities",
-      "region": "US",
-      "price_eur": 46.96,
-      "change_1d_pct": 0.44,
-      "ret_3m": 14.48,
-      "rel_strength_spy": 18.44,
-      "vol_20d": 14.31,
-      "rsi_14": 49.19,
-      "trend_r2": 0.715,
-      "news_sentiment": 0.01,
       "news_veto": false,
       "alpha_score": 0.646,
       "eligible": true
@@ -810,9 +810,9 @@
       "vol_20d": 32.05,
       "rsi_14": 56.52,
       "trend_r2": 0.661,
-      "news_sentiment": -0.006,
+      "news_sentiment": -0.013,
       "news_veto": false,
-      "alpha_score": 0.641,
+      "alpha_score": 0.64,
       "eligible": true
     },
     {
@@ -844,7 +844,7 @@
       "vol_20d": 19.14,
       "rsi_14": 49.72,
       "trend_r2": 0.746,
-      "news_sentiment": -0.046,
+      "news_sentiment": -0.054,
       "news_veto": false,
       "alpha_score": 0.635,
       "eligible": true
@@ -952,6 +952,23 @@
       "eligible": true
     },
     {
+      "ticker": "WEC",
+      "name": "WEC Energy Group",
+      "sector": "Utilities",
+      "region": "US",
+      "price_eur": 109.09,
+      "change_1d_pct": 0.67,
+      "ret_3m": 16.54,
+      "rel_strength_spy": 20.5,
+      "vol_20d": 12.95,
+      "rsi_14": 54.07,
+      "trend_r2": 0.634,
+      "news_sentiment": 0.043,
+      "news_veto": false,
+      "alpha_score": 0.627,
+      "eligible": true
+    },
+    {
       "ticker": "MRK.DE",
       "name": "Merck KGaA",
       "sector": "Health Care",
@@ -966,23 +983,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.625,
-      "eligible": true
-    },
-    {
-      "ticker": "WEC",
-      "name": "WEC Energy Group",
-      "sector": "Utilities",
-      "region": "US",
-      "price_eur": 109.09,
-      "change_1d_pct": 0.67,
-      "ret_3m": 16.54,
-      "rel_strength_spy": 20.5,
-      "vol_20d": 12.95,
-      "rsi_14": 54.07,
-      "trend_r2": 0.634,
-      "news_sentiment": 0.01,
-      "news_veto": false,
-      "alpha_score": 0.623,
       "eligible": true
     },
     {
@@ -1071,40 +1071,6 @@
       "eligible": true
     },
     {
-      "ticker": "EXR",
-      "name": "Extra Space Storage",
-      "sector": "Real Estate",
-      "region": "US",
-      "price_eur": 147.54,
-      "change_1d_pct": 0.91,
-      "ret_3m": 20.54,
-      "rel_strength_spy": 24.5,
-      "vol_20d": 15.46,
-      "rsi_14": 57.43,
-      "trend_r2": 0.598,
-      "news_sentiment": -0.084,
-      "news_veto": false,
-      "alpha_score": 0.612,
-      "eligible": true
-    },
-    {
-      "ticker": "CUBE",
-      "name": "CubeSmart",
-      "sector": "Real Estate",
-      "region": "US",
-      "price_eur": 41.16,
-      "change_1d_pct": 0.82,
-      "ret_3m": 18.66,
-      "rel_strength_spy": 22.62,
-      "vol_20d": 18.76,
-      "rsi_14": 53.22,
-      "trend_r2": 0.548,
-      "news_sentiment": -0.084,
-      "news_veto": false,
-      "alpha_score": 0.612,
-      "eligible": true
-    },
-    {
       "ticker": "TYL",
       "name": "Tyler Technologies",
       "sector": "Information Technology",
@@ -1116,9 +1082,43 @@
       "vol_20d": 22.61,
       "rsi_14": 47.42,
       "trend_r2": 0.585,
-      "news_sentiment": -0.006,
+      "news_sentiment": -0.013,
       "news_veto": false,
-      "alpha_score": 0.611,
+      "alpha_score": 0.61,
+      "eligible": true
+    },
+    {
+      "ticker": "ACM",
+      "name": "AECOM",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 76.08,
+      "change_1d_pct": -0.26,
+      "ret_3m": 39.72,
+      "rel_strength_spy": 43.68,
+      "vol_20d": 29.76,
+      "rsi_14": 54.24,
+      "trend_r2": 0.561,
+      "news_sentiment": -0.004,
+      "news_veto": false,
+      "alpha_score": 0.61,
+      "eligible": true
+    },
+    {
+      "ticker": "EXR",
+      "name": "Extra Space Storage",
+      "sector": "Real Estate",
+      "region": "US",
+      "price_eur": 147.54,
+      "change_1d_pct": 0.91,
+      "ret_3m": 20.54,
+      "rel_strength_spy": 24.5,
+      "vol_20d": 15.46,
+      "rsi_14": 57.43,
+      "trend_r2": 0.598,
+      "news_sentiment": -0.128,
+      "news_veto": false,
+      "alpha_score": 0.607,
       "eligible": true
     }
   ]

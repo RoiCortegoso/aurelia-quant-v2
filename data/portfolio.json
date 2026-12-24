@@ -26,9 +26,9 @@
     "exposure_cap_pct": 96.0,
     "description": "Régimen ALCISTA (BULL): SPY > SMA50 y SMA200, VIX 14.8. Exposición plena hasta 96% en líderes globales."
   },
-  "last_updated": "2026-12-24T23:31:01Z",
+  "last_updated": "2026-12-24T23:41:21Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (130 aptos) y 221 titulares en tiempo real de 21 fuentes. Régimen: BULL · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (130 aptos) y 222 titulares en tiempo real de 21 fuentes. Régimen: BULL · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -96,7 +96,7 @@
       "unrealized_pnl_pct": 0.91,
       "weight_pct": 20.01,
       "opened_at": "2026-12-23T18:30:55Z",
-      "last_alpha_score": 0.719,
+      "last_alpha_score": 0.718,
       "news_alert": null
     },
     {
@@ -159,7 +159,7 @@
       "vol_20d": 20.85,
       "rsi_14": 62.3,
       "trend_r2": 0.842,
-      "news_sentiment": 0.009,
+      "news_sentiment": 0.008,
       "news_veto": false,
       "alpha_score": 0.858,
       "eligible": true
@@ -193,7 +193,7 @@
       "vol_20d": 28.14,
       "rsi_14": 53.47,
       "trend_r2": 0.702,
-      "news_sentiment": 0.009,
+      "news_sentiment": 0.008,
       "news_veto": false,
       "alpha_score": 0.794,
       "eligible": true
@@ -329,9 +329,9 @@
       "vol_20d": 26.1,
       "rsi_14": 65.99,
       "trend_r2": 0.83,
-      "news_sentiment": 0.11,
+      "news_sentiment": 0.102,
       "news_veto": false,
-      "alpha_score": 0.719,
+      "alpha_score": 0.718,
       "eligible": true
     },
     {
@@ -346,7 +346,7 @@
       "vol_20d": 15.94,
       "rsi_14": 57.03,
       "trend_r2": 0.705,
-      "news_sentiment": 0.018,
+      "news_sentiment": 0.017,
       "news_veto": false,
       "alpha_score": 0.713,
       "eligible": true
@@ -363,7 +363,7 @@
       "vol_20d": 19.89,
       "rsi_14": 59.58,
       "trend_r2": 0.682,
-      "news_sentiment": 0.018,
+      "news_sentiment": 0.017,
       "news_veto": false,
       "alpha_score": 0.709,
       "eligible": true
@@ -414,9 +414,9 @@
       "vol_20d": 5.21,
       "rsi_14": 62.91,
       "trend_r2": 0.639,
-      "news_sentiment": 0.052,
+      "news_sentiment": 0.037,
       "news_veto": false,
-      "alpha_score": 0.699,
+      "alpha_score": 0.697,
       "eligible": true
     },
     {
@@ -448,7 +448,7 @@
       "vol_20d": 18.19,
       "rsi_14": 56.72,
       "trend_r2": 0.763,
-      "news_sentiment": 0.018,
+      "news_sentiment": 0.017,
       "news_veto": false,
       "alpha_score": 0.686,
       "eligible": true
@@ -539,23 +539,6 @@
       "eligible": true
     },
     {
-      "ticker": "TYL",
-      "name": "Tyler Technologies",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 382.48,
-      "change_1d_pct": 1.02,
-      "ret_3m": 25.7,
-      "rel_strength_spy": 29.42,
-      "vol_20d": 21.8,
-      "rsi_14": 50.58,
-      "trend_r2": 0.579,
-      "news_sentiment": 0.052,
-      "news_veto": false,
-      "alpha_score": 0.673,
-      "eligible": true
-    },
-    {
       "ticker": "NDAQ",
       "name": "Nasdaq, Inc.",
       "sector": "Financials",
@@ -568,6 +551,23 @@
       "rsi_14": 65.04,
       "trend_r2": 0.682,
       "news_sentiment": 0.092,
+      "news_veto": false,
+      "alpha_score": 0.671,
+      "eligible": true
+    },
+    {
+      "ticker": "TYL",
+      "name": "Tyler Technologies",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 382.48,
+      "change_1d_pct": 1.02,
+      "ret_3m": 25.7,
+      "rel_strength_spy": 29.42,
+      "vol_20d": 21.8,
+      "rsi_14": 50.58,
+      "trend_r2": 0.579,
+      "news_sentiment": 0.037,
       "news_veto": false,
       "alpha_score": 0.671,
       "eligible": true
@@ -601,7 +601,7 @@
       "vol_20d": 26.42,
       "rsi_14": 52.74,
       "trend_r2": 0.642,
-      "news_sentiment": 0.018,
+      "news_sentiment": 0.017,
       "news_veto": false,
       "alpha_score": 0.669,
       "eligible": true
@@ -624,23 +624,6 @@
       "eligible": true
     },
     {
-      "ticker": "CAP.PA",
-      "name": "Capgemini SE",
-      "sector": "Information Technology",
-      "region": "Europe",
-      "price_eur": 128.95,
-      "change_1d_pct": 1.18,
-      "ret_3m": 23.4,
-      "rel_strength_spy": 27.12,
-      "vol_20d": 32.18,
-      "rsi_14": 58.91,
-      "trend_r2": 0.671,
-      "news_sentiment": 0.052,
-      "news_veto": false,
-      "alpha_score": 0.66,
-      "eligible": true
-    },
-    {
       "ticker": "MA",
       "name": "Mastercard",
       "sector": "Financials",
@@ -655,6 +638,23 @@
       "news_sentiment": 0.032,
       "news_veto": false,
       "alpha_score": 0.66,
+      "eligible": true
+    },
+    {
+      "ticker": "CAP.PA",
+      "name": "Capgemini SE",
+      "sector": "Information Technology",
+      "region": "Europe",
+      "price_eur": 128.95,
+      "change_1d_pct": 1.18,
+      "ret_3m": 23.4,
+      "rel_strength_spy": 27.12,
+      "vol_20d": 32.18,
+      "rsi_14": 58.91,
+      "trend_r2": 0.671,
+      "news_sentiment": 0.037,
+      "news_veto": false,
+      "alpha_score": 0.658,
       "eligible": true
     },
     {
@@ -720,7 +720,7 @@
       "vol_20d": 28.24,
       "rsi_14": 61.66,
       "trend_r2": 0.77,
-      "news_sentiment": 0.018,
+      "news_sentiment": 0.017,
       "news_veto": false,
       "alpha_score": 0.647,
       "eligible": true
@@ -805,7 +805,7 @@
       "vol_20d": 22.68,
       "rsi_14": 59.11,
       "trend_r2": 0.683,
-      "news_sentiment": 0.018,
+      "news_sentiment": 0.017,
       "news_veto": false,
       "alpha_score": 0.641,
       "eligible": true
@@ -964,23 +964,6 @@
       "eligible": true
     },
     {
-      "ticker": "AMS.MC",
-      "name": "Amadeus IT Group",
-      "sector": "Information Technology",
-      "region": "Spain",
-      "price_eur": 62.98,
-      "change_1d_pct": 0.86,
-      "ret_3m": 17.76,
-      "rel_strength_spy": 21.48,
-      "vol_20d": 17.62,
-      "rsi_14": 59.32,
-      "trend_r2": 0.503,
-      "news_sentiment": 0.052,
-      "news_veto": false,
-      "alpha_score": 0.615,
-      "eligible": true
-    },
-    {
       "ticker": "WM",
       "name": "Waste Management",
       "sector": "Industrials",
@@ -992,9 +975,26 @@
       "vol_20d": 12.62,
       "rsi_14": 55.88,
       "trend_r2": 0.591,
-      "news_sentiment": 0.018,
+      "news_sentiment": 0.017,
       "news_veto": false,
       "alpha_score": 0.614,
+      "eligible": true
+    },
+    {
+      "ticker": "AMS.MC",
+      "name": "Amadeus IT Group",
+      "sector": "Information Technology",
+      "region": "Spain",
+      "price_eur": 62.98,
+      "change_1d_pct": 0.86,
+      "ret_3m": 17.76,
+      "rel_strength_spy": 21.48,
+      "vol_20d": 17.62,
+      "rsi_14": 59.32,
+      "trend_r2": 0.503,
+      "news_sentiment": 0.037,
+      "news_veto": false,
+      "alpha_score": 0.613,
       "eligible": true
     },
     {
@@ -1026,7 +1026,7 @@
       "vol_20d": 17.29,
       "rsi_14": 52.92,
       "trend_r2": 0.645,
-      "news_sentiment": 0.018,
+      "news_sentiment": 0.017,
       "news_veto": false,
       "alpha_score": 0.612,
       "eligible": true
@@ -1043,7 +1043,7 @@
       "vol_20d": 13.69,
       "rsi_14": 56.26,
       "trend_r2": 0.678,
-      "news_sentiment": 0.018,
+      "news_sentiment": 0.017,
       "news_veto": false,
       "alpha_score": 0.609,
       "eligible": true

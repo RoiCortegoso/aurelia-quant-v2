@@ -26,9 +26,9 @@
     "exposure_cap_pct": 96.0,
     "description": "Régimen ALCISTA (BULL): SPY > SMA50 y SMA200, VIX 14.8. Exposición plena hasta 96% en líderes globales."
   },
-  "last_updated": "2026-12-24T20:10:57Z",
+  "last_updated": "2026-12-24T20:20:59Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (132 aptos) y 220 titulares en tiempo real de 21 fuentes. Régimen: BULL · Mercados: Cripto 24/7, EEUU.",
+  "last_run_summary": "Escaneados 999/1000 activos (132 aptos) y 221 titulares en tiempo real de 21 fuentes. Régimen: BULL · Mercados: Cripto 24/7, EEUU.",
   "positions": [
     {
       "ticker": "SHY",
@@ -73,7 +73,7 @@
       "unrealized_pnl_pct": 0.93,
       "weight_pct": 20.03,
       "opened_at": "2026-12-21T15:48:59Z",
-      "last_alpha_score": 0.852,
+      "last_alpha_score": 0.853,
       "news_alert": null
     },
     {
@@ -159,9 +159,9 @@
       "vol_20d": 20.85,
       "rsi_14": 62.3,
       "trend_r2": 0.842,
-      "news_sentiment": -0.039,
+      "news_sentiment": -0.036,
       "news_veto": false,
-      "alpha_score": 0.852,
+      "alpha_score": 0.853,
       "eligible": true
     },
     {
@@ -176,9 +176,9 @@
       "vol_20d": 25.24,
       "rsi_14": 59.43,
       "trend_r2": 0.747,
-      "news_sentiment": 0.179,
+      "news_sentiment": 0.128,
       "news_veto": false,
-      "alpha_score": 0.805,
+      "alpha_score": 0.799,
       "eligible": true
     },
     {
@@ -227,7 +227,7 @@
       "vol_20d": 17.01,
       "rsi_14": 61.92,
       "trend_r2": 0.767,
-      "news_sentiment": -0.023,
+      "news_sentiment": -0.026,
       "news_veto": false,
       "alpha_score": 0.78,
       "eligible": true
@@ -339,7 +339,7 @@
       "name": "Automatic Data Processing",
       "sector": "Industrials",
       "region": "US",
-      "price_eur": 296.6,
+      "price_eur": 296.55,
       "change_1d_pct": 1.63,
       "ret_3m": 21.18,
       "rel_strength_spy": 24.9,
@@ -516,9 +516,9 @@
       "vol_20d": 23.07,
       "rsi_14": 65.04,
       "trend_r2": 0.682,
-      "news_sentiment": 0.117,
+      "news_sentiment": 0.123,
       "news_veto": false,
-      "alpha_score": 0.674,
+      "alpha_score": 0.675,
       "eligible": true
     },
     {

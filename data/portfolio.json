@@ -26,9 +26,9 @@
     "exposure_cap_pct": 65.0,
     "description": "Régimen CAUTELOSO: SPY > SMA200 pero < SMA50 (VIX 15.7). Exposición máx. 65%."
   },
-  "last_updated": "2026-12-24T07:11:02Z",
+  "last_updated": "2026-12-24T07:21:04Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (123 aptos) y 225 titulares en tiempo real de 21 fuentes. Régimen: CAUTIOUS · Mercados: Cripto 24/7, Europa.",
+  "last_run_summary": "Escaneados 999/1000 activos (123 aptos) y 223 titulares en tiempo real de 21 fuentes. Régimen: CAUTIOUS · Mercados: Cripto 24/7, Europa.",
   "positions": [
     {
       "ticker": "SHY",
@@ -164,9 +164,9 @@
       "vol_20d": 17.04,
       "rsi_14": 59.61,
       "trend_r2": 0.764,
-      "news_sentiment": 0.055,
+      "news_sentiment": 0.054,
       "news_veto": false,
-      "alpha_score": 0.762,
+      "alpha_score": 0.761,
       "eligible": true
     },
     {
@@ -181,9 +181,9 @@
       "vol_20d": 15.28,
       "rsi_14": 61.24,
       "trend_r2": 0.925,
-      "news_sentiment": 0.1,
+      "news_sentiment": 0.023,
       "news_veto": false,
-      "alpha_score": 0.76,
+      "alpha_score": 0.751,
       "eligible": true
     },
     {
@@ -283,7 +283,7 @@
       "vol_20d": 19.01,
       "rsi_14": 62.81,
       "trend_r2": 0.789,
-      "news_sentiment": 0.007,
+      "news_sentiment": 0.006,
       "news_veto": false,
       "alpha_score": 0.732,
       "eligible": true
@@ -300,7 +300,7 @@
       "vol_20d": 27.88,
       "rsi_14": 56.4,
       "trend_r2": 0.705,
-      "news_sentiment": 0.007,
+      "news_sentiment": 0.006,
       "news_veto": false,
       "alpha_score": 0.731,
       "eligible": true
@@ -351,7 +351,7 @@
       "vol_20d": 11.31,
       "rsi_14": 60.25,
       "trend_r2": 0.916,
-      "news_sentiment": -0.054,
+      "news_sentiment": -0.046,
       "news_veto": false,
       "alpha_score": 0.726,
       "eligible": true
@@ -368,7 +368,7 @@
       "vol_20d": 14.64,
       "rsi_14": 62.7,
       "trend_r2": 0.812,
-      "news_sentiment": 0.007,
+      "news_sentiment": 0.006,
       "news_veto": false,
       "alpha_score": 0.721,
       "eligible": true
@@ -385,9 +385,9 @@
       "vol_20d": 23.05,
       "rsi_14": 63.15,
       "trend_r2": 0.667,
-      "news_sentiment": -0.009,
+      "news_sentiment": -0.014,
       "news_veto": false,
-      "alpha_score": 0.713,
+      "alpha_score": 0.712,
       "eligible": true
     },
     {
@@ -402,7 +402,7 @@
       "vol_20d": 18.45,
       "rsi_14": 60.35,
       "trend_r2": 0.728,
-      "news_sentiment": 0.007,
+      "news_sentiment": 0.006,
       "news_veto": false,
       "alpha_score": 0.709,
       "eligible": true
@@ -504,7 +504,7 @@
       "vol_20d": 18.01,
       "rsi_14": 56.57,
       "trend_r2": 0.574,
-      "news_sentiment": 0.007,
+      "news_sentiment": 0.006,
       "news_veto": false,
       "alpha_score": 0.679,
       "eligible": true
@@ -521,7 +521,7 @@
       "vol_20d": 17.44,
       "rsi_14": 59.72,
       "trend_r2": 0.667,
-      "news_sentiment": 0.007,
+      "news_sentiment": 0.006,
       "news_veto": false,
       "alpha_score": 0.678,
       "eligible": true
@@ -555,7 +555,7 @@
       "vol_20d": 17.28,
       "rsi_14": 59.72,
       "trend_r2": 0.784,
-      "news_sentiment": 0.007,
+      "news_sentiment": 0.006,
       "news_veto": false,
       "alpha_score": 0.666,
       "eligible": true
@@ -606,7 +606,7 @@
       "vol_20d": 29.0,
       "rsi_14": 51.83,
       "trend_r2": 0.827,
-      "news_sentiment": -0.027,
+      "news_sentiment": -0.023,
       "news_veto": false,
       "alpha_score": 0.657,
       "eligible": true
@@ -640,7 +640,7 @@
       "vol_20d": 15.11,
       "rsi_14": 54.16,
       "trend_r2": 0.771,
-      "news_sentiment": -0.054,
+      "news_sentiment": -0.046,
       "news_veto": false,
       "alpha_score": 0.651,
       "eligible": true
@@ -657,7 +657,7 @@
       "vol_20d": 13.98,
       "rsi_14": 50.17,
       "trend_r2": 0.809,
-      "news_sentiment": -0.054,
+      "news_sentiment": -0.046,
       "news_veto": false,
       "alpha_score": 0.651,
       "eligible": true
@@ -680,23 +680,6 @@
       "eligible": true
     },
     {
-      "ticker": "OGE",
-      "name": "OGE Energy",
-      "sector": "Utilities",
-      "region": "US",
-      "price_eur": 46.96,
-      "change_1d_pct": 0.44,
-      "ret_3m": 14.48,
-      "rel_strength_spy": 18.44,
-      "vol_20d": 14.31,
-      "rsi_14": 49.19,
-      "trend_r2": 0.715,
-      "news_sentiment": 0.045,
-      "news_veto": false,
-      "alpha_score": 0.65,
-      "eligible": true
-    },
-    {
       "ticker": "HEN3.DE",
       "name": "Henkel AG",
       "sector": "Consumer Staples",
@@ -708,7 +691,7 @@
       "vol_20d": 10.69,
       "rsi_14": 45.68,
       "trend_r2": 0.766,
-      "news_sentiment": -0.054,
+      "news_sentiment": -0.046,
       "news_veto": false,
       "alpha_score": 0.649,
       "eligible": true
@@ -725,7 +708,24 @@
       "vol_20d": 19.61,
       "rsi_14": 52.95,
       "trend_r2": 0.713,
-      "news_sentiment": 0.007,
+      "news_sentiment": 0.006,
+      "news_veto": false,
+      "alpha_score": 0.646,
+      "eligible": true
+    },
+    {
+      "ticker": "OGE",
+      "name": "OGE Energy",
+      "sector": "Utilities",
+      "region": "US",
+      "price_eur": 46.96,
+      "change_1d_pct": 0.44,
+      "ret_3m": 14.48,
+      "rel_strength_spy": 18.44,
+      "vol_20d": 14.31,
+      "rsi_14": 49.19,
+      "trend_r2": 0.715,
+      "news_sentiment": 0.011,
       "news_veto": false,
       "alpha_score": 0.646,
       "eligible": true
@@ -793,7 +793,7 @@
       "vol_20d": 19.14,
       "rsi_14": 49.72,
       "trend_r2": 0.746,
-      "news_sentiment": -0.054,
+      "news_sentiment": -0.046,
       "news_veto": false,
       "alpha_score": 0.635,
       "eligible": true
@@ -827,7 +827,7 @@
       "vol_20d": 21.29,
       "rsi_14": 54.31,
       "trend_r2": 0.415,
-      "news_sentiment": 0.007,
+      "news_sentiment": 0.006,
       "news_veto": false,
       "alpha_score": 0.632,
       "eligible": true
@@ -901,23 +901,6 @@
       "eligible": true
     },
     {
-      "ticker": "WEC",
-      "name": "WEC Energy Group",
-      "sector": "Utilities",
-      "region": "US",
-      "price_eur": 109.08,
-      "change_1d_pct": 0.67,
-      "ret_3m": 16.54,
-      "rel_strength_spy": 20.5,
-      "vol_20d": 12.95,
-      "rsi_14": 54.07,
-      "trend_r2": 0.634,
-      "news_sentiment": 0.045,
-      "news_veto": false,
-      "alpha_score": 0.627,
-      "eligible": true
-    },
-    {
       "ticker": "MRK.DE",
       "name": "Merck KGaA",
       "sector": "Health Care",
@@ -932,6 +915,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.625,
+      "eligible": true
+    },
+    {
+      "ticker": "WEC",
+      "name": "WEC Energy Group",
+      "sector": "Utilities",
+      "region": "US",
+      "price_eur": 109.08,
+      "change_1d_pct": 0.67,
+      "ret_3m": 16.54,
+      "rel_strength_spy": 20.5,
+      "vol_20d": 12.95,
+      "rsi_14": 54.07,
+      "trend_r2": 0.634,
+      "news_sentiment": 0.011,
+      "news_veto": false,
+      "alpha_score": 0.623,
       "eligible": true
     },
     {
@@ -980,7 +980,7 @@
       "vol_20d": 18.08,
       "rsi_14": 52.79,
       "trend_r2": 0.564,
-      "news_sentiment": 0.007,
+      "news_sentiment": 0.006,
       "news_veto": false,
       "alpha_score": 0.619,
       "eligible": true
@@ -1014,7 +1014,7 @@
       "vol_20d": 29.59,
       "rsi_14": 58.23,
       "trend_r2": 0.572,
-      "news_sentiment": 0.007,
+      "news_sentiment": 0.006,
       "news_veto": false,
       "alpha_score": 0.615,
       "eligible": true
@@ -1116,7 +1116,7 @@
       "vol_20d": 23.89,
       "rsi_14": 52.64,
       "trend_r2": 0.793,
-      "news_sentiment": -0.027,
+      "news_sentiment": -0.023,
       "news_veto": false,
       "alpha_score": 0.603,
       "eligible": true

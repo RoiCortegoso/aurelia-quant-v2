@@ -26,9 +26,9 @@
     "exposure_cap_pct": 65.0,
     "description": "Régimen CAUTELOSO: SPY > SMA200 pero < SMA50 (VIX 15.7). Exposición máx. 65%."
   },
-  "last_updated": "2026-12-24T06:41:02Z",
+  "last_updated": "2026-12-24T06:51:00Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (123 aptos) y 224 titulares en tiempo real de 21 fuentes. Régimen: CAUTIOUS · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (123 aptos) y 223 titulares en tiempo real de 21 fuentes. Régimen: CAUTIOUS · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -164,7 +164,7 @@
       "vol_20d": 17.04,
       "rsi_14": 59.61,
       "trend_r2": 0.764,
-      "news_sentiment": 0.059,
+      "news_sentiment": 0.057,
       "news_veto": false,
       "alpha_score": 0.762,
       "eligible": true
@@ -198,7 +198,7 @@
       "vol_20d": 25.91,
       "rsi_14": 63.16,
       "trend_r2": 0.831,
-      "news_sentiment": -0.011,
+      "news_sentiment": -0.006,
       "news_veto": false,
       "alpha_score": 0.75,
       "eligible": true
@@ -215,7 +215,7 @@
       "vol_20d": 20.27,
       "rsi_14": 58.88,
       "trend_r2": 0.666,
-      "news_sentiment": 0.049,
+      "news_sentiment": 0.047,
       "news_veto": false,
       "alpha_score": 0.748,
       "eligible": true
@@ -283,7 +283,7 @@
       "vol_20d": 19.01,
       "rsi_14": 62.81,
       "trend_r2": 0.789,
-      "news_sentiment": 0.011,
+      "news_sentiment": 0.007,
       "news_veto": false,
       "alpha_score": 0.732,
       "eligible": true
@@ -300,7 +300,7 @@
       "vol_20d": 27.88,
       "rsi_14": 56.4,
       "trend_r2": 0.705,
-      "news_sentiment": 0.011,
+      "news_sentiment": 0.007,
       "news_veto": false,
       "alpha_score": 0.731,
       "eligible": true
@@ -368,7 +368,7 @@
       "vol_20d": 14.64,
       "rsi_14": 62.7,
       "trend_r2": 0.812,
-      "news_sentiment": 0.011,
+      "news_sentiment": 0.007,
       "news_veto": false,
       "alpha_score": 0.721,
       "eligible": true
@@ -385,9 +385,9 @@
       "vol_20d": 23.05,
       "rsi_14": 63.15,
       "trend_r2": 0.667,
-      "news_sentiment": 0.002,
+      "news_sentiment": -0.011,
       "news_veto": false,
-      "alpha_score": 0.714,
+      "alpha_score": 0.713,
       "eligible": true
     },
     {
@@ -402,9 +402,26 @@
       "vol_20d": 18.45,
       "rsi_14": 60.35,
       "trend_r2": 0.728,
-      "news_sentiment": 0.011,
+      "news_sentiment": 0.007,
       "news_veto": false,
       "alpha_score": 0.709,
+      "eligible": true
+    },
+    {
+      "ticker": "BILL",
+      "name": "Bill Holdings",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 57.71,
+      "change_1d_pct": 0.03,
+      "ret_3m": 37.16,
+      "rel_strength_spy": 41.12,
+      "vol_20d": 5.24,
+      "rsi_14": 62.71,
+      "trend_r2": 0.622,
+      "news_sentiment": -0.013,
+      "news_veto": false,
+      "alpha_score": 0.695,
       "eligible": true
     },
     {
@@ -420,23 +437,6 @@
       "rsi_14": 54.92,
       "trend_r2": 0.68,
       "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.694,
-      "eligible": true
-    },
-    {
-      "ticker": "BILL",
-      "name": "Bill Holdings",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 57.71,
-      "change_1d_pct": 0.03,
-      "ret_3m": 37.16,
-      "rel_strength_spy": 41.12,
-      "vol_20d": 5.24,
-      "rsi_14": 62.71,
-      "trend_r2": 0.622,
-      "news_sentiment": -0.021,
       "news_veto": false,
       "alpha_score": 0.694,
       "eligible": true
@@ -504,7 +504,7 @@
       "vol_20d": 18.01,
       "rsi_14": 56.57,
       "trend_r2": 0.574,
-      "news_sentiment": 0.011,
+      "news_sentiment": 0.007,
       "news_veto": false,
       "alpha_score": 0.679,
       "eligible": true
@@ -521,7 +521,7 @@
       "vol_20d": 17.44,
       "rsi_14": 59.72,
       "trend_r2": 0.667,
-      "news_sentiment": 0.011,
+      "news_sentiment": 0.007,
       "news_veto": false,
       "alpha_score": 0.678,
       "eligible": true
@@ -555,7 +555,7 @@
       "vol_20d": 17.28,
       "rsi_14": 59.72,
       "trend_r2": 0.784,
-      "news_sentiment": 0.011,
+      "news_sentiment": 0.007,
       "news_veto": false,
       "alpha_score": 0.666,
       "eligible": true
@@ -708,7 +708,7 @@
       "vol_20d": 19.61,
       "rsi_14": 52.95,
       "trend_r2": 0.713,
-      "news_sentiment": 0.011,
+      "news_sentiment": 0.007,
       "news_veto": false,
       "alpha_score": 0.646,
       "eligible": true
@@ -748,6 +748,23 @@
       "eligible": true
     },
     {
+      "ticker": "CAP.PA",
+      "name": "Capgemini SE",
+      "sector": "Information Technology",
+      "region": "Europe",
+      "price_eur": 127.45,
+      "change_1d_pct": -0.16,
+      "ret_3m": 22.84,
+      "rel_strength_spy": 26.8,
+      "vol_20d": 32.05,
+      "rsi_14": 56.52,
+      "trend_r2": 0.661,
+      "news_sentiment": -0.013,
+      "news_veto": false,
+      "alpha_score": 0.64,
+      "eligible": true
+    },
+    {
       "ticker": "BR",
       "name": "Broadridge Financial Solutions",
       "sector": "Industrials",
@@ -762,23 +779,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.64,
-      "eligible": true
-    },
-    {
-      "ticker": "CAP.PA",
-      "name": "Capgemini SE",
-      "sector": "Information Technology",
-      "region": "Europe",
-      "price_eur": 127.45,
-      "change_1d_pct": -0.16,
-      "ret_3m": 22.84,
-      "rel_strength_spy": 26.8,
-      "vol_20d": 32.05,
-      "rsi_14": 56.52,
-      "trend_r2": 0.661,
-      "news_sentiment": -0.021,
-      "news_veto": false,
-      "alpha_score": 0.639,
       "eligible": true
     },
     {
@@ -827,7 +827,7 @@
       "vol_20d": 21.29,
       "rsi_14": 54.31,
       "trend_r2": 0.415,
-      "news_sentiment": 0.011,
+      "news_sentiment": 0.007,
       "news_veto": false,
       "alpha_score": 0.632,
       "eligible": true
@@ -980,7 +980,7 @@
       "vol_20d": 18.08,
       "rsi_14": 52.79,
       "trend_r2": 0.564,
-      "news_sentiment": 0.011,
+      "news_sentiment": 0.007,
       "news_veto": false,
       "alpha_score": 0.619,
       "eligible": true
@@ -1014,7 +1014,7 @@
       "vol_20d": 29.59,
       "rsi_14": 58.23,
       "trend_r2": 0.572,
-      "news_sentiment": 0.011,
+      "news_sentiment": 0.007,
       "news_veto": false,
       "alpha_score": 0.615,
       "eligible": true
@@ -1037,6 +1037,23 @@
       "eligible": true
     },
     {
+      "ticker": "TYL",
+      "name": "Tyler Technologies",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 379.03,
+      "change_1d_pct": -0.81,
+      "ret_3m": 23.94,
+      "rel_strength_spy": 27.9,
+      "vol_20d": 22.61,
+      "rsi_14": 47.42,
+      "trend_r2": 0.585,
+      "news_sentiment": -0.013,
+      "news_veto": false,
+      "alpha_score": 0.61,
+      "eligible": true
+    },
+    {
       "ticker": "ACM",
       "name": "AECOM",
       "sector": "Industrials",
@@ -1051,23 +1068,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.61,
-      "eligible": true
-    },
-    {
-      "ticker": "TYL",
-      "name": "Tyler Technologies",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 379.03,
-      "change_1d_pct": -0.81,
-      "ret_3m": 23.94,
-      "rel_strength_spy": 27.9,
-      "vol_20d": 22.61,
-      "rsi_14": 47.42,
-      "trend_r2": 0.585,
-      "news_sentiment": -0.021,
-      "news_veto": false,
-      "alpha_score": 0.609,
       "eligible": true
     },
     {

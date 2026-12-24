@@ -22,13 +22,13 @@
     "spy_above_sma50": false,
     "spy_above_sma200": true,
     "spy_ret_3m": -3.96,
-    "vix": 15.58,
+    "vix": 15.57,
     "exposure_cap_pct": 65.0,
     "description": "Régimen CAUTELOSO: SPY > SMA200 pero < SMA50 (VIX 15.6). Exposición máx. 65%."
   },
-  "last_updated": "2026-12-24T11:41:11Z",
+  "last_updated": "2026-12-24T11:50:59Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (126 aptos) y 116 titulares en tiempo real de 10 fuentes. Régimen: CAUTIOUS · Mercados: Cripto 24/7, Europa.",
+  "last_run_summary": "Escaneados 999/1000 activos (126 aptos) y 223 titulares en tiempo real de 21 fuentes. Régimen: CAUTIOUS · Mercados: Cripto 24/7, Europa.",
   "positions": [
     {
       "ticker": "SHY",
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 1.53,
       "weight_pct": 20.2,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.315,
+      "last_alpha_score": 0.317,
       "news_alert": null
     },
     {
@@ -73,7 +73,7 @@
       "unrealized_pnl_pct": -0.35,
       "weight_pct": 19.83,
       "opened_at": "2026-12-21T15:48:59Z",
-      "last_alpha_score": 0.855,
+      "last_alpha_score": 0.85,
       "news_alert": null
     },
     {
@@ -96,7 +96,7 @@
       "unrealized_pnl_pct": -0.31,
       "weight_pct": 19.83,
       "opened_at": "2026-12-23T18:30:55Z",
-      "last_alpha_score": 0.751,
+      "last_alpha_score": 0.75,
       "news_alert": null
     }
   ],
@@ -113,9 +113,9 @@
       "vol_20d": 20.47,
       "rsi_14": 58.51,
       "trend_r2": 0.838,
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.044,
       "news_veto": false,
-      "alpha_score": 0.855,
+      "alpha_score": 0.85,
       "eligible": true
     },
     {
@@ -123,16 +123,16 @@
       "name": "Iberdrola",
       "sector": "Utilities",
       "region": "Spain",
-      "price_eur": 23.9,
-      "change_1d_pct": 0.08,
-      "ret_3m": 17.5,
-      "rel_strength_spy": 21.46,
+      "price_eur": 23.89,
+      "change_1d_pct": 0.04,
+      "ret_3m": 17.45,
+      "rel_strength_spy": 21.41,
       "vol_20d": 14.52,
-      "rsi_14": 63.93,
+      "rsi_14": 63.78,
       "trend_r2": 0.93,
-      "news_sentiment": 0.252,
+      "news_sentiment": 0.021,
       "news_veto": false,
-      "alpha_score": 0.806,
+      "alpha_score": 0.778,
       "eligible": true
     },
     {
@@ -164,9 +164,9 @@
       "vol_20d": 20.21,
       "rsi_14": 54.84,
       "trend_r2": 0.68,
-      "news_sentiment": 0.0,
+      "news_sentiment": 0.041,
       "news_veto": false,
-      "alpha_score": 0.767,
+      "alpha_score": 0.772,
       "eligible": true
     },
     {
@@ -181,7 +181,7 @@
       "vol_20d": 17.04,
       "rsi_14": 59.61,
       "trend_r2": 0.764,
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.003,
       "news_veto": false,
       "alpha_score": 0.755,
       "eligible": true
@@ -198,9 +198,9 @@
       "vol_20d": 25.91,
       "rsi_14": 63.16,
       "trend_r2": 0.831,
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.01,
       "news_veto": false,
-      "alpha_score": 0.751,
+      "alpha_score": 0.75,
       "eligible": true
     },
     {
@@ -215,26 +215,9 @@
       "vol_20d": 20.27,
       "rsi_14": 58.88,
       "trend_r2": 0.666,
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.003,
       "news_veto": false,
       "alpha_score": 0.742,
-      "eligible": true
-    },
-    {
-      "ticker": "OR.PA",
-      "name": "L'Oréal S.A.",
-      "sector": "Consumer Staples",
-      "region": "Europe",
-      "price_eur": 454.0,
-      "change_1d_pct": 0.06,
-      "ret_3m": 17.92,
-      "rel_strength_spy": 21.88,
-      "vol_20d": 14.03,
-      "rsi_14": 54.16,
-      "trend_r2": 0.815,
-      "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.74,
       "eligible": true
     },
     {
@@ -272,6 +255,23 @@
       "eligible": true
     },
     {
+      "ticker": "OR.PA",
+      "name": "L'Oréal S.A.",
+      "sector": "Consumer Staples",
+      "region": "Europe",
+      "price_eur": 454.05,
+      "change_1d_pct": 0.09,
+      "ret_3m": 17.96,
+      "rel_strength_spy": 21.92,
+      "vol_20d": 14.03,
+      "rsi_14": 54.31,
+      "trend_r2": 0.815,
+      "news_sentiment": -0.016,
+      "news_veto": false,
+      "alpha_score": 0.739,
+      "eligible": true
+    },
+    {
       "ticker": "FCN",
       "name": "FTI Consulting",
       "sector": "Industrials",
@@ -286,23 +286,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.734,
-      "eligible": true
-    },
-    {
-      "ticker": "PG",
-      "name": "Procter & Gamble",
-      "sector": "Consumer Staples",
-      "region": "US",
-      "price_eur": 163.77,
-      "change_1d_pct": 0.68,
-      "ret_3m": 21.01,
-      "rel_strength_spy": 24.97,
-      "vol_20d": 11.31,
-      "rsi_14": 60.25,
-      "trend_r2": 0.916,
-      "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.732,
       "eligible": true
     },
     {
@@ -323,6 +306,23 @@
       "eligible": true
     },
     {
+      "ticker": "PG",
+      "name": "Procter & Gamble",
+      "sector": "Consumer Staples",
+      "region": "US",
+      "price_eur": 163.77,
+      "change_1d_pct": 0.68,
+      "ret_3m": 21.01,
+      "rel_strength_spy": 24.97,
+      "vol_20d": 11.31,
+      "rsi_14": 60.25,
+      "trend_r2": 0.916,
+      "news_sentiment": -0.016,
+      "news_veto": false,
+      "alpha_score": 0.73,
+      "eligible": true
+    },
+    {
       "ticker": "V",
       "name": "Visa Inc.",
       "sector": "Financials",
@@ -334,9 +334,9 @@
       "vol_20d": 19.01,
       "rsi_14": 62.81,
       "trend_r2": 0.789,
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.006,
       "news_veto": false,
-      "alpha_score": 0.731,
+      "alpha_score": 0.73,
       "eligible": true
     },
     {
@@ -351,9 +351,9 @@
       "vol_20d": 27.88,
       "rsi_14": 56.4,
       "trend_r2": 0.705,
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.006,
       "news_veto": false,
-      "alpha_score": 0.73,
+      "alpha_score": 0.729,
       "eligible": true
     },
     {
@@ -385,9 +385,9 @@
       "vol_20d": 14.64,
       "rsi_14": 62.7,
       "trend_r2": 0.812,
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.006,
       "news_veto": false,
-      "alpha_score": 0.72,
+      "alpha_score": 0.719,
       "eligible": true
     },
     {
@@ -402,9 +402,9 @@
       "vol_20d": 23.05,
       "rsi_14": 63.15,
       "trend_r2": 0.667,
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.025,
       "news_veto": false,
-      "alpha_score": 0.714,
+      "alpha_score": 0.711,
       "eligible": true
     },
     {
@@ -419,9 +419,9 @@
       "vol_20d": 18.45,
       "rsi_14": 60.35,
       "trend_r2": 0.728,
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.006,
       "news_veto": false,
-      "alpha_score": 0.708,
+      "alpha_score": 0.707,
       "eligible": true
     },
     {
@@ -436,9 +436,9 @@
       "vol_20d": 5.24,
       "rsi_14": 62.71,
       "trend_r2": 0.622,
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.019,
       "news_veto": false,
-      "alpha_score": 0.697,
+      "alpha_score": 0.695,
       "eligible": true
     },
     {
@@ -487,9 +487,9 @@
       "vol_20d": 17.55,
       "rsi_14": 62.97,
       "trend_r2": 0.79,
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.006,
       "news_veto": false,
-      "alpha_score": 0.683,
+      "alpha_score": 0.682,
       "eligible": true
     },
     {
@@ -514,16 +514,16 @@
       "name": "Capgemini SE",
       "sector": "Information Technology",
       "region": "Europe",
-      "price_eur": 129.15,
-      "change_1d_pct": 0.16,
-      "ret_3m": 25.45,
-      "rel_strength_spy": 29.41,
+      "price_eur": 129.1,
+      "change_1d_pct": 0.12,
+      "ret_3m": 25.4,
+      "rel_strength_spy": 29.36,
       "vol_20d": 32.16,
-      "rsi_14": 59.23,
+      "rsi_14": 59.15,
       "trend_r2": 0.679,
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.019,
       "news_veto": false,
-      "alpha_score": 0.68,
+      "alpha_score": 0.678,
       "eligible": true
     },
     {
@@ -538,9 +538,9 @@
       "vol_20d": 18.01,
       "rsi_14": 56.57,
       "trend_r2": 0.574,
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.006,
       "news_veto": false,
-      "alpha_score": 0.678,
+      "alpha_score": 0.677,
       "eligible": true
     },
     {
@@ -555,26 +555,9 @@
       "vol_20d": 17.44,
       "rsi_14": 59.72,
       "trend_r2": 0.667,
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.006,
       "news_veto": false,
-      "alpha_score": 0.677,
-      "eligible": true
-    },
-    {
-      "ticker": "HEN3.DE",
-      "name": "Henkel AG",
-      "sector": "Consumer Staples",
-      "region": "Europe",
-      "price_eur": 86.56,
-      "change_1d_pct": 0.67,
-      "ret_3m": 17.39,
-      "rel_strength_spy": 21.35,
-      "vol_20d": 10.2,
-      "rsi_14": 50.11,
-      "trend_r2": 0.771,
-      "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.675,
+      "alpha_score": 0.676,
       "eligible": true
     },
     {
@@ -595,20 +578,37 @@
       "eligible": true
     },
     {
+      "ticker": "HEN3.DE",
+      "name": "Henkel AG",
+      "sector": "Consumer Staples",
+      "region": "Europe",
+      "price_eur": 86.56,
+      "change_1d_pct": 0.67,
+      "ret_3m": 17.39,
+      "rel_strength_spy": 21.35,
+      "vol_20d": 10.2,
+      "rsi_14": 50.11,
+      "trend_r2": 0.771,
+      "news_sentiment": -0.016,
+      "news_veto": false,
+      "alpha_score": 0.673,
+      "eligible": true
+    },
+    {
       "ticker": "AMS.MC",
       "name": "Amadeus IT Group",
       "sector": "Information Technology",
       "region": "Spain",
-      "price_eur": 62.5,
-      "change_1d_pct": -0.76,
-      "ret_3m": 19.73,
-      "rel_strength_spy": 23.69,
-      "vol_20d": 17.16,
-      "rsi_14": 55.66,
-      "trend_r2": 0.519,
-      "news_sentiment": 0.0,
+      "price_eur": 62.44,
+      "change_1d_pct": -0.86,
+      "ret_3m": 19.62,
+      "rel_strength_spy": 23.58,
+      "vol_20d": 17.23,
+      "rsi_14": 55.24,
+      "trend_r2": 0.518,
+      "news_sentiment": -0.019,
       "news_veto": false,
-      "alpha_score": 0.669,
+      "alpha_score": 0.665,
       "eligible": true
     },
     {
@@ -657,9 +657,9 @@
       "vol_20d": 29.0,
       "rsi_14": 51.83,
       "trend_r2": 0.827,
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.008,
       "news_veto": false,
-      "alpha_score": 0.66,
+      "alpha_score": 0.659,
       "eligible": true
     },
     {
@@ -667,16 +667,16 @@
       "name": "Heineken N.V.",
       "sector": "Consumer Staples",
       "region": "Europe",
-      "price_eur": 82.74,
-      "change_1d_pct": 0.29,
-      "ret_3m": 17.56,
-      "rel_strength_spy": 21.52,
-      "vol_20d": 14.22,
-      "rsi_14": 44.2,
+      "price_eur": 82.78,
+      "change_1d_pct": 0.34,
+      "ret_3m": 17.62,
+      "rel_strength_spy": 21.58,
+      "vol_20d": 14.24,
+      "rsi_14": 44.46,
       "trend_r2": 0.773,
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.016,
       "news_veto": false,
-      "alpha_score": 0.655,
+      "alpha_score": 0.654,
       "eligible": true
     },
     {
@@ -697,23 +697,6 @@
       "eligible": true
     },
     {
-      "ticker": "OGE",
-      "name": "OGE Energy",
-      "sector": "Utilities",
-      "region": "US",
-      "price_eur": 46.95,
-      "change_1d_pct": 0.44,
-      "ret_3m": 14.48,
-      "rel_strength_spy": 18.44,
-      "vol_20d": 14.31,
-      "rsi_14": 49.19,
-      "trend_r2": 0.715,
-      "news_sentiment": 0.054,
-      "news_veto": false,
-      "alpha_score": 0.652,
-      "eligible": true
-    },
-    {
       "ticker": "YUM",
       "name": "Yum! Brands",
       "sector": "Consumer Discretionary",
@@ -728,6 +711,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.65,
+      "eligible": true
+    },
+    {
+      "ticker": "OGE",
+      "name": "OGE Energy",
+      "sector": "Utilities",
+      "region": "US",
+      "price_eur": 46.95,
+      "change_1d_pct": 0.44,
+      "ret_3m": 14.48,
+      "rel_strength_spy": 18.44,
+      "vol_20d": 14.31,
+      "rsi_14": 49.19,
+      "trend_r2": 0.715,
+      "news_sentiment": 0.009,
+      "news_veto": false,
+      "alpha_score": 0.646,
       "eligible": true
     },
     {
@@ -759,9 +759,9 @@
       "vol_20d": 19.61,
       "rsi_14": 52.95,
       "trend_r2": 0.713,
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.006,
       "news_veto": false,
-      "alpha_score": 0.645,
+      "alpha_score": 0.644,
       "eligible": true
     },
     {
@@ -782,23 +782,6 @@
       "eligible": true
     },
     {
-      "ticker": "COST",
-      "name": "Costco",
-      "sector": "Consumer Staples",
-      "region": "US",
-      "price_eur": 978.65,
-      "change_1d_pct": -0.11,
-      "ret_3m": 20.2,
-      "rel_strength_spy": 24.16,
-      "vol_20d": 19.14,
-      "rsi_14": 49.72,
-      "trend_r2": 0.746,
-      "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.641,
-      "eligible": true
-    },
-    {
       "ticker": "BR",
       "name": "Broadridge Financial Solutions",
       "sector": "Industrials",
@@ -813,6 +796,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.64,
+      "eligible": true
+    },
+    {
+      "ticker": "COST",
+      "name": "Costco",
+      "sector": "Consumer Staples",
+      "region": "US",
+      "price_eur": 978.65,
+      "change_1d_pct": -0.11,
+      "ret_3m": 20.2,
+      "rel_strength_spy": 24.16,
+      "vol_20d": 19.14,
+      "rsi_14": 49.72,
+      "trend_r2": 0.746,
+      "news_sentiment": -0.016,
+      "news_veto": false,
+      "alpha_score": 0.639,
       "eligible": true
     },
     {
@@ -850,23 +850,6 @@
       "eligible": true
     },
     {
-      "ticker": "AJG",
-      "name": "Arthur J. Gallagher & Co.",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 264.34,
-      "change_1d_pct": 0.7,
-      "ret_3m": 24.76,
-      "rel_strength_spy": 28.72,
-      "vol_20d": 21.29,
-      "rsi_14": 54.31,
-      "trend_r2": 0.415,
-      "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.631,
-      "eligible": true
-    },
-    {
       "ticker": "PHIA.AS",
       "name": "Koninklijke Philips",
       "sector": "Health Care",
@@ -879,6 +862,23 @@
       "rsi_14": 57.65,
       "trend_r2": 0.691,
       "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.63,
+      "eligible": true
+    },
+    {
+      "ticker": "AJG",
+      "name": "Arthur J. Gallagher & Co.",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 264.34,
+      "change_1d_pct": 0.7,
+      "ret_3m": 24.76,
+      "rel_strength_spy": 28.72,
+      "vol_20d": 21.29,
+      "rsi_14": 54.31,
+      "trend_r2": 0.415,
+      "news_sentiment": -0.006,
       "news_veto": false,
       "alpha_score": 0.63,
       "eligible": true
@@ -918,23 +918,6 @@
       "eligible": true
     },
     {
-      "ticker": "WEC",
-      "name": "WEC Energy Group",
-      "sector": "Utilities",
-      "region": "US",
-      "price_eur": 109.06,
-      "change_1d_pct": 0.67,
-      "ret_3m": 16.54,
-      "rel_strength_spy": 20.5,
-      "vol_20d": 12.95,
-      "rsi_14": 54.07,
-      "trend_r2": 0.634,
-      "news_sentiment": 0.054,
-      "news_veto": false,
-      "alpha_score": 0.629,
-      "eligible": true
-    },
-    {
       "ticker": "OLLI",
       "name": "Ollie's Bargain Outlet",
       "sector": "Consumer Discretionary",
@@ -949,6 +932,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.628,
+      "eligible": true
+    },
+    {
+      "ticker": "WEC",
+      "name": "WEC Energy Group",
+      "sector": "Utilities",
+      "region": "US",
+      "price_eur": 109.06,
+      "change_1d_pct": 0.67,
+      "ret_3m": 16.54,
+      "rel_strength_spy": 20.5,
+      "vol_20d": 12.95,
+      "rsi_14": 54.07,
+      "trend_r2": 0.634,
+      "news_sentiment": 0.009,
+      "news_veto": false,
+      "alpha_score": 0.623,
       "eligible": true
     },
     {
@@ -1014,43 +1014,9 @@
       "vol_20d": 18.08,
       "rsi_14": 52.79,
       "trend_r2": 0.564,
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.006,
       "news_veto": false,
-      "alpha_score": 0.618,
-      "eligible": true
-    },
-    {
-      "ticker": "CPAY",
-      "name": "Corpay",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 435.65,
-      "change_1d_pct": 0.38,
-      "ret_3m": 16.38,
-      "rel_strength_spy": 20.34,
-      "vol_20d": 29.59,
-      "rsi_14": 58.23,
-      "trend_r2": 0.572,
-      "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.614,
-      "eligible": true
-    },
-    {
-      "ticker": "UNA.AS",
-      "name": "Unilever PLC",
-      "sector": "Consumer Staples",
-      "region": "Europe",
-      "price_eur": 61.26,
-      "change_1d_pct": 0.0,
-      "ret_3m": 13.03,
-      "rel_strength_spy": 16.99,
-      "vol_20d": 13.73,
-      "rsi_14": 57.78,
-      "trend_r2": 0.776,
-      "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.613,
+      "alpha_score": 0.617,
       "eligible": true
     },
     {
@@ -1071,6 +1037,40 @@
       "eligible": true
     },
     {
+      "ticker": "CPAY",
+      "name": "Corpay",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 435.65,
+      "change_1d_pct": 0.38,
+      "ret_3m": 16.38,
+      "rel_strength_spy": 20.34,
+      "vol_20d": 29.59,
+      "rsi_14": 58.23,
+      "trend_r2": 0.572,
+      "news_sentiment": -0.006,
+      "news_veto": false,
+      "alpha_score": 0.613,
+      "eligible": true
+    },
+    {
+      "ticker": "UNA.AS",
+      "name": "Unilever PLC",
+      "sector": "Consumer Staples",
+      "region": "Europe",
+      "price_eur": 61.27,
+      "change_1d_pct": 0.02,
+      "ret_3m": 13.05,
+      "rel_strength_spy": 17.01,
+      "vol_20d": 13.73,
+      "rsi_14": 57.84,
+      "trend_r2": 0.776,
+      "news_sentiment": -0.016,
+      "news_veto": false,
+      "alpha_score": 0.612,
+      "eligible": true
+    },
+    {
       "ticker": "EXR",
       "name": "Extra Space Storage",
       "sector": "Real Estate",
@@ -1083,23 +1083,6 @@
       "rsi_14": 57.43,
       "trend_r2": 0.598,
       "news_sentiment": -0.084,
-      "news_veto": false,
-      "alpha_score": 0.612,
-      "eligible": true
-    },
-    {
-      "ticker": "TYL",
-      "name": "Tyler Technologies",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 378.82,
-      "change_1d_pct": -0.81,
-      "ret_3m": 23.94,
-      "rel_strength_spy": 27.9,
-      "vol_20d": 22.61,
-      "rsi_14": 47.42,
-      "trend_r2": 0.585,
-      "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.612,
       "eligible": true
@@ -1119,6 +1102,23 @@
       "news_sentiment": -0.084,
       "news_veto": false,
       "alpha_score": 0.612,
+      "eligible": true
+    },
+    {
+      "ticker": "TYL",
+      "name": "Tyler Technologies",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 378.82,
+      "change_1d_pct": -0.81,
+      "ret_3m": 23.94,
+      "rel_strength_spy": 27.9,
+      "vol_20d": 22.61,
+      "rsi_14": 47.42,
+      "trend_r2": 0.585,
+      "news_sentiment": -0.019,
+      "news_veto": false,
+      "alpha_score": 0.61,
       "eligible": true
     }
   ]

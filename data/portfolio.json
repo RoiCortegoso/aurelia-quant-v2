@@ -26,7 +26,7 @@
     "exposure_cap_pct": 96.0,
     "description": "Régimen ALCISTA (BULL): SPY > SMA50 y SMA200, VIX 14.8. Exposición plena hasta 96% en líderes globales."
   },
-  "last_updated": "2026-12-24T23:41:21Z",
+  "last_updated": "2026-12-24T23:50:57Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (130 aptos) y 222 titulares en tiempo real de 21 fuentes. Régimen: BULL · Mercados: Cripto 24/7.",
   "positions": [
@@ -96,7 +96,7 @@
       "unrealized_pnl_pct": 0.91,
       "weight_pct": 20.01,
       "opened_at": "2026-12-23T18:30:55Z",
-      "last_alpha_score": 0.718,
+      "last_alpha_score": 0.719,
       "news_alert": null
     },
     {
@@ -329,9 +329,9 @@
       "vol_20d": 26.1,
       "rsi_14": 65.99,
       "trend_r2": 0.83,
-      "news_sentiment": 0.102,
+      "news_sentiment": 0.11,
       "news_veto": false,
-      "alpha_score": 0.718,
+      "alpha_score": 0.719,
       "eligible": true
     },
     {
@@ -414,9 +414,9 @@
       "vol_20d": 5.21,
       "rsi_14": 62.91,
       "trend_r2": 0.639,
-      "news_sentiment": 0.037,
+      "news_sentiment": 0.052,
       "news_veto": false,
-      "alpha_score": 0.697,
+      "alpha_score": 0.699,
       "eligible": true
     },
     {
@@ -539,6 +539,23 @@
       "eligible": true
     },
     {
+      "ticker": "TYL",
+      "name": "Tyler Technologies",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 382.48,
+      "change_1d_pct": 1.02,
+      "ret_3m": 25.7,
+      "rel_strength_spy": 29.42,
+      "vol_20d": 21.8,
+      "rsi_14": 50.58,
+      "trend_r2": 0.579,
+      "news_sentiment": 0.052,
+      "news_veto": false,
+      "alpha_score": 0.673,
+      "eligible": true
+    },
+    {
       "ticker": "NDAQ",
       "name": "Nasdaq, Inc.",
       "sector": "Financials",
@@ -551,23 +568,6 @@
       "rsi_14": 65.04,
       "trend_r2": 0.682,
       "news_sentiment": 0.092,
-      "news_veto": false,
-      "alpha_score": 0.671,
-      "eligible": true
-    },
-    {
-      "ticker": "TYL",
-      "name": "Tyler Technologies",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 382.48,
-      "change_1d_pct": 1.02,
-      "ret_3m": 25.7,
-      "rel_strength_spy": 29.42,
-      "vol_20d": 21.8,
-      "rsi_14": 50.58,
-      "trend_r2": 0.579,
-      "news_sentiment": 0.037,
       "news_veto": false,
       "alpha_score": 0.671,
       "eligible": true
@@ -624,6 +624,23 @@
       "eligible": true
     },
     {
+      "ticker": "CAP.PA",
+      "name": "Capgemini SE",
+      "sector": "Information Technology",
+      "region": "Europe",
+      "price_eur": 128.95,
+      "change_1d_pct": 1.18,
+      "ret_3m": 23.4,
+      "rel_strength_spy": 27.12,
+      "vol_20d": 32.18,
+      "rsi_14": 58.91,
+      "trend_r2": 0.671,
+      "news_sentiment": 0.052,
+      "news_veto": false,
+      "alpha_score": 0.66,
+      "eligible": true
+    },
+    {
       "ticker": "MA",
       "name": "Mastercard",
       "sector": "Financials",
@@ -638,23 +655,6 @@
       "news_sentiment": 0.032,
       "news_veto": false,
       "alpha_score": 0.66,
-      "eligible": true
-    },
-    {
-      "ticker": "CAP.PA",
-      "name": "Capgemini SE",
-      "sector": "Information Technology",
-      "region": "Europe",
-      "price_eur": 128.95,
-      "change_1d_pct": 1.18,
-      "ret_3m": 23.4,
-      "rel_strength_spy": 27.12,
-      "vol_20d": 32.18,
-      "rsi_14": 58.91,
-      "trend_r2": 0.671,
-      "news_sentiment": 0.037,
-      "news_veto": false,
-      "alpha_score": 0.658,
       "eligible": true
     },
     {
@@ -964,6 +964,23 @@
       "eligible": true
     },
     {
+      "ticker": "AMS.MC",
+      "name": "Amadeus IT Group",
+      "sector": "Information Technology",
+      "region": "Spain",
+      "price_eur": 62.98,
+      "change_1d_pct": 0.86,
+      "ret_3m": 17.76,
+      "rel_strength_spy": 21.48,
+      "vol_20d": 17.62,
+      "rsi_14": 59.32,
+      "trend_r2": 0.503,
+      "news_sentiment": 0.052,
+      "news_veto": false,
+      "alpha_score": 0.615,
+      "eligible": true
+    },
+    {
       "ticker": "WM",
       "name": "Waste Management",
       "sector": "Industrials",
@@ -978,23 +995,6 @@
       "news_sentiment": 0.017,
       "news_veto": false,
       "alpha_score": 0.614,
-      "eligible": true
-    },
-    {
-      "ticker": "AMS.MC",
-      "name": "Amadeus IT Group",
-      "sector": "Information Technology",
-      "region": "Spain",
-      "price_eur": 62.98,
-      "change_1d_pct": 0.86,
-      "ret_3m": 17.76,
-      "rel_strength_spy": 21.48,
-      "vol_20d": 17.62,
-      "rsi_14": 59.32,
-      "trend_r2": 0.503,
-      "news_sentiment": 0.037,
-      "news_veto": false,
-      "alpha_score": 0.613,
       "eligible": true
     },
     {

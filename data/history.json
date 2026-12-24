@@ -20924,6 +20924,15 @@
       "benchmark_value": 1000.0,
       "return_pct": -2.07,
       "regime": "CAUTIOUS"
+    },
+    {
+      "timestamp": "2026-12-24T14:30:58Z",
+      "total_value": 977.29,
+      "cash": 38.13,
+      "positions_value": 939.16,
+      "benchmark_value": 1000.0,
+      "return_pct": -2.27,
+      "regime": "BULL"
     }
   ],
   "trades": [
@@ -21011,6 +21020,40 @@
       "realized_pnl_pct": null,
       "reason": "Líder Multi-Factor [CAUTIOUS] (Alpha +0.76): Ret 3M +15.7%, RS vs SPY +20.1%, R² 0.83, Vol 26.1%, RSI 63.5, Noticias +0.04. Stop ATR inicial: 294.27 €.",
       "score": 0.763
+    },
+    {
+      "id": "AQ2-0006",
+      "timestamp": "2026-12-24T14:30:58Z",
+      "type": "COMPRA",
+      "ticker": "CBOE",
+      "name": "Cboe Global Markets",
+      "sector": "Financials",
+      "quantity": 0.559171,
+      "price": 348.7303,
+      "gross_amount": 195.0,
+      "commission": 1.0,
+      "net_cash_flow": -196.0,
+      "realized_pnl_eur": null,
+      "realized_pnl_pct": null,
+      "reason": "Líder Multi-Factor [BULL] (Alpha +0.82): Ret 3M +44.5%, RS vs SPY +48.7%, R² 0.71, Vol 25.4%, RSI 55.5, Noticias +0.06. Stop ATR inicial: 323.93 €.",
+      "score": 0.823
+    },
+    {
+      "id": "AQ2-0007",
+      "timestamp": "2026-12-24T14:30:58Z",
+      "type": "COMPRA",
+      "ticker": "IBE.MC",
+      "name": "Iberdrola",
+      "sector": "Utilities",
+      "quantity": 6.623849,
+      "price": 23.9,
+      "gross_amount": 158.31,
+      "commission": 1.0,
+      "net_cash_flow": -159.31,
+      "realized_pnl_eur": null,
+      "realized_pnl_pct": null,
+      "reason": "Líder Multi-Factor [BULL] (Alpha +0.78): Ret 3M +17.5%, RS vs SPY +21.7%, R² 0.93, Vol 14.5%, RSI 63.9, Noticias +0.02. Stop ATR inicial: 22.70 €.",
+      "score": 0.779
     }
   ]
 }

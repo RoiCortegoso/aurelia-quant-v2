@@ -26,7 +26,7 @@
     "exposure_cap_pct": 96.0,
     "description": "Régimen ALCISTA (BULL): SPY > SMA50 y SMA200, VIX 14.8. Exposición plena hasta 96% en líderes globales."
   },
-  "last_updated": "2026-12-25T21:31:13Z",
+  "last_updated": "2026-12-25T21:32:50Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (132 aptos) y 217 titulares en tiempo real de 21 fuentes. Régimen: BULL · Mercados: Cripto 24/7.",
   "positions": [
@@ -73,7 +73,7 @@
       "unrealized_pnl_pct": 0.86,
       "weight_pct": 20.03,
       "opened_at": "2026-12-21T15:48:59Z",
-      "last_alpha_score": 0.859,
+      "last_alpha_score": 0.858,
       "news_alert": null
     },
     {
@@ -119,7 +119,7 @@
       "unrealized_pnl_pct": -0.09,
       "weight_pct": 19.84,
       "opened_at": "2026-12-24T14:30:58Z",
-      "last_alpha_score": 0.77,
+      "last_alpha_score": 0.768,
       "news_alert": null
     },
     {
@@ -159,26 +159,9 @@
       "vol_20d": 20.85,
       "rsi_14": 62.3,
       "trend_r2": 0.842,
-      "news_sentiment": 0.013,
+      "news_sentiment": 0.012,
       "news_veto": false,
-      "alpha_score": 0.859,
-      "eligible": true
-    },
-    {
-      "ticker": "PCTY",
-      "name": "Paylocity",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 167.21,
-      "change_1d_pct": 1.23,
-      "ret_3m": 25.0,
-      "rel_strength_spy": 28.72,
-      "vol_20d": 28.14,
-      "rsi_14": 53.47,
-      "trend_r2": 0.702,
-      "news_sentiment": 0.013,
-      "news_veto": false,
-      "alpha_score": 0.795,
+      "alpha_score": 0.858,
       "eligible": true
     },
     {
@@ -199,6 +182,23 @@
       "eligible": true
     },
     {
+      "ticker": "PCTY",
+      "name": "Paylocity",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 167.21,
+      "change_1d_pct": 1.23,
+      "ret_3m": 25.0,
+      "rel_strength_spy": 28.72,
+      "vol_20d": 28.14,
+      "rsi_14": 53.47,
+      "trend_r2": 0.702,
+      "news_sentiment": 0.012,
+      "news_veto": false,
+      "alpha_score": 0.794,
+      "eligible": true
+    },
+    {
       "ticker": "CME",
       "name": "CME Group",
       "sector": "Financials",
@@ -210,7 +210,7 @@
       "vol_20d": 17.01,
       "rsi_14": 61.92,
       "trend_r2": 0.767,
-      "news_sentiment": 0.02,
+      "news_sentiment": 0.015,
       "news_veto": false,
       "alpha_score": 0.785,
       "eligible": true
@@ -244,9 +244,9 @@
       "vol_20d": 25.33,
       "rsi_14": 56.58,
       "trend_r2": 0.711,
-      "news_sentiment": 0.074,
+      "news_sentiment": 0.06,
       "news_veto": false,
-      "alpha_score": 0.77,
+      "alpha_score": 0.768,
       "eligible": true
     },
     {
@@ -261,9 +261,9 @@
       "vol_20d": 19.6,
       "rsi_14": 61.31,
       "trend_r2": 0.681,
-      "news_sentiment": 0.04,
+      "news_sentiment": 0.031,
       "news_veto": false,
-      "alpha_score": 0.751,
+      "alpha_score": 0.75,
       "eligible": true
     },
     {
@@ -329,7 +329,7 @@
       "vol_20d": 15.94,
       "rsi_14": 57.03,
       "trend_r2": 0.705,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.024,
       "news_veto": false,
       "alpha_score": 0.714,
       "eligible": true
@@ -346,26 +346,9 @@
       "vol_20d": 19.89,
       "rsi_14": 59.58,
       "trend_r2": 0.682,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.024,
       "news_veto": false,
       "alpha_score": 0.71,
-      "eligible": true
-    },
-    {
-      "ticker": "ICE",
-      "name": "Intercontinental Exchange",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 170.35,
-      "change_1d_pct": 0.9,
-      "ret_3m": 18.22,
-      "rel_strength_spy": 21.94,
-      "vol_20d": 16.77,
-      "rsi_14": 62.36,
-      "trend_r2": 0.675,
-      "news_sentiment": 0.04,
-      "news_veto": false,
-      "alpha_score": 0.705,
       "eligible": true
     },
     {
@@ -381,6 +364,23 @@
       "rsi_14": 54.87,
       "trend_r2": 0.716,
       "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.704,
+      "eligible": true
+    },
+    {
+      "ticker": "ICE",
+      "name": "Intercontinental Exchange",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 170.35,
+      "change_1d_pct": 0.9,
+      "ret_3m": 18.22,
+      "rel_strength_spy": 21.94,
+      "vol_20d": 16.77,
+      "rsi_14": 62.36,
+      "trend_r2": 0.675,
+      "news_sentiment": 0.031,
       "news_veto": false,
       "alpha_score": 0.704,
       "eligible": true
@@ -448,9 +448,9 @@
       "vol_20d": 17.55,
       "rsi_14": 62.97,
       "trend_r2": 0.79,
-      "news_sentiment": 0.04,
+      "news_sentiment": 0.031,
       "news_veto": false,
-      "alpha_score": 0.688,
+      "alpha_score": 0.687,
       "eligible": true
     },
     {
@@ -465,7 +465,7 @@
       "vol_20d": 18.19,
       "rsi_14": 56.72,
       "trend_r2": 0.763,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.024,
       "news_veto": false,
       "alpha_score": 0.687,
       "eligible": true
@@ -533,9 +533,9 @@
       "vol_20d": 23.07,
       "rsi_14": 65.04,
       "trend_r2": 0.682,
-      "news_sentiment": 0.156,
+      "news_sentiment": 0.133,
       "news_veto": false,
-      "alpha_score": 0.679,
+      "alpha_score": 0.676,
       "eligible": true
     },
     {
@@ -607,23 +607,6 @@
       "eligible": true
     },
     {
-      "ticker": "MRSH",
-      "name": "Marsh McLennan",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 199.97,
-      "change_1d_pct": 1.21,
-      "ret_3m": 25.96,
-      "rel_strength_spy": 29.68,
-      "vol_20d": 17.54,
-      "rsi_14": 60.44,
-      "trend_r2": 0.588,
-      "news_sentiment": 0.04,
-      "news_veto": false,
-      "alpha_score": 0.67,
-      "eligible": true
-    },
-    {
       "ticker": "G",
       "name": "Genpact",
       "sector": "Industrials",
@@ -635,9 +618,26 @@
       "vol_20d": 26.42,
       "rsi_14": 52.74,
       "trend_r2": 0.642,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.024,
       "news_veto": false,
       "alpha_score": 0.67,
+      "eligible": true
+    },
+    {
+      "ticker": "MRSH",
+      "name": "Marsh McLennan",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 199.97,
+      "change_1d_pct": 1.21,
+      "ret_3m": 25.96,
+      "rel_strength_spy": 29.68,
+      "vol_20d": 17.54,
+      "rsi_14": 60.44,
+      "trend_r2": 0.588,
+      "news_sentiment": 0.031,
+      "news_veto": false,
+      "alpha_score": 0.669,
       "eligible": true
     },
     {
@@ -686,9 +686,9 @@
       "vol_20d": 18.28,
       "rsi_14": 65.23,
       "trend_r2": 0.734,
-      "news_sentiment": 0.04,
+      "news_sentiment": 0.031,
       "news_veto": false,
-      "alpha_score": 0.661,
+      "alpha_score": 0.66,
       "eligible": true
     },
     {
@@ -737,7 +737,7 @@
       "vol_20d": 14.65,
       "rsi_14": 64.18,
       "trend_r2": 0.816,
-      "news_sentiment": 0.02,
+      "news_sentiment": 0.015,
       "news_veto": false,
       "alpha_score": 0.65,
       "eligible": true
@@ -754,7 +754,7 @@
       "vol_20d": 28.24,
       "rsi_14": 61.66,
       "trend_r2": 0.77,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.024,
       "news_veto": false,
       "alpha_score": 0.648,
       "eligible": true
@@ -822,7 +822,7 @@
       "vol_20d": 22.68,
       "rsi_14": 59.11,
       "trend_r2": 0.683,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.024,
       "news_veto": false,
       "alpha_score": 0.642,
       "eligible": true
@@ -924,9 +924,9 @@
       "vol_20d": 29.41,
       "rsi_14": 60.43,
       "trend_r2": 0.588,
-      "news_sentiment": 0.04,
+      "news_sentiment": 0.031,
       "news_veto": false,
-      "alpha_score": 0.627,
+      "alpha_score": 0.626,
       "eligible": true
     },
     {
@@ -1009,7 +1009,7 @@
       "vol_20d": 12.62,
       "rsi_14": 55.88,
       "trend_r2": 0.591,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.024,
       "news_veto": false,
       "alpha_score": 0.615,
       "eligible": true
@@ -1043,7 +1043,7 @@
       "vol_20d": 17.29,
       "rsi_14": 52.92,
       "trend_r2": 0.645,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.024,
       "news_veto": false,
       "alpha_score": 0.613,
       "eligible": true
@@ -1060,7 +1060,7 @@
       "vol_20d": 13.69,
       "rsi_14": 56.26,
       "trend_r2": 0.678,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.024,
       "news_veto": false,
       "alpha_score": 0.61,
       "eligible": true
@@ -1077,26 +1077,9 @@
       "vol_20d": 20.33,
       "rsi_14": 58.16,
       "trend_r2": 0.72,
-      "news_sentiment": 0.04,
+      "news_sentiment": 0.031,
       "news_veto": false,
-      "alpha_score": 0.608,
-      "eligible": true
-    },
-    {
-      "ticker": "OLLI",
-      "name": "Ollie's Bargain Outlet",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 92.14,
-      "change_1d_pct": -1.03,
-      "ret_3m": 17.19,
-      "rel_strength_spy": 20.91,
-      "vol_20d": 34.33,
-      "rsi_14": 56.6,
-      "trend_r2": 0.807,
-      "news_sentiment": 0.049,
-      "news_veto": false,
-      "alpha_score": 0.606,
+      "alpha_score": 0.607,
       "eligible": true
     },
     {
@@ -1151,20 +1134,37 @@
       "eligible": true
     },
     {
-      "ticker": "CCL",
-      "name": "Carnival Corporation",
+      "ticker": "OLLI",
+      "name": "Ollie's Bargain Outlet",
       "sector": "Consumer Discretionary",
       "region": "US",
-      "price_eur": 28.47,
-      "change_1d_pct": 0.36,
-      "ret_3m": 37.82,
-      "rel_strength_spy": 41.54,
-      "vol_20d": 38.84,
-      "rsi_14": 57.8,
-      "trend_r2": 0.662,
-      "news_sentiment": 0.049,
+      "price_eur": 92.14,
+      "change_1d_pct": -1.03,
+      "ret_3m": 17.19,
+      "rel_strength_spy": 20.91,
+      "vol_20d": 34.33,
+      "rsi_14": 56.6,
+      "trend_r2": 0.807,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.599,
+      "alpha_score": 0.6,
+      "eligible": true
+    },
+    {
+      "ticker": "CRL",
+      "name": "Charles River Laboratories",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 336.21,
+      "change_1d_pct": 2.14,
+      "ret_3m": 23.03,
+      "rel_strength_spy": 26.75,
+      "vol_20d": 40.38,
+      "rsi_14": 61.28,
+      "trend_r2": 0.655,
+      "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.597,
       "eligible": true
     }
   ]

@@ -26,9 +26,9 @@
     "exposure_cap_pct": 96.0,
     "description": "Régimen ALCISTA (BULL): SPY > SMA50 y SMA200, VIX 14.8. Exposición plena hasta 96% en líderes globales."
   },
-  "last_updated": "2026-12-25T23:41:00Z",
+  "last_updated": "2026-12-25T23:50:54Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (132 aptos) y 213 titulares en tiempo real de 21 fuentes. Régimen: BULL · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (132 aptos) y 214 titulares en tiempo real de 21 fuentes. Régimen: BULL · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 1.43,
       "weight_pct": 20.12,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.259,
+      "last_alpha_score": 0.266,
       "news_alert": null
     },
     {
@@ -96,7 +96,7 @@
       "unrealized_pnl_pct": 0.87,
       "weight_pct": 20.01,
       "opened_at": "2026-12-23T18:30:55Z",
-      "last_alpha_score": 0.714,
+      "last_alpha_score": 0.716,
       "news_alert": null
     },
     {
@@ -142,7 +142,7 @@
       "unrealized_pnl_pct": 0.0,
       "weight_pct": 16.11,
       "opened_at": "2026-12-24T14:30:58Z",
-      "last_alpha_score": 0.784,
+      "last_alpha_score": 0.776,
       "news_alert": null
     }
   ],
@@ -159,7 +159,7 @@
       "vol_20d": 20.85,
       "rsi_14": 62.3,
       "trend_r2": 0.842,
-      "news_sentiment": 0.01,
+      "news_sentiment": 0.009,
       "news_veto": false,
       "alpha_score": 0.858,
       "eligible": true
@@ -176,9 +176,9 @@
       "vol_20d": 28.14,
       "rsi_14": 53.47,
       "trend_r2": 0.702,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.009,
       "news_veto": false,
-      "alpha_score": 0.795,
+      "alpha_score": 0.794,
       "eligible": true
     },
     {
@@ -193,26 +193,9 @@
       "vol_20d": 25.24,
       "rsi_14": 59.43,
       "trend_r2": 0.747,
-      "news_sentiment": 0.07,
+      "news_sentiment": 0.069,
       "news_veto": false,
       "alpha_score": 0.792,
-      "eligible": true
-    },
-    {
-      "ticker": "IBE.MC",
-      "name": "Iberdrola",
-      "sector": "Utilities",
-      "region": "Spain",
-      "price_eur": 23.9,
-      "change_1d_pct": 0.08,
-      "ret_3m": 17.5,
-      "rel_strength_spy": 21.22,
-      "vol_20d": 14.52,
-      "rsi_14": 63.93,
-      "trend_r2": 0.93,
-      "news_sentiment": 0.064,
-      "news_veto": false,
-      "alpha_score": 0.784,
       "eligible": true
     },
     {
@@ -230,6 +213,23 @@
       "news_sentiment": -0.002,
       "news_veto": false,
       "alpha_score": 0.783,
+      "eligible": true
+    },
+    {
+      "ticker": "IBE.MC",
+      "name": "Iberdrola",
+      "sector": "Utilities",
+      "region": "Spain",
+      "price_eur": 23.9,
+      "change_1d_pct": 0.08,
+      "ret_3m": 17.5,
+      "rel_strength_spy": 21.22,
+      "vol_20d": 14.52,
+      "rsi_14": 63.93,
+      "trend_r2": 0.93,
+      "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.776,
       "eligible": true
     },
     {
@@ -312,9 +312,9 @@
       "vol_20d": 26.1,
       "rsi_14": 65.99,
       "trend_r2": 0.83,
-      "news_sentiment": 0.065,
+      "news_sentiment": 0.087,
       "news_veto": false,
-      "alpha_score": 0.714,
+      "alpha_score": 0.716,
       "eligible": true
     },
     {
@@ -329,7 +329,7 @@
       "vol_20d": 15.94,
       "rsi_14": 57.03,
       "trend_r2": 0.705,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.018,
       "news_veto": false,
       "alpha_score": 0.713,
       "eligible": true
@@ -346,7 +346,7 @@
       "vol_20d": 19.89,
       "rsi_14": 59.58,
       "trend_r2": 0.682,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.018,
       "news_veto": false,
       "alpha_score": 0.709,
       "eligible": true
@@ -448,7 +448,7 @@
       "vol_20d": 18.19,
       "rsi_14": 56.72,
       "trend_r2": 0.763,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.018,
       "news_veto": false,
       "alpha_score": 0.686,
       "eligible": true
@@ -567,7 +567,7 @@
       "vol_20d": 26.42,
       "rsi_14": 52.74,
       "trend_r2": 0.642,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.018,
       "news_veto": false,
       "alpha_score": 0.669,
       "eligible": true
@@ -587,23 +587,6 @@
       "news_sentiment": -0.002,
       "news_veto": false,
       "alpha_score": 0.667,
-      "eligible": true
-    },
-    {
-      "ticker": "AWK",
-      "name": "American Water Works",
-      "sector": "Utilities",
-      "region": "US",
-      "price_eur": 143.68,
-      "change_1d_pct": 0.99,
-      "ret_3m": 18.18,
-      "rel_strength_spy": 21.9,
-      "vol_20d": 16.8,
-      "rsi_14": 53.11,
-      "trend_r2": 0.604,
-      "news_sentiment": 0.028,
-      "news_veto": false,
-      "alpha_score": 0.665,
       "eligible": true
     },
     {
@@ -641,6 +624,23 @@
       "eligible": true
     },
     {
+      "ticker": "AWK",
+      "name": "American Water Works",
+      "sector": "Utilities",
+      "region": "US",
+      "price_eur": 143.68,
+      "change_1d_pct": 0.99,
+      "ret_3m": 18.18,
+      "rel_strength_spy": 21.9,
+      "vol_20d": 16.8,
+      "rsi_14": 53.11,
+      "trend_r2": 0.604,
+      "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.662,
+      "eligible": true
+    },
+    {
       "ticker": "HEIA.AS",
       "name": "Heineken N.V.",
       "sector": "Consumer Staples",
@@ -675,23 +675,6 @@
       "eligible": true
     },
     {
-      "ticker": "OGE",
-      "name": "OGE Energy",
-      "sector": "Utilities",
-      "region": "US",
-      "price_eur": 47.39,
-      "change_1d_pct": 1.04,
-      "ret_3m": 14.29,
-      "rel_strength_spy": 18.01,
-      "vol_20d": 14.73,
-      "rsi_14": 54.43,
-      "trend_r2": 0.723,
-      "news_sentiment": 0.028,
-      "news_veto": false,
-      "alpha_score": 0.658,
-      "eligible": true
-    },
-    {
       "ticker": "MA",
       "name": "Mastercard",
       "sector": "Financials",
@@ -706,6 +689,23 @@
       "news_sentiment": -0.003,
       "news_veto": false,
       "alpha_score": 0.656,
+      "eligible": true
+    },
+    {
+      "ticker": "OGE",
+      "name": "OGE Energy",
+      "sector": "Utilities",
+      "region": "US",
+      "price_eur": 47.39,
+      "change_1d_pct": 1.04,
+      "ret_3m": 14.29,
+      "rel_strength_spy": 18.01,
+      "vol_20d": 14.73,
+      "rsi_14": 54.43,
+      "trend_r2": 0.723,
+      "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.655,
       "eligible": true
     },
     {
@@ -754,7 +754,7 @@
       "vol_20d": 28.24,
       "rsi_14": 61.66,
       "trend_r2": 0.77,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.018,
       "news_veto": false,
       "alpha_score": 0.647,
       "eligible": true
@@ -822,7 +822,7 @@
       "vol_20d": 22.68,
       "rsi_14": 59.11,
       "trend_r2": 0.683,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.018,
       "news_veto": false,
       "alpha_score": 0.641,
       "eligible": true
@@ -842,23 +842,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.638,
-      "eligible": true
-    },
-    {
-      "ticker": "ED",
-      "name": "Consolidated Edison",
-      "sector": "Utilities",
-      "region": "US",
-      "price_eur": 110.32,
-      "change_1d_pct": 1.29,
-      "ret_3m": 15.4,
-      "rel_strength_spy": 19.12,
-      "vol_20d": 14.92,
-      "rsi_14": 54.79,
-      "trend_r2": 0.662,
-      "news_sentiment": 0.028,
-      "news_veto": false,
-      "alpha_score": 0.633,
       "eligible": true
     },
     {
@@ -893,6 +876,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.631,
+      "eligible": true
+    },
+    {
+      "ticker": "ED",
+      "name": "Consolidated Edison",
+      "sector": "Utilities",
+      "region": "US",
+      "price_eur": 110.32,
+      "change_1d_pct": 1.29,
+      "ret_3m": 15.4,
+      "rel_strength_spy": 19.12,
+      "vol_20d": 14.92,
+      "rsi_14": 54.79,
+      "trend_r2": 0.662,
+      "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.63,
       "eligible": true
     },
     {
@@ -992,7 +992,7 @@
       "vol_20d": 12.62,
       "rsi_14": 55.88,
       "trend_r2": 0.591,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.018,
       "news_veto": false,
       "alpha_score": 0.614,
       "eligible": true
@@ -1009,7 +1009,7 @@
       "vol_20d": 17.29,
       "rsi_14": 52.92,
       "trend_r2": 0.645,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.018,
       "news_veto": false,
       "alpha_score": 0.612,
       "eligible": true
@@ -1060,7 +1060,7 @@
       "vol_20d": 13.69,
       "rsi_14": 56.26,
       "trend_r2": 0.678,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.018,
       "news_veto": false,
       "alpha_score": 0.609,
       "eligible": true
@@ -1151,18 +1151,18 @@
       "eligible": true
     },
     {
-      "ticker": "EOAN.DE",
-      "name": "E.ON SE",
-      "sector": "Utilities",
-      "region": "Europe",
-      "price_eur": 19.21,
-      "change_1d_pct": 0.79,
-      "ret_3m": 11.78,
-      "rel_strength_spy": 15.5,
-      "vol_20d": 15.84,
-      "rsi_14": 56.0,
-      "trend_r2": 0.64,
-      "news_sentiment": 0.028,
+      "ticker": "YUM",
+      "name": "Yum! Brands",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 156.84,
+      "change_1d_pct": 1.3,
+      "ret_3m": 21.65,
+      "rel_strength_spy": 25.37,
+      "vol_20d": 18.35,
+      "rsi_14": 57.38,
+      "trend_r2": 0.584,
+      "news_sentiment": 0.103,
       "news_veto": false,
       "alpha_score": 0.601,
       "eligible": true

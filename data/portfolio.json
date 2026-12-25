@@ -26,9 +26,9 @@
     "exposure_cap_pct": 96.0,
     "description": "Régimen ALCISTA (BULL): SPY > SMA50 y SMA200, VIX 14.8. Exposición plena hasta 96% en líderes globales."
   },
-  "last_updated": "2026-12-25T10:01:05Z",
+  "last_updated": "2026-12-25T10:11:26Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (132 aptos) y 184 titulares en tiempo real de 18 fuentes. Régimen: BULL · Mercados: Cripto 24/7, Europa. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
+  "last_run_summary": "Escaneados 999/1000 activos (132 aptos) y 196 titulares en tiempo real de 20 fuentes. Régimen: BULL · Mercados: Cripto 24/7, Europa. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
   "positions": [
     {
       "ticker": "SHY",
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 1.31,
       "weight_pct": 20.12,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.259,
+      "last_alpha_score": 0.235,
       "news_alert": null
     },
     {
@@ -73,7 +73,7 @@
       "unrealized_pnl_pct": 0.86,
       "weight_pct": 20.03,
       "opened_at": "2026-12-21T15:48:59Z",
-      "last_alpha_score": 0.859,
+      "last_alpha_score": 0.858,
       "news_alert": null
     },
     {
@@ -159,9 +159,9 @@
       "vol_20d": 20.85,
       "rsi_14": 62.3,
       "trend_r2": 0.842,
-      "news_sentiment": 0.015,
+      "news_sentiment": 0.005,
       "news_veto": false,
-      "alpha_score": 0.859,
+      "alpha_score": 0.858,
       "eligible": true
     },
     {
@@ -176,7 +176,7 @@
       "vol_20d": 28.14,
       "rsi_14": 53.47,
       "trend_r2": 0.702,
-      "news_sentiment": 0.008,
+      "news_sentiment": 0.005,
       "news_veto": false,
       "alpha_score": 0.794,
       "eligible": true
@@ -312,7 +312,7 @@
       "vol_20d": 26.1,
       "rsi_14": 65.99,
       "trend_r2": 0.83,
-      "news_sentiment": 0.072,
+      "news_sentiment": 0.073,
       "news_veto": false,
       "alpha_score": 0.715,
       "eligible": true
@@ -329,9 +329,9 @@
       "vol_20d": 15.94,
       "rsi_14": 57.03,
       "trend_r2": 0.705,
-      "news_sentiment": 0.015,
+      "news_sentiment": 0.01,
       "news_veto": false,
-      "alpha_score": 0.713,
+      "alpha_score": 0.712,
       "eligible": true
     },
     {
@@ -346,9 +346,9 @@
       "vol_20d": 19.89,
       "rsi_14": 59.58,
       "trend_r2": 0.682,
-      "news_sentiment": 0.015,
+      "news_sentiment": 0.01,
       "news_veto": false,
-      "alpha_score": 0.709,
+      "alpha_score": 0.708,
       "eligible": true
     },
     {
@@ -414,7 +414,7 @@
       "vol_20d": 5.21,
       "rsi_14": 62.91,
       "trend_r2": 0.639,
-      "news_sentiment": -0.009,
+      "news_sentiment": -0.007,
       "news_veto": false,
       "alpha_score": 0.692,
       "eligible": true
@@ -431,7 +431,7 @@
       "vol_20d": 32.16,
       "rsi_14": 60.16,
       "trend_r2": 0.68,
-      "news_sentiment": -0.009,
+      "news_sentiment": -0.007,
       "news_veto": false,
       "alpha_score": 0.686,
       "eligible": true
@@ -448,9 +448,9 @@
       "vol_20d": 18.19,
       "rsi_14": 56.72,
       "trend_r2": 0.763,
-      "news_sentiment": 0.015,
+      "news_sentiment": 0.01,
       "news_veto": false,
-      "alpha_score": 0.686,
+      "alpha_score": 0.685,
       "eligible": true
     },
     {
@@ -485,23 +485,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.682,
-      "eligible": true
-    },
-    {
-      "ticker": "NDAQ",
-      "name": "Nasdaq, Inc.",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 107.42,
-      "change_1d_pct": 0.76,
-      "ret_3m": 23.39,
-      "rel_strength_spy": 27.11,
-      "vol_20d": 23.07,
-      "rsi_14": 65.04,
-      "trend_r2": 0.682,
-      "news_sentiment": 0.174,
-      "news_veto": false,
-      "alpha_score": 0.681,
       "eligible": true
     },
     {
@@ -556,6 +539,23 @@
       "eligible": true
     },
     {
+      "ticker": "NDAQ",
+      "name": "Nasdaq, Inc.",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 107.42,
+      "change_1d_pct": 0.76,
+      "ret_3m": 23.39,
+      "rel_strength_spy": 27.11,
+      "vol_20d": 23.07,
+      "rsi_14": 65.04,
+      "trend_r2": 0.682,
+      "news_sentiment": 0.118,
+      "news_veto": false,
+      "alpha_score": 0.674,
+      "eligible": true
+    },
+    {
       "ticker": "KR",
       "name": "Kroger",
       "sector": "Consumer Staples",
@@ -573,23 +573,6 @@
       "eligible": true
     },
     {
-      "ticker": "G",
-      "name": "Genpact",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 40.45,
-      "change_1d_pct": 0.42,
-      "ret_3m": 31.51,
-      "rel_strength_spy": 35.23,
-      "vol_20d": 26.42,
-      "rsi_14": 52.74,
-      "trend_r2": 0.642,
-      "news_sentiment": 0.015,
-      "news_veto": false,
-      "alpha_score": 0.669,
-      "eligible": true
-    },
-    {
       "ticker": "AMS.MC",
       "name": "Amadeus IT Group",
       "sector": "Information Technology",
@@ -601,7 +584,24 @@
       "vol_20d": 17.18,
       "rsi_14": 55.52,
       "trend_r2": 0.519,
-      "news_sentiment": -0.009,
+      "news_sentiment": -0.007,
+      "news_veto": false,
+      "alpha_score": 0.668,
+      "eligible": true
+    },
+    {
+      "ticker": "G",
+      "name": "Genpact",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 40.45,
+      "change_1d_pct": 0.42,
+      "ret_3m": 31.51,
+      "rel_strength_spy": 35.23,
+      "vol_20d": 26.42,
+      "rsi_14": 52.74,
+      "trend_r2": 0.642,
+      "news_sentiment": 0.01,
       "news_veto": false,
       "alpha_score": 0.668,
       "eligible": true
@@ -652,7 +652,7 @@
       "vol_20d": 21.8,
       "rsi_14": 50.58,
       "trend_r2": 0.579,
-      "news_sentiment": -0.009,
+      "news_sentiment": -0.007,
       "news_veto": false,
       "alpha_score": 0.666,
       "eligible": true
@@ -754,9 +754,9 @@
       "vol_20d": 28.24,
       "rsi_14": 61.66,
       "trend_r2": 0.77,
-      "news_sentiment": 0.015,
+      "news_sentiment": 0.01,
       "news_veto": false,
-      "alpha_score": 0.647,
+      "alpha_score": 0.646,
       "eligible": true
     },
     {
@@ -822,9 +822,9 @@
       "vol_20d": 22.68,
       "rsi_14": 59.11,
       "trend_r2": 0.683,
-      "news_sentiment": 0.015,
+      "news_sentiment": 0.01,
       "news_veto": false,
-      "alpha_score": 0.641,
+      "alpha_score": 0.64,
       "eligible": true
     },
     {
@@ -1009,9 +1009,9 @@
       "vol_20d": 12.62,
       "rsi_14": 55.88,
       "trend_r2": 0.591,
-      "news_sentiment": 0.015,
+      "news_sentiment": 0.01,
       "news_veto": false,
-      "alpha_score": 0.614,
+      "alpha_score": 0.613,
       "eligible": true
     },
     {
@@ -1026,26 +1026,9 @@
       "vol_20d": 17.29,
       "rsi_14": 52.92,
       "trend_r2": 0.645,
-      "news_sentiment": 0.015,
+      "news_sentiment": 0.01,
       "news_veto": false,
-      "alpha_score": 0.612,
-      "eligible": true
-    },
-    {
-      "ticker": "RSG",
-      "name": "Republic Services",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 231.84,
-      "change_1d_pct": 0.82,
-      "ret_3m": 17.51,
-      "rel_strength_spy": 21.23,
-      "vol_20d": 13.69,
-      "rsi_14": 56.26,
-      "trend_r2": 0.678,
-      "news_sentiment": 0.015,
-      "news_veto": false,
-      "alpha_score": 0.609,
+      "alpha_score": 0.611,
       "eligible": true
     },
     {
@@ -1063,6 +1046,23 @@
       "news_sentiment": 0.044,
       "news_veto": false,
       "alpha_score": 0.609,
+      "eligible": true
+    },
+    {
+      "ticker": "RSG",
+      "name": "Republic Services",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 231.84,
+      "change_1d_pct": 0.82,
+      "ret_3m": 17.51,
+      "rel_strength_spy": 21.23,
+      "vol_20d": 13.69,
+      "rsi_14": 56.26,
+      "trend_r2": 0.678,
+      "news_sentiment": 0.01,
+      "news_veto": false,
+      "alpha_score": 0.608,
       "eligible": true
     },
     {

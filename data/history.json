@@ -21527,6 +21527,15 @@
       "benchmark_value": 1000.0,
       "return_pct": -1.7,
       "regime": "CAUTIOUS"
+    },
+    {
+      "timestamp": "2026-12-25T01:31:06Z",
+      "total_value": 982.93,
+      "cash": 38.13,
+      "positions_value": 944.8,
+      "benchmark_value": 1000.0,
+      "return_pct": -1.71,
+      "regime": "CAUTIOUS"
     }
   ],
   "trades": [

@@ -26,9 +26,9 @@
     "exposure_cap_pct": 96.0,
     "description": "Régimen ALCISTA (BULL): SPY > SMA50 y SMA200, VIX 14.8. Exposición plena hasta 96% en líderes globales."
   },
-  "last_updated": "2026-12-25T21:41:05Z",
+  "last_updated": "2026-12-25T21:51:03Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (132 aptos) y 217 titulares en tiempo real de 21 fuentes. Régimen: BULL · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (132 aptos) y 216 titulares en tiempo real de 21 fuentes. Régimen: BULL · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -176,9 +176,9 @@
       "vol_20d": 28.14,
       "rsi_14": 53.47,
       "trend_r2": 0.702,
-      "news_sentiment": 0.013,
+      "news_sentiment": 0.026,
       "news_veto": false,
-      "alpha_score": 0.795,
+      "alpha_score": 0.796,
       "eligible": true
     },
     {
@@ -193,7 +193,7 @@
       "vol_20d": 25.24,
       "rsi_14": 59.43,
       "trend_r2": 0.747,
-      "news_sentiment": 0.086,
+      "news_sentiment": 0.087,
       "news_veto": false,
       "alpha_score": 0.794,
       "eligible": true
@@ -210,7 +210,7 @@
       "vol_20d": 17.01,
       "rsi_14": 61.92,
       "trend_r2": 0.767,
-      "news_sentiment": 0.015,
+      "news_sentiment": 0.014,
       "news_veto": false,
       "alpha_score": 0.785,
       "eligible": true
@@ -244,7 +244,7 @@
       "vol_20d": 25.33,
       "rsi_14": 56.58,
       "trend_r2": 0.711,
-      "news_sentiment": 0.057,
+      "news_sentiment": 0.059,
       "news_veto": false,
       "alpha_score": 0.768,
       "eligible": true
@@ -261,7 +261,7 @@
       "vol_20d": 19.6,
       "rsi_14": 61.31,
       "trend_r2": 0.681,
-      "news_sentiment": 0.029,
+      "news_sentiment": 0.028,
       "news_veto": false,
       "alpha_score": 0.749,
       "eligible": true
@@ -312,7 +312,7 @@
       "vol_20d": 26.1,
       "rsi_14": 65.99,
       "trend_r2": 0.83,
-      "news_sentiment": 0.121,
+      "news_sentiment": 0.12,
       "news_veto": false,
       "alpha_score": 0.72,
       "eligible": true
@@ -329,7 +329,7 @@
       "vol_20d": 15.94,
       "rsi_14": 57.03,
       "trend_r2": 0.705,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.026,
       "news_veto": false,
       "alpha_score": 0.714,
       "eligible": true
@@ -346,7 +346,7 @@
       "vol_20d": 19.89,
       "rsi_14": 59.58,
       "trend_r2": 0.682,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.026,
       "news_veto": false,
       "alpha_score": 0.71,
       "eligible": true
@@ -380,7 +380,7 @@
       "vol_20d": 16.77,
       "rsi_14": 62.36,
       "trend_r2": 0.675,
-      "news_sentiment": 0.029,
+      "news_sentiment": 0.028,
       "news_veto": false,
       "alpha_score": 0.703,
       "eligible": true
@@ -397,7 +397,7 @@
       "vol_20d": 5.21,
       "rsi_14": 62.91,
       "trend_r2": 0.639,
-      "news_sentiment": 0.017,
+      "news_sentiment": 0.015,
       "news_veto": false,
       "alpha_score": 0.695,
       "eligible": true
@@ -414,7 +414,7 @@
       "vol_20d": 32.16,
       "rsi_14": 60.16,
       "trend_r2": 0.68,
-      "news_sentiment": 0.017,
+      "news_sentiment": 0.015,
       "news_veto": false,
       "alpha_score": 0.689,
       "eligible": true
@@ -448,7 +448,7 @@
       "vol_20d": 18.19,
       "rsi_14": 56.72,
       "trend_r2": 0.763,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.026,
       "news_veto": false,
       "alpha_score": 0.687,
       "eligible": true
@@ -465,7 +465,7 @@
       "vol_20d": 17.55,
       "rsi_14": 62.97,
       "trend_r2": 0.79,
-      "news_sentiment": 0.029,
+      "news_sentiment": 0.028,
       "news_veto": false,
       "alpha_score": 0.686,
       "eligible": true
@@ -567,7 +567,7 @@
       "vol_20d": 17.18,
       "rsi_14": 55.52,
       "trend_r2": 0.519,
-      "news_sentiment": 0.017,
+      "news_sentiment": 0.015,
       "news_veto": false,
       "alpha_score": 0.671,
       "eligible": true
@@ -584,7 +584,7 @@
       "vol_20d": 26.42,
       "rsi_14": 52.74,
       "trend_r2": 0.642,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.026,
       "news_veto": false,
       "alpha_score": 0.67,
       "eligible": true
@@ -601,7 +601,7 @@
       "vol_20d": 21.8,
       "rsi_14": 50.58,
       "trend_r2": 0.579,
-      "news_sentiment": 0.017,
+      "news_sentiment": 0.015,
       "news_veto": false,
       "alpha_score": 0.669,
       "eligible": true
@@ -618,7 +618,7 @@
       "vol_20d": 17.54,
       "rsi_14": 60.44,
       "trend_r2": 0.588,
-      "news_sentiment": 0.029,
+      "news_sentiment": 0.028,
       "news_veto": false,
       "alpha_score": 0.668,
       "eligible": true
@@ -686,7 +686,7 @@
       "vol_20d": 18.28,
       "rsi_14": 65.23,
       "trend_r2": 0.734,
-      "news_sentiment": 0.029,
+      "news_sentiment": 0.028,
       "news_veto": false,
       "alpha_score": 0.659,
       "eligible": true
@@ -720,7 +720,7 @@
       "vol_20d": 14.65,
       "rsi_14": 64.18,
       "trend_r2": 0.816,
-      "news_sentiment": 0.015,
+      "news_sentiment": 0.014,
       "news_veto": false,
       "alpha_score": 0.65,
       "eligible": true
@@ -754,7 +754,7 @@
       "vol_20d": 28.24,
       "rsi_14": 61.66,
       "trend_r2": 0.77,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.026,
       "news_veto": false,
       "alpha_score": 0.648,
       "eligible": true
@@ -805,7 +805,7 @@
       "vol_20d": 22.68,
       "rsi_14": 59.11,
       "trend_r2": 0.683,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.026,
       "news_veto": false,
       "alpha_score": 0.642,
       "eligible": true
@@ -907,7 +907,7 @@
       "vol_20d": 29.41,
       "rsi_14": 60.43,
       "trend_r2": 0.588,
-      "news_sentiment": 0.029,
+      "news_sentiment": 0.028,
       "news_veto": false,
       "alpha_score": 0.625,
       "eligible": true
@@ -992,7 +992,7 @@
       "vol_20d": 12.62,
       "rsi_14": 55.88,
       "trend_r2": 0.591,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.026,
       "news_veto": false,
       "alpha_score": 0.615,
       "eligible": true
@@ -1009,7 +1009,7 @@
       "vol_20d": 17.29,
       "rsi_14": 52.92,
       "trend_r2": 0.645,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.026,
       "news_veto": false,
       "alpha_score": 0.613,
       "eligible": true
@@ -1026,7 +1026,7 @@
       "vol_20d": 13.69,
       "rsi_14": 56.26,
       "trend_r2": 0.678,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.026,
       "news_veto": false,
       "alpha_score": 0.61,
       "eligible": true
@@ -1060,7 +1060,7 @@
       "vol_20d": 20.33,
       "rsi_14": 58.16,
       "trend_r2": 0.72,
-      "news_sentiment": 0.029,
+      "news_sentiment": 0.028,
       "news_veto": false,
       "alpha_score": 0.606,
       "eligible": true

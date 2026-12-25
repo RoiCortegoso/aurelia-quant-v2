@@ -26,7 +26,7 @@
     "exposure_cap_pct": 96.0,
     "description": "Régimen ALCISTA (BULL): SPY > SMA50 y SMA200, VIX 14.8. Exposición plena hasta 96% en líderes globales."
   },
-  "last_updated": "2026-12-25T03:11:14Z",
+  "last_updated": "2026-12-25T03:20:58Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (130 aptos) y 218 titulares en tiempo real de 21 fuentes. Régimen: BULL · Mercados: Cripto 24/7.",
   "positions": [
@@ -210,7 +210,7 @@
       "vol_20d": 17.01,
       "rsi_14": 61.92,
       "trend_r2": 0.767,
-      "news_sentiment": 0.018,
+      "news_sentiment": 0.013,
       "news_veto": false,
       "alpha_score": 0.785,
       "eligible": true
@@ -227,7 +227,7 @@
       "vol_20d": 25.33,
       "rsi_14": 56.58,
       "trend_r2": 0.711,
-      "news_sentiment": 0.064,
+      "news_sentiment": 0.065,
       "news_veto": false,
       "alpha_score": 0.769,
       "eligible": true
@@ -261,9 +261,9 @@
       "vol_20d": 19.6,
       "rsi_14": 61.31,
       "trend_r2": 0.681,
-      "news_sentiment": 0.036,
+      "news_sentiment": 0.025,
       "news_veto": false,
-      "alpha_score": 0.75,
+      "alpha_score": 0.749,
       "eligible": true
     },
     {
@@ -397,9 +397,9 @@
       "vol_20d": 16.77,
       "rsi_14": 62.36,
       "trend_r2": 0.675,
-      "news_sentiment": 0.036,
+      "news_sentiment": 0.025,
       "news_veto": false,
-      "alpha_score": 0.704,
+      "alpha_score": 0.703,
       "eligible": true
     },
     {
@@ -431,9 +431,9 @@
       "vol_20d": 17.55,
       "rsi_14": 62.97,
       "trend_r2": 0.79,
-      "news_sentiment": 0.036,
+      "news_sentiment": 0.025,
       "news_veto": false,
-      "alpha_score": 0.687,
+      "alpha_score": 0.686,
       "eligible": true
     },
     {
@@ -505,23 +505,6 @@
       "eligible": true
     },
     {
-      "ticker": "NDAQ",
-      "name": "Nasdaq, Inc.",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 107.56,
-      "change_1d_pct": 0.76,
-      "ret_3m": 23.39,
-      "rel_strength_spy": 27.11,
-      "vol_20d": 23.07,
-      "rsi_14": 65.04,
-      "trend_r2": 0.682,
-      "news_sentiment": 0.121,
-      "news_veto": false,
-      "alpha_score": 0.674,
-      "eligible": true
-    },
-    {
       "ticker": "TYL",
       "name": "Tyler Technologies",
       "sector": "Information Technology",
@@ -556,18 +539,18 @@
       "eligible": true
     },
     {
-      "ticker": "MRSH",
-      "name": "Marsh McLennan",
+      "ticker": "NDAQ",
+      "name": "Nasdaq, Inc.",
       "sector": "Financials",
       "region": "US",
-      "price_eur": 200.23,
-      "change_1d_pct": 1.21,
-      "ret_3m": 25.96,
-      "rel_strength_spy": 29.68,
-      "vol_20d": 17.54,
-      "rsi_14": 60.44,
-      "trend_r2": 0.588,
-      "news_sentiment": 0.036,
+      "price_eur": 107.56,
+      "change_1d_pct": 0.76,
+      "ret_3m": 23.39,
+      "rel_strength_spy": 27.11,
+      "vol_20d": 23.07,
+      "rsi_14": 65.04,
+      "trend_r2": 0.682,
+      "news_sentiment": 0.079,
       "news_veto": false,
       "alpha_score": 0.669,
       "eligible": true
@@ -587,6 +570,23 @@
       "news_sentiment": 0.013,
       "news_veto": false,
       "alpha_score": 0.669,
+      "eligible": true
+    },
+    {
+      "ticker": "MRSH",
+      "name": "Marsh McLennan",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 200.23,
+      "change_1d_pct": 1.21,
+      "ret_3m": 25.96,
+      "rel_strength_spy": 29.68,
+      "vol_20d": 17.54,
+      "rsi_14": 60.44,
+      "trend_r2": 0.588,
+      "news_sentiment": 0.025,
+      "news_veto": false,
+      "alpha_score": 0.668,
       "eligible": true
     },
     {
@@ -652,9 +652,9 @@
       "vol_20d": 18.28,
       "rsi_14": 65.23,
       "trend_r2": 0.734,
-      "news_sentiment": 0.036,
+      "news_sentiment": 0.025,
       "news_veto": false,
-      "alpha_score": 0.66,
+      "alpha_score": 0.659,
       "eligible": true
     },
     {
@@ -686,9 +686,9 @@
       "vol_20d": 14.65,
       "rsi_14": 64.18,
       "trend_r2": 0.816,
-      "news_sentiment": 0.036,
+      "news_sentiment": 0.025,
       "news_veto": false,
-      "alpha_score": 0.652,
+      "alpha_score": 0.651,
       "eligible": true
     },
     {
@@ -873,9 +873,9 @@
       "vol_20d": 29.41,
       "rsi_14": 60.43,
       "trend_r2": 0.588,
-      "news_sentiment": 0.036,
+      "news_sentiment": 0.025,
       "news_veto": false,
-      "alpha_score": 0.626,
+      "alpha_score": 0.625,
       "eligible": true
     },
     {
@@ -1043,9 +1043,9 @@
       "vol_20d": 20.33,
       "rsi_14": 58.16,
       "trend_r2": 0.72,
-      "news_sentiment": 0.036,
+      "news_sentiment": 0.025,
       "news_veto": false,
-      "alpha_score": 0.607,
+      "alpha_score": 0.606,
       "eligible": true
     },
     {

@@ -26,9 +26,9 @@
     "exposure_cap_pct": 96.0,
     "description": "Régimen ALCISTA (BULL): SPY > SMA50 y SMA200, VIX 14.8. Exposición plena hasta 96% en líderes globales."
   },
-  "last_updated": "2026-12-26T17:51:16Z",
+  "last_updated": "2026-12-26T18:01:05Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (132 aptos) y 203 titulares en tiempo real de 21 fuentes. Régimen: BULL · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (132 aptos) y 192 titulares en tiempo real de 18 fuentes. Régimen: BULL · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -96,7 +96,7 @@
       "unrealized_pnl_pct": 0.87,
       "weight_pct": 20.01,
       "opened_at": "2026-12-23T18:30:55Z",
-      "last_alpha_score": 0.705,
+      "last_alpha_score": 0.704,
       "news_alert": null
     },
     {
@@ -278,9 +278,9 @@
       "vol_20d": 11.51,
       "rsi_14": 63.37,
       "trend_r2": 0.918,
-      "news_sentiment": 0.059,
+      "news_sentiment": 0.05,
       "news_veto": false,
-      "alpha_score": 0.745,
+      "alpha_score": 0.744,
       "eligible": true
     },
     {
@@ -335,23 +335,6 @@
       "eligible": true
     },
     {
-      "ticker": "VRSN",
-      "name": "Verisign",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 319.85,
-      "change_1d_pct": 1.28,
-      "ret_3m": 19.5,
-      "rel_strength_spy": 23.22,
-      "vol_20d": 26.1,
-      "rsi_14": 65.99,
-      "trend_r2": 0.83,
-      "news_sentiment": -0.007,
-      "news_veto": false,
-      "alpha_score": 0.705,
-      "eligible": true
-    },
-    {
       "ticker": "BDX",
       "name": "Becton Dickinson",
       "sector": "Health Care",
@@ -364,6 +347,23 @@
       "rsi_14": 54.87,
       "trend_r2": 0.716,
       "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.704,
+      "eligible": true
+    },
+    {
+      "ticker": "VRSN",
+      "name": "Verisign",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 319.85,
+      "change_1d_pct": 1.28,
+      "ret_3m": 19.5,
+      "rel_strength_spy": 23.22,
+      "vol_20d": 26.1,
+      "rsi_14": 65.99,
+      "trend_r2": 0.83,
+      "news_sentiment": -0.015,
       "news_veto": false,
       "alpha_score": 0.704,
       "eligible": true
@@ -397,9 +397,9 @@
       "vol_20d": 14.1,
       "rsi_14": 56.12,
       "trend_r2": 0.816,
-      "news_sentiment": 0.059,
+      "news_sentiment": 0.05,
       "news_veto": false,
-      "alpha_score": 0.695,
+      "alpha_score": 0.694,
       "eligible": true
     },
     {
@@ -471,23 +471,6 @@
       "eligible": true
     },
     {
-      "ticker": "HEN3.DE",
-      "name": "Henkel AG",
-      "sector": "Consumer Staples",
-      "region": "Europe",
-      "price_eur": 86.56,
-      "change_1d_pct": 0.67,
-      "ret_3m": 17.39,
-      "rel_strength_spy": 21.11,
-      "vol_20d": 10.2,
-      "rsi_14": 50.11,
-      "trend_r2": 0.771,
-      "news_sentiment": 0.059,
-      "news_veto": false,
-      "alpha_score": 0.682,
-      "eligible": true
-    },
-    {
       "ticker": "LH",
       "name": "Labcorp",
       "sector": "Health Care",
@@ -505,6 +488,23 @@
       "eligible": true
     },
     {
+      "ticker": "HEN3.DE",
+      "name": "Henkel AG",
+      "sector": "Consumer Staples",
+      "region": "Europe",
+      "price_eur": 86.56,
+      "change_1d_pct": 0.67,
+      "ret_3m": 17.39,
+      "rel_strength_spy": 21.11,
+      "vol_20d": 10.2,
+      "rsi_14": 50.11,
+      "trend_r2": 0.771,
+      "news_sentiment": 0.05,
+      "news_veto": false,
+      "alpha_score": 0.681,
+      "eligible": true
+    },
+    {
       "ticker": "COST",
       "name": "Costco",
       "sector": "Consumer Staples",
@@ -516,9 +516,9 @@
       "vol_20d": 19.28,
       "rsi_14": 51.49,
       "trend_r2": 0.756,
-      "news_sentiment": 0.059,
+      "news_sentiment": 0.05,
       "news_veto": false,
-      "alpha_score": 0.68,
+      "alpha_score": 0.679,
       "eligible": true
     },
     {
@@ -550,9 +550,9 @@
       "vol_20d": 29.41,
       "rsi_14": 54.94,
       "trend_r2": 0.823,
-      "news_sentiment": 0.059,
+      "news_sentiment": 0.05,
       "news_veto": false,
-      "alpha_score": 0.671,
+      "alpha_score": 0.67,
       "eligible": true
     },
     {
@@ -567,9 +567,9 @@
       "vol_20d": 14.38,
       "rsi_14": 45.73,
       "trend_r2": 0.774,
-      "news_sentiment": 0.059,
+      "news_sentiment": 0.05,
       "news_veto": false,
-      "alpha_score": 0.668,
+      "alpha_score": 0.667,
       "eligible": true
     },
     {
@@ -669,7 +669,7 @@
       "vol_20d": 23.07,
       "rsi_14": 65.04,
       "trend_r2": 0.682,
-      "news_sentiment": -0.026,
+      "news_sentiment": -0.023,
       "news_veto": true,
       "alpha_score": 0.657,
       "eligible": true
@@ -692,23 +692,6 @@
       "eligible": true
     },
     {
-      "ticker": "CHD",
-      "name": "Church & Dwight",
-      "sector": "Consumer Staples",
-      "region": "US",
-      "price_eur": 103.47,
-      "change_1d_pct": 0.51,
-      "ret_3m": 15.23,
-      "rel_strength_spy": 18.95,
-      "vol_20d": 11.68,
-      "rsi_14": 51.03,
-      "trend_r2": 0.7,
-      "news_sentiment": 0.059,
-      "news_veto": false,
-      "alpha_score": 0.655,
-      "eligible": true
-    },
-    {
       "ticker": "OGE",
       "name": "OGE Energy",
       "sector": "Utilities",
@@ -723,6 +706,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.655,
+      "eligible": true
+    },
+    {
+      "ticker": "CHD",
+      "name": "Church & Dwight",
+      "sector": "Consumer Staples",
+      "region": "US",
+      "price_eur": 103.47,
+      "change_1d_pct": 0.51,
+      "ret_3m": 15.23,
+      "rel_strength_spy": 18.95,
+      "vol_20d": 11.68,
+      "rsi_14": 51.03,
+      "trend_r2": 0.7,
+      "news_sentiment": 0.05,
+      "news_veto": false,
+      "alpha_score": 0.654,
       "eligible": true
     },
     {
@@ -913,23 +913,6 @@
       "eligible": true
     },
     {
-      "ticker": "WMT",
-      "name": "Walmart",
-      "sector": "Consumer Staples",
-      "region": "US",
-      "price_eur": 116.51,
-      "change_1d_pct": 1.1,
-      "ret_3m": 15.72,
-      "rel_strength_spy": 19.44,
-      "vol_20d": 17.35,
-      "rsi_14": 52.86,
-      "trend_r2": 0.754,
-      "news_sentiment": 0.059,
-      "news_veto": false,
-      "alpha_score": 0.627,
-      "eligible": true
-    },
-    {
       "ticker": "SPOT",
       "name": "Spotify Technology",
       "sector": "Communication Services",
@@ -944,6 +927,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.624,
+      "eligible": true
+    },
+    {
+      "ticker": "WMT",
+      "name": "Walmart",
+      "sector": "Consumer Staples",
+      "region": "US",
+      "price_eur": 116.51,
+      "change_1d_pct": 1.1,
+      "ret_3m": 15.72,
+      "rel_strength_spy": 19.44,
+      "vol_20d": 17.35,
+      "rsi_14": 52.86,
+      "trend_r2": 0.754,
+      "news_sentiment": 0.025,
+      "news_veto": false,
+      "alpha_score": 0.623,
       "eligible": true
     },
     {
@@ -975,9 +975,9 @@
       "vol_20d": 23.06,
       "rsi_14": 54.93,
       "trend_r2": 0.787,
-      "news_sentiment": 0.029,
+      "news_sentiment": 0.025,
       "news_veto": false,
-      "alpha_score": 0.621,
+      "alpha_score": 0.62,
       "eligible": true
     },
     {
@@ -992,9 +992,9 @@
       "vol_20d": 13.74,
       "rsi_14": 57.44,
       "trend_r2": 0.775,
-      "news_sentiment": 0.059,
+      "news_sentiment": 0.05,
       "news_veto": false,
-      "alpha_score": 0.616,
+      "alpha_score": 0.615,
       "eligible": true
     },
     {
@@ -1043,9 +1043,9 @@
       "vol_20d": 17.03,
       "rsi_14": 60.07,
       "trend_r2": 0.651,
-      "news_sentiment": 0.059,
+      "news_sentiment": 0.05,
       "news_veto": false,
-      "alpha_score": 0.611,
+      "alpha_score": 0.61,
       "eligible": true
     },
     {

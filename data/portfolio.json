@@ -26,9 +26,9 @@
     "exposure_cap_pct": 96.0,
     "description": "Régimen ALCISTA (BULL): SPY > SMA50 y SMA200, VIX 14.8. Exposición plena hasta 96% en líderes globales."
   },
-  "last_updated": "2026-12-26T01:31:02Z",
+  "last_updated": "2026-12-26T01:41:03Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (132 aptos) y 194 titulares en tiempo real de 20 fuentes. Régimen: BULL · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (132 aptos) y 214 titulares en tiempo real de 21 fuentes. Régimen: BULL · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -244,7 +244,7 @@
       "vol_20d": 25.33,
       "rsi_14": 56.58,
       "trend_r2": 0.711,
-      "news_sentiment": -0.076,
+      "news_sentiment": -0.077,
       "news_veto": false,
       "alpha_score": 0.752,
       "eligible": true
@@ -261,9 +261,9 @@
       "vol_20d": 19.6,
       "rsi_14": 61.31,
       "trend_r2": 0.681,
-      "news_sentiment": -0.011,
+      "news_sentiment": -0.013,
       "news_veto": false,
-      "alpha_score": 0.745,
+      "alpha_score": 0.744,
       "eligible": true
     },
     {
@@ -380,9 +380,9 @@
       "vol_20d": 16.77,
       "rsi_14": 62.36,
       "trend_r2": 0.675,
-      "news_sentiment": -0.011,
+      "news_sentiment": -0.013,
       "news_veto": false,
-      "alpha_score": 0.699,
+      "alpha_score": 0.698,
       "eligible": true
     },
     {
@@ -454,23 +454,6 @@
       "eligible": true
     },
     {
-      "ticker": "MUV2.DE",
-      "name": "Munich Re",
-      "sector": "Financials",
-      "region": "Europe",
-      "price_eur": 595.8,
-      "change_1d_pct": 0.98,
-      "ret_3m": 16.73,
-      "rel_strength_spy": 20.45,
-      "vol_20d": 17.55,
-      "rsi_14": 62.97,
-      "trend_r2": 0.79,
-      "news_sentiment": -0.011,
-      "news_veto": false,
-      "alpha_score": 0.682,
-      "eligible": true
-    },
-    {
       "ticker": "LH",
       "name": "Labcorp",
       "sector": "Health Care",
@@ -485,6 +468,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.682,
+      "eligible": true
+    },
+    {
+      "ticker": "MUV2.DE",
+      "name": "Munich Re",
+      "sector": "Financials",
+      "region": "Europe",
+      "price_eur": 595.8,
+      "change_1d_pct": 0.98,
+      "ret_3m": 16.73,
+      "rel_strength_spy": 20.45,
+      "vol_20d": 17.55,
+      "rsi_14": 62.97,
+      "trend_r2": 0.79,
+      "news_sentiment": -0.013,
+      "news_veto": false,
+      "alpha_score": 0.681,
       "eligible": true
     },
     {
@@ -618,9 +618,9 @@
       "vol_20d": 17.54,
       "rsi_14": 60.44,
       "trend_r2": 0.588,
-      "news_sentiment": -0.011,
+      "news_sentiment": -0.013,
       "news_veto": false,
-      "alpha_score": 0.664,
+      "alpha_score": 0.663,
       "eligible": true
     },
     {
@@ -658,23 +658,6 @@
       "eligible": true
     },
     {
-      "ticker": "MA",
-      "name": "Mastercard",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 640.41,
-      "change_1d_pct": 1.8,
-      "ret_3m": 20.94,
-      "rel_strength_spy": 24.66,
-      "vol_20d": 18.28,
-      "rsi_14": 65.23,
-      "trend_r2": 0.734,
-      "news_sentiment": -0.011,
-      "news_veto": false,
-      "alpha_score": 0.655,
-      "eligible": true
-    },
-    {
       "ticker": "NDAQ",
       "name": "Nasdaq, Inc.",
       "sector": "Financials",
@@ -686,9 +669,9 @@
       "vol_20d": 23.07,
       "rsi_14": 65.04,
       "trend_r2": 0.682,
-      "news_sentiment": -0.045,
+      "news_sentiment": -0.026,
       "news_veto": false,
-      "alpha_score": 0.655,
+      "alpha_score": 0.657,
       "eligible": true
     },
     {
@@ -706,6 +689,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.655,
+      "eligible": true
+    },
+    {
+      "ticker": "MA",
+      "name": "Mastercard",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 640.41,
+      "change_1d_pct": 1.8,
+      "ret_3m": 20.94,
+      "rel_strength_spy": 24.66,
+      "vol_20d": 18.28,
+      "rsi_14": 65.23,
+      "trend_r2": 0.734,
+      "news_sentiment": -0.013,
+      "news_veto": false,
+      "alpha_score": 0.654,
       "eligible": true
     },
     {
@@ -941,9 +941,9 @@
       "vol_20d": 29.41,
       "rsi_14": 60.43,
       "trend_r2": 0.588,
-      "news_sentiment": -0.011,
+      "news_sentiment": -0.013,
       "news_veto": false,
-      "alpha_score": 0.621,
+      "alpha_score": 0.62,
       "eligible": true
     },
     {
@@ -1145,9 +1145,9 @@
       "vol_20d": 20.33,
       "rsi_14": 58.16,
       "trend_r2": 0.72,
-      "news_sentiment": -0.011,
+      "news_sentiment": -0.013,
       "news_veto": false,
-      "alpha_score": 0.602,
+      "alpha_score": 0.601,
       "eligible": true
     },
     {

@@ -26,7 +26,7 @@
     "exposure_cap_pct": 96.0,
     "description": "Régimen ALCISTA (BULL): SPY > SMA50 y SMA200, VIX 14.8. Exposición plena hasta 96% en líderes globales."
   },
-  "last_updated": "2026-12-26T20:11:02Z",
+  "last_updated": "2026-12-26T20:20:58Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (132 aptos) y 204 titulares en tiempo real de 21 fuentes. Régimen: BULL · Mercados: Cripto 24/7.",
   "positions": [
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 1.43,
       "weight_pct": 20.12,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.27,
+      "last_alpha_score": 0.269,
       "news_alert": null
     },
     {
@@ -210,7 +210,7 @@
       "vol_20d": 17.01,
       "rsi_14": 61.92,
       "trend_r2": 0.767,
-      "news_sentiment": -0.003,
+      "news_sentiment": -0.002,
       "news_veto": false,
       "alpha_score": 0.783,
       "eligible": true
@@ -244,7 +244,7 @@
       "vol_20d": 25.33,
       "rsi_14": 56.58,
       "trend_r2": 0.711,
-      "news_sentiment": -0.003,
+      "news_sentiment": -0.002,
       "news_veto": false,
       "alpha_score": 0.761,
       "eligible": true
@@ -261,7 +261,7 @@
       "vol_20d": 19.6,
       "rsi_14": 61.31,
       "trend_r2": 0.681,
-      "news_sentiment": -0.005,
+      "news_sentiment": -0.004,
       "news_veto": false,
       "alpha_score": 0.745,
       "eligible": true
@@ -380,7 +380,7 @@
       "vol_20d": 16.77,
       "rsi_14": 62.36,
       "trend_r2": 0.675,
-      "news_sentiment": -0.005,
+      "news_sentiment": -0.004,
       "news_veto": false,
       "alpha_score": 0.699,
       "eligible": true
@@ -465,7 +465,7 @@
       "vol_20d": 17.55,
       "rsi_14": 62.97,
       "trend_r2": 0.79,
-      "news_sentiment": -0.005,
+      "news_sentiment": -0.004,
       "news_veto": false,
       "alpha_score": 0.682,
       "eligible": true
@@ -618,7 +618,7 @@
       "vol_20d": 17.54,
       "rsi_14": 60.44,
       "trend_r2": 0.588,
-      "news_sentiment": -0.005,
+      "news_sentiment": -0.004,
       "news_veto": false,
       "alpha_score": 0.664,
       "eligible": true
@@ -669,7 +669,7 @@
       "vol_20d": 23.07,
       "rsi_14": 65.04,
       "trend_r2": 0.682,
-      "news_sentiment": -0.015,
+      "news_sentiment": -0.014,
       "news_veto": true,
       "alpha_score": 0.658,
       "eligible": true
@@ -686,7 +686,7 @@
       "vol_20d": 18.28,
       "rsi_14": 65.23,
       "trend_r2": 0.734,
-      "news_sentiment": -0.005,
+      "news_sentiment": -0.004,
       "news_veto": false,
       "alpha_score": 0.655,
       "eligible": true
@@ -737,7 +737,7 @@
       "vol_20d": 14.65,
       "rsi_14": 64.18,
       "trend_r2": 0.816,
-      "news_sentiment": -0.003,
+      "news_sentiment": -0.002,
       "news_veto": false,
       "alpha_score": 0.648,
       "eligible": true
@@ -958,7 +958,7 @@
       "vol_20d": 29.41,
       "rsi_14": 60.43,
       "trend_r2": 0.588,
-      "news_sentiment": -0.005,
+      "news_sentiment": -0.004,
       "news_veto": false,
       "alpha_score": 0.621,
       "eligible": true
@@ -981,23 +981,6 @@
       "eligible": true
     },
     {
-      "ticker": "OLLI",
-      "name": "Ollie's Bargain Outlet",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 92.24,
-      "change_1d_pct": -1.03,
-      "ret_3m": 17.19,
-      "rel_strength_spy": 20.91,
-      "vol_20d": 34.33,
-      "rsi_14": 56.6,
-      "trend_r2": 0.807,
-      "news_sentiment": 0.131,
-      "news_veto": false,
-      "alpha_score": 0.616,
-      "eligible": true
-    },
-    {
       "ticker": "UNA.AS",
       "name": "Unilever PLC",
       "sector": "Consumer Staples",
@@ -1012,6 +995,23 @@
       "news_sentiment": 0.05,
       "news_veto": false,
       "alpha_score": 0.615,
+      "eligible": true
+    },
+    {
+      "ticker": "OLLI",
+      "name": "Ollie's Bargain Outlet",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 92.24,
+      "change_1d_pct": -1.03,
+      "ret_3m": 17.19,
+      "rel_strength_spy": 20.91,
+      "vol_20d": 34.33,
+      "rsi_14": 56.6,
+      "trend_r2": 0.807,
+      "news_sentiment": 0.11,
+      "news_veto": false,
+      "alpha_score": 0.613,
       "eligible": true
     },
     {
@@ -1066,40 +1066,6 @@
       "eligible": true
     },
     {
-      "ticker": "CCL",
-      "name": "Carnival Corporation",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 28.5,
-      "change_1d_pct": 0.36,
-      "ret_3m": 37.82,
-      "rel_strength_spy": 41.54,
-      "vol_20d": 38.84,
-      "rsi_14": 57.8,
-      "trend_r2": 0.662,
-      "news_sentiment": 0.131,
-      "news_veto": false,
-      "alpha_score": 0.609,
-      "eligible": true
-    },
-    {
-      "ticker": "SONY",
-      "name": "Sony Group Corp.",
-      "sector": "Consumer Discretionary",
-      "region": "Asia",
-      "price_eur": 24.81,
-      "change_1d_pct": 0.68,
-      "ret_3m": 12.78,
-      "rel_strength_spy": 16.5,
-      "vol_20d": 25.39,
-      "rsi_14": 55.05,
-      "trend_r2": 0.551,
-      "news_sentiment": 0.131,
-      "news_veto": false,
-      "alpha_score": 0.607,
-      "eligible": true
-    },
-    {
       "ticker": "RSG",
       "name": "Republic Services",
       "sector": "Industrials",
@@ -1117,20 +1083,37 @@
       "eligible": true
     },
     {
-      "ticker": "YUM",
-      "name": "Yum! Brands",
+      "ticker": "CCL",
+      "name": "Carnival Corporation",
       "sector": "Consumer Discretionary",
       "region": "US",
-      "price_eur": 156.84,
-      "change_1d_pct": 1.3,
-      "ret_3m": 21.65,
-      "rel_strength_spy": 25.37,
-      "vol_20d": 18.35,
-      "rsi_14": 57.38,
-      "trend_r2": 0.584,
-      "news_sentiment": 0.131,
+      "price_eur": 28.5,
+      "change_1d_pct": 0.36,
+      "ret_3m": 37.82,
+      "rel_strength_spy": 41.54,
+      "vol_20d": 38.84,
+      "rsi_14": 57.8,
+      "trend_r2": 0.662,
+      "news_sentiment": 0.11,
       "news_veto": false,
-      "alpha_score": 0.605,
+      "alpha_score": 0.606,
+      "eligible": true
+    },
+    {
+      "ticker": "SONY",
+      "name": "Sony Group Corp.",
+      "sector": "Consumer Discretionary",
+      "region": "Asia",
+      "price_eur": 24.81,
+      "change_1d_pct": 0.68,
+      "ret_3m": 12.78,
+      "rel_strength_spy": 16.5,
+      "vol_20d": 25.39,
+      "rsi_14": 55.05,
+      "trend_r2": 0.551,
+      "news_sentiment": 0.11,
+      "news_veto": false,
+      "alpha_score": 0.604,
       "eligible": true
     },
     {
@@ -1162,7 +1145,24 @@
       "vol_20d": 20.33,
       "rsi_14": 58.16,
       "trend_r2": 0.72,
-      "news_sentiment": -0.005,
+      "news_sentiment": -0.004,
+      "news_veto": false,
+      "alpha_score": 0.602,
+      "eligible": true
+    },
+    {
+      "ticker": "YUM",
+      "name": "Yum! Brands",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 156.84,
+      "change_1d_pct": 1.3,
+      "ret_3m": 21.65,
+      "rel_strength_spy": 25.37,
+      "vol_20d": 18.35,
+      "rsi_14": 57.38,
+      "trend_r2": 0.584,
+      "news_sentiment": 0.11,
       "news_veto": false,
       "alpha_score": 0.602,
       "eligible": true

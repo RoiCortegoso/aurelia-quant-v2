@@ -26,9 +26,9 @@
     "exposure_cap_pct": 96.0,
     "description": "Régimen ALCISTA (BULL): SPY > SMA50 y SMA200, VIX 14.8. Exposición plena hasta 96% en líderes globales."
   },
-  "last_updated": "2026-12-26T11:31:03Z",
+  "last_updated": "2026-12-26T11:40:57Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (132 aptos) y 202 titulares en tiempo real de 21 fuentes. Régimen: BULL · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
+  "last_run_summary": "Escaneados 999/1000 activos (132 aptos) y 203 titulares en tiempo real de 21 fuentes. Régimen: BULL · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
   "positions": [
     {
       "ticker": "SHY",
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 1.43,
       "weight_pct": 20.12,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.266,
+      "last_alpha_score": 0.259,
       "news_alert": null
     },
     {
@@ -176,9 +176,9 @@
       "vol_20d": 25.24,
       "rsi_14": 59.43,
       "trend_r2": 0.747,
-      "news_sentiment": 0.096,
+      "news_sentiment": 0.118,
       "news_veto": false,
-      "alpha_score": 0.795,
+      "alpha_score": 0.798,
       "eligible": true
     },
     {

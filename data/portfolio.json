@@ -26,9 +26,9 @@
     "exposure_cap_pct": 96.0,
     "description": "Régimen ALCISTA (BULL): SPY > SMA50 y SMA200, VIX 14.8. Exposición plena hasta 96% en líderes globales."
   },
-  "last_updated": "2026-12-26T07:41:03Z",
+  "last_updated": "2026-12-26T07:51:04Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (132 aptos) y 210 titulares en tiempo real de 21 fuentes. Régimen: BULL · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (132 aptos) y 211 titulares en tiempo real de 21 fuentes. Régimen: BULL · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -244,7 +244,7 @@
       "vol_20d": 25.33,
       "rsi_14": 56.58,
       "trend_r2": 0.711,
-      "news_sentiment": -0.048,
+      "news_sentiment": -0.052,
       "news_veto": false,
       "alpha_score": 0.755,
       "eligible": true
@@ -981,23 +981,6 @@
       "eligible": true
     },
     {
-      "ticker": "OLLI",
-      "name": "Ollie's Bargain Outlet",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 92.24,
-      "change_1d_pct": -1.03,
-      "ret_3m": 17.19,
-      "rel_strength_spy": 20.91,
-      "vol_20d": 34.33,
-      "rsi_14": 56.6,
-      "trend_r2": 0.807,
-      "news_sentiment": 0.082,
-      "news_veto": false,
-      "alpha_score": 0.61,
-      "eligible": true
-    },
-    {
       "ticker": "UNA.AS",
       "name": "Unilever PLC",
       "sector": "Consumer Staples",
@@ -1029,6 +1012,23 @@
       "news_sentiment": -0.023,
       "news_veto": false,
       "alpha_score": 0.609,
+      "eligible": true
+    },
+    {
+      "ticker": "OLLI",
+      "name": "Ollie's Bargain Outlet",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 92.24,
+      "change_1d_pct": -1.03,
+      "ret_3m": 17.19,
+      "rel_strength_spy": 20.91,
+      "vol_20d": 34.33,
+      "rsi_14": 56.6,
+      "trend_r2": 0.807,
+      "news_sentiment": 0.066,
+      "news_veto": false,
+      "alpha_score": 0.608,
       "eligible": true
     },
     {
@@ -1100,23 +1100,6 @@
       "eligible": true
     },
     {
-      "ticker": "CCL",
-      "name": "Carnival Corporation",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 28.5,
-      "change_1d_pct": 0.36,
-      "ret_3m": 37.82,
-      "rel_strength_spy": 41.54,
-      "vol_20d": 38.84,
-      "rsi_14": 57.8,
-      "trend_r2": 0.662,
-      "news_sentiment": 0.082,
-      "news_veto": false,
-      "alpha_score": 0.603,
-      "eligible": true
-    },
-    {
       "ticker": "STE",
       "name": "Steris",
       "sector": "Health Care",
@@ -1134,6 +1117,23 @@
       "eligible": true
     },
     {
+      "ticker": "CCL",
+      "name": "Carnival Corporation",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 28.5,
+      "change_1d_pct": 0.36,
+      "ret_3m": 37.82,
+      "rel_strength_spy": 41.54,
+      "vol_20d": 38.84,
+      "rsi_14": 57.8,
+      "trend_r2": 0.662,
+      "news_sentiment": 0.066,
+      "news_veto": false,
+      "alpha_score": 0.601,
+      "eligible": true
+    },
+    {
       "ticker": "SONY",
       "name": "Sony Group Corp.",
       "sector": "Consumer Discretionary",
@@ -1145,26 +1145,26 @@
       "vol_20d": 25.39,
       "rsi_14": 55.05,
       "trend_r2": 0.551,
-      "news_sentiment": 0.082,
+      "news_sentiment": 0.066,
       "news_veto": false,
-      "alpha_score": 0.601,
+      "alpha_score": 0.599,
       "eligible": true
     },
     {
-      "ticker": "YUM",
-      "name": "Yum! Brands",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 156.84,
-      "change_1d_pct": 1.3,
-      "ret_3m": 21.65,
-      "rel_strength_spy": 25.37,
-      "vol_20d": 18.35,
-      "rsi_14": 57.38,
-      "trend_r2": 0.584,
-      "news_sentiment": 0.082,
+      "ticker": "EOAN.DE",
+      "name": "E.ON SE",
+      "sector": "Utilities",
+      "region": "Europe",
+      "price_eur": 19.21,
+      "change_1d_pct": 0.79,
+      "ret_3m": 11.78,
+      "rel_strength_spy": 15.5,
+      "vol_20d": 15.84,
+      "rsi_14": 56.0,
+      "trend_r2": 0.64,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.599,
+      "alpha_score": 0.598,
       "eligible": true
     }
   ]

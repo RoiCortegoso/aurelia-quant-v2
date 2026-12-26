@@ -26,9 +26,9 @@
     "exposure_cap_pct": 96.0,
     "description": "Régimen ALCISTA (BULL): SPY > SMA50 y SMA200, VIX 14.8. Exposición plena hasta 96% en líderes globales."
   },
-  "last_updated": "2026-12-26T00:40:54Z",
+  "last_updated": "2026-12-26T00:50:58Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (132 aptos) y 213 titulares en tiempo real de 21 fuentes. Régimen: BULL · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (132 aptos) y 216 titulares en tiempo real de 21 fuentes. Régimen: BULL · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -96,7 +96,7 @@
       "unrealized_pnl_pct": 0.87,
       "weight_pct": 20.01,
       "opened_at": "2026-12-23T18:30:55Z",
-      "last_alpha_score": 0.716,
+      "last_alpha_score": 0.713,
       "news_alert": null
     },
     {
@@ -159,26 +159,9 @@
       "vol_20d": 20.85,
       "rsi_14": 62.3,
       "trend_r2": 0.842,
-      "news_sentiment": 0.011,
+      "news_sentiment": 0.01,
       "news_veto": false,
       "alpha_score": 0.858,
-      "eligible": true
-    },
-    {
-      "ticker": "PCTY",
-      "name": "Paylocity",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 167.4,
-      "change_1d_pct": 1.23,
-      "ret_3m": 25.0,
-      "rel_strength_spy": 28.72,
-      "vol_20d": 28.14,
-      "rsi_14": 53.47,
-      "trend_r2": 0.702,
-      "news_sentiment": 0.021,
-      "news_veto": false,
-      "alpha_score": 0.796,
       "eligible": true
     },
     {
@@ -193,7 +176,24 @@
       "vol_20d": 25.24,
       "rsi_14": 59.43,
       "trend_r2": 0.747,
-      "news_sentiment": 0.081,
+      "news_sentiment": 0.08,
+      "news_veto": false,
+      "alpha_score": 0.794,
+      "eligible": true
+    },
+    {
+      "ticker": "PCTY",
+      "name": "Paylocity",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 167.4,
+      "change_1d_pct": 1.23,
+      "ret_3m": 25.0,
+      "rel_strength_spy": 28.72,
+      "vol_20d": 28.14,
+      "rsi_14": 53.47,
+      "trend_r2": 0.702,
+      "news_sentiment": 0.01,
       "news_veto": false,
       "alpha_score": 0.794,
       "eligible": true
@@ -312,9 +312,9 @@
       "vol_20d": 26.1,
       "rsi_14": 65.99,
       "trend_r2": 0.83,
-      "news_sentiment": 0.087,
+      "news_sentiment": 0.058,
       "news_veto": false,
-      "alpha_score": 0.716,
+      "alpha_score": 0.713,
       "eligible": true
     },
     {
@@ -329,9 +329,9 @@
       "vol_20d": 15.94,
       "rsi_14": 57.03,
       "trend_r2": 0.705,
-      "news_sentiment": 0.021,
+      "news_sentiment": 0.019,
       "news_veto": false,
-      "alpha_score": 0.714,
+      "alpha_score": 0.713,
       "eligible": true
     },
     {
@@ -346,9 +346,9 @@
       "vol_20d": 19.89,
       "rsi_14": 59.58,
       "trend_r2": 0.682,
-      "news_sentiment": 0.021,
+      "news_sentiment": 0.019,
       "news_veto": false,
-      "alpha_score": 0.71,
+      "alpha_score": 0.709,
       "eligible": true
     },
     {
@@ -448,9 +448,9 @@
       "vol_20d": 18.19,
       "rsi_14": 56.72,
       "trend_r2": 0.763,
-      "news_sentiment": 0.021,
+      "news_sentiment": 0.019,
       "news_veto": false,
-      "alpha_score": 0.687,
+      "alpha_score": 0.686,
       "eligible": true
     },
     {
@@ -539,23 +539,6 @@
       "eligible": true
     },
     {
-      "ticker": "G",
-      "name": "Genpact",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 40.5,
-      "change_1d_pct": 0.42,
-      "ret_3m": 31.51,
-      "rel_strength_spy": 35.23,
-      "vol_20d": 26.42,
-      "rsi_14": 52.74,
-      "trend_r2": 0.642,
-      "news_sentiment": 0.021,
-      "news_veto": false,
-      "alpha_score": 0.67,
-      "eligible": true
-    },
-    {
       "ticker": "AMS.MC",
       "name": "Amadeus IT Group",
       "sector": "Information Technology",
@@ -568,6 +551,23 @@
       "rsi_14": 55.52,
       "trend_r2": 0.519,
       "news_sentiment": -0.002,
+      "news_veto": false,
+      "alpha_score": 0.669,
+      "eligible": true
+    },
+    {
+      "ticker": "G",
+      "name": "Genpact",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 40.5,
+      "change_1d_pct": 0.42,
+      "ret_3m": 31.51,
+      "rel_strength_spy": 35.23,
+      "vol_20d": 26.42,
+      "rsi_14": 52.74,
+      "trend_r2": 0.642,
+      "news_sentiment": 0.019,
       "news_veto": false,
       "alpha_score": 0.669,
       "eligible": true
@@ -669,7 +669,7 @@
       "vol_20d": 23.07,
       "rsi_14": 65.04,
       "trend_r2": 0.682,
-      "news_sentiment": 0.008,
+      "news_sentiment": 0.009,
       "news_veto": false,
       "alpha_score": 0.661,
       "eligible": true
@@ -754,9 +754,9 @@
       "vol_20d": 28.24,
       "rsi_14": 61.66,
       "trend_r2": 0.77,
-      "news_sentiment": 0.021,
+      "news_sentiment": 0.019,
       "news_veto": false,
-      "alpha_score": 0.648,
+      "alpha_score": 0.647,
       "eligible": true
     },
     {
@@ -794,23 +794,6 @@
       "eligible": true
     },
     {
-      "ticker": "CTAS",
-      "name": "Cintas",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 213.3,
-      "change_1d_pct": 1.42,
-      "ret_3m": 14.47,
-      "rel_strength_spy": 18.19,
-      "vol_20d": 22.68,
-      "rsi_14": 59.11,
-      "trend_r2": 0.683,
-      "news_sentiment": 0.021,
-      "news_veto": false,
-      "alpha_score": 0.642,
-      "eligible": true
-    },
-    {
       "ticker": "MTD",
       "name": "Mettler Toledo",
       "sector": "Health Care",
@@ -825,6 +808,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.642,
+      "eligible": true
+    },
+    {
+      "ticker": "CTAS",
+      "name": "Cintas",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 213.3,
+      "change_1d_pct": 1.42,
+      "ret_3m": 14.47,
+      "rel_strength_spy": 18.19,
+      "vol_20d": 22.68,
+      "rsi_14": 59.11,
+      "trend_r2": 0.683,
+      "news_sentiment": 0.019,
+      "news_veto": false,
+      "alpha_score": 0.641,
       "eligible": true
     },
     {
@@ -992,9 +992,9 @@
       "vol_20d": 12.62,
       "rsi_14": 55.88,
       "trend_r2": 0.591,
-      "news_sentiment": 0.021,
+      "news_sentiment": 0.019,
       "news_veto": false,
-      "alpha_score": 0.615,
+      "alpha_score": 0.614,
       "eligible": true
     },
     {
@@ -1009,9 +1009,9 @@
       "vol_20d": 17.29,
       "rsi_14": 52.92,
       "trend_r2": 0.645,
-      "news_sentiment": 0.021,
+      "news_sentiment": 0.019,
       "news_veto": false,
-      "alpha_score": 0.613,
+      "alpha_score": 0.612,
       "eligible": true
     },
     {
@@ -1032,23 +1032,6 @@
       "eligible": true
     },
     {
-      "ticker": "RSG",
-      "name": "Republic Services",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 232.1,
-      "change_1d_pct": 0.82,
-      "ret_3m": 17.51,
-      "rel_strength_spy": 21.23,
-      "vol_20d": 13.69,
-      "rsi_14": 56.26,
-      "trend_r2": 0.678,
-      "news_sentiment": 0.021,
-      "news_veto": false,
-      "alpha_score": 0.61,
-      "eligible": true
-    },
-    {
       "ticker": "UNA.AS",
       "name": "Unilever PLC",
       "sector": "Consumer Staples",
@@ -1061,6 +1044,23 @@
       "rsi_14": 57.44,
       "trend_r2": 0.775,
       "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.609,
+      "eligible": true
+    },
+    {
+      "ticker": "RSG",
+      "name": "Republic Services",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 232.1,
+      "change_1d_pct": 0.82,
+      "ret_3m": 17.51,
+      "rel_strength_spy": 21.23,
+      "vol_20d": 13.69,
+      "rsi_14": 56.26,
+      "trend_r2": 0.678,
+      "news_sentiment": 0.019,
       "news_veto": false,
       "alpha_score": 0.609,
       "eligible": true

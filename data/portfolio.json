@@ -26,9 +26,9 @@
     "exposure_cap_pct": 96.0,
     "description": "Régimen ALCISTA (BULL): SPY > SMA50 y SMA200, VIX 14.8. Exposición plena hasta 96% en líderes globales."
   },
-  "last_updated": "2026-12-27T18:31:00Z",
+  "last_updated": "2026-12-27T18:41:01Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (132 aptos) y 211 titulares en tiempo real de 21 fuentes. Régimen: BULL · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
+  "last_run_summary": "Escaneados 999/1000 activos (132 aptos) y 213 titulares en tiempo real de 21 fuentes. Régimen: BULL · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
   "positions": [
     {
       "ticker": "SHY",
@@ -210,7 +210,7 @@
       "vol_20d": 17.01,
       "rsi_14": 61.92,
       "trend_r2": 0.767,
-      "news_sentiment": -0.016,
+      "news_sentiment": -0.015,
       "news_veto": false,
       "alpha_score": 0.781,
       "eligible": true
@@ -244,7 +244,7 @@
       "vol_20d": 25.33,
       "rsi_14": 56.58,
       "trend_r2": 0.711,
-      "news_sentiment": -0.082,
+      "news_sentiment": -0.081,
       "news_veto": false,
       "alpha_score": 0.751,
       "eligible": true
@@ -261,7 +261,7 @@
       "vol_20d": 19.6,
       "rsi_14": 61.31,
       "trend_r2": 0.681,
-      "news_sentiment": -0.032,
+      "news_sentiment": -0.03,
       "news_veto": false,
       "alpha_score": 0.742,
       "eligible": true
@@ -380,7 +380,7 @@
       "vol_20d": 16.77,
       "rsi_14": 62.36,
       "trend_r2": 0.675,
-      "news_sentiment": -0.032,
+      "news_sentiment": -0.03,
       "news_veto": false,
       "alpha_score": 0.696,
       "eligible": true
@@ -482,7 +482,7 @@
       "vol_20d": 17.55,
       "rsi_14": 62.97,
       "trend_r2": 0.79,
-      "news_sentiment": -0.032,
+      "news_sentiment": -0.03,
       "news_veto": false,
       "alpha_score": 0.679,
       "eligible": true
@@ -652,7 +652,7 @@
       "vol_20d": 17.54,
       "rsi_14": 60.44,
       "trend_r2": 0.588,
-      "news_sentiment": -0.032,
+      "news_sentiment": -0.03,
       "news_veto": false,
       "alpha_score": 0.661,
       "eligible": true
@@ -686,7 +686,7 @@
       "vol_20d": 18.28,
       "rsi_14": 65.23,
       "trend_r2": 0.734,
-      "news_sentiment": -0.032,
+      "news_sentiment": -0.03,
       "news_veto": false,
       "alpha_score": 0.652,
       "eligible": true
@@ -709,6 +709,23 @@
       "eligible": true
     },
     {
+      "ticker": "BRK-B",
+      "name": "Berkshire Hathaway",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 549.18,
+      "change_1d_pct": 0.41,
+      "ret_3m": 16.29,
+      "rel_strength_spy": 20.01,
+      "vol_20d": 14.65,
+      "rsi_14": 64.18,
+      "trend_r2": 0.816,
+      "news_sentiment": -0.015,
+      "news_veto": false,
+      "alpha_score": 0.646,
+      "eligible": true
+    },
+    {
       "ticker": "NDAQ",
       "name": "Nasdaq, Inc.",
       "sector": "Financials",
@@ -720,7 +737,7 @@
       "vol_20d": 23.07,
       "rsi_14": 65.04,
       "trend_r2": 0.682,
-      "news_sentiment": -0.12,
+      "news_sentiment": -0.119,
       "news_veto": true,
       "alpha_score": 0.646,
       "eligible": true
@@ -757,23 +774,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.645,
-      "eligible": true
-    },
-    {
-      "ticker": "BRK-B",
-      "name": "Berkshire Hathaway",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 549.18,
-      "change_1d_pct": 0.41,
-      "ret_3m": 16.29,
-      "rel_strength_spy": 20.01,
-      "vol_20d": 14.65,
-      "rsi_14": 64.18,
-      "trend_r2": 0.816,
-      "news_sentiment": -0.032,
-      "news_veto": false,
-      "alpha_score": 0.644,
       "eligible": true
     },
     {
@@ -958,7 +958,7 @@
       "vol_20d": 29.41,
       "rsi_14": 60.43,
       "trend_r2": 0.588,
-      "news_sentiment": -0.032,
+      "news_sentiment": -0.03,
       "news_veto": false,
       "alpha_score": 0.618,
       "eligible": true
@@ -1111,7 +1111,7 @@
       "vol_20d": 20.33,
       "rsi_14": 58.16,
       "trend_r2": 0.72,
-      "news_sentiment": -0.032,
+      "news_sentiment": -0.03,
       "news_veto": false,
       "alpha_score": 0.599,
       "eligible": true

@@ -26,9 +26,9 @@
     "exposure_cap_pct": 96.0,
     "description": "Régimen ALCISTA (BULL): SPY > SMA50 y SMA200, VIX 14.8. Exposición plena hasta 96% en líderes globales."
   },
-  "last_updated": "2026-12-27T11:31:01Z",
+  "last_updated": "2026-12-27T11:40:55Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (132 aptos) y 200 titulares en tiempo real de 19 fuentes. Régimen: BULL · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (132 aptos) y 208 titulares en tiempo real de 21 fuentes. Régimen: BULL · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -96,7 +96,7 @@
       "unrealized_pnl_pct": 0.87,
       "weight_pct": 20.01,
       "opened_at": "2026-12-23T18:30:55Z",
-      "last_alpha_score": 0.708,
+      "last_alpha_score": 0.707,
       "news_alert": null
     },
     {
@@ -335,23 +335,6 @@
       "eligible": true
     },
     {
-      "ticker": "VRSN",
-      "name": "Verisign",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 319.85,
-      "change_1d_pct": 1.28,
-      "ret_3m": 19.5,
-      "rel_strength_spy": 23.22,
-      "vol_20d": 26.1,
-      "rsi_14": 65.99,
-      "trend_r2": 0.83,
-      "news_sentiment": 0.015,
-      "news_veto": false,
-      "alpha_score": 0.708,
-      "eligible": true
-    },
-    {
       "ticker": "ADP",
       "name": "Automatic Data Processing",
       "sector": "Industrials",
@@ -364,6 +347,23 @@
       "rsi_14": 59.58,
       "trend_r2": 0.682,
       "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.707,
+      "eligible": true
+    },
+    {
+      "ticker": "VRSN",
+      "name": "Verisign",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 319.85,
+      "change_1d_pct": 1.28,
+      "ret_3m": 19.5,
+      "rel_strength_spy": 23.22,
+      "vol_20d": 26.1,
+      "rsi_14": 65.99,
+      "trend_r2": 0.83,
+      "news_sentiment": 0.006,
       "news_veto": false,
       "alpha_score": 0.707,
       "eligible": true
@@ -414,9 +414,9 @@
       "vol_20d": 5.21,
       "rsi_14": 62.91,
       "trend_r2": 0.639,
-      "news_sentiment": 0.015,
+      "news_sentiment": 0.011,
       "news_veto": false,
-      "alpha_score": 0.695,
+      "alpha_score": 0.694,
       "eligible": true
     },
     {
@@ -437,23 +437,6 @@
       "eligible": true
     },
     {
-      "ticker": "CAP.PA",
-      "name": "Capgemini SE",
-      "sector": "Information Technology",
-      "region": "Europe",
-      "price_eur": 129.75,
-      "change_1d_pct": 0.62,
-      "ret_3m": 26.03,
-      "rel_strength_spy": 29.75,
-      "vol_20d": 32.16,
-      "rsi_14": 60.16,
-      "trend_r2": 0.68,
-      "news_sentiment": 0.015,
-      "news_veto": false,
-      "alpha_score": 0.689,
-      "eligible": true
-    },
-    {
       "ticker": "OR.PA",
       "name": "L'Oréal S.A.",
       "sector": "Consumer Staples",
@@ -466,6 +449,23 @@
       "rsi_14": 56.12,
       "trend_r2": 0.816,
       "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.688,
+      "eligible": true
+    },
+    {
+      "ticker": "CAP.PA",
+      "name": "Capgemini SE",
+      "sector": "Information Technology",
+      "region": "Europe",
+      "price_eur": 129.75,
+      "change_1d_pct": 0.62,
+      "ret_3m": 26.03,
+      "rel_strength_spy": 29.75,
+      "vol_20d": 32.16,
+      "rsi_14": 60.16,
+      "trend_r2": 0.68,
+      "news_sentiment": 0.011,
       "news_veto": false,
       "alpha_score": 0.688,
       "eligible": true
@@ -550,9 +550,9 @@
       "vol_20d": 17.18,
       "rsi_14": 55.52,
       "trend_r2": 0.519,
-      "news_sentiment": 0.015,
+      "news_sentiment": 0.011,
       "news_veto": false,
-      "alpha_score": 0.671,
+      "alpha_score": 0.67,
       "eligible": true
     },
     {
@@ -567,9 +567,9 @@
       "vol_20d": 21.8,
       "rsi_14": 50.58,
       "trend_r2": 0.579,
-      "news_sentiment": 0.015,
+      "news_sentiment": 0.011,
       "news_veto": false,
-      "alpha_score": 0.669,
+      "alpha_score": 0.668,
       "eligible": true
     },
     {

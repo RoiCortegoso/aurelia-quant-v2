@@ -26,9 +26,9 @@
     "exposure_cap_pct": 96.0,
     "description": "Régimen ALCISTA (BULL): SPY > SMA50 y SMA200, VIX 14.8. Exposición plena hasta 96% en líderes globales."
   },
-  "last_updated": "2026-12-27T04:50:58Z",
+  "last_updated": "2026-12-27T05:01:01Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (132 aptos) y 202 titulares en tiempo real de 21 fuentes. Régimen: BULL · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (132 aptos) y 139 titulares en tiempo real de 16 fuentes. Régimen: BULL · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 1.43,
       "weight_pct": 20.12,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.267,
+      "last_alpha_score": 0.259,
       "news_alert": null
     },
     {
@@ -210,7 +210,7 @@
       "vol_20d": 17.01,
       "rsi_14": 61.92,
       "trend_r2": 0.767,
-      "news_sentiment": 0.001,
+      "news_sentiment": 0.003,
       "news_veto": false,
       "alpha_score": 0.783,
       "eligible": true
@@ -244,7 +244,7 @@
       "vol_20d": 25.33,
       "rsi_14": 56.58,
       "trend_r2": 0.711,
-      "news_sentiment": 0.001,
+      "news_sentiment": 0.003,
       "news_veto": false,
       "alpha_score": 0.761,
       "eligible": true
@@ -261,9 +261,9 @@
       "vol_20d": 19.6,
       "rsi_14": 61.31,
       "trend_r2": 0.681,
-      "news_sentiment": 0.002,
+      "news_sentiment": 0.006,
       "news_veto": false,
-      "alpha_score": 0.746,
+      "alpha_score": 0.747,
       "eligible": true
     },
     {
@@ -380,9 +380,9 @@
       "vol_20d": 16.77,
       "rsi_14": 62.36,
       "trend_r2": 0.675,
-      "news_sentiment": 0.002,
+      "news_sentiment": 0.006,
       "news_veto": false,
-      "alpha_score": 0.7,
+      "alpha_score": 0.701,
       "eligible": true
     },
     {
@@ -437,6 +437,23 @@
       "eligible": true
     },
     {
+      "ticker": "MUV2.DE",
+      "name": "Munich Re",
+      "sector": "Financials",
+      "region": "Europe",
+      "price_eur": 595.8,
+      "change_1d_pct": 0.98,
+      "ret_3m": 16.73,
+      "rel_strength_spy": 20.45,
+      "vol_20d": 17.55,
+      "rsi_14": 62.97,
+      "trend_r2": 0.79,
+      "news_sentiment": 0.006,
+      "news_veto": false,
+      "alpha_score": 0.684,
+      "eligible": true
+    },
+    {
       "ticker": "VLTO",
       "name": "Veralto",
       "sector": "Industrials",
@@ -451,23 +468,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.684,
-      "eligible": true
-    },
-    {
-      "ticker": "MUV2.DE",
-      "name": "Munich Re",
-      "sector": "Financials",
-      "region": "Europe",
-      "price_eur": 595.8,
-      "change_1d_pct": 0.98,
-      "ret_3m": 16.73,
-      "rel_strength_spy": 20.45,
-      "vol_20d": 17.55,
-      "rsi_14": 62.97,
-      "trend_r2": 0.79,
-      "news_sentiment": 0.002,
-      "news_veto": false,
-      "alpha_score": 0.683,
       "eligible": true
     },
     {
@@ -601,9 +601,9 @@
       "vol_20d": 17.54,
       "rsi_14": 60.44,
       "trend_r2": 0.588,
-      "news_sentiment": 0.002,
+      "news_sentiment": 0.006,
       "news_veto": false,
-      "alpha_score": 0.665,
+      "alpha_score": 0.666,
       "eligible": true
     },
     {
@@ -669,9 +669,9 @@
       "vol_20d": 23.07,
       "rsi_14": 65.04,
       "trend_r2": 0.682,
-      "news_sentiment": -0.014,
+      "news_sentiment": 0.006,
       "news_veto": false,
-      "alpha_score": 0.658,
+      "alpha_score": 0.661,
       "eligible": true
     },
     {
@@ -686,9 +686,9 @@
       "vol_20d": 18.28,
       "rsi_14": 65.23,
       "trend_r2": 0.734,
-      "news_sentiment": 0.002,
+      "news_sentiment": 0.006,
       "news_veto": false,
-      "alpha_score": 0.656,
+      "alpha_score": 0.657,
       "eligible": true
     },
     {
@@ -720,9 +720,9 @@
       "vol_20d": 14.65,
       "rsi_14": 64.18,
       "trend_r2": 0.816,
-      "news_sentiment": 0.001,
+      "news_sentiment": 0.006,
       "news_veto": false,
-      "alpha_score": 0.648,
+      "alpha_score": 0.649,
       "eligible": true
     },
     {
@@ -941,9 +941,9 @@
       "vol_20d": 29.41,
       "rsi_14": 60.43,
       "trend_r2": 0.588,
-      "news_sentiment": 0.002,
+      "news_sentiment": 0.006,
       "news_veto": false,
-      "alpha_score": 0.622,
+      "alpha_score": 0.623,
       "eligible": true
     },
     {
@@ -978,23 +978,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.617,
-      "eligible": true
-    },
-    {
-      "ticker": "OLLI",
-      "name": "Ollie's Bargain Outlet",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 92.24,
-      "change_1d_pct": -1.03,
-      "ret_3m": 17.19,
-      "rel_strength_spy": 20.91,
-      "vol_20d": 34.33,
-      "rsi_14": 56.6,
-      "trend_r2": 0.807,
-      "news_sentiment": 0.115,
-      "news_veto": false,
-      "alpha_score": 0.614,
       "eligible": true
     },
     {
@@ -1049,23 +1032,6 @@
       "eligible": true
     },
     {
-      "ticker": "CCL",
-      "name": "Carnival Corporation",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 28.5,
-      "change_1d_pct": 0.36,
-      "ret_3m": 37.82,
-      "rel_strength_spy": 41.54,
-      "vol_20d": 38.84,
-      "rsi_14": 57.8,
-      "trend_r2": 0.662,
-      "news_sentiment": 0.115,
-      "news_veto": false,
-      "alpha_score": 0.607,
-      "eligible": true
-    },
-    {
       "ticker": "RSG",
       "name": "Republic Services",
       "sector": "Industrials",
@@ -1083,20 +1049,20 @@
       "eligible": true
     },
     {
-      "ticker": "SONY",
-      "name": "Sony Group Corp.",
-      "sector": "Consumer Discretionary",
-      "region": "Asia",
-      "price_eur": 24.81,
-      "change_1d_pct": 0.68,
-      "ret_3m": 12.78,
-      "rel_strength_spy": 16.5,
-      "vol_20d": 25.39,
-      "rsi_14": 55.05,
-      "trend_r2": 0.551,
-      "news_sentiment": 0.115,
+      "ticker": "MSCI",
+      "name": "MSCI",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 611.03,
+      "change_1d_pct": 1.63,
+      "ret_3m": 19.0,
+      "rel_strength_spy": 22.72,
+      "vol_20d": 20.33,
+      "rsi_14": 58.16,
+      "trend_r2": 0.72,
+      "news_sentiment": 0.006,
       "news_veto": false,
-      "alpha_score": 0.605,
+      "alpha_score": 0.604,
       "eligible": true
     },
     {
@@ -1117,23 +1083,6 @@
       "eligible": true
     },
     {
-      "ticker": "MSCI",
-      "name": "MSCI",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 611.03,
-      "change_1d_pct": 1.63,
-      "ret_3m": 19.0,
-      "rel_strength_spy": 22.72,
-      "vol_20d": 20.33,
-      "rsi_14": 58.16,
-      "trend_r2": 0.72,
-      "news_sentiment": 0.002,
-      "news_veto": false,
-      "alpha_score": 0.603,
-      "eligible": true
-    },
-    {
       "ticker": "STE",
       "name": "Steris",
       "sector": "Health Care",
@@ -1151,20 +1100,71 @@
       "eligible": true
     },
     {
-      "ticker": "YUM",
-      "name": "Yum! Brands",
+      "ticker": "OLLI",
+      "name": "Ollie's Bargain Outlet",
       "sector": "Consumer Discretionary",
       "region": "US",
-      "price_eur": 156.84,
-      "change_1d_pct": 1.3,
-      "ret_3m": 21.65,
-      "rel_strength_spy": 25.37,
-      "vol_20d": 18.35,
-      "rsi_14": 57.38,
-      "trend_r2": 0.584,
-      "news_sentiment": 0.115,
+      "price_eur": 92.24,
+      "change_1d_pct": -1.03,
+      "ret_3m": 17.19,
+      "rel_strength_spy": 20.91,
+      "vol_20d": 34.33,
+      "rsi_14": 56.6,
+      "trend_r2": 0.807,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.603,
+      "alpha_score": 0.6,
+      "eligible": true
+    },
+    {
+      "ticker": "EOAN.DE",
+      "name": "E.ON SE",
+      "sector": "Utilities",
+      "region": "Europe",
+      "price_eur": 19.21,
+      "change_1d_pct": 0.79,
+      "ret_3m": 11.78,
+      "rel_strength_spy": 15.5,
+      "vol_20d": 15.84,
+      "rsi_14": 56.0,
+      "trend_r2": 0.64,
+      "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.598,
+      "eligible": true
+    },
+    {
+      "ticker": "CRL",
+      "name": "Charles River Laboratories",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 336.58,
+      "change_1d_pct": 2.14,
+      "ret_3m": 23.03,
+      "rel_strength_spy": 26.75,
+      "vol_20d": 40.38,
+      "rsi_14": 61.28,
+      "trend_r2": 0.655,
+      "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.597,
+      "eligible": true
+    },
+    {
+      "ticker": "WAT",
+      "name": "Waters Corporation",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 454.15,
+      "change_1d_pct": 0.86,
+      "ret_3m": 12.13,
+      "rel_strength_spy": 15.85,
+      "vol_20d": 26.06,
+      "rsi_14": 59.13,
+      "trend_r2": 0.841,
+      "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.597,
       "eligible": true
     }
   ]

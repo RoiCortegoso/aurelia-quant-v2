@@ -26,9 +26,9 @@
     "exposure_cap_pct": 96.0,
     "description": "Régimen ALCISTA (BULL): SPY > SMA50 y SMA200, VIX 14.8. Exposición plena hasta 96% en líderes globales."
   },
-  "last_updated": "2026-12-27T18:00:57Z",
+  "last_updated": "2026-12-27T18:11:01Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (132 aptos) y 189 titulares en tiempo real de 20 fuentes. Régimen: BULL · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
+  "last_run_summary": "Escaneados 999/1000 activos (132 aptos) y 212 titulares en tiempo real de 21 fuentes. Régimen: BULL · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
   "positions": [
     {
       "ticker": "SHY",
@@ -210,9 +210,9 @@
       "vol_20d": 17.01,
       "rsi_14": 61.92,
       "trend_r2": 0.767,
-      "news_sentiment": -0.018,
+      "news_sentiment": -0.022,
       "news_veto": false,
-      "alpha_score": 0.781,
+      "alpha_score": 0.78,
       "eligible": true
     },
     {
@@ -244,7 +244,7 @@
       "vol_20d": 25.33,
       "rsi_14": 56.58,
       "trend_r2": 0.711,
-      "news_sentiment": -0.093,
+      "news_sentiment": -0.092,
       "news_veto": false,
       "alpha_score": 0.75,
       "eligible": true
@@ -261,9 +261,9 @@
       "vol_20d": 19.6,
       "rsi_14": 61.31,
       "trend_r2": 0.681,
-      "news_sentiment": -0.035,
+      "news_sentiment": -0.043,
       "news_veto": false,
-      "alpha_score": 0.742,
+      "alpha_score": 0.741,
       "eligible": true
     },
     {
@@ -380,9 +380,9 @@
       "vol_20d": 16.77,
       "rsi_14": 62.36,
       "trend_r2": 0.675,
-      "news_sentiment": -0.035,
+      "news_sentiment": -0.043,
       "news_veto": false,
-      "alpha_score": 0.696,
+      "alpha_score": 0.695,
       "eligible": true
     },
     {
@@ -482,9 +482,9 @@
       "vol_20d": 17.55,
       "rsi_14": 62.97,
       "trend_r2": 0.79,
-      "news_sentiment": -0.035,
+      "news_sentiment": -0.043,
       "news_veto": false,
-      "alpha_score": 0.679,
+      "alpha_score": 0.678,
       "eligible": true
     },
     {
@@ -652,9 +652,9 @@
       "vol_20d": 17.54,
       "rsi_14": 60.44,
       "trend_r2": 0.588,
-      "news_sentiment": -0.035,
+      "news_sentiment": -0.043,
       "news_veto": false,
-      "alpha_score": 0.661,
+      "alpha_score": 0.66,
       "eligible": true
     },
     {
@@ -686,9 +686,9 @@
       "vol_20d": 18.28,
       "rsi_14": 65.23,
       "trend_r2": 0.734,
-      "news_sentiment": -0.035,
+      "news_sentiment": -0.043,
       "news_veto": false,
-      "alpha_score": 0.652,
+      "alpha_score": 0.651,
       "eligible": true
     },
     {
@@ -709,6 +709,23 @@
       "eligible": true
     },
     {
+      "ticker": "NDAQ",
+      "name": "Nasdaq, Inc.",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 107.54,
+      "change_1d_pct": 0.76,
+      "ret_3m": 23.39,
+      "rel_strength_spy": 27.11,
+      "vol_20d": 23.07,
+      "rsi_14": 65.04,
+      "trend_r2": 0.682,
+      "news_sentiment": -0.118,
+      "news_veto": true,
+      "alpha_score": 0.646,
+      "eligible": true
+    },
+    {
       "ticker": "MRK.DE",
       "name": "Merck KGaA",
       "sector": "Health Care",
@@ -722,23 +739,6 @@
       "trend_r2": 0.759,
       "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.645,
-      "eligible": true
-    },
-    {
-      "ticker": "NDAQ",
-      "name": "Nasdaq, Inc.",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 107.54,
-      "change_1d_pct": 0.76,
-      "ret_3m": 23.39,
-      "rel_strength_spy": 27.11,
-      "vol_20d": 23.07,
-      "rsi_14": 65.04,
-      "trend_r2": 0.682,
-      "news_sentiment": -0.127,
-      "news_veto": true,
       "alpha_score": 0.645,
       "eligible": true
     },
@@ -771,9 +771,9 @@
       "vol_20d": 14.65,
       "rsi_14": 64.18,
       "trend_r2": 0.816,
-      "news_sentiment": -0.035,
+      "news_sentiment": -0.043,
       "news_veto": false,
-      "alpha_score": 0.644,
+      "alpha_score": 0.643,
       "eligible": true
     },
     {
@@ -947,23 +947,6 @@
       "eligible": true
     },
     {
-      "ticker": "CPAY",
-      "name": "Corpay",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 439.88,
-      "change_1d_pct": 1.07,
-      "ret_3m": 18.27,
-      "rel_strength_spy": 21.99,
-      "vol_20d": 29.41,
-      "rsi_14": 60.43,
-      "trend_r2": 0.588,
-      "news_sentiment": -0.035,
-      "news_veto": false,
-      "alpha_score": 0.618,
-      "eligible": true
-    },
-    {
       "ticker": "MO",
       "name": "Altria",
       "sector": "Consumer Staples",
@@ -976,6 +959,23 @@
       "rsi_14": 54.93,
       "trend_r2": 0.787,
       "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.617,
+      "eligible": true
+    },
+    {
+      "ticker": "CPAY",
+      "name": "Corpay",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 439.88,
+      "change_1d_pct": 1.07,
+      "ret_3m": 18.27,
+      "rel_strength_spy": 21.99,
+      "vol_20d": 29.41,
+      "rsi_14": 60.43,
+      "trend_r2": 0.588,
+      "news_sentiment": -0.043,
       "news_veto": false,
       "alpha_score": 0.617,
       "eligible": true
@@ -1100,23 +1100,6 @@
       "eligible": true
     },
     {
-      "ticker": "MSCI",
-      "name": "MSCI",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 611.03,
-      "change_1d_pct": 1.63,
-      "ret_3m": 19.0,
-      "rel_strength_spy": 22.72,
-      "vol_20d": 20.33,
-      "rsi_14": 58.16,
-      "trend_r2": 0.72,
-      "news_sentiment": -0.035,
-      "news_veto": false,
-      "alpha_score": 0.599,
-      "eligible": true
-    },
-    {
       "ticker": "EOAN.DE",
       "name": "E.ON SE",
       "sector": "Utilities",
@@ -1129,6 +1112,23 @@
       "rsi_14": 56.0,
       "trend_r2": 0.64,
       "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.598,
+      "eligible": true
+    },
+    {
+      "ticker": "MSCI",
+      "name": "MSCI",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 611.03,
+      "change_1d_pct": 1.63,
+      "ret_3m": 19.0,
+      "rel_strength_spy": 22.72,
+      "vol_20d": 20.33,
+      "rsi_14": 58.16,
+      "trend_r2": 0.72,
+      "news_sentiment": -0.043,
       "news_veto": false,
       "alpha_score": 0.598,
       "eligible": true

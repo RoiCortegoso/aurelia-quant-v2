@@ -26,9 +26,9 @@
     "exposure_cap_pct": 96.0,
     "description": "Régimen ALCISTA (BULL): SPY > SMA50 y SMA200, VIX 15.4. Exposición plena hasta 96% en líderes globales."
   },
-  "last_updated": "2026-12-28T23:00:58Z",
+  "last_updated": "2026-12-28T23:10:58Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (138 aptos) y 192 titulares en tiempo real de 19 fuentes. Régimen: BULL · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (138 aptos) y 218 titulares en tiempo real de 21 fuentes. Régimen: BULL · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 1.71,
       "weight_pct": 20.0,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.264,
+      "last_alpha_score": 0.256,
       "news_alert": null
     },
     {
@@ -73,7 +73,7 @@
       "unrealized_pnl_pct": 1.19,
       "weight_pct": 19.89,
       "opened_at": "2026-12-21T15:48:59Z",
-      "last_alpha_score": 0.886,
+      "last_alpha_score": 0.88,
       "news_alert": null
     },
     {
@@ -96,7 +96,7 @@
       "unrealized_pnl_pct": 0.9,
       "weight_pct": 19.84,
       "opened_at": "2026-12-24T14:30:58Z",
-      "last_alpha_score": 0.81,
+      "last_alpha_score": 0.813,
       "news_alert": null
     },
     {
@@ -159,9 +159,9 @@
       "vol_20d": 20.84,
       "rsi_14": 61.93,
       "trend_r2": 0.85,
-      "news_sentiment": 0.054,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.886,
+      "alpha_score": 0.88,
       "eligible": true
     },
     {
@@ -176,9 +176,9 @@
       "vol_20d": 24.82,
       "rsi_14": 61.06,
       "trend_r2": 0.756,
-      "news_sentiment": 0.011,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.824,
+      "alpha_score": 0.823,
       "eligible": true
     },
     {
@@ -193,9 +193,9 @@
       "vol_20d": 25.27,
       "rsi_14": 58.04,
       "trend_r2": 0.713,
-      "news_sentiment": 0.037,
+      "news_sentiment": 0.062,
       "news_veto": false,
-      "alpha_score": 0.81,
+      "alpha_score": 0.813,
       "eligible": true
     },
     {
@@ -227,7 +227,7 @@
       "vol_20d": 17.0,
       "rsi_14": 61.76,
       "trend_r2": 0.766,
-      "news_sentiment": -0.018,
+      "news_sentiment": -0.016,
       "news_veto": false,
       "alpha_score": 0.786,
       "eligible": true
@@ -261,9 +261,9 @@
       "vol_20d": 19.44,
       "rsi_14": 61.31,
       "trend_r2": 0.694,
-      "news_sentiment": -0.006,
+      "news_sentiment": -0.001,
       "news_veto": false,
-      "alpha_score": 0.762,
+      "alpha_score": 0.763,
       "eligible": true
     },
     {
@@ -278,9 +278,9 @@
       "vol_20d": 28.17,
       "rsi_14": 56.13,
       "trend_r2": 0.703,
-      "news_sentiment": 0.021,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.751,
+      "alpha_score": 0.748,
       "eligible": true
     },
     {
@@ -312,26 +312,9 @@
       "vol_20d": 22.53,
       "rsi_14": 62.66,
       "trend_r2": 0.695,
-      "news_sentiment": -0.008,
+      "news_sentiment": -0.004,
       "news_veto": true,
       "alpha_score": 0.734,
-      "eligible": true
-    },
-    {
-      "ticker": "FCN",
-      "name": "FTI Consulting",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 194.77,
-      "change_1d_pct": 0.23,
-      "ret_3m": 57.14,
-      "rel_strength_spy": 60.36,
-      "vol_20d": 15.99,
-      "rsi_14": 57.95,
-      "trend_r2": 0.716,
-      "news_sentiment": 0.021,
-      "news_veto": false,
-      "alpha_score": 0.732,
       "eligible": true
     },
     {
@@ -349,6 +332,23 @@
       "news_sentiment": 0.074,
       "news_veto": false,
       "alpha_score": 0.731,
+      "eligible": true
+    },
+    {
+      "ticker": "FCN",
+      "name": "FTI Consulting",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 194.77,
+      "change_1d_pct": 0.23,
+      "ret_3m": 57.14,
+      "rel_strength_spy": 60.36,
+      "vol_20d": 15.99,
+      "rsi_14": 57.95,
+      "trend_r2": 0.716,
+      "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.729,
       "eligible": true
     },
     {
@@ -397,9 +397,9 @@
       "vol_20d": 19.75,
       "rsi_14": 61.02,
       "trend_r2": 0.693,
-      "news_sentiment": 0.021,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.718,
+      "alpha_score": 0.715,
       "eligible": true
     },
     {
@@ -431,26 +431,9 @@
       "vol_20d": 16.74,
       "rsi_14": 62.62,
       "trend_r2": 0.685,
-      "news_sentiment": -0.006,
+      "news_sentiment": -0.001,
       "news_veto": false,
-      "alpha_score": 0.705,
-      "eligible": true
-    },
-    {
-      "ticker": "VLTO",
-      "name": "Veralto",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 110.46,
-      "change_1d_pct": 0.2,
-      "ret_3m": 22.7,
-      "rel_strength_spy": 25.92,
-      "vol_20d": 18.22,
-      "rsi_14": 57.51,
-      "trend_r2": 0.773,
-      "news_sentiment": 0.021,
-      "news_veto": false,
-      "alpha_score": 0.702,
+      "alpha_score": 0.706,
       "eligible": true
     },
     {
@@ -468,6 +451,23 @@
       "news_sentiment": 0.074,
       "news_veto": false,
       "alpha_score": 0.701,
+      "eligible": true
+    },
+    {
+      "ticker": "VLTO",
+      "name": "Veralto",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 110.46,
+      "change_1d_pct": 0.2,
+      "ret_3m": 22.7,
+      "rel_strength_spy": 25.92,
+      "vol_20d": 18.22,
+      "rsi_14": 57.51,
+      "trend_r2": 0.773,
+      "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.699,
       "eligible": true
     },
     {
@@ -499,9 +499,9 @@
       "vol_20d": 18.15,
       "rsi_14": 62.84,
       "trend_r2": 0.74,
-      "news_sentiment": -0.006,
+      "news_sentiment": -0.001,
       "news_veto": false,
-      "alpha_score": 0.696,
+      "alpha_score": 0.697,
       "eligible": true
     },
     {
@@ -516,9 +516,9 @@
       "vol_20d": 25.47,
       "rsi_14": 52.2,
       "trend_r2": 0.648,
-      "news_sentiment": 0.021,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.692,
+      "alpha_score": 0.689,
       "eligible": true
     },
     {
@@ -584,9 +584,9 @@
       "vol_20d": 17.38,
       "rsi_14": 61.1,
       "trend_r2": 0.606,
-      "news_sentiment": -0.006,
+      "news_sentiment": -0.001,
       "news_veto": false,
-      "alpha_score": 0.68,
+      "alpha_score": 0.681,
       "eligible": true
     },
     {
@@ -686,26 +686,9 @@
       "vol_20d": 14.65,
       "rsi_14": 65.01,
       "trend_r2": 0.818,
-      "news_sentiment": -0.006,
+      "news_sentiment": -0.001,
       "news_veto": false,
-      "alpha_score": 0.658,
-      "eligible": true
-    },
-    {
-      "ticker": "GXO",
-      "name": "GXO Logistics",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 55.17,
-      "change_1d_pct": 0.56,
-      "ret_3m": 31.52,
-      "rel_strength_spy": 34.74,
-      "vol_20d": 27.82,
-      "rsi_14": 62.75,
-      "trend_r2": 0.778,
-      "news_sentiment": 0.021,
-      "news_veto": false,
-      "alpha_score": 0.658,
+      "alpha_score": 0.659,
       "eligible": true
     },
     {
@@ -726,6 +709,23 @@
       "eligible": true
     },
     {
+      "ticker": "GXO",
+      "name": "GXO Logistics",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 55.17,
+      "change_1d_pct": 0.56,
+      "ret_3m": 31.52,
+      "rel_strength_spy": 34.74,
+      "vol_20d": 27.82,
+      "rsi_14": 62.75,
+      "trend_r2": 0.778,
+      "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.655,
+      "eligible": true
+    },
+    {
       "ticker": "PHIA.AS",
       "name": "Koninklijke Philips",
       "sector": "Health Care",
@@ -743,23 +743,6 @@
       "eligible": true
     },
     {
-      "ticker": "CTAS",
-      "name": "Cintas",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 215.05,
-      "change_1d_pct": 0.52,
-      "ret_3m": 14.68,
-      "rel_strength_spy": 17.9,
-      "vol_20d": 22.71,
-      "rsi_14": 60.56,
-      "trend_r2": 0.692,
-      "news_sentiment": 0.021,
-      "news_veto": false,
-      "alpha_score": 0.652,
-      "eligible": true
-    },
-    {
       "ticker": "OGE",
       "name": "OGE Energy",
       "sector": "Utilities",
@@ -774,6 +757,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.65,
+      "eligible": true
+    },
+    {
+      "ticker": "CTAS",
+      "name": "Cintas",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 215.05,
+      "change_1d_pct": 0.52,
+      "ret_3m": 14.68,
+      "rel_strength_spy": 17.9,
+      "vol_20d": 22.71,
+      "rsi_14": 60.56,
+      "trend_r2": 0.692,
+      "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.649,
       "eligible": true
     },
     {
@@ -828,23 +828,6 @@
       "eligible": true
     },
     {
-      "ticker": "BR",
-      "name": "Broadridge Financial Solutions",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 184.99,
-      "change_1d_pct": -0.44,
-      "ret_3m": 21.85,
-      "rel_strength_spy": 25.07,
-      "vol_20d": 28.62,
-      "rsi_14": 63.16,
-      "trend_r2": 0.454,
-      "news_sentiment": 0.021,
-      "news_veto": false,
-      "alpha_score": 0.641,
-      "eligible": true
-    },
-    {
       "ticker": "AMGN",
       "name": "Amgen",
       "sector": "Health Care",
@@ -857,6 +840,23 @@
       "rsi_14": 54.82,
       "trend_r2": 0.572,
       "news_sentiment": 0.074,
+      "news_veto": false,
+      "alpha_score": 0.638,
+      "eligible": true
+    },
+    {
+      "ticker": "BR",
+      "name": "Broadridge Financial Solutions",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 184.99,
+      "change_1d_pct": -0.44,
+      "ret_3m": 21.85,
+      "rel_strength_spy": 25.07,
+      "vol_20d": 28.62,
+      "rsi_14": 63.16,
+      "trend_r2": 0.454,
+      "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.638,
       "eligible": true
@@ -896,20 +896,20 @@
       "eligible": true
     },
     {
-      "ticker": "RSG",
-      "name": "Republic Services",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 235.02,
-      "change_1d_pct": 0.95,
-      "ret_3m": 18.17,
-      "rel_strength_spy": 21.39,
-      "vol_20d": 14.16,
-      "rsi_14": 60.21,
-      "trend_r2": 0.684,
-      "news_sentiment": 0.021,
+      "ticker": "MUV2.DE",
+      "name": "Munich Re",
+      "sector": "Financials",
+      "region": "Europe",
+      "price_eur": 599.8,
+      "change_1d_pct": 0.67,
+      "ret_3m": 16.69,
+      "rel_strength_spy": 19.91,
+      "vol_20d": 17.53,
+      "rsi_14": 65.06,
+      "trend_r2": 0.796,
+      "news_sentiment": -0.001,
       "news_veto": false,
-      "alpha_score": 0.626,
+      "alpha_score": 0.625,
       "eligible": true
     },
     {
@@ -947,23 +947,6 @@
       "eligible": true
     },
     {
-      "ticker": "MUV2.DE",
-      "name": "Munich Re",
-      "sector": "Financials",
-      "region": "Europe",
-      "price_eur": 599.8,
-      "change_1d_pct": 0.67,
-      "ret_3m": 16.69,
-      "rel_strength_spy": 19.91,
-      "vol_20d": 17.53,
-      "rsi_14": 65.06,
-      "trend_r2": 0.796,
-      "news_sentiment": -0.006,
-      "news_veto": false,
-      "alpha_score": 0.624,
-      "eligible": true
-    },
-    {
       "ticker": "ED",
       "name": "Consolidated Edison",
       "sector": "Utilities",
@@ -978,6 +961,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.624,
+      "eligible": true
+    },
+    {
+      "ticker": "RSG",
+      "name": "Republic Services",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 235.02,
+      "change_1d_pct": 0.95,
+      "ret_3m": 18.17,
+      "rel_strength_spy": 21.39,
+      "vol_20d": 14.16,
+      "rsi_14": 60.21,
+      "trend_r2": 0.684,
+      "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.623,
       "eligible": true
     },
     {
@@ -1026,9 +1026,9 @@
       "vol_20d": 29.33,
       "rsi_14": 59.94,
       "trend_r2": 0.604,
-      "news_sentiment": -0.006,
+      "news_sentiment": -0.001,
       "news_veto": false,
-      "alpha_score": 0.617,
+      "alpha_score": 0.618,
       "eligible": true
     },
     {
@@ -1049,20 +1049,20 @@
       "eligible": true
     },
     {
-      "ticker": "DD",
-      "name": "DuPont",
-      "sector": "Industrials",
+      "ticker": "MSCI",
+      "name": "MSCI",
+      "sector": "Financials",
       "region": "US",
-      "price_eur": 143.82,
-      "change_1d_pct": 1.06,
-      "ret_3m": 17.63,
-      "rel_strength_spy": 20.85,
-      "vol_20d": 29.47,
-      "rsi_14": 53.15,
-      "trend_r2": 0.689,
-      "news_sentiment": 0.021,
+      "price_eur": 611.22,
+      "change_1d_pct": -0.27,
+      "ret_3m": 20.57,
+      "rel_strength_spy": 23.79,
+      "vol_20d": 20.29,
+      "rsi_14": 57.02,
+      "trend_r2": 0.726,
+      "news_sentiment": -0.001,
       "news_veto": false,
-      "alpha_score": 0.61,
+      "alpha_score": 0.611,
       "eligible": true
     },
     {
@@ -1083,20 +1083,20 @@
       "eligible": true
     },
     {
-      "ticker": "MSCI",
-      "name": "MSCI",
-      "sector": "Financials",
+      "ticker": "DD",
+      "name": "DuPont",
+      "sector": "Industrials",
       "region": "US",
-      "price_eur": 611.22,
-      "change_1d_pct": -0.27,
-      "ret_3m": 20.57,
-      "rel_strength_spy": 23.79,
-      "vol_20d": 20.29,
-      "rsi_14": 57.02,
-      "trend_r2": 0.726,
-      "news_sentiment": -0.006,
+      "price_eur": 143.82,
+      "change_1d_pct": 1.06,
+      "ret_3m": 17.63,
+      "rel_strength_spy": 20.85,
+      "vol_20d": 29.47,
+      "rsi_14": 53.15,
+      "trend_r2": 0.689,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.61,
+      "alpha_score": 0.607,
       "eligible": true
     },
     {
@@ -1111,9 +1111,9 @@
       "vol_20d": 37.41,
       "rsi_14": 54.77,
       "trend_r2": 0.377,
-      "news_sentiment": 0.021,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.61,
+      "alpha_score": 0.607,
       "eligible": true
     },
     {

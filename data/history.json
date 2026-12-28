@@ -26153,6 +26153,15 @@
       "benchmark_value": 1000.0,
       "return_pct": -0.91,
       "regime": "BULL"
+    },
+    {
+      "timestamp": "2026-12-28T13:21:03Z",
+      "total_value": 989.68,
+      "cash": 45.38,
+      "positions_value": 944.3,
+      "benchmark_value": 1000.0,
+      "return_pct": -1.03,
+      "regime": "BULL"
     }
   ],
   "trades": [
@@ -26291,6 +26300,23 @@
       "realized_pnl_pct": 4.23,
       "reason": "ATR Trailing Stop activado (332.13 € <= stop 339.78 €, máximo 361.12 €, P&L +4.74%): protección dinámica de capital/beneficios.",
       "score": 0.705
+    },
+    {
+      "id": "AQ2-0009",
+      "timestamp": "2026-12-28T13:21:03Z",
+      "type": "COMPRA",
+      "ticker": "OR.PA",
+      "name": "L'Oréal S.A.",
+      "sector": "Consumer Staples",
+      "quantity": 0.428242,
+      "price": 455.35,
+      "gross_amount": 195.0,
+      "commission": 1.0,
+      "net_cash_flow": -196.0,
+      "realized_pnl_eur": null,
+      "realized_pnl_pct": null,
+      "reason": "Líder Multi-Factor [BULL] (Alpha +0.74): Ret 3M +19.6%, RS vs SPY +23.3%, R² 0.82, Vol 14.0%, RSI 55.3, Noticias -0.02. Stop ATR inicial: 432.58 €.",
+      "score": 0.741
     }
   ]
 }

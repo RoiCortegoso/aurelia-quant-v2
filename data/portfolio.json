@@ -26,9 +26,9 @@
     "exposure_cap_pct": 96.0,
     "description": "Régimen ALCISTA (BULL): SPY > SMA50 y SMA200, VIX 14.8. Exposición plena hasta 96% en líderes globales."
   },
-  "last_updated": "2026-12-28T05:11:01Z",
+  "last_updated": "2026-12-28T05:20:55Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (132 aptos) y 211 titulares en tiempo real de 21 fuentes. Régimen: BULL · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
+  "last_run_summary": "Escaneados 999/1000 activos (132 aptos) y 210 titulares en tiempo real de 21 fuentes. Régimen: BULL · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
   "positions": [
     {
       "ticker": "SHY",
@@ -159,7 +159,7 @@
       "vol_20d": 20.85,
       "rsi_14": 62.3,
       "trend_r2": 0.842,
-      "news_sentiment": 0.064,
+      "news_sentiment": 0.067,
       "news_veto": false,
       "alpha_score": 0.865,
       "eligible": true
@@ -182,23 +182,6 @@
       "eligible": true
     },
     {
-      "ticker": "CME",
-      "name": "CME Group",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 301.61,
-      "change_1d_pct": 0.72,
-      "ret_3m": 22.23,
-      "rel_strength_spy": 25.95,
-      "vol_20d": 17.01,
-      "rsi_14": 61.92,
-      "trend_r2": 0.767,
-      "news_sentiment": 0.067,
-      "news_veto": false,
-      "alpha_score": 0.791,
-      "eligible": true
-    },
-    {
       "ticker": "EXLS",
       "name": "EXL Service",
       "sector": "Industrials",
@@ -213,6 +196,23 @@
       "news_sentiment": 0.009,
       "news_veto": false,
       "alpha_score": 0.785,
+      "eligible": true
+    },
+    {
+      "ticker": "CME",
+      "name": "CME Group",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 301.61,
+      "change_1d_pct": 0.72,
+      "ret_3m": 22.23,
+      "rel_strength_spy": 25.95,
+      "vol_20d": 17.01,
+      "rsi_14": 61.92,
+      "trend_r2": 0.767,
+      "news_sentiment": 0.004,
+      "news_veto": true,
+      "alpha_score": 0.783,
       "eligible": true
     },
     {
@@ -244,7 +244,7 @@
       "vol_20d": 25.33,
       "rsi_14": 56.58,
       "trend_r2": 0.711,
-      "news_sentiment": -0.005,
+      "news_sentiment": -0.01,
       "news_veto": false,
       "alpha_score": 0.76,
       "eligible": true
@@ -261,9 +261,9 @@
       "vol_20d": 19.6,
       "rsi_14": 61.31,
       "trend_r2": 0.681,
-      "news_sentiment": -0.01,
+      "news_sentiment": -0.019,
       "news_veto": false,
-      "alpha_score": 0.745,
+      "alpha_score": 0.744,
       "eligible": true
     },
     {
@@ -380,9 +380,9 @@
       "vol_20d": 16.77,
       "rsi_14": 62.36,
       "trend_r2": 0.675,
-      "news_sentiment": -0.01,
+      "news_sentiment": -0.019,
       "news_veto": false,
-      "alpha_score": 0.699,
+      "alpha_score": 0.698,
       "eligible": true
     },
     {
@@ -454,23 +454,6 @@
       "eligible": true
     },
     {
-      "ticker": "MUV2.DE",
-      "name": "Munich Re",
-      "sector": "Financials",
-      "region": "Europe",
-      "price_eur": 595.8,
-      "change_1d_pct": 0.98,
-      "ret_3m": 16.73,
-      "rel_strength_spy": 20.45,
-      "vol_20d": 17.55,
-      "rsi_14": 62.97,
-      "trend_r2": 0.79,
-      "news_sentiment": -0.01,
-      "news_veto": false,
-      "alpha_score": 0.682,
-      "eligible": true
-    },
-    {
       "ticker": "LH",
       "name": "Labcorp",
       "sector": "Health Care",
@@ -485,6 +468,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.682,
+      "eligible": true
+    },
+    {
+      "ticker": "MUV2.DE",
+      "name": "Munich Re",
+      "sector": "Financials",
+      "region": "Europe",
+      "price_eur": 595.8,
+      "change_1d_pct": 0.98,
+      "ret_3m": 16.73,
+      "rel_strength_spy": 20.45,
+      "vol_20d": 17.55,
+      "rsi_14": 62.97,
+      "trend_r2": 0.79,
+      "news_sentiment": -0.019,
+      "news_veto": false,
+      "alpha_score": 0.681,
       "eligible": true
     },
     {
@@ -618,9 +618,9 @@
       "vol_20d": 17.54,
       "rsi_14": 60.44,
       "trend_r2": 0.588,
-      "news_sentiment": -0.01,
+      "news_sentiment": -0.019,
       "news_veto": false,
-      "alpha_score": 0.664,
+      "alpha_score": 0.663,
       "eligible": true
     },
     {
@@ -658,23 +658,6 @@
       "eligible": true
     },
     {
-      "ticker": "MA",
-      "name": "Mastercard",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 641.36,
-      "change_1d_pct": 1.8,
-      "ret_3m": 20.94,
-      "rel_strength_spy": 24.66,
-      "vol_20d": 18.28,
-      "rsi_14": 65.23,
-      "trend_r2": 0.734,
-      "news_sentiment": -0.01,
-      "news_veto": false,
-      "alpha_score": 0.655,
-      "eligible": true
-    },
-    {
       "ticker": "OGE",
       "name": "OGE Energy",
       "sector": "Utilities",
@@ -689,6 +672,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.655,
+      "eligible": true
+    },
+    {
+      "ticker": "MA",
+      "name": "Mastercard",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 641.36,
+      "change_1d_pct": 1.8,
+      "ret_3m": 20.94,
+      "rel_strength_spy": 24.66,
+      "vol_20d": 18.28,
+      "rsi_14": 65.23,
+      "trend_r2": 0.734,
+      "news_sentiment": -0.019,
+      "news_veto": false,
+      "alpha_score": 0.654,
       "eligible": true
     },
     {
@@ -709,23 +709,6 @@
       "eligible": true
     },
     {
-      "ticker": "BRK-B",
-      "name": "Berkshire Hathaway",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 550.0,
-      "change_1d_pct": 0.41,
-      "ret_3m": 16.29,
-      "rel_strength_spy": 20.01,
-      "vol_20d": 14.65,
-      "rsi_14": 64.18,
-      "trend_r2": 0.816,
-      "news_sentiment": -0.01,
-      "news_veto": false,
-      "alpha_score": 0.647,
-      "eligible": true
-    },
-    {
       "ticker": "GXO",
       "name": "GXO Logistics",
       "sector": "Industrials",
@@ -740,6 +723,23 @@
       "news_sentiment": 0.018,
       "news_veto": false,
       "alpha_score": 0.647,
+      "eligible": true
+    },
+    {
+      "ticker": "BRK-B",
+      "name": "Berkshire Hathaway",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 550.0,
+      "change_1d_pct": 0.41,
+      "ret_3m": 16.29,
+      "rel_strength_spy": 20.01,
+      "vol_20d": 14.65,
+      "rsi_14": 64.18,
+      "trend_r2": 0.816,
+      "news_sentiment": -0.019,
+      "news_veto": false,
+      "alpha_score": 0.646,
       "eligible": true
     },
     {
@@ -788,7 +788,7 @@
       "vol_20d": 23.07,
       "rsi_14": 65.04,
       "trend_r2": 0.682,
-      "news_sentiment": -0.122,
+      "news_sentiment": -0.127,
       "news_veto": true,
       "alpha_score": 0.645,
       "eligible": true
@@ -941,9 +941,9 @@
       "vol_20d": 29.41,
       "rsi_14": 60.43,
       "trend_r2": 0.588,
-      "news_sentiment": -0.01,
+      "news_sentiment": -0.019,
       "news_veto": false,
-      "alpha_score": 0.621,
+      "alpha_score": 0.62,
       "eligible": true
     },
     {
@@ -1094,9 +1094,9 @@
       "vol_20d": 20.33,
       "rsi_14": 58.16,
       "trend_r2": 0.72,
-      "news_sentiment": -0.01,
+      "news_sentiment": -0.019,
       "news_veto": false,
-      "alpha_score": 0.602,
+      "alpha_score": 0.601,
       "eligible": true
     },
     {

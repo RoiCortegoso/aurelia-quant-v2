@@ -26,9 +26,9 @@
     "exposure_cap_pct": 96.0,
     "description": "Régimen ALCISTA (BULL): SPY > SMA50 y SMA200, VIX 15.4. Exposición plena hasta 96% en líderes globales."
   },
-  "last_updated": "2026-12-28T21:41:17Z",
+  "last_updated": "2026-12-28T21:51:04Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (138 aptos) y 217 titulares en tiempo real de 21 fuentes. Régimen: BULL · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (138 aptos) y 218 titulares en tiempo real de 21 fuentes. Régimen: BULL · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -193,7 +193,7 @@
       "vol_20d": 25.27,
       "rsi_14": 58.04,
       "trend_r2": 0.713,
-      "news_sentiment": 0.05,
+      "news_sentiment": 0.048,
       "news_veto": false,
       "alpha_score": 0.812,
       "eligible": true
@@ -210,9 +210,9 @@
       "vol_20d": 20.58,
       "rsi_14": 62.54,
       "trend_r2": 0.82,
-      "news_sentiment": 0.14,
+      "news_sentiment": 0.149,
       "news_veto": false,
-      "alpha_score": 0.794,
+      "alpha_score": 0.795,
       "eligible": true
     },
     {
@@ -227,9 +227,9 @@
       "vol_20d": 17.0,
       "rsi_14": 61.76,
       "trend_r2": 0.766,
-      "news_sentiment": -0.024,
+      "news_sentiment": -0.066,
       "news_veto": false,
-      "alpha_score": 0.785,
+      "alpha_score": 0.78,
       "eligible": true
     },
     {
@@ -244,7 +244,7 @@
       "vol_20d": 19.44,
       "rsi_14": 61.31,
       "trend_r2": 0.694,
-      "news_sentiment": -0.006,
+      "news_sentiment": -0.01,
       "news_veto": false,
       "alpha_score": 0.762,
       "eligible": true
@@ -284,20 +284,20 @@
       "eligible": true
     },
     {
-      "ticker": "FCN",
-      "name": "FTI Consulting",
-      "sector": "Industrials",
+      "ticker": "NDAQ",
+      "name": "Nasdaq, Inc.",
+      "sector": "Financials",
       "region": "US",
-      "price_eur": 194.79,
-      "change_1d_pct": 0.23,
-      "ret_3m": 57.14,
-      "rel_strength_spy": 60.36,
-      "vol_20d": 15.99,
-      "rsi_14": 57.95,
-      "trend_r2": 0.716,
-      "news_sentiment": 0.013,
-      "news_veto": false,
-      "alpha_score": 0.731,
+      "price_eur": 107.31,
+      "change_1d_pct": -0.52,
+      "ret_3m": 23.98,
+      "rel_strength_spy": 27.2,
+      "vol_20d": 22.53,
+      "rsi_14": 62.66,
+      "trend_r2": 0.695,
+      "news_sentiment": -0.011,
+      "news_veto": true,
+      "alpha_score": 0.734,
       "eligible": true
     },
     {
@@ -312,26 +312,26 @@
       "vol_20d": 21.3,
       "rsi_14": 62.47,
       "trend_r2": 0.693,
-      "news_sentiment": 0.07,
+      "news_sentiment": 0.074,
       "news_veto": false,
-      "alpha_score": 0.73,
+      "alpha_score": 0.731,
       "eligible": true
     },
     {
-      "ticker": "NDAQ",
-      "name": "Nasdaq, Inc.",
-      "sector": "Financials",
+      "ticker": "FCN",
+      "name": "FTI Consulting",
+      "sector": "Industrials",
       "region": "US",
-      "price_eur": 107.31,
-      "change_1d_pct": -0.52,
-      "ret_3m": 23.98,
-      "rel_strength_spy": 27.2,
-      "vol_20d": 22.53,
-      "rsi_14": 62.66,
-      "trend_r2": 0.695,
-      "news_sentiment": -0.056,
-      "news_veto": true,
-      "alpha_score": 0.728,
+      "price_eur": 194.79,
+      "change_1d_pct": 0.23,
+      "ret_3m": 57.14,
+      "rel_strength_spy": 60.36,
+      "vol_20d": 15.99,
+      "rsi_14": 57.95,
+      "trend_r2": 0.716,
+      "news_sentiment": 0.013,
+      "news_veto": false,
+      "alpha_score": 0.731,
       "eligible": true
     },
     {
@@ -363,9 +363,9 @@
       "vol_20d": 21.99,
       "rsi_14": 55.83,
       "trend_r2": 0.722,
-      "news_sentiment": 0.07,
+      "news_sentiment": 0.074,
       "news_veto": false,
-      "alpha_score": 0.718,
+      "alpha_score": 0.719,
       "eligible": true
     },
     {
@@ -414,9 +414,26 @@
       "vol_20d": 16.74,
       "rsi_14": 62.62,
       "trend_r2": 0.685,
-      "news_sentiment": -0.006,
+      "news_sentiment": -0.01,
       "news_veto": false,
       "alpha_score": 0.705,
+      "eligible": true
+    },
+    {
+      "ticker": "LH",
+      "name": "Labcorp",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 358.55,
+      "change_1d_pct": 0.35,
+      "ret_3m": 23.83,
+      "rel_strength_spy": 27.05,
+      "vol_20d": 15.58,
+      "rsi_14": 61.02,
+      "trend_r2": 0.671,
+      "news_sentiment": 0.074,
+      "news_veto": false,
+      "alpha_score": 0.701,
       "eligible": true
     },
     {
@@ -437,23 +454,6 @@
       "eligible": true
     },
     {
-      "ticker": "LH",
-      "name": "Labcorp",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 358.55,
-      "change_1d_pct": 0.35,
-      "ret_3m": 23.83,
-      "rel_strength_spy": 27.05,
-      "vol_20d": 15.58,
-      "rsi_14": 61.02,
-      "trend_r2": 0.671,
-      "news_sentiment": 0.07,
-      "news_veto": false,
-      "alpha_score": 0.7,
-      "eligible": true
-    },
-    {
       "ticker": "EW",
       "name": "Edwards Lifesciences",
       "sector": "Health Care",
@@ -465,9 +465,9 @@
       "vol_20d": 15.25,
       "rsi_14": 53.69,
       "trend_r2": 0.714,
-      "news_sentiment": 0.07,
+      "news_sentiment": 0.074,
       "news_veto": false,
-      "alpha_score": 0.697,
+      "alpha_score": 0.698,
       "eligible": true
     },
     {
@@ -482,7 +482,7 @@
       "vol_20d": 18.15,
       "rsi_14": 62.84,
       "trend_r2": 0.74,
-      "news_sentiment": -0.006,
+      "news_sentiment": -0.01,
       "news_veto": false,
       "alpha_score": 0.696,
       "eligible": true
@@ -584,9 +584,26 @@
       "vol_20d": 17.38,
       "rsi_14": 61.1,
       "trend_r2": 0.606,
-      "news_sentiment": -0.006,
+      "news_sentiment": -0.01,
       "news_veto": false,
       "alpha_score": 0.68,
+      "eligible": true
+    },
+    {
+      "ticker": "DGX",
+      "name": "Quest Diagnostics",
+      "sector": "Health Care",
+      "region": "US",
+      "price_eur": 254.35,
+      "change_1d_pct": 0.08,
+      "ret_3m": 14.65,
+      "rel_strength_spy": 17.87,
+      "vol_20d": 17.72,
+      "rsi_14": 61.11,
+      "trend_r2": 0.695,
+      "news_sentiment": 0.074,
+      "news_veto": false,
+      "alpha_score": 0.679,
       "eligible": true
     },
     {
@@ -604,23 +621,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.679,
-      "eligible": true
-    },
-    {
-      "ticker": "DGX",
-      "name": "Quest Diagnostics",
-      "sector": "Health Care",
-      "region": "US",
-      "price_eur": 254.35,
-      "change_1d_pct": 0.08,
-      "ret_3m": 14.65,
-      "rel_strength_spy": 17.87,
-      "vol_20d": 17.72,
-      "rsi_14": 61.11,
-      "trend_r2": 0.695,
-      "news_sentiment": 0.07,
-      "news_veto": false,
-      "alpha_score": 0.678,
       "eligible": true
     },
     {
@@ -652,9 +652,9 @@
       "vol_20d": 18.84,
       "rsi_14": 62.61,
       "trend_r2": 0.667,
-      "news_sentiment": 0.07,
+      "news_sentiment": 0.074,
       "news_veto": false,
-      "alpha_score": 0.67,
+      "alpha_score": 0.671,
       "eligible": true
     },
     {
@@ -669,7 +669,7 @@
       "vol_20d": 14.65,
       "rsi_14": 65.01,
       "trend_r2": 0.818,
-      "news_sentiment": -0.006,
+      "news_sentiment": -0.005,
       "news_veto": false,
       "alpha_score": 0.658,
       "eligible": true
@@ -720,9 +720,9 @@
       "vol_20d": 22.21,
       "rsi_14": 60.48,
       "trend_r2": 0.71,
-      "news_sentiment": 0.07,
+      "news_sentiment": 0.074,
       "news_veto": false,
-      "alpha_score": 0.653,
+      "alpha_score": 0.654,
       "eligible": true
     },
     {
@@ -839,9 +839,9 @@
       "vol_20d": 21.49,
       "rsi_14": 54.82,
       "trend_r2": 0.572,
-      "news_sentiment": 0.07,
+      "news_sentiment": 0.074,
       "news_veto": false,
-      "alpha_score": 0.637,
+      "alpha_score": 0.638,
       "eligible": true
     },
     {
@@ -856,9 +856,9 @@
       "vol_20d": 17.74,
       "rsi_14": 63.8,
       "trend_r2": 0.769,
-      "news_sentiment": 0.07,
+      "news_sentiment": 0.074,
       "news_veto": false,
-      "alpha_score": 0.63,
+      "alpha_score": 0.631,
       "eligible": true
     },
     {
@@ -958,7 +958,7 @@
       "vol_20d": 17.53,
       "rsi_14": 65.06,
       "trend_r2": 0.796,
-      "news_sentiment": -0.006,
+      "news_sentiment": -0.01,
       "news_veto": false,
       "alpha_score": 0.624,
       "eligible": true
@@ -1026,7 +1026,7 @@
       "vol_20d": 29.33,
       "rsi_14": 59.94,
       "trend_r2": 0.604,
-      "news_sentiment": -0.006,
+      "news_sentiment": -0.01,
       "news_veto": false,
       "alpha_score": 0.617,
       "eligible": true
@@ -1077,7 +1077,7 @@
       "vol_20d": 20.29,
       "rsi_14": 57.02,
       "trend_r2": 0.726,
-      "news_sentiment": -0.006,
+      "news_sentiment": -0.01,
       "news_veto": false,
       "alpha_score": 0.61,
       "eligible": true
@@ -1128,9 +1128,9 @@
       "vol_20d": 17.78,
       "rsi_14": 50.62,
       "trend_r2": 0.536,
-      "news_sentiment": 0.07,
+      "news_sentiment": 0.074,
       "news_veto": false,
-      "alpha_score": 0.604,
+      "alpha_score": 0.605,
       "eligible": true
     },
     {
@@ -1145,9 +1145,9 @@
       "vol_20d": 23.99,
       "rsi_14": 65.48,
       "trend_r2": 0.704,
-      "news_sentiment": 0.07,
+      "news_sentiment": 0.074,
       "news_veto": false,
-      "alpha_score": 0.603,
+      "alpha_score": 0.604,
       "eligible": true
     },
     {
@@ -1162,9 +1162,9 @@
       "vol_20d": 23.68,
       "rsi_14": 53.84,
       "trend_r2": 0.525,
-      "news_sentiment": 0.07,
+      "news_sentiment": 0.074,
       "news_veto": false,
-      "alpha_score": 0.603,
+      "alpha_score": 0.604,
       "eligible": true
     }
   ]

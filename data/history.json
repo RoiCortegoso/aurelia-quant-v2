@@ -26189,6 +26189,15 @@
       "benchmark_value": 1000.0,
       "return_pct": -0.96,
       "regime": "BULL"
+    },
+    {
+      "timestamp": "2026-12-28T14:01:03Z",
+      "total_value": 990.21,
+      "cash": 45.38,
+      "positions_value": 944.83,
+      "benchmark_value": 1000.0,
+      "return_pct": -0.98,
+      "regime": "BULL"
     }
   ],
   "trades": [

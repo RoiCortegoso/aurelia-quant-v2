@@ -26,9 +26,9 @@
     "exposure_cap_pct": 96.0,
     "description": "Régimen ALCISTA (BULL): SPY > SMA50 y SMA200, VIX 15.4. Exposición plena hasta 96% en líderes globales."
   },
-  "last_updated": "2026-12-29T02:20:06Z",
+  "last_updated": "2026-12-29T02:30:57Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (131 aptos) y 212 titulares en tiempo real de 21 fuentes. Régimen: BULL · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (131 aptos) y 206 titulares en tiempo real de 20 fuentes. Régimen: BULL · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -828,6 +828,23 @@
       "eligible": true
     },
     {
+      "ticker": "EXR",
+      "name": "Extra Space Storage",
+      "sector": "Real Estate",
+      "region": "US",
+      "price_eur": 149.04,
+      "change_1d_pct": 0.89,
+      "ret_3m": 20.59,
+      "rel_strength_spy": 24.31,
+      "vol_20d": 14.72,
+      "rsi_14": 60.87,
+      "trend_r2": 0.622,
+      "news_sentiment": 0.041,
+      "news_veto": false,
+      "alpha_score": 0.634,
+      "eligible": true
+    },
+    {
       "ticker": "NXST",
       "name": "Nexstar Media Group",
       "sector": "Communication Services",
@@ -842,23 +859,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.633,
-      "eligible": true
-    },
-    {
-      "ticker": "EXR",
-      "name": "Extra Space Storage",
-      "sector": "Real Estate",
-      "region": "US",
-      "price_eur": 149.04,
-      "change_1d_pct": 0.89,
-      "ret_3m": 20.59,
-      "rel_strength_spy": 24.31,
-      "vol_20d": 14.72,
-      "rsi_14": 60.87,
-      "trend_r2": 0.622,
-      "news_sentiment": 0.024,
-      "news_veto": false,
-      "alpha_score": 0.632,
       "eligible": true
     },
     {
@@ -951,7 +951,7 @@
       "name": "Altria",
       "sector": "Consumer Staples",
       "region": "US",
-      "price_eur": 72.51,
+      "price_eur": 71.47,
       "change_1d_pct": 0.77,
       "ret_3m": 12.5,
       "rel_strength_spy": 16.22,

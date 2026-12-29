@@ -26,9 +26,9 @@
     "exposure_cap_pct": 96.0,
     "description": "Régimen ALCISTA (BULL): SPY > SMA50 y SMA200, VIX 15.4. Exposición plena hasta 96% en líderes globales."
   },
-  "last_updated": "2026-12-29T05:41:21Z",
+  "last_updated": "2026-12-29T05:51:02Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (138 aptos) y 218 titulares en tiempo real de 21 fuentes. Régimen: BULL · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (138 aptos) y 217 titulares en tiempo real de 21 fuentes. Régimen: BULL · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -193,7 +193,7 @@
       "vol_20d": 25.27,
       "rsi_14": 58.04,
       "trend_r2": 0.713,
-      "news_sentiment": 0.061,
+      "news_sentiment": 0.055,
       "news_veto": false,
       "alpha_score": 0.813,
       "eligible": true
@@ -227,9 +227,9 @@
       "vol_20d": 17.0,
       "rsi_14": 61.76,
       "trend_r2": 0.766,
-      "news_sentiment": -0.011,
+      "news_sentiment": -0.018,
       "news_veto": false,
-      "alpha_score": 0.787,
+      "alpha_score": 0.786,
       "eligible": true
     },
     {
@@ -261,9 +261,9 @@
       "vol_20d": 19.44,
       "rsi_14": 61.31,
       "trend_r2": 0.694,
-      "news_sentiment": 0.003,
+      "news_sentiment": -0.009,
       "news_veto": false,
-      "alpha_score": 0.763,
+      "alpha_score": 0.762,
       "eligible": true
     },
     {
@@ -301,23 +301,6 @@
       "eligible": true
     },
     {
-      "ticker": "NDAQ",
-      "name": "Nasdaq, Inc.",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 107.37,
-      "change_1d_pct": -0.52,
-      "ret_3m": 23.98,
-      "rel_strength_spy": 27.2,
-      "vol_20d": 22.53,
-      "rsi_14": 62.66,
-      "trend_r2": 0.695,
-      "news_sentiment": 0.004,
-      "news_veto": true,
-      "alpha_score": 0.736,
-      "eligible": true
-    },
-    {
       "ticker": "REGN",
       "name": "Regeneron Pharmaceuticals",
       "sector": "Health Care",
@@ -332,6 +315,23 @@
       "news_sentiment": 0.091,
       "news_veto": false,
       "alpha_score": 0.733,
+      "eligible": true
+    },
+    {
+      "ticker": "NDAQ",
+      "name": "Nasdaq, Inc.",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 107.37,
+      "change_1d_pct": -0.52,
+      "ret_3m": 23.98,
+      "rel_strength_spy": 27.2,
+      "vol_20d": 22.53,
+      "rsi_14": 62.66,
+      "trend_r2": 0.695,
+      "news_sentiment": -0.048,
+      "news_veto": true,
+      "alpha_score": 0.729,
       "eligible": true
     },
     {
@@ -431,9 +431,9 @@
       "vol_20d": 16.74,
       "rsi_14": 62.62,
       "trend_r2": 0.685,
-      "news_sentiment": 0.003,
+      "news_sentiment": -0.009,
       "news_veto": false,
-      "alpha_score": 0.706,
+      "alpha_score": 0.705,
       "eligible": true
     },
     {
@@ -499,9 +499,9 @@
       "vol_20d": 18.15,
       "rsi_14": 62.84,
       "trend_r2": 0.74,
-      "news_sentiment": 0.003,
+      "news_sentiment": -0.009,
       "news_veto": false,
-      "alpha_score": 0.697,
+      "alpha_score": 0.696,
       "eligible": true
     },
     {
@@ -573,23 +573,6 @@
       "eligible": true
     },
     {
-      "ticker": "MRSH",
-      "name": "Marsh McLennan",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 201.26,
-      "change_1d_pct": 0.21,
-      "ret_3m": 27.78,
-      "rel_strength_spy": 31.0,
-      "vol_20d": 17.38,
-      "rsi_14": 61.1,
-      "trend_r2": 0.606,
-      "news_sentiment": 0.003,
-      "news_veto": false,
-      "alpha_score": 0.681,
-      "eligible": true
-    },
-    {
       "ticker": "DGX",
       "name": "Quest Diagnostics",
       "sector": "Health Care",
@@ -604,6 +587,23 @@
       "news_sentiment": 0.091,
       "news_veto": false,
       "alpha_score": 0.681,
+      "eligible": true
+    },
+    {
+      "ticker": "MRSH",
+      "name": "Marsh McLennan",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 201.26,
+      "change_1d_pct": 0.21,
+      "ret_3m": 27.78,
+      "rel_strength_spy": 31.0,
+      "vol_20d": 17.38,
+      "rsi_14": 61.1,
+      "trend_r2": 0.606,
+      "news_sentiment": -0.009,
+      "news_veto": false,
+      "alpha_score": 0.68,
       "eligible": true
     },
     {
@@ -686,9 +686,9 @@
       "vol_20d": 14.65,
       "rsi_14": 65.01,
       "trend_r2": 0.818,
-      "news_sentiment": 0.003,
+      "news_sentiment": -0.009,
       "news_veto": false,
-      "alpha_score": 0.659,
+      "alpha_score": 0.658,
       "eligible": true
     },
     {
@@ -896,23 +896,6 @@
       "eligible": true
     },
     {
-      "ticker": "MUV2.DE",
-      "name": "Munich Re",
-      "sector": "Financials",
-      "region": "Europe",
-      "price_eur": 599.8,
-      "change_1d_pct": 0.67,
-      "ret_3m": 16.69,
-      "rel_strength_spy": 19.91,
-      "vol_20d": 17.53,
-      "rsi_14": 65.06,
-      "trend_r2": 0.796,
-      "news_sentiment": 0.003,
-      "news_veto": false,
-      "alpha_score": 0.625,
-      "eligible": true
-    },
-    {
       "ticker": "SPOT",
       "name": "Spotify Technology",
       "sector": "Communication Services",
@@ -944,6 +927,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.625,
+      "eligible": true
+    },
+    {
+      "ticker": "MUV2.DE",
+      "name": "Munich Re",
+      "sector": "Financials",
+      "region": "Europe",
+      "price_eur": 599.8,
+      "change_1d_pct": 0.67,
+      "ret_3m": 16.69,
+      "rel_strength_spy": 19.91,
+      "vol_20d": 17.53,
+      "rsi_14": 65.06,
+      "trend_r2": 0.796,
+      "news_sentiment": -0.009,
+      "news_veto": false,
+      "alpha_score": 0.624,
       "eligible": true
     },
     {
@@ -1026,9 +1026,9 @@
       "vol_20d": 29.33,
       "rsi_14": 59.94,
       "trend_r2": 0.604,
-      "news_sentiment": 0.003,
+      "news_sentiment": -0.009,
       "news_veto": false,
-      "alpha_score": 0.618,
+      "alpha_score": 0.617,
       "eligible": true
     },
     {
@@ -1049,23 +1049,6 @@
       "eligible": true
     },
     {
-      "ticker": "MSCI",
-      "name": "MSCI",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 611.33,
-      "change_1d_pct": -0.27,
-      "ret_3m": 20.57,
-      "rel_strength_spy": 23.79,
-      "vol_20d": 20.29,
-      "rsi_14": 57.02,
-      "trend_r2": 0.726,
-      "news_sentiment": 0.003,
-      "news_veto": false,
-      "alpha_score": 0.611,
-      "eligible": true
-    },
-    {
       "ticker": "KR",
       "name": "Kroger",
       "sector": "Consumer Staples",
@@ -1078,6 +1061,23 @@
       "rsi_14": 56.08,
       "trend_r2": 0.819,
       "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.61,
+      "eligible": true
+    },
+    {
+      "ticker": "MSCI",
+      "name": "MSCI",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 611.33,
+      "change_1d_pct": -0.27,
+      "ret_3m": 20.57,
+      "rel_strength_spy": 23.79,
+      "vol_20d": 20.29,
+      "rsi_14": 57.02,
+      "trend_r2": 0.726,
+      "news_sentiment": -0.009,
       "news_veto": false,
       "alpha_score": 0.61,
       "eligible": true

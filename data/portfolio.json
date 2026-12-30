@@ -26,7 +26,7 @@
     "exposure_cap_pct": 96.0,
     "description": "Régimen ALCISTA (BULL): SPY > SMA50 y SMA200, VIX 15.6. Exposición plena hasta 96% en líderes globales."
   },
-  "last_updated": "2026-12-30T07:11:22Z",
+  "last_updated": "2026-12-30T07:21:04Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (145 aptos) y 216 titulares en tiempo real de 21 fuentes. Régimen: BULL · Mercados: Cripto 24/7, Europa. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
   "positions": [
@@ -159,7 +159,7 @@
       "vol_20d": 20.28,
       "rsi_14": 59.15,
       "trend_r2": 0.856,
-      "news_sentiment": -0.011,
+      "news_sentiment": -0.009,
       "news_veto": false,
       "alpha_score": 0.88,
       "eligible": true
@@ -176,7 +176,7 @@
       "vol_20d": 23.02,
       "rsi_14": 61.31,
       "trend_r2": 0.765,
-      "news_sentiment": -0.011,
+      "news_sentiment": -0.009,
       "news_veto": false,
       "alpha_score": 0.821,
       "eligible": true
@@ -193,7 +193,7 @@
       "vol_20d": 24.31,
       "rsi_14": 60.94,
       "trend_r2": 0.721,
-      "news_sentiment": 0.167,
+      "news_sentiment": 0.164,
       "news_veto": false,
       "alpha_score": 0.813,
       "eligible": true
@@ -210,7 +210,7 @@
       "vol_20d": 16.54,
       "rsi_14": 63.63,
       "trend_r2": 0.768,
-      "news_sentiment": 0.008,
+      "news_sentiment": 0.005,
       "news_veto": false,
       "alpha_score": 0.794,
       "eligible": true
@@ -227,9 +227,9 @@
       "vol_20d": 19.39,
       "rsi_14": 62.05,
       "trend_r2": 0.708,
-      "news_sentiment": 0.049,
+      "news_sentiment": -0.018,
       "news_veto": false,
-      "alpha_score": 0.786,
+      "alpha_score": 0.778,
       "eligible": true
     },
     {
@@ -244,9 +244,9 @@
       "vol_20d": 25.42,
       "rsi_14": 52.85,
       "trend_r2": 0.657,
-      "news_sentiment": -0.023,
+      "news_sentiment": -0.018,
       "news_veto": false,
-      "alpha_score": 0.767,
+      "alpha_score": 0.768,
       "eligible": true
     },
     {
@@ -261,9 +261,9 @@
       "vol_20d": 27.87,
       "rsi_14": 58.1,
       "trend_r2": 0.709,
-      "news_sentiment": -0.023,
+      "news_sentiment": -0.018,
       "news_veto": false,
-      "alpha_score": 0.763,
+      "alpha_score": 0.764,
       "eligible": true
     },
     {
@@ -295,9 +295,9 @@
       "vol_20d": 19.17,
       "rsi_14": 62.83,
       "trend_r2": 0.705,
-      "news_sentiment": -0.023,
+      "news_sentiment": -0.018,
       "news_veto": false,
-      "alpha_score": 0.733,
+      "alpha_score": 0.734,
       "eligible": true
     },
     {
@@ -315,6 +315,23 @@
       "news_sentiment": 0.05,
       "news_veto": false,
       "alpha_score": 0.728,
+      "eligible": true
+    },
+    {
+      "ticker": "FCN",
+      "name": "FTI Consulting",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 192.7,
+      "change_1d_pct": -1.48,
+      "ret_3m": 55.03,
+      "rel_strength_spy": 58.37,
+      "vol_20d": 15.91,
+      "rsi_14": 50.37,
+      "trend_r2": 0.725,
+      "news_sentiment": -0.018,
+      "news_veto": false,
+      "alpha_score": 0.72,
       "eligible": true
     },
     {
@@ -352,23 +369,6 @@
       "eligible": true
     },
     {
-      "ticker": "FCN",
-      "name": "FTI Consulting",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 192.7,
-      "change_1d_pct": -1.48,
-      "ret_3m": 55.03,
-      "rel_strength_spy": 58.37,
-      "vol_20d": 15.91,
-      "rsi_14": 50.37,
-      "trend_r2": 0.725,
-      "news_sentiment": -0.023,
-      "news_veto": false,
-      "alpha_score": 0.719,
-      "eligible": true
-    },
-    {
       "ticker": "ICE",
       "name": "Intercontinental Exchange",
       "sector": "Financials",
@@ -380,9 +380,9 @@
       "vol_20d": 16.7,
       "rsi_14": 63.07,
       "trend_r2": 0.697,
-      "news_sentiment": 0.017,
+      "news_sentiment": 0.011,
       "news_veto": false,
-      "alpha_score": 0.715,
+      "alpha_score": 0.714,
       "eligible": true
     },
     {
@@ -448,9 +448,9 @@
       "vol_20d": 18.01,
       "rsi_14": 63.33,
       "trend_r2": 0.745,
-      "news_sentiment": 0.017,
+      "news_sentiment": 0.011,
       "news_veto": false,
-      "alpha_score": 0.701,
+      "alpha_score": 0.7,
       "eligible": true
     },
     {
@@ -471,6 +471,23 @@
       "eligible": true
     },
     {
+      "ticker": "VLTO",
+      "name": "Veralto",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 110.96,
+      "change_1d_pct": 0.03,
+      "ret_3m": 22.17,
+      "rel_strength_spy": 25.51,
+      "vol_20d": 18.02,
+      "rsi_14": 57.65,
+      "trend_r2": 0.78,
+      "news_sentiment": -0.018,
+      "news_veto": false,
+      "alpha_score": 0.694,
+      "eligible": true
+    },
+    {
       "ticker": "IBE.MC",
       "name": "Iberdrola",
       "sector": "Utilities",
@@ -483,23 +500,6 @@
       "rsi_14": 64.56,
       "trend_r2": 0.932,
       "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.693,
-      "eligible": true
-    },
-    {
-      "ticker": "VLTO",
-      "name": "Veralto",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 110.96,
-      "change_1d_pct": 0.03,
-      "ret_3m": 22.17,
-      "rel_strength_spy": 25.51,
-      "vol_20d": 18.02,
-      "rsi_14": 57.65,
-      "trend_r2": 0.78,
-      "news_sentiment": -0.023,
       "news_veto": false,
       "alpha_score": 0.693,
       "eligible": true
@@ -550,9 +550,9 @@
       "vol_20d": 16.58,
       "rsi_14": 62.28,
       "trend_r2": 0.626,
-      "news_sentiment": 0.017,
+      "news_sentiment": 0.011,
       "news_veto": false,
-      "alpha_score": 0.687,
+      "alpha_score": 0.686,
       "eligible": true
     },
     {
@@ -601,7 +601,7 @@
       "vol_20d": 22.63,
       "rsi_14": 64.96,
       "trend_r2": 0.712,
-      "news_sentiment": 0.026,
+      "news_sentiment": 0.024,
       "news_veto": true,
       "alpha_score": 0.678,
       "eligible": true
@@ -618,9 +618,9 @@
       "vol_20d": 22.46,
       "rsi_14": 63.33,
       "trend_r2": 0.703,
-      "news_sentiment": -0.023,
+      "news_sentiment": -0.018,
       "news_veto": false,
-      "alpha_score": 0.675,
+      "alpha_score": 0.676,
       "eligible": true
     },
     {
@@ -788,9 +788,9 @@
       "vol_20d": 27.01,
       "rsi_14": 61.11,
       "trend_r2": 0.782,
-      "news_sentiment": -0.023,
+      "news_sentiment": -0.018,
       "news_veto": false,
-      "alpha_score": 0.641,
+      "alpha_score": 0.642,
       "eligible": true
     },
     {
@@ -805,9 +805,9 @@
       "vol_20d": 14.09,
       "rsi_14": 61.83,
       "trend_r2": 0.687,
-      "news_sentiment": -0.023,
+      "news_sentiment": -0.018,
       "news_veto": false,
-      "alpha_score": 0.639,
+      "alpha_score": 0.64,
       "eligible": true
     },
     {
@@ -907,9 +907,9 @@
       "vol_20d": 17.53,
       "rsi_14": 65.06,
       "trend_r2": 0.796,
-      "news_sentiment": 0.017,
+      "news_sentiment": 0.011,
       "news_veto": false,
-      "alpha_score": 0.627,
+      "alpha_score": 0.626,
       "eligible": true
     },
     {
@@ -924,43 +924,9 @@
       "vol_20d": 28.98,
       "rsi_14": 59.07,
       "trend_r2": 0.622,
-      "news_sentiment": 0.017,
-      "news_veto": false,
-      "alpha_score": 0.625,
-      "eligible": true
-    },
-    {
-      "ticker": "DRI",
-      "name": "Darden Restaurants",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 232.78,
-      "change_1d_pct": 0.57,
-      "ret_3m": 27.82,
-      "rel_strength_spy": 31.16,
-      "vol_20d": 27.8,
-      "rsi_14": 63.71,
-      "trend_r2": 0.599,
-      "news_sentiment": -0.056,
+      "news_sentiment": 0.011,
       "news_veto": false,
       "alpha_score": 0.624,
-      "eligible": true
-    },
-    {
-      "ticker": "YUM",
-      "name": "Yum! Brands",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 156.12,
-      "change_1d_pct": 0.11,
-      "ret_3m": 21.0,
-      "rel_strength_spy": 24.34,
-      "vol_20d": 18.19,
-      "rsi_14": 52.9,
-      "trend_r2": 0.609,
-      "news_sentiment": -0.056,
-      "news_veto": false,
-      "alpha_score": 0.621,
       "eligible": true
     },
     {
@@ -992,9 +958,26 @@
       "vol_20d": 20.29,
       "rsi_14": 57.65,
       "trend_r2": 0.734,
-      "news_sentiment": 0.017,
+      "news_sentiment": 0.011,
       "news_veto": false,
-      "alpha_score": 0.618,
+      "alpha_score": 0.617,
+      "eligible": true
+    },
+    {
+      "ticker": "DRI",
+      "name": "Darden Restaurants",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 232.78,
+      "change_1d_pct": 0.57,
+      "ret_3m": 27.82,
+      "rel_strength_spy": 31.16,
+      "vol_20d": 27.8,
+      "rsi_14": 63.71,
+      "trend_r2": 0.599,
+      "news_sentiment": -0.138,
+      "news_veto": false,
+      "alpha_score": 0.614,
       "eligible": true
     },
     {
@@ -1012,6 +995,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.613,
+      "eligible": true
+    },
+    {
+      "ticker": "YUM",
+      "name": "Yum! Brands",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 156.12,
+      "change_1d_pct": 0.11,
+      "ret_3m": 21.0,
+      "rel_strength_spy": 24.34,
+      "vol_20d": 18.19,
+      "rsi_14": 52.9,
+      "trend_r2": 0.609,
+      "news_sentiment": -0.138,
+      "news_veto": false,
+      "alpha_score": 0.611,
       "eligible": true
     },
     {
@@ -1043,9 +1043,9 @@
       "vol_20d": 21.88,
       "rsi_14": 53.9,
       "trend_r2": 0.504,
-      "news_sentiment": 0.017,
+      "news_sentiment": 0.011,
       "news_veto": false,
-      "alpha_score": 0.607,
+      "alpha_score": 0.606,
       "eligible": true
     },
     {
@@ -1060,26 +1060,9 @@
       "vol_20d": 29.11,
       "rsi_14": 52.49,
       "trend_r2": 0.707,
-      "news_sentiment": -0.023,
+      "news_sentiment": -0.018,
       "news_veto": false,
-      "alpha_score": 0.602,
-      "eligible": true
-    },
-    {
-      "ticker": "OLLI",
-      "name": "Ollie's Bargain Outlet",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 95.77,
-      "change_1d_pct": -0.03,
-      "ret_3m": 17.27,
-      "rel_strength_spy": 20.61,
-      "vol_20d": 34.0,
-      "rsi_14": 61.24,
-      "trend_r2": 0.814,
-      "news_sentiment": -0.056,
-      "news_veto": false,
-      "alpha_score": 0.602,
+      "alpha_score": 0.603,
       "eligible": true
     },
     {
@@ -1145,9 +1128,9 @@
       "vol_20d": 25.86,
       "rsi_14": 53.06,
       "trend_r2": 0.626,
-      "news_sentiment": -0.023,
+      "news_sentiment": -0.018,
       "news_veto": false,
-      "alpha_score": 0.597,
+      "alpha_score": 0.598,
       "eligible": true
     },
     {
@@ -1162,9 +1145,26 @@
       "vol_20d": 28.12,
       "rsi_14": 62.51,
       "trend_r2": 0.573,
-      "news_sentiment": -0.023,
+      "news_sentiment": -0.018,
       "news_veto": false,
-      "alpha_score": 0.596,
+      "alpha_score": 0.597,
+      "eligible": true
+    },
+    {
+      "ticker": "ACM",
+      "name": "AECOM",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 76.23,
+      "change_1d_pct": 0.65,
+      "ret_3m": 38.38,
+      "rel_strength_spy": 41.72,
+      "vol_20d": 26.98,
+      "rsi_14": 52.93,
+      "trend_r2": 0.6,
+      "news_sentiment": -0.018,
+      "news_veto": false,
+      "alpha_score": 0.597,
       "eligible": true
     }
   ]

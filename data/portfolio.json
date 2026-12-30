@@ -26,7 +26,7 @@
     "exposure_cap_pct": 96.0,
     "description": "Régimen ALCISTA (BULL): SPY > SMA50 y SMA200, VIX 15.6. Exposición plena hasta 96% en líderes globales."
   },
-  "last_updated": "2026-12-30T02:50:56Z",
+  "last_updated": "2026-12-30T03:01:03Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (145 aptos) y 212 titulares en tiempo real de 20 fuentes. Régimen: BULL · Mercados: Cripto 24/7.",
   "positions": [
@@ -96,7 +96,7 @@
       "unrealized_pnl_pct": 2.47,
       "weight_pct": 20.14,
       "opened_at": "2026-12-24T14:30:58Z",
-      "last_alpha_score": 0.794,
+      "last_alpha_score": 0.796,
       "news_alert": null
     },
     {
@@ -182,23 +182,6 @@
       "eligible": true
     },
     {
-      "ticker": "IBN",
-      "name": "ICICI Bank",
-      "sector": "Financials",
-      "region": "Asia",
-      "price_eur": 34.98,
-      "change_1d_pct": 0.22,
-      "ret_3m": 36.44,
-      "rel_strength_spy": 39.78,
-      "vol_20d": 19.39,
-      "rsi_14": 62.05,
-      "trend_r2": 0.708,
-      "news_sentiment": 0.116,
-      "news_veto": false,
-      "alpha_score": 0.794,
-      "eligible": true
-    },
-    {
       "ticker": "CBOE",
       "name": "Cboe Global Markets",
       "sector": "Financials",
@@ -210,9 +193,9 @@
       "vol_20d": 24.31,
       "rsi_14": 60.94,
       "trend_r2": 0.721,
-      "news_sentiment": 0.009,
+      "news_sentiment": 0.026,
       "news_veto": false,
-      "alpha_score": 0.794,
+      "alpha_score": 0.796,
       "eligible": true
     },
     {
@@ -227,7 +210,24 @@
       "vol_20d": 16.54,
       "rsi_14": 63.63,
       "trend_r2": 0.768,
-      "news_sentiment": 0.009,
+      "news_sentiment": 0.013,
+      "news_veto": false,
+      "alpha_score": 0.795,
+      "eligible": true
+    },
+    {
+      "ticker": "IBN",
+      "name": "ICICI Bank",
+      "sector": "Financials",
+      "region": "Asia",
+      "price_eur": 34.98,
+      "change_1d_pct": 0.22,
+      "ret_3m": 36.44,
+      "rel_strength_spy": 39.78,
+      "vol_20d": 19.39,
+      "rsi_14": 62.05,
+      "trend_r2": 0.708,
+      "news_sentiment": 0.12,
       "news_veto": false,
       "alpha_score": 0.794,
       "eligible": true
@@ -380,9 +380,9 @@
       "vol_20d": 16.7,
       "rsi_14": 63.07,
       "trend_r2": 0.697,
-      "news_sentiment": 0.018,
+      "news_sentiment": 0.026,
       "news_veto": false,
-      "alpha_score": 0.715,
+      "alpha_score": 0.716,
       "eligible": true
     },
     {
@@ -448,9 +448,9 @@
       "vol_20d": 18.01,
       "rsi_14": 63.33,
       "trend_r2": 0.745,
-      "news_sentiment": 0.018,
+      "news_sentiment": 0.026,
       "news_veto": false,
-      "alpha_score": 0.701,
+      "alpha_score": 0.702,
       "eligible": true
     },
     {
@@ -522,6 +522,23 @@
       "eligible": true
     },
     {
+      "ticker": "MRSH",
+      "name": "Marsh McLennan",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 202.76,
+      "change_1d_pct": 0.37,
+      "ret_3m": 27.21,
+      "rel_strength_spy": 30.55,
+      "vol_20d": 16.58,
+      "rsi_14": 62.28,
+      "trend_r2": 0.626,
+      "news_sentiment": 0.026,
+      "news_veto": false,
+      "alpha_score": 0.688,
+      "eligible": true
+    },
+    {
       "ticker": "COST",
       "name": "Costco",
       "sector": "Consumer Staples",
@@ -534,23 +551,6 @@
       "rsi_14": 53.29,
       "trend_r2": 0.766,
       "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.687,
-      "eligible": true
-    },
-    {
-      "ticker": "MRSH",
-      "name": "Marsh McLennan",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 202.76,
-      "change_1d_pct": 0.37,
-      "ret_3m": 27.21,
-      "rel_strength_spy": 30.55,
-      "vol_20d": 16.58,
-      "rsi_14": 62.28,
-      "trend_r2": 0.626,
-      "news_sentiment": 0.018,
       "news_veto": false,
       "alpha_score": 0.687,
       "eligible": true
@@ -601,7 +601,7 @@
       "vol_20d": 22.63,
       "rsi_14": 64.96,
       "trend_r2": 0.712,
-      "news_sentiment": 0.048,
+      "news_sentiment": 0.053,
       "news_veto": true,
       "alpha_score": 0.681,
       "eligible": true
@@ -862,6 +862,23 @@
       "eligible": true
     },
     {
+      "ticker": "MUV2.DE",
+      "name": "Munich Re",
+      "sector": "Financials",
+      "region": "Europe",
+      "price_eur": 599.8,
+      "change_1d_pct": 0.67,
+      "ret_3m": 16.69,
+      "rel_strength_spy": 20.03,
+      "vol_20d": 17.53,
+      "rsi_14": 65.06,
+      "trend_r2": 0.796,
+      "news_sentiment": 0.026,
+      "news_veto": false,
+      "alpha_score": 0.628,
+      "eligible": true
+    },
+    {
       "ticker": "ENEL.MI",
       "name": "Enel S.p.A.",
       "sector": "Utilities",
@@ -896,23 +913,6 @@
       "eligible": true
     },
     {
-      "ticker": "MUV2.DE",
-      "name": "Munich Re",
-      "sector": "Financials",
-      "region": "Europe",
-      "price_eur": 599.8,
-      "change_1d_pct": 0.67,
-      "ret_3m": 16.69,
-      "rel_strength_spy": 20.03,
-      "vol_20d": 17.53,
-      "rsi_14": 65.06,
-      "trend_r2": 0.796,
-      "news_sentiment": 0.018,
-      "news_veto": false,
-      "alpha_score": 0.627,
-      "eligible": true
-    },
-    {
       "ticker": "CPAY",
       "name": "Corpay",
       "sector": "Financials",
@@ -924,9 +924,9 @@
       "vol_20d": 28.98,
       "rsi_14": 59.07,
       "trend_r2": 0.622,
-      "news_sentiment": 0.018,
+      "news_sentiment": 0.026,
       "news_veto": false,
-      "alpha_score": 0.625,
+      "alpha_score": 0.626,
       "eligible": true
     },
     {
@@ -992,9 +992,9 @@
       "vol_20d": 20.29,
       "rsi_14": 57.65,
       "trend_r2": 0.734,
-      "news_sentiment": 0.018,
+      "news_sentiment": 0.026,
       "news_veto": false,
-      "alpha_score": 0.618,
+      "alpha_score": 0.619,
       "eligible": true
     },
     {
@@ -1043,9 +1043,9 @@
       "vol_20d": 21.88,
       "rsi_14": 53.9,
       "trend_r2": 0.504,
-      "news_sentiment": 0.018,
+      "news_sentiment": 0.026,
       "news_veto": false,
-      "alpha_score": 0.607,
+      "alpha_score": 0.608,
       "eligible": true
     },
     {

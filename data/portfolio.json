@@ -26,9 +26,9 @@
     "exposure_cap_pct": 96.0,
     "description": "Régimen ALCISTA (BULL): SPY > SMA50 y SMA200, VIX 15.6. Exposición plena hasta 96% en líderes globales."
   },
-  "last_updated": "2026-12-30T00:11:05Z",
+  "last_updated": "2026-12-30T00:21:20Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (146 aptos) y 215 titulares en tiempo real de 21 fuentes. Régimen: BULL · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (146 aptos) y 116 titulares en tiempo real de 10 fuentes. Régimen: BULL · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 2.11,
       "weight_pct": 20.07,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.249,
+      "last_alpha_score": 0.271,
       "news_alert": null
     },
     {
@@ -193,7 +193,7 @@
       "vol_20d": 24.31,
       "rsi_14": 60.94,
       "trend_r2": 0.721,
-      "news_sentiment": 0.003,
+      "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.793,
       "eligible": true
@@ -210,7 +210,7 @@
       "vol_20d": 16.54,
       "rsi_14": 63.63,
       "trend_r2": 0.768,
-      "news_sentiment": 0.003,
+      "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.793,
       "eligible": true
@@ -227,9 +227,9 @@
       "vol_20d": 19.39,
       "rsi_14": 62.05,
       "trend_r2": 0.708,
-      "news_sentiment": 0.065,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.788,
+      "alpha_score": 0.78,
       "eligible": true
     },
     {
@@ -380,9 +380,9 @@
       "vol_20d": 16.7,
       "rsi_14": 63.07,
       "trend_r2": 0.697,
-      "news_sentiment": 0.005,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.714,
+      "alpha_score": 0.713,
       "eligible": true
     },
     {
@@ -448,9 +448,9 @@
       "vol_20d": 18.01,
       "rsi_14": 63.33,
       "trend_r2": 0.745,
-      "news_sentiment": 0.005,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.7,
+      "alpha_score": 0.699,
       "eligible": true
     },
     {
@@ -539,23 +539,6 @@
       "eligible": true
     },
     {
-      "ticker": "MRSH",
-      "name": "Marsh McLennan",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 202.78,
-      "change_1d_pct": 0.37,
-      "ret_3m": 27.21,
-      "rel_strength_spy": 30.55,
-      "vol_20d": 16.58,
-      "rsi_14": 62.28,
-      "trend_r2": 0.626,
-      "news_sentiment": 0.005,
-      "news_veto": false,
-      "alpha_score": 0.686,
-      "eligible": true
-    },
-    {
       "ticker": "BDX",
       "name": "Becton Dickinson",
       "sector": "Health Care",
@@ -567,6 +550,23 @@
       "vol_20d": 21.77,
       "rsi_14": 57.84,
       "trend_r2": 0.729,
+      "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.685,
+      "eligible": true
+    },
+    {
+      "ticker": "MRSH",
+      "name": "Marsh McLennan",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 202.78,
+      "change_1d_pct": 0.37,
+      "ret_3m": 27.21,
+      "rel_strength_spy": 30.55,
+      "vol_20d": 16.58,
+      "rsi_14": 62.28,
+      "trend_r2": 0.626,
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.685,
@@ -618,8 +618,8 @@
       "vol_20d": 22.63,
       "rsi_14": 64.96,
       "trend_r2": 0.712,
-      "news_sentiment": 0.001,
-      "news_veto": true,
+      "news_sentiment": 0.0,
+      "news_veto": false,
       "alpha_score": 0.675,
       "eligible": true
     },
@@ -890,9 +890,9 @@
       "vol_20d": 17.53,
       "rsi_14": 65.06,
       "trend_r2": 0.796,
-      "news_sentiment": 0.005,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.626,
+      "alpha_score": 0.625,
       "eligible": true
     },
     {
@@ -907,9 +907,9 @@
       "vol_20d": 28.98,
       "rsi_14": 59.07,
       "trend_r2": 0.622,
-      "news_sentiment": 0.005,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.624,
+      "alpha_score": 0.623,
       "eligible": true
     },
     {
@@ -927,23 +927,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.62,
-      "eligible": true
-    },
-    {
-      "ticker": "DRI",
-      "name": "Darden Restaurants",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 232.74,
-      "change_1d_pct": 0.57,
-      "ret_3m": 27.82,
-      "rel_strength_spy": 31.16,
-      "vol_20d": 27.8,
-      "rsi_14": 63.71,
-      "trend_r2": 0.599,
-      "news_sentiment": -0.103,
-      "news_veto": false,
-      "alpha_score": 0.619,
       "eligible": true
     },
     {
@@ -975,24 +958,7 @@
       "vol_20d": 20.29,
       "rsi_14": 57.65,
       "trend_r2": 0.734,
-      "news_sentiment": 0.005,
-      "news_veto": false,
-      "alpha_score": 0.617,
-      "eligible": true
-    },
-    {
-      "ticker": "YUM",
-      "name": "Yum! Brands",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 156.09,
-      "change_1d_pct": 0.11,
-      "ret_3m": 21.0,
-      "rel_strength_spy": 24.34,
-      "vol_20d": 18.19,
-      "rsi_14": 52.9,
-      "trend_r2": 0.609,
-      "news_sentiment": -0.103,
+      "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.616,
       "eligible": true
@@ -1015,6 +981,40 @@
       "eligible": true
     },
     {
+      "ticker": "DRI",
+      "name": "Darden Restaurants",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 232.74,
+      "change_1d_pct": 0.57,
+      "ret_3m": 27.82,
+      "rel_strength_spy": 31.16,
+      "vol_20d": 27.8,
+      "rsi_14": 63.71,
+      "trend_r2": 0.599,
+      "news_sentiment": -0.154,
+      "news_veto": false,
+      "alpha_score": 0.612,
+      "eligible": true
+    },
+    {
+      "ticker": "YUM",
+      "name": "Yum! Brands",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 156.09,
+      "change_1d_pct": 0.11,
+      "ret_3m": 21.0,
+      "rel_strength_spy": 24.34,
+      "vol_20d": 18.19,
+      "rsi_14": 52.9,
+      "trend_r2": 0.609,
+      "news_sentiment": -0.154,
+      "news_veto": false,
+      "alpha_score": 0.609,
+      "eligible": true
+    },
+    {
       "ticker": "GKOS",
       "name": "Glaukos",
       "sector": "Health Care",
@@ -1032,23 +1032,6 @@
       "eligible": true
     },
     {
-      "ticker": "RYAN",
-      "name": "Ryan Specialty",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 44.64,
-      "change_1d_pct": 0.42,
-      "ret_3m": 25.71,
-      "rel_strength_spy": 29.05,
-      "vol_20d": 21.88,
-      "rsi_14": 53.9,
-      "trend_r2": 0.504,
-      "news_sentiment": 0.005,
-      "news_veto": false,
-      "alpha_score": 0.606,
-      "eligible": true
-    },
-    {
       "ticker": "DD",
       "name": "DuPont",
       "sector": "Industrials",
@@ -1060,6 +1043,23 @@
       "vol_20d": 29.11,
       "rsi_14": 52.49,
       "trend_r2": 0.707,
+      "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.605,
+      "eligible": true
+    },
+    {
+      "ticker": "RYAN",
+      "name": "Ryan Specialty",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 44.64,
+      "change_1d_pct": 0.42,
+      "ret_3m": 25.71,
+      "rel_strength_spy": 29.05,
+      "vol_20d": 21.88,
+      "rsi_14": 53.9,
+      "trend_r2": 0.504,
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.605,

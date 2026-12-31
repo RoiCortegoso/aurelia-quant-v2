@@ -26,7 +26,7 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.7. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-31T22:10:57Z",
+  "last_updated": "2026-12-31T22:20:59Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (125 aptos) y 218 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
@@ -176,7 +176,7 @@
       "vol_20d": 3.19,
       "rsi_14": 63.11,
       "trend_r2": 0.611,
-      "news_sentiment": 0.004,
+      "news_sentiment": 0.003,
       "news_veto": false,
       "alpha_score": 0.82,
       "eligible": true
@@ -186,16 +186,16 @@
       "name": "Walt Disney Company (The)",
       "sector": "Communication Services",
       "region": "US",
-      "price_eur": 126.0,
+      "price_eur": 126.3,
       "change_1d_pct": -1.29,
       "ret_3m": 32.39,
       "rel_strength_spy": 37.39,
       "vol_20d": 19.7,
       "rsi_14": 60.71,
       "trend_r2": 0.849,
-      "news_sentiment": 0.013,
+      "news_sentiment": 0.094,
       "news_veto": false,
-      "alpha_score": 0.809,
+      "alpha_score": 0.818,
       "eligible": true
     },
     {
@@ -482,7 +482,7 @@
       "vol_20d": 21.84,
       "rsi_14": 60.77,
       "trend_r2": 0.748,
-      "news_sentiment": 0.034,
+      "news_sentiment": 0.035,
       "news_veto": false,
       "alpha_score": 0.711,
       "eligible": true
@@ -686,7 +686,7 @@
       "vol_20d": 31.05,
       "rsi_14": 61.96,
       "trend_r2": 0.714,
-      "news_sentiment": 0.007,
+      "news_sentiment": 0.006,
       "news_veto": false,
       "alpha_score": 0.675,
       "eligible": true
@@ -703,7 +703,7 @@
       "vol_20d": 4.63,
       "rsi_14": 62.47,
       "trend_r2": 0.681,
-      "news_sentiment": 0.007,
+      "news_sentiment": 0.006,
       "news_veto": false,
       "alpha_score": 0.675,
       "eligible": true
@@ -737,7 +737,7 @@
       "vol_20d": 19.03,
       "rsi_14": 55.26,
       "trend_r2": 0.592,
-      "news_sentiment": 0.007,
+      "news_sentiment": 0.006,
       "news_veto": false,
       "alpha_score": 0.669,
       "eligible": true
@@ -1032,6 +1032,23 @@
       "eligible": true
     },
     {
+      "ticker": "SPOT",
+      "name": "Spotify Technology",
+      "sector": "Communication Services",
+      "region": "Europe",
+      "price_eur": 592.05,
+      "change_1d_pct": 0.18,
+      "ret_3m": 26.99,
+      "rel_strength_spy": 31.99,
+      "vol_20d": 27.38,
+      "rsi_14": 54.69,
+      "trend_r2": 0.624,
+      "news_sentiment": 0.055,
+      "news_veto": false,
+      "alpha_score": 0.64,
+      "eligible": true
+    },
+    {
       "ticker": "MSCI",
       "name": "MSCI",
       "sector": "Financials",
@@ -1063,23 +1080,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.638,
-      "eligible": true
-    },
-    {
-      "ticker": "SPOT",
-      "name": "Spotify Technology",
-      "sector": "Communication Services",
-      "region": "Europe",
-      "price_eur": 592.05,
-      "change_1d_pct": 0.18,
-      "ret_3m": 26.99,
-      "rel_strength_spy": 31.99,
-      "vol_20d": 27.38,
-      "rsi_14": 54.69,
-      "trend_r2": 0.624,
-      "news_sentiment": 0.027,
-      "news_veto": false,
-      "alpha_score": 0.636,
       "eligible": true
     },
     {
@@ -1128,7 +1128,7 @@
       "vol_20d": 38.15,
       "rsi_14": 59.92,
       "trend_r2": 0.72,
-      "news_sentiment": 0.007,
+      "news_sentiment": 0.006,
       "news_veto": false,
       "alpha_score": 0.63,
       "eligible": true

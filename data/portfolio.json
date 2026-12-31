@@ -4,10 +4,10 @@
   "initial_capital": 1000.0,
   "commission_per_trade": 1.0,
   "cash": 45.38,
-  "positions_value": 949.88,
-  "total_value": 995.26,
-  "total_return_eur": -4.74,
-  "total_return_pct": -0.47,
+  "positions_value": 949.85,
+  "total_value": 995.23,
+  "total_return_eur": -4.77,
+  "total_return_pct": -0.48,
   "total_commissions": 9.0,
   "total_trades": 9,
   "winning_trades": 1,
@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.7. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-31T23:30:55Z",
+  "last_updated": "2026-12-31T23:40:56Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (126 aptos) y 207 titulares en tiempo real de 20 fuentes. Régimen: BEAR · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
+  "last_run_summary": "Escaneados 999/1000 activos (126 aptos) y 213 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
   "positions": [
     {
       "ticker": "SHY",
@@ -38,19 +38,19 @@
       "currency": "USD",
       "quantity": 2.60901,
       "avg_buy_price": 74.741,
-      "current_price": 76.8216,
-      "native_price": 80.97,
+      "current_price": 76.8124,
+      "native_price": 80.9603,
       "peak_price": 76.8649,
       "atr_14_pct": 0.11,
       "trailing_stop_price": 74.2852,
-      "distance_to_stop_pct": 3.3,
-      "market_value": 200.43,
+      "distance_to_stop_pct": 3.29,
+      "market_value": 200.4,
       "cost_basis": 195.0,
-      "unrealized_pnl_eur": 5.43,
-      "unrealized_pnl_pct": 2.78,
+      "unrealized_pnl_eur": 5.4,
+      "unrealized_pnl_pct": 2.77,
       "weight_pct": 20.14,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.358,
+      "last_alpha_score": 0.35,
       "news_alert": null
     },
     {
@@ -96,7 +96,7 @@
       "unrealized_pnl_pct": 4.61,
       "weight_pct": 20.5,
       "opened_at": "2026-12-24T14:30:58Z",
-      "last_alpha_score": 0.693,
+      "last_alpha_score": 0.694,
       "news_alert": null
     },
     {
@@ -159,7 +159,7 @@
       "vol_20d": 3.19,
       "rsi_14": 63.11,
       "trend_r2": 0.611,
-      "news_sentiment": -0.012,
+      "news_sentiment": -0.011,
       "news_veto": false,
       "alpha_score": 0.819,
       "eligible": true
@@ -176,26 +176,9 @@
       "vol_20d": 17.12,
       "rsi_14": 61.8,
       "trend_r2": 0.747,
-      "news_sentiment": -0.012,
+      "news_sentiment": -0.011,
       "news_veto": false,
       "alpha_score": 0.815,
-      "eligible": true
-    },
-    {
-      "ticker": "DIS",
-      "name": "Walt Disney Company (The)",
-      "sector": "Communication Services",
-      "region": "US",
-      "price_eur": 125.85,
-      "change_1d_pct": -1.29,
-      "ret_3m": 32.39,
-      "rel_strength_spy": 37.39,
-      "vol_20d": 19.7,
-      "rsi_14": 60.71,
-      "trend_r2": 0.849,
-      "news_sentiment": 0.015,
-      "news_veto": false,
-      "alpha_score": 0.809,
       "eligible": true
     },
     {
@@ -213,6 +196,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.806,
+      "eligible": true
+    },
+    {
+      "ticker": "DIS",
+      "name": "Walt Disney Company (The)",
+      "sector": "Communication Services",
+      "region": "US",
+      "price_eur": 125.85,
+      "change_1d_pct": -1.29,
+      "ret_3m": 32.39,
+      "rel_strength_spy": 37.39,
+      "vol_20d": 19.7,
+      "rsi_14": 60.71,
+      "trend_r2": 0.849,
+      "news_sentiment": -0.029,
+      "news_veto": false,
+      "alpha_score": 0.803,
       "eligible": true
     },
     {
@@ -278,9 +278,9 @@
       "vol_20d": 16.89,
       "rsi_14": 58.43,
       "trend_r2": 0.734,
-      "news_sentiment": 0.004,
+      "news_sentiment": 0.01,
       "news_veto": false,
-      "alpha_score": 0.759,
+      "alpha_score": 0.76,
       "eligible": true
     },
     {
@@ -295,9 +295,9 @@
       "vol_20d": 15.64,
       "rsi_14": 63.39,
       "trend_r2": 0.779,
-      "news_sentiment": 0.004,
+      "news_sentiment": 0.01,
       "news_veto": false,
-      "alpha_score": 0.757,
+      "alpha_score": 0.758,
       "eligible": true
     },
     {
@@ -346,9 +346,9 @@
       "vol_20d": 18.78,
       "rsi_14": 52.61,
       "trend_r2": 0.808,
-      "news_sentiment": 0.004,
+      "news_sentiment": 0.01,
       "news_veto": false,
-      "alpha_score": 0.735,
+      "alpha_score": 0.736,
       "eligible": true
     },
     {
@@ -380,9 +380,9 @@
       "vol_20d": 17.05,
       "rsi_14": 55.69,
       "trend_r2": 0.731,
-      "news_sentiment": 0.004,
+      "news_sentiment": 0.01,
       "news_veto": false,
-      "alpha_score": 0.731,
+      "alpha_score": 0.732,
       "eligible": true
     },
     {
@@ -431,9 +431,9 @@
       "vol_20d": 18.81,
       "rsi_14": 50.73,
       "trend_r2": 0.762,
-      "news_sentiment": 0.004,
+      "news_sentiment": 0.01,
       "news_veto": false,
-      "alpha_score": 0.719,
+      "alpha_score": 0.72,
       "eligible": true
     },
     {
@@ -448,9 +448,9 @@
       "vol_20d": 14.22,
       "rsi_14": 60.91,
       "trend_r2": 0.819,
-      "news_sentiment": 0.004,
+      "news_sentiment": 0.01,
       "news_veto": false,
-      "alpha_score": 0.717,
+      "alpha_score": 0.718,
       "eligible": true
     },
     {
@@ -499,9 +499,9 @@
       "vol_20d": 21.84,
       "rsi_14": 60.77,
       "trend_r2": 0.748,
-      "news_sentiment": 0.01,
+      "news_sentiment": 0.027,
       "news_veto": true,
-      "alpha_score": 0.708,
+      "alpha_score": 0.71,
       "eligible": true
     },
     {
@@ -533,9 +533,9 @@
       "vol_20d": 14.96,
       "rsi_14": 53.46,
       "trend_r2": 0.671,
-      "news_sentiment": 0.004,
+      "news_sentiment": 0.01,
       "news_veto": false,
-      "alpha_score": 0.703,
+      "alpha_score": 0.704,
       "eligible": true
     },
     {
@@ -590,6 +590,23 @@
       "eligible": true
     },
     {
+      "ticker": "CBOE",
+      "name": "Cboe Global Markets",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 364.8,
+      "change_1d_pct": 0.66,
+      "ret_3m": 39.19,
+      "rel_strength_spy": 44.19,
+      "vol_20d": 23.67,
+      "rsi_14": 64.12,
+      "trend_r2": 0.749,
+      "news_sentiment": 0.005,
+      "news_veto": false,
+      "alpha_score": 0.694,
+      "eligible": true
+    },
+    {
       "ticker": "SN",
       "name": "SharkNinja",
       "sector": "Consumer Discretionary",
@@ -604,23 +621,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.694,
-      "eligible": true
-    },
-    {
-      "ticker": "CBOE",
-      "name": "Cboe Global Markets",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 364.8,
-      "change_1d_pct": 0.66,
-      "ret_3m": 39.19,
-      "rel_strength_spy": 44.19,
-      "vol_20d": 23.67,
-      "rsi_14": 64.12,
-      "trend_r2": 0.749,
-      "news_sentiment": 0.002,
-      "news_veto": false,
-      "alpha_score": 0.693,
       "eligible": true
     },
     {
@@ -669,7 +669,7 @@
       "vol_20d": 4.63,
       "rsi_14": 62.47,
       "trend_r2": 0.681,
-      "news_sentiment": -0.025,
+      "news_sentiment": -0.021,
       "news_veto": false,
       "alpha_score": 0.671,
       "eligible": true
@@ -703,9 +703,9 @@
       "vol_20d": 26.95,
       "rsi_14": 53.94,
       "trend_r2": 0.661,
-      "news_sentiment": 0.004,
+      "news_sentiment": 0.01,
       "news_veto": false,
-      "alpha_score": 0.669,
+      "alpha_score": 0.67,
       "eligible": true
     },
     {
@@ -720,7 +720,7 @@
       "vol_20d": 19.03,
       "rsi_14": 55.26,
       "trend_r2": 0.592,
-      "news_sentiment": -0.025,
+      "news_sentiment": -0.021,
       "news_veto": false,
       "alpha_score": 0.665,
       "eligible": true
@@ -771,7 +771,7 @@
       "vol_20d": 31.08,
       "rsi_14": 63.56,
       "trend_r2": 0.713,
-      "news_sentiment": -0.025,
+      "news_sentiment": -0.021,
       "news_veto": false,
       "alpha_score": 0.663,
       "eligible": true
@@ -975,9 +975,9 @@
       "vol_20d": 17.28,
       "rsi_14": 64.62,
       "trend_r2": 0.81,
-      "news_sentiment": 0.004,
+      "news_sentiment": 0.01,
       "news_veto": false,
-      "alpha_score": 0.649,
+      "alpha_score": 0.65,
       "eligible": true
     },
     {
@@ -1043,9 +1043,9 @@
       "vol_20d": 15.41,
       "rsi_14": 53.74,
       "trend_r2": 0.744,
-      "news_sentiment": 0.004,
+      "news_sentiment": 0.01,
       "news_veto": false,
-      "alpha_score": 0.639,
+      "alpha_score": 0.64,
       "eligible": true
     },
     {
@@ -1060,7 +1060,7 @@
       "vol_20d": 17.11,
       "rsi_14": 49.94,
       "trend_r2": 0.578,
-      "news_sentiment": -0.025,
+      "news_sentiment": -0.021,
       "news_veto": false,
       "alpha_score": 0.638,
       "eligible": true
@@ -1094,9 +1094,9 @@
       "vol_20d": 27.38,
       "rsi_14": 54.69,
       "trend_r2": 0.624,
-      "news_sentiment": 0.03,
+      "news_sentiment": 0.013,
       "news_veto": false,
-      "alpha_score": 0.637,
+      "alpha_score": 0.635,
       "eligible": true
     },
     {
@@ -1111,9 +1111,9 @@
       "vol_20d": 18.36,
       "rsi_14": 53.46,
       "trend_r2": 0.616,
-      "news_sentiment": 0.004,
+      "news_sentiment": 0.01,
       "news_veto": false,
-      "alpha_score": 0.634,
+      "alpha_score": 0.635,
       "eligible": true
     },
     {

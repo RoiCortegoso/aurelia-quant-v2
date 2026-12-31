@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 16.8. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-31T00:01:14Z",
+  "last_updated": "2026-12-31T00:10:56Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (129 aptos) y 168 titulares en tiempo real de 15 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (129 aptos) y 220 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
   "positions": [
     {
       "ticker": "SHY",
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 2.42,
       "weight_pct": 20.1,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.288,
+      "last_alpha_score": 0.281,
       "news_alert": null
     },
     {
@@ -73,7 +73,7 @@
       "unrealized_pnl_pct": -0.04,
       "weight_pct": 19.62,
       "opened_at": "2026-12-21T15:48:59Z",
-      "last_alpha_score": 0.95,
+      "last_alpha_score": 0.951,
       "news_alert": null
     },
     {
@@ -96,7 +96,7 @@
       "unrealized_pnl_pct": 3.44,
       "weight_pct": 20.3,
       "opened_at": "2026-12-24T14:30:58Z",
-      "last_alpha_score": 0.758,
+      "last_alpha_score": 0.759,
       "news_alert": null
     },
     {
@@ -119,8 +119,8 @@
       "unrealized_pnl_pct": -0.33,
       "weight_pct": 15.88,
       "opened_at": "2026-12-24T14:30:58Z",
-      "last_alpha_score": 0.728,
-      "news_alert": null
+      "last_alpha_score": 0.703,
+      "news_alert": "Breaking IBE.MC: Maine ordered to pay CMP $350K in legal fees over foreign election spending lawsuit - WGME"
     },
     {
       "ticker": "OR.PA",
@@ -159,9 +159,9 @@
       "vol_20d": 20.91,
       "rsi_14": 53.92,
       "trend_r2": 0.861,
-      "news_sentiment": 0.078,
+      "news_sentiment": 0.086,
       "news_veto": false,
-      "alpha_score": 0.95,
+      "alpha_score": 0.951,
       "eligible": true
     },
     {
@@ -176,9 +176,9 @@
       "vol_20d": 22.68,
       "rsi_14": 62.55,
       "trend_r2": 0.776,
-      "news_sentiment": 0.006,
+      "news_sentiment": 0.065,
       "news_veto": false,
-      "alpha_score": 0.834,
+      "alpha_score": 0.841,
       "eligible": true
     },
     {
@@ -227,9 +227,9 @@
       "vol_20d": 17.29,
       "rsi_14": 54.34,
       "trend_r2": 0.785,
-      "news_sentiment": 0.006,
+      "news_sentiment": 0.021,
       "news_veto": false,
-      "alpha_score": 0.766,
+      "alpha_score": 0.768,
       "eligible": true
     },
     {
@@ -261,9 +261,9 @@
       "vol_20d": 23.96,
       "rsi_14": 62.53,
       "trend_r2": 0.733,
-      "news_sentiment": -0.009,
+      "news_sentiment": -0.002,
       "news_veto": false,
-      "alpha_score": 0.758,
+      "alpha_score": 0.759,
       "eligible": true
     },
     {
@@ -278,9 +278,9 @@
       "vol_20d": 19.55,
       "rsi_14": 58.0,
       "trend_r2": 0.723,
-      "news_sentiment": -0.009,
+      "news_sentiment": -0.004,
       "news_veto": false,
-      "alpha_score": 0.757,
+      "alpha_score": 0.758,
       "eligible": true
     },
     {
@@ -295,9 +295,9 @@
       "vol_20d": 25.26,
       "rsi_14": 52.09,
       "trend_r2": 0.666,
-      "news_sentiment": 0.006,
+      "news_sentiment": 0.021,
       "news_veto": false,
-      "alpha_score": 0.754,
+      "alpha_score": 0.756,
       "eligible": true
     },
     {
@@ -312,9 +312,9 @@
       "vol_20d": 27.02,
       "rsi_14": 58.49,
       "trend_r2": 0.716,
-      "news_sentiment": 0.006,
+      "news_sentiment": 0.021,
       "news_veto": false,
-      "alpha_score": 0.752,
+      "alpha_score": 0.754,
       "eligible": true
     },
     {
@@ -329,9 +329,9 @@
       "vol_20d": 18.81,
       "rsi_14": 62.96,
       "trend_r2": 0.719,
-      "news_sentiment": 0.006,
+      "news_sentiment": 0.021,
       "news_veto": false,
-      "alpha_score": 0.739,
+      "alpha_score": 0.741,
       "eligible": true
     },
     {
@@ -352,23 +352,6 @@
       "eligible": true
     },
     {
-      "ticker": "IBE.MC",
-      "name": "Iberdrola",
-      "sector": "Utilities",
-      "region": "Spain",
-      "price_eur": 23.82,
-      "change_1d_pct": -0.5,
-      "ret_3m": 15.57,
-      "rel_strength_spy": 19.59,
-      "vol_20d": 13.87,
-      "rsi_14": 61.11,
-      "trend_r2": 0.932,
-      "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.728,
-      "eligible": true
-    },
-    {
       "ticker": "V",
       "name": "Visa Inc.",
       "sector": "Financials",
@@ -380,9 +363,9 @@
       "vol_20d": 18.33,
       "rsi_14": 61.59,
       "trend_r2": 0.8,
-      "news_sentiment": -0.009,
+      "news_sentiment": -0.004,
       "news_veto": false,
-      "alpha_score": 0.72,
+      "alpha_score": 0.721,
       "eligible": true
     },
     {
@@ -397,9 +380,9 @@
       "vol_20d": 15.37,
       "rsi_14": 50.28,
       "trend_r2": 0.736,
-      "news_sentiment": 0.006,
+      "news_sentiment": 0.021,
       "news_veto": false,
-      "alpha_score": 0.718,
+      "alpha_score": 0.72,
       "eligible": true
     },
     {
@@ -414,9 +397,26 @@
       "vol_20d": 16.47,
       "rsi_14": 64.22,
       "trend_r2": 0.772,
-      "news_sentiment": -0.009,
+      "news_sentiment": -0.004,
       "news_veto": false,
-      "alpha_score": 0.714,
+      "alpha_score": 0.715,
+      "eligible": true
+    },
+    {
+      "ticker": "IBE.MC",
+      "name": "Iberdrola",
+      "sector": "Utilities",
+      "region": "Spain",
+      "price_eur": 23.82,
+      "change_1d_pct": -0.5,
+      "ret_3m": 15.57,
+      "rel_strength_spy": 19.59,
+      "vol_20d": 13.87,
+      "rsi_14": 61.11,
+      "trend_r2": 0.932,
+      "news_sentiment": -0.206,
+      "news_veto": true,
+      "alpha_score": 0.703,
       "eligible": true
     },
     {
@@ -448,9 +448,9 @@
       "vol_20d": 18.37,
       "rsi_14": 58.62,
       "trend_r2": 0.751,
-      "news_sentiment": -0.009,
+      "news_sentiment": -0.004,
       "news_veto": false,
-      "alpha_score": 0.698,
+      "alpha_score": 0.699,
       "eligible": true
     },
     {
@@ -516,9 +516,26 @@
       "vol_20d": 16.97,
       "rsi_14": 59.11,
       "trend_r2": 0.713,
-      "news_sentiment": -0.009,
+      "news_sentiment": -0.004,
       "news_veto": false,
-      "alpha_score": 0.694,
+      "alpha_score": 0.695,
+      "eligible": true
+    },
+    {
+      "ticker": "MUV2.DE",
+      "name": "Munich Re",
+      "sector": "Financials",
+      "region": "Europe",
+      "price_eur": 598.4,
+      "change_1d_pct": -0.23,
+      "ret_3m": 17.89,
+      "rel_strength_spy": 21.91,
+      "vol_20d": 17.36,
+      "rsi_14": 63.71,
+      "trend_r2": 0.802,
+      "news_sentiment": -0.004,
+      "news_veto": false,
+      "alpha_score": 0.693,
       "eligible": true
     },
     {
@@ -536,23 +553,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.693,
-      "eligible": true
-    },
-    {
-      "ticker": "MUV2.DE",
-      "name": "Munich Re",
-      "sector": "Financials",
-      "region": "Europe",
-      "price_eur": 598.4,
-      "change_1d_pct": -0.23,
-      "ret_3m": 17.89,
-      "rel_strength_spy": 21.91,
-      "vol_20d": 17.36,
-      "rsi_14": 63.71,
-      "trend_r2": 0.802,
-      "news_sentiment": -0.009,
-      "news_veto": false,
-      "alpha_score": 0.692,
       "eligible": true
     },
     {
@@ -635,9 +635,9 @@
       "vol_20d": 22.79,
       "rsi_14": 57.92,
       "trend_r2": 0.711,
-      "news_sentiment": 0.006,
+      "news_sentiment": 0.021,
       "news_veto": false,
-      "alpha_score": 0.666,
+      "alpha_score": 0.668,
       "eligible": true
     },
     {
@@ -686,9 +686,9 @@
       "vol_20d": 15.81,
       "rsi_14": 56.88,
       "trend_r2": 0.647,
-      "news_sentiment": -0.009,
+      "news_sentiment": -0.004,
       "news_veto": false,
-      "alpha_score": 0.663,
+      "alpha_score": 0.664,
       "eligible": true
     },
     {
@@ -703,9 +703,9 @@
       "vol_20d": 21.98,
       "rsi_14": 65.22,
       "trend_r2": 0.73,
-      "news_sentiment": -0.005,
-      "news_veto": false,
-      "alpha_score": 0.663,
+      "news_sentiment": -0.0,
+      "news_veto": true,
+      "alpha_score": 0.664,
       "eligible": true
     },
     {
@@ -720,9 +720,9 @@
       "vol_20d": 26.68,
       "rsi_14": 61.45,
       "trend_r2": 0.51,
-      "news_sentiment": 0.006,
+      "news_sentiment": 0.021,
       "news_veto": false,
-      "alpha_score": 0.656,
+      "alpha_score": 0.658,
       "eligible": true
     },
     {
@@ -754,9 +754,9 @@
       "vol_20d": 12.43,
       "rsi_14": 60.09,
       "trend_r2": 0.691,
-      "news_sentiment": 0.006,
+      "news_sentiment": 0.021,
       "news_veto": false,
-      "alpha_score": 0.65,
+      "alpha_score": 0.652,
       "eligible": true
     },
     {
@@ -771,9 +771,9 @@
       "vol_20d": 38.04,
       "rsi_14": 54.79,
       "trend_r2": 0.613,
-      "news_sentiment": 0.006,
+      "news_sentiment": 0.021,
       "news_veto": false,
-      "alpha_score": 0.649,
+      "alpha_score": 0.651,
       "eligible": true
     },
     {
@@ -805,43 +805,9 @@
       "vol_20d": 18.52,
       "rsi_14": 53.82,
       "trend_r2": 0.603,
-      "news_sentiment": -0.009,
+      "news_sentiment": -0.004,
       "news_veto": false,
-      "alpha_score": 0.646,
-      "eligible": true
-    },
-    {
-      "ticker": "WEC",
-      "name": "WEC Energy Group",
-      "sector": "Utilities",
-      "region": "US",
-      "price_eur": 109.99,
-      "change_1d_pct": -0.87,
-      "ret_3m": 16.63,
-      "rel_strength_spy": 20.65,
-      "vol_20d": 13.04,
-      "rsi_14": 51.95,
-      "trend_r2": 0.703,
-      "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.641,
-      "eligible": true
-    },
-    {
-      "ticker": "OGS",
-      "name": "One Gas",
-      "sector": "Utilities",
-      "region": "US",
-      "price_eur": 79.26,
-      "change_1d_pct": -1.19,
-      "ret_3m": 17.86,
-      "rel_strength_spy": 21.88,
-      "vol_20d": 17.78,
-      "rsi_14": 52.04,
-      "trend_r2": 0.468,
-      "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.639,
+      "alpha_score": 0.647,
       "eligible": true
     },
     {
@@ -890,9 +856,9 @@
       "vol_20d": 12.55,
       "rsi_14": 52.99,
       "trend_r2": 0.642,
-      "news_sentiment": 0.006,
+      "news_sentiment": 0.021,
       "news_veto": false,
-      "alpha_score": 0.634,
+      "alpha_score": 0.636,
       "eligible": true
     },
     {
@@ -907,9 +873,9 @@
       "vol_20d": 27.09,
       "rsi_14": 59.04,
       "trend_r2": 0.786,
-      "news_sentiment": 0.006,
+      "news_sentiment": 0.021,
       "news_veto": false,
-      "alpha_score": 0.633,
+      "alpha_score": 0.635,
       "eligible": true
     },
     {
@@ -981,6 +947,23 @@
       "eligible": true
     },
     {
+      "ticker": "WEC",
+      "name": "WEC Energy Group",
+      "sector": "Utilities",
+      "region": "US",
+      "price_eur": 109.99,
+      "change_1d_pct": -0.87,
+      "ret_3m": 16.63,
+      "rel_strength_spy": 20.65,
+      "vol_20d": 13.04,
+      "rsi_14": 51.95,
+      "trend_r2": 0.703,
+      "news_sentiment": -0.103,
+      "news_veto": false,
+      "alpha_score": 0.629,
+      "eligible": true
+    },
+    {
       "ticker": "IDXX",
       "name": "Idexx Laboratories",
       "sector": "Health Care",
@@ -995,6 +978,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.628,
+      "eligible": true
+    },
+    {
+      "ticker": "OGS",
+      "name": "One Gas",
+      "sector": "Utilities",
+      "region": "US",
+      "price_eur": 79.26,
+      "change_1d_pct": -1.19,
+      "ret_3m": 17.86,
+      "rel_strength_spy": 21.88,
+      "vol_20d": 17.78,
+      "rsi_14": 52.04,
+      "trend_r2": 0.468,
+      "news_sentiment": -0.103,
+      "news_veto": false,
+      "alpha_score": 0.627,
       "eligible": true
     },
     {
@@ -1043,9 +1043,9 @@
       "vol_20d": 28.89,
       "rsi_14": 56.71,
       "trend_r2": 0.644,
-      "news_sentiment": -0.009,
+      "news_sentiment": -0.004,
       "news_veto": false,
-      "alpha_score": 0.623,
+      "alpha_score": 0.624,
       "eligible": true
     },
     {
@@ -1162,9 +1162,9 @@
       "vol_20d": 18.06,
       "rsi_14": 54.98,
       "trend_r2": 0.479,
-      "news_sentiment": -0.009,
+      "news_sentiment": -0.004,
       "news_veto": false,
-      "alpha_score": 0.609,
+      "alpha_score": 0.61,
       "eligible": true
     }
   ]

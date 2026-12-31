@@ -4,9 +4,9 @@
   "initial_capital": 1000.0,
   "commission_per_trade": 1.0,
   "cash": 45.38,
-  "positions_value": 949.93,
-  "total_value": 995.31,
-  "total_return_eur": -4.69,
+  "positions_value": 949.88,
+  "total_value": 995.26,
+  "total_return_eur": -4.74,
   "total_return_pct": -0.47,
   "total_commissions": 9.0,
   "total_trades": 9,
@@ -14,7 +14,7 @@
   "losing_trades": 1,
   "eur_usd_rate": 1.054,
   "universe_count": 1000,
-  "scanned_count": 999,
+  "scanned_count": 998,
   "eligible_count": 126,
   "macro_regime": {
     "regime": "BEAR",
@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.7. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2026-12-31T23:10:57Z",
+  "last_updated": "2026-12-31T23:20:57Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (126 aptos) y 215 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
+  "last_run_summary": "Escaneados 998/1000 activos (126 aptos) y 214 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
   "positions": [
     {
       "ticker": "SHY",
@@ -38,16 +38,16 @@
       "currency": "USD",
       "quantity": 2.60901,
       "avg_buy_price": 74.741,
-      "current_price": 76.8405,
-      "native_price": 80.9899,
+      "current_price": 76.8216,
+      "native_price": 80.97,
       "peak_price": 76.8649,
       "atr_14_pct": 0.11,
       "trailing_stop_price": 74.2852,
-      "distance_to_stop_pct": 3.33,
-      "market_value": 200.48,
+      "distance_to_stop_pct": 3.3,
+      "market_value": 200.43,
       "cost_basis": 195.0,
-      "unrealized_pnl_eur": 5.48,
-      "unrealized_pnl_pct": 2.81,
+      "unrealized_pnl_eur": 5.43,
+      "unrealized_pnl_pct": 2.78,
       "weight_pct": 20.14,
       "opened_at": "2026-12-08T16:29:04Z",
       "last_alpha_score": 0.357,
@@ -159,9 +159,9 @@
       "vol_20d": 3.19,
       "rsi_14": 63.11,
       "trend_r2": 0.611,
-      "news_sentiment": -0.011,
+      "news_sentiment": -0.013,
       "news_veto": false,
-      "alpha_score": 0.819,
+      "alpha_score": 0.818,
       "eligible": true
     },
     {
@@ -176,9 +176,9 @@
       "vol_20d": 17.12,
       "rsi_14": 61.8,
       "trend_r2": 0.747,
-      "news_sentiment": -0.011,
+      "news_sentiment": -0.013,
       "news_veto": false,
-      "alpha_score": 0.815,
+      "alpha_score": 0.814,
       "eligible": true
     },
     {
@@ -193,9 +193,9 @@
       "vol_20d": 19.7,
       "rsi_14": 60.71,
       "trend_r2": 0.849,
-      "news_sentiment": 0.013,
+      "news_sentiment": 0.01,
       "news_veto": false,
-      "alpha_score": 0.809,
+      "alpha_score": 0.808,
       "eligible": true
     },
     {
@@ -499,7 +499,7 @@
       "vol_20d": 21.84,
       "rsi_14": 60.77,
       "trend_r2": 0.748,
-      "news_sentiment": 0.009,
+      "news_sentiment": 0.007,
       "news_veto": true,
       "alpha_score": 0.708,
       "eligible": true
@@ -669,7 +669,7 @@
       "vol_20d": 4.63,
       "rsi_14": 62.47,
       "trend_r2": 0.681,
-      "news_sentiment": -0.021,
+      "news_sentiment": -0.025,
       "news_veto": false,
       "alpha_score": 0.671,
       "eligible": true
@@ -720,7 +720,7 @@
       "vol_20d": 19.03,
       "rsi_14": 55.26,
       "trend_r2": 0.592,
-      "news_sentiment": -0.021,
+      "news_sentiment": -0.025,
       "news_veto": false,
       "alpha_score": 0.665,
       "eligible": true
@@ -771,7 +771,7 @@
       "vol_20d": 31.08,
       "rsi_14": 63.56,
       "trend_r2": 0.713,
-      "news_sentiment": -0.021,
+      "news_sentiment": -0.025,
       "news_veto": false,
       "alpha_score": 0.663,
       "eligible": true
@@ -1060,7 +1060,7 @@
       "vol_20d": 17.11,
       "rsi_14": 49.94,
       "trend_r2": 0.578,
-      "news_sentiment": -0.021,
+      "news_sentiment": -0.025,
       "news_veto": false,
       "alpha_score": 0.638,
       "eligible": true
@@ -1094,9 +1094,9 @@
       "vol_20d": 27.38,
       "rsi_14": 54.69,
       "trend_r2": 0.624,
-      "news_sentiment": 0.026,
+      "news_sentiment": 0.019,
       "news_veto": false,
-      "alpha_score": 0.636,
+      "alpha_score": 0.635,
       "eligible": true
     },
     {

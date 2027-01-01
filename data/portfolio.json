@@ -26,7 +26,7 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.7. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2027-01-01T15:40:56Z",
+  "last_updated": "2027-01-01T15:50:58Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (125 aptos) y 213 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7, Europa, EEUU.",
   "positions": [
@@ -210,7 +210,7 @@
       "vol_20d": 19.7,
       "rsi_14": 60.71,
       "trend_r2": 0.849,
-      "news_sentiment": -0.061,
+      "news_sentiment": -0.06,
       "news_veto": false,
       "alpha_score": 0.8,
       "eligible": true
@@ -261,9 +261,9 @@
       "vol_20d": 16.89,
       "rsi_14": 58.43,
       "trend_r2": 0.734,
-      "news_sentiment": -0.02,
+      "news_sentiment": -0.022,
       "news_veto": false,
-      "alpha_score": 0.757,
+      "alpha_score": 0.756,
       "eligible": true
     },
     {
@@ -278,9 +278,9 @@
       "vol_20d": 15.64,
       "rsi_14": 63.39,
       "trend_r2": 0.779,
-      "news_sentiment": -0.02,
+      "news_sentiment": -0.022,
       "news_veto": false,
-      "alpha_score": 0.755,
+      "alpha_score": 0.754,
       "eligible": true
     },
     {
@@ -363,9 +363,9 @@
       "vol_20d": 18.78,
       "rsi_14": 52.61,
       "trend_r2": 0.808,
-      "news_sentiment": -0.02,
+      "news_sentiment": -0.022,
       "news_veto": false,
-      "alpha_score": 0.733,
+      "alpha_score": 0.732,
       "eligible": true
     },
     {
@@ -397,9 +397,9 @@
       "vol_20d": 17.05,
       "rsi_14": 55.69,
       "trend_r2": 0.731,
-      "news_sentiment": -0.02,
+      "news_sentiment": -0.022,
       "news_veto": false,
-      "alpha_score": 0.729,
+      "alpha_score": 0.728,
       "eligible": true
     },
     {
@@ -465,9 +465,9 @@
       "vol_20d": 18.81,
       "rsi_14": 50.73,
       "trend_r2": 0.762,
-      "news_sentiment": -0.02,
+      "news_sentiment": -0.022,
       "news_veto": false,
-      "alpha_score": 0.717,
+      "alpha_score": 0.716,
       "eligible": true
     },
     {
@@ -482,9 +482,9 @@
       "vol_20d": 14.22,
       "rsi_14": 60.91,
       "trend_r2": 0.819,
-      "news_sentiment": -0.02,
+      "news_sentiment": -0.022,
       "news_veto": false,
-      "alpha_score": 0.715,
+      "alpha_score": 0.714,
       "eligible": true
     },
     {
@@ -522,23 +522,6 @@
       "eligible": true
     },
     {
-      "ticker": "MRSH",
-      "name": "Marsh McLennan",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 200.6,
-      "change_1d_pct": -0.74,
-      "ret_3m": 23.17,
-      "rel_strength_spy": 28.17,
-      "vol_20d": 14.96,
-      "rsi_14": 53.46,
-      "trend_r2": 0.671,
-      "news_sentiment": -0.02,
-      "news_veto": false,
-      "alpha_score": 0.701,
-      "eligible": true
-    },
-    {
       "ticker": "ADP",
       "name": "Automatic Data Processing",
       "sector": "Industrials",
@@ -551,6 +534,23 @@
       "rsi_14": 57.48,
       "trend_r2": 0.732,
       "news_sentiment": 0.047,
+      "news_veto": false,
+      "alpha_score": 0.7,
+      "eligible": true
+    },
+    {
+      "ticker": "MRSH",
+      "name": "Marsh McLennan",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 200.6,
+      "change_1d_pct": -0.74,
+      "ret_3m": 23.17,
+      "rel_strength_spy": 28.17,
+      "vol_20d": 14.96,
+      "rsi_14": 53.46,
+      "trend_r2": 0.671,
+      "news_sentiment": -0.022,
       "news_veto": false,
       "alpha_score": 0.7,
       "eligible": true
@@ -601,7 +601,7 @@
       "vol_20d": 23.67,
       "rsi_14": 64.12,
       "trend_r2": 0.749,
-      "news_sentiment": 0.028,
+      "news_sentiment": 0.027,
       "news_veto": false,
       "alpha_score": 0.696,
       "eligible": true
@@ -760,23 +760,6 @@
       "eligible": true
     },
     {
-      "ticker": "CPAY",
-      "name": "Corpay",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 437.71,
-      "change_1d_pct": -0.82,
-      "ret_3m": 18.51,
-      "rel_strength_spy": 23.51,
-      "vol_20d": 26.95,
-      "rsi_14": 53.94,
-      "trend_r2": 0.661,
-      "news_sentiment": -0.02,
-      "news_veto": false,
-      "alpha_score": 0.667,
-      "eligible": true
-    },
-    {
       "ticker": "TYL",
       "name": "Tyler Technologies",
       "sector": "Information Technology",
@@ -791,6 +774,23 @@
       "news_sentiment": -0.011,
       "news_veto": false,
       "alpha_score": 0.667,
+      "eligible": true
+    },
+    {
+      "ticker": "CPAY",
+      "name": "Corpay",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 437.71,
+      "change_1d_pct": -0.82,
+      "ret_3m": 18.51,
+      "rel_strength_spy": 23.51,
+      "vol_20d": 26.95,
+      "rsi_14": 53.94,
+      "trend_r2": 0.661,
+      "news_sentiment": -0.022,
+      "news_veto": false,
+      "alpha_score": 0.666,
       "eligible": true
     },
     {
@@ -975,9 +975,9 @@
       "vol_20d": 17.28,
       "rsi_14": 64.62,
       "trend_r2": 0.81,
-      "news_sentiment": -0.02,
+      "news_sentiment": -0.022,
       "news_veto": false,
-      "alpha_score": 0.647,
+      "alpha_score": 0.646,
       "eligible": true
     },
     {
@@ -1060,9 +1060,9 @@
       "vol_20d": 15.41,
       "rsi_14": 53.74,
       "trend_r2": 0.744,
-      "news_sentiment": -0.02,
+      "news_sentiment": -0.022,
       "news_veto": false,
-      "alpha_score": 0.637,
+      "alpha_score": 0.636,
       "eligible": true
     },
     {
@@ -1083,23 +1083,6 @@
       "eligible": true
     },
     {
-      "ticker": "SIGI",
-      "name": "Selective Insurance Group",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 97.08,
-      "change_1d_pct": -0.08,
-      "ret_3m": 21.23,
-      "rel_strength_spy": 26.23,
-      "vol_20d": 18.36,
-      "rsi_14": 53.46,
-      "trend_r2": 0.616,
-      "news_sentiment": -0.02,
-      "news_veto": false,
-      "alpha_score": 0.632,
-      "eligible": true
-    },
-    {
       "ticker": "SPOT",
       "name": "Spotify Technology",
       "sector": "Communication Services",
@@ -1111,9 +1094,26 @@
       "vol_20d": 27.38,
       "rsi_14": 54.69,
       "trend_r2": 0.624,
+      "news_sentiment": -0.02,
+      "news_veto": false,
+      "alpha_score": 0.631,
+      "eligible": true
+    },
+    {
+      "ticker": "SIGI",
+      "name": "Selective Insurance Group",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 97.08,
+      "change_1d_pct": -0.08,
+      "ret_3m": 21.23,
+      "rel_strength_spy": 26.23,
+      "vol_20d": 18.36,
+      "rsi_14": 53.46,
+      "trend_r2": 0.616,
       "news_sentiment": -0.022,
       "news_veto": false,
-      "alpha_score": 0.63,
+      "alpha_score": 0.631,
       "eligible": true
     },
     {

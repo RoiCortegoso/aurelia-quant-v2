@@ -26,7 +26,7 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.7. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2027-01-01T22:41:08Z",
+  "last_updated": "2027-01-01T22:51:03Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (125 aptos) y 211 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
@@ -96,7 +96,7 @@
       "unrealized_pnl_pct": 4.57,
       "weight_pct": 20.49,
       "opened_at": "2026-12-24T14:30:58Z",
-      "last_alpha_score": 0.698,
+      "last_alpha_score": 0.699,
       "news_alert": null
     },
     {
@@ -159,9 +159,9 @@
       "vol_20d": 3.19,
       "rsi_14": 63.11,
       "trend_r2": 0.611,
-      "news_sentiment": 0.065,
+      "news_sentiment": 0.119,
       "news_veto": false,
-      "alpha_score": 0.828,
+      "alpha_score": 0.834,
       "eligible": true
     },
     {
@@ -176,7 +176,7 @@
       "vol_20d": 17.12,
       "rsi_14": 61.8,
       "trend_r2": 0.747,
-      "news_sentiment": 0.004,
+      "news_sentiment": 0.008,
       "news_veto": false,
       "alpha_score": 0.817,
       "eligible": true
@@ -500,7 +500,7 @@
       "rsi_14": 60.77,
       "trend_r2": 0.748,
       "news_sentiment": 0.051,
-      "news_veto": true,
+      "news_veto": false,
       "alpha_score": 0.713,
       "eligible": true
     },
@@ -601,9 +601,9 @@
       "vol_20d": 23.67,
       "rsi_14": 64.12,
       "trend_r2": 0.749,
-      "news_sentiment": 0.043,
+      "news_sentiment": 0.046,
       "news_veto": false,
-      "alpha_score": 0.698,
+      "alpha_score": 0.699,
       "eligible": true
     },
     {
@@ -686,9 +686,9 @@
       "vol_20d": 31.05,
       "rsi_14": 61.96,
       "trend_r2": 0.714,
-      "news_sentiment": 0.009,
+      "news_sentiment": 0.015,
       "news_veto": false,
-      "alpha_score": 0.675,
+      "alpha_score": 0.676,
       "eligible": true
     },
     {
@@ -703,9 +703,9 @@
       "vol_20d": 4.63,
       "rsi_14": 62.47,
       "trend_r2": 0.681,
-      "news_sentiment": 0.009,
+      "news_sentiment": 0.015,
       "news_veto": false,
-      "alpha_score": 0.675,
+      "alpha_score": 0.676,
       "eligible": true
     },
     {
@@ -760,6 +760,23 @@
       "eligible": true
     },
     {
+      "ticker": "TYL",
+      "name": "Tyler Technologies",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 394.27,
+      "change_1d_pct": 0.29,
+      "ret_3m": 25.91,
+      "rel_strength_spy": 30.91,
+      "vol_20d": 19.03,
+      "rsi_14": 55.26,
+      "trend_r2": 0.592,
+      "news_sentiment": 0.015,
+      "news_veto": false,
+      "alpha_score": 0.67,
+      "eligible": true
+    },
+    {
       "ticker": "BR",
       "name": "Broadridge Financial Solutions",
       "sector": "Industrials",
@@ -772,23 +789,6 @@
       "rsi_14": 59.58,
       "trend_r2": 0.549,
       "news_sentiment": 0.061,
-      "news_veto": false,
-      "alpha_score": 0.669,
-      "eligible": true
-    },
-    {
-      "ticker": "TYL",
-      "name": "Tyler Technologies",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 394.27,
-      "change_1d_pct": 0.29,
-      "ret_3m": 25.91,
-      "rel_strength_spy": 30.91,
-      "vol_20d": 19.03,
-      "rsi_14": 55.26,
-      "trend_r2": 0.592,
-      "news_sentiment": 0.009,
       "news_veto": false,
       "alpha_score": 0.669,
       "eligible": true
@@ -1145,9 +1145,9 @@
       "vol_20d": 38.15,
       "rsi_14": 59.92,
       "trend_r2": 0.72,
-      "news_sentiment": 0.009,
+      "news_sentiment": 0.015,
       "news_veto": false,
-      "alpha_score": 0.63,
+      "alpha_score": 0.631,
       "eligible": true
     },
     {

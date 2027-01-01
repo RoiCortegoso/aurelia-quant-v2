@@ -26,7 +26,7 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.7. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2027-01-01T17:20:56Z",
+  "last_updated": "2027-01-01T17:31:19Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (125 aptos) y 213 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7, EEUU.",
   "positions": [
@@ -261,9 +261,9 @@
       "vol_20d": 16.89,
       "rsi_14": 58.43,
       "trend_r2": 0.734,
-      "news_sentiment": -0.03,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.755,
+      "alpha_score": 0.756,
       "eligible": true
     },
     {
@@ -278,9 +278,9 @@
       "vol_20d": 15.64,
       "rsi_14": 63.39,
       "trend_r2": 0.779,
-      "news_sentiment": -0.03,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.753,
+      "alpha_score": 0.754,
       "eligible": true
     },
     {
@@ -380,9 +380,9 @@
       "vol_20d": 18.78,
       "rsi_14": 52.61,
       "trend_r2": 0.808,
-      "news_sentiment": -0.03,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.731,
+      "alpha_score": 0.732,
       "eligible": true
     },
     {
@@ -397,9 +397,9 @@
       "vol_20d": 17.05,
       "rsi_14": 55.69,
       "trend_r2": 0.731,
-      "news_sentiment": -0.03,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.727,
+      "alpha_score": 0.728,
       "eligible": true
     },
     {
@@ -465,9 +465,9 @@
       "vol_20d": 18.81,
       "rsi_14": 50.73,
       "trend_r2": 0.762,
-      "news_sentiment": -0.03,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.715,
+      "alpha_score": 0.716,
       "eligible": true
     },
     {
@@ -482,9 +482,9 @@
       "vol_20d": 14.22,
       "rsi_14": 60.91,
       "trend_r2": 0.819,
-      "news_sentiment": -0.03,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.713,
+      "alpha_score": 0.714,
       "eligible": true
     },
     {
@@ -539,6 +539,23 @@
       "eligible": true
     },
     {
+      "ticker": "MRSH",
+      "name": "Marsh McLennan",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 200.6,
+      "change_1d_pct": -0.74,
+      "ret_3m": 23.17,
+      "rel_strength_spy": 28.17,
+      "vol_20d": 14.96,
+      "rsi_14": 53.46,
+      "trend_r2": 0.671,
+      "news_sentiment": -0.029,
+      "news_veto": false,
+      "alpha_score": 0.7,
+      "eligible": true
+    },
+    {
       "ticker": "COST",
       "name": "Costco",
       "sector": "Consumer Staples",
@@ -551,23 +568,6 @@
       "rsi_14": 50.96,
       "trend_r2": 0.78,
       "news_sentiment": 0.03,
-      "news_veto": false,
-      "alpha_score": 0.699,
-      "eligible": true
-    },
-    {
-      "ticker": "MRSH",
-      "name": "Marsh McLennan",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 200.6,
-      "change_1d_pct": -0.74,
-      "ret_3m": 23.17,
-      "rel_strength_spy": 28.17,
-      "vol_20d": 14.96,
-      "rsi_14": 53.46,
-      "trend_r2": 0.671,
-      "news_sentiment": -0.03,
       "news_veto": false,
       "alpha_score": 0.699,
       "eligible": true
@@ -601,7 +601,7 @@
       "vol_20d": 23.67,
       "rsi_14": 64.12,
       "trend_r2": 0.749,
-      "news_sentiment": 0.025,
+      "news_sentiment": 0.024,
       "news_veto": false,
       "alpha_score": 0.696,
       "eligible": true
@@ -652,9 +652,9 @@
       "vol_20d": 21.84,
       "rsi_14": 60.77,
       "trend_r2": 0.748,
-      "news_sentiment": -0.136,
+      "news_sentiment": -0.126,
       "news_veto": true,
-      "alpha_score": 0.691,
+      "alpha_score": 0.692,
       "eligible": true
     },
     {
@@ -788,9 +788,9 @@
       "vol_20d": 26.95,
       "rsi_14": 53.94,
       "trend_r2": 0.661,
-      "news_sentiment": -0.03,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.665,
+      "alpha_score": 0.666,
       "eligible": true
     },
     {
@@ -964,6 +964,23 @@
       "eligible": true
     },
     {
+      "ticker": "MUV2.DE",
+      "name": "Munich Re",
+      "sector": "Financials",
+      "region": "Europe",
+      "price_eur": 600.0,
+      "change_1d_pct": 0.27,
+      "ret_3m": 19.43,
+      "rel_strength_spy": 24.43,
+      "vol_20d": 17.28,
+      "rsi_14": 64.62,
+      "trend_r2": 0.81,
+      "news_sentiment": -0.029,
+      "news_veto": false,
+      "alpha_score": 0.646,
+      "eligible": true
+    },
+    {
       "ticker": "AMGN",
       "name": "Amgen",
       "sector": "Health Care",
@@ -978,23 +995,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.646,
-      "eligible": true
-    },
-    {
-      "ticker": "MUV2.DE",
-      "name": "Munich Re",
-      "sector": "Financials",
-      "region": "Europe",
-      "price_eur": 600.0,
-      "change_1d_pct": 0.27,
-      "ret_3m": 19.43,
-      "rel_strength_spy": 24.43,
-      "vol_20d": 17.28,
-      "rsi_14": 64.62,
-      "trend_r2": 0.81,
-      "news_sentiment": -0.03,
-      "news_veto": false,
-      "alpha_score": 0.645,
       "eligible": true
     },
     {
@@ -1060,9 +1060,9 @@
       "vol_20d": 15.41,
       "rsi_14": 53.74,
       "trend_r2": 0.744,
-      "news_sentiment": -0.03,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.635,
+      "alpha_score": 0.636,
       "eligible": true
     },
     {
@@ -1080,6 +1080,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.632,
+      "eligible": true
+    },
+    {
+      "ticker": "SIGI",
+      "name": "Selective Insurance Group",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 97.08,
+      "change_1d_pct": -0.08,
+      "ret_3m": 21.23,
+      "rel_strength_spy": 26.23,
+      "vol_20d": 18.36,
+      "rsi_14": 53.46,
+      "trend_r2": 0.616,
+      "news_sentiment": -0.029,
+      "news_veto": false,
+      "alpha_score": 0.631,
       "eligible": true
     },
     {
@@ -1112,23 +1129,6 @@
       "rsi_14": 54.43,
       "trend_r2": 0.679,
       "news_sentiment": 0.03,
-      "news_veto": false,
-      "alpha_score": 0.63,
-      "eligible": true
-    },
-    {
-      "ticker": "SIGI",
-      "name": "Selective Insurance Group",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 97.08,
-      "change_1d_pct": -0.08,
-      "ret_3m": 21.23,
-      "rel_strength_spy": 26.23,
-      "vol_20d": 18.36,
-      "rsi_14": 53.46,
-      "trend_r2": 0.616,
-      "news_sentiment": -0.03,
       "news_veto": false,
       "alpha_score": 0.63,
       "eligible": true

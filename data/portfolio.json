@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.7. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2027-01-01T13:20:54Z",
+  "last_updated": "2027-01-01T13:30:55Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (125 aptos) y 216 titulares en tiempo real de 20 fuentes. Régimen: BEAR · Mercados: Cripto 24/7, Europa, EEUU. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
+  "last_run_summary": "Escaneados 999/1000 activos (125 aptos) y 216 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7, Europa, EEUU. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
   "positions": [
     {
       "ticker": "SHY",
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 2.72,
       "weight_pct": 20.14,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.357,
+      "last_alpha_score": 0.35,
       "news_alert": null
     },
     {
@@ -148,23 +148,6 @@
   ],
   "top_screener": [
     {
-      "ticker": "MSI",
-      "name": "Motorola Solutions",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 535.27,
-      "change_1d_pct": -1.41,
-      "ret_3m": 26.55,
-      "rel_strength_spy": 31.55,
-      "vol_20d": 17.12,
-      "rsi_14": 61.8,
-      "trend_r2": 0.747,
-      "news_sentiment": 0.054,
-      "news_veto": false,
-      "alpha_score": 0.823,
-      "eligible": true
-    },
-    {
       "ticker": "PTC",
       "name": "PTC Inc.",
       "sector": "Information Technology",
@@ -176,9 +159,9 @@
       "vol_20d": 3.19,
       "rsi_14": 63.11,
       "trend_r2": 0.611,
-      "news_sentiment": 0.001,
+      "news_sentiment": -0.007,
       "news_veto": false,
-      "alpha_score": 0.82,
+      "alpha_score": 0.819,
       "eligible": true
     },
     {
@@ -199,6 +182,23 @@
       "eligible": true
     },
     {
+      "ticker": "MSI",
+      "name": "Motorola Solutions",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 535.27,
+      "change_1d_pct": -1.41,
+      "ret_3m": 26.55,
+      "rel_strength_spy": 31.55,
+      "vol_20d": 17.12,
+      "rsi_14": 61.8,
+      "trend_r2": 0.747,
+      "news_sentiment": -0.007,
+      "news_veto": false,
+      "alpha_score": 0.815,
+      "eligible": true
+    },
+    {
       "ticker": "DIS",
       "name": "Walt Disney Company (The)",
       "sector": "Communication Services",
@@ -210,9 +210,9 @@
       "vol_20d": 19.7,
       "rsi_14": 60.71,
       "trend_r2": 0.849,
-      "news_sentiment": 0.022,
+      "news_sentiment": -0.058,
       "news_veto": false,
-      "alpha_score": 0.81,
+      "alpha_score": 0.8,
       "eligible": true
     },
     {
@@ -550,9 +550,9 @@
       "vol_20d": 21.84,
       "rsi_14": 60.77,
       "trend_r2": 0.748,
-      "news_sentiment": -0.032,
+      "news_sentiment": -0.038,
       "news_veto": true,
-      "alpha_score": 0.703,
+      "alpha_score": 0.702,
       "eligible": true
     },
     {
@@ -686,9 +686,9 @@
       "vol_20d": 31.05,
       "rsi_14": 61.96,
       "trend_r2": 0.714,
-      "news_sentiment": 0.003,
+      "news_sentiment": -0.015,
       "news_veto": false,
-      "alpha_score": 0.674,
+      "alpha_score": 0.672,
       "eligible": true
     },
     {
@@ -703,9 +703,9 @@
       "vol_20d": 4.63,
       "rsi_14": 62.47,
       "trend_r2": 0.681,
-      "news_sentiment": 0.003,
+      "news_sentiment": -0.015,
       "news_veto": false,
-      "alpha_score": 0.674,
+      "alpha_score": 0.672,
       "eligible": true
     },
     {
@@ -743,23 +743,6 @@
       "eligible": true
     },
     {
-      "ticker": "TYL",
-      "name": "Tyler Technologies",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 393.97,
-      "change_1d_pct": 0.29,
-      "ret_3m": 25.91,
-      "rel_strength_spy": 30.91,
-      "vol_20d": 19.03,
-      "rsi_14": 55.26,
-      "trend_r2": 0.592,
-      "news_sentiment": 0.003,
-      "news_veto": false,
-      "alpha_score": 0.668,
-      "eligible": true
-    },
-    {
       "ticker": "TSN",
       "name": "Tyson Foods",
       "sector": "Consumer Staples",
@@ -789,6 +772,23 @@
       "rsi_14": 48.46,
       "trend_r2": 0.786,
       "news_sentiment": 0.027,
+      "news_veto": false,
+      "alpha_score": 0.666,
+      "eligible": true
+    },
+    {
+      "ticker": "TYL",
+      "name": "Tyler Technologies",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 393.97,
+      "change_1d_pct": 0.29,
+      "ret_3m": 25.91,
+      "rel_strength_spy": 30.91,
+      "vol_20d": 19.03,
+      "rsi_14": 55.26,
+      "trend_r2": 0.592,
+      "news_sentiment": -0.015,
       "news_veto": false,
       "alpha_score": 0.666,
       "eligible": true
@@ -1066,23 +1066,6 @@
       "eligible": true
     },
     {
-      "ticker": "SPOT",
-      "name": "Spotify Technology",
-      "sector": "Communication Services",
-      "region": "Europe",
-      "price_eur": 591.38,
-      "change_1d_pct": 0.18,
-      "ret_3m": 26.99,
-      "rel_strength_spy": 31.99,
-      "vol_20d": 27.38,
-      "rsi_14": 54.69,
-      "trend_r2": 0.624,
-      "news_sentiment": 0.009,
-      "news_veto": false,
-      "alpha_score": 0.634,
-      "eligible": true
-    },
-    {
       "ticker": "SIGI",
       "name": "Selective Insurance Group",
       "sector": "Financials",
@@ -1117,20 +1100,20 @@
       "eligible": true
     },
     {
-      "ticker": "CDW",
-      "name": "CDW Corporation",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 177.18,
-      "change_1d_pct": -1.4,
-      "ret_3m": 38.22,
-      "rel_strength_spy": 43.22,
-      "vol_20d": 38.15,
-      "rsi_14": 59.92,
-      "trend_r2": 0.72,
-      "news_sentiment": 0.003,
+      "ticker": "SPOT",
+      "name": "Spotify Technology",
+      "sector": "Communication Services",
+      "region": "Europe",
+      "price_eur": 591.38,
+      "change_1d_pct": 0.18,
+      "ret_3m": 26.99,
+      "rel_strength_spy": 31.99,
+      "vol_20d": 27.38,
+      "rsi_14": 54.69,
+      "trend_r2": 0.624,
+      "news_sentiment": -0.022,
       "news_veto": false,
-      "alpha_score": 0.629,
+      "alpha_score": 0.63,
       "eligible": true
     },
     {
@@ -1148,6 +1131,23 @@
       "news_sentiment": 0.027,
       "news_veto": false,
       "alpha_score": 0.629,
+      "eligible": true
+    },
+    {
+      "ticker": "CDW",
+      "name": "CDW Corporation",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 177.18,
+      "change_1d_pct": -1.4,
+      "ret_3m": 38.22,
+      "rel_strength_spy": 43.22,
+      "vol_20d": 38.15,
+      "rsi_14": 59.92,
+      "trend_r2": 0.72,
+      "news_sentiment": -0.015,
+      "news_veto": false,
+      "alpha_score": 0.627,
       "eligible": true
     },
     {

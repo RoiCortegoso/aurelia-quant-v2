@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.7. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2027-01-01T08:21:01Z",
+  "last_updated": "2027-01-01T08:30:59Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (126 aptos) y 217 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7, Europa.",
+  "last_run_summary": "Escaneados 999/1000 activos (126 aptos) y 212 titulares en tiempo real de 20 fuentes. Régimen: BEAR · Mercados: Cripto 24/7, Europa.",
   "positions": [
     {
       "ticker": "SHY",
@@ -210,9 +210,9 @@
       "vol_20d": 19.7,
       "rsi_14": 60.71,
       "trend_r2": 0.849,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.809,
+      "alpha_score": 0.807,
       "eligible": true
     },
     {
@@ -278,9 +278,9 @@
       "vol_20d": 16.89,
       "rsi_14": 58.43,
       "trend_r2": 0.734,
-      "news_sentiment": 0.023,
+      "news_sentiment": 0.03,
       "news_veto": false,
-      "alpha_score": 0.762,
+      "alpha_score": 0.763,
       "eligible": true
     },
     {
@@ -295,9 +295,9 @@
       "vol_20d": 15.64,
       "rsi_14": 63.39,
       "trend_r2": 0.779,
-      "news_sentiment": 0.023,
+      "news_sentiment": 0.03,
       "news_veto": false,
-      "alpha_score": 0.76,
+      "alpha_score": 0.761,
       "eligible": true
     },
     {
@@ -363,9 +363,9 @@
       "vol_20d": 18.78,
       "rsi_14": 52.61,
       "trend_r2": 0.808,
-      "news_sentiment": 0.023,
+      "news_sentiment": 0.03,
       "news_veto": false,
-      "alpha_score": 0.738,
+      "alpha_score": 0.739,
       "eligible": true
     },
     {
@@ -380,9 +380,9 @@
       "vol_20d": 17.05,
       "rsi_14": 55.69,
       "trend_r2": 0.731,
-      "news_sentiment": 0.023,
+      "news_sentiment": 0.03,
       "news_veto": false,
-      "alpha_score": 0.734,
+      "alpha_score": 0.735,
       "eligible": true
     },
     {
@@ -414,9 +414,9 @@
       "vol_20d": 18.81,
       "rsi_14": 50.73,
       "trend_r2": 0.762,
-      "news_sentiment": 0.023,
+      "news_sentiment": 0.03,
       "news_veto": false,
-      "alpha_score": 0.722,
+      "alpha_score": 0.723,
       "eligible": true
     },
     {
@@ -448,9 +448,9 @@
       "vol_20d": 14.22,
       "rsi_14": 60.91,
       "trend_r2": 0.819,
-      "news_sentiment": 0.023,
+      "news_sentiment": 0.03,
       "news_veto": false,
-      "alpha_score": 0.72,
+      "alpha_score": 0.721,
       "eligible": true
     },
     {
@@ -488,20 +488,20 @@
       "eligible": true
     },
     {
-      "ticker": "SN",
-      "name": "SharkNinja",
-      "sector": "Consumer Discretionary",
+      "ticker": "NDAQ",
+      "name": "Nasdaq, Inc.",
+      "sector": "Financials",
       "region": "US",
-      "price_eur": 227.17,
-      "change_1d_pct": -1.89,
-      "ret_3m": 33.34,
-      "rel_strength_spy": 38.34,
-      "vol_20d": 37.85,
-      "rsi_14": 48.93,
-      "trend_r2": 0.861,
-      "news_sentiment": 0.147,
-      "news_veto": false,
-      "alpha_score": 0.712,
+      "price_eur": 108.6,
+      "change_1d_pct": -0.89,
+      "ret_3m": 25.35,
+      "rel_strength_spy": 30.35,
+      "vol_20d": 21.84,
+      "rsi_14": 60.77,
+      "trend_r2": 0.748,
+      "news_sentiment": 0.036,
+      "news_veto": true,
+      "alpha_score": 0.711,
       "eligible": true
     },
     {
@@ -522,23 +522,6 @@
       "eligible": true
     },
     {
-      "ticker": "NDAQ",
-      "name": "Nasdaq, Inc.",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 108.6,
-      "change_1d_pct": -0.89,
-      "ret_3m": 25.35,
-      "rel_strength_spy": 30.35,
-      "vol_20d": 21.84,
-      "rsi_14": 60.77,
-      "trend_r2": 0.748,
-      "news_sentiment": 0.01,
-      "news_veto": true,
-      "alpha_score": 0.708,
-      "eligible": true
-    },
-    {
       "ticker": "MRSH",
       "name": "Marsh McLennan",
       "sector": "Financials",
@@ -550,9 +533,26 @@
       "vol_20d": 14.96,
       "rsi_14": 53.46,
       "trend_r2": 0.671,
-      "news_sentiment": 0.023,
+      "news_sentiment": 0.03,
       "news_veto": false,
-      "alpha_score": 0.706,
+      "alpha_score": 0.707,
+      "eligible": true
+    },
+    {
+      "ticker": "SN",
+      "name": "SharkNinja",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 227.17,
+      "change_1d_pct": -1.89,
+      "ret_3m": 33.34,
+      "rel_strength_spy": 38.34,
+      "vol_20d": 37.85,
+      "rsi_14": 48.93,
+      "trend_r2": 0.861,
+      "news_sentiment": 0.108,
+      "news_veto": false,
+      "alpha_score": 0.707,
       "eligible": true
     },
     {
@@ -584,7 +584,7 @@
       "vol_20d": 23.67,
       "rsi_14": 64.12,
       "trend_r2": 0.749,
-      "news_sentiment": 0.063,
+      "news_sentiment": 0.064,
       "news_veto": false,
       "alpha_score": 0.701,
       "eligible": true
@@ -686,9 +686,9 @@
       "vol_20d": 26.95,
       "rsi_14": 53.94,
       "trend_r2": 0.661,
-      "news_sentiment": 0.023,
+      "news_sentiment": 0.03,
       "news_veto": false,
-      "alpha_score": 0.672,
+      "alpha_score": 0.673,
       "eligible": true
     },
     {
@@ -975,9 +975,9 @@
       "vol_20d": 17.28,
       "rsi_14": 64.62,
       "trend_r2": 0.81,
-      "news_sentiment": 0.023,
+      "news_sentiment": 0.03,
       "news_veto": false,
-      "alpha_score": 0.652,
+      "alpha_score": 0.653,
       "eligible": true
     },
     {
@@ -1010,23 +1010,6 @@
       "rsi_14": 52.44,
       "trend_r2": 0.737,
       "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.645,
-      "eligible": true
-    },
-    {
-      "ticker": "DRI",
-      "name": "Darden Restaurants",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 231.98,
-      "change_1d_pct": -1.41,
-      "ret_3m": 25.01,
-      "rel_strength_spy": 30.01,
-      "vol_20d": 28.2,
-      "rsi_14": 58.64,
-      "trend_r2": 0.665,
-      "news_sentiment": 0.147,
       "news_veto": false,
       "alpha_score": 0.645,
       "eligible": true
@@ -1077,9 +1060,26 @@
       "vol_20d": 15.41,
       "rsi_14": 53.74,
       "trend_r2": 0.744,
-      "news_sentiment": 0.023,
+      "news_sentiment": 0.03,
       "news_veto": false,
-      "alpha_score": 0.642,
+      "alpha_score": 0.643,
+      "eligible": true
+    },
+    {
+      "ticker": "DRI",
+      "name": "Darden Restaurants",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 231.98,
+      "change_1d_pct": -1.41,
+      "ret_3m": 25.01,
+      "rel_strength_spy": 30.01,
+      "vol_20d": 28.2,
+      "rsi_14": 58.64,
+      "trend_r2": 0.665,
+      "news_sentiment": 0.108,
+      "news_veto": false,
+      "alpha_score": 0.64,
       "eligible": true
     },
     {
@@ -1111,26 +1111,9 @@
       "vol_20d": 18.36,
       "rsi_14": 53.46,
       "trend_r2": 0.616,
-      "news_sentiment": 0.023,
+      "news_sentiment": 0.03,
       "news_veto": false,
-      "alpha_score": 0.637,
-      "eligible": true
-    },
-    {
-      "ticker": "MCD",
-      "name": "McDonald's",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 273.46,
-      "change_1d_pct": -0.06,
-      "ret_3m": 25.34,
-      "rel_strength_spy": 30.34,
-      "vol_20d": 12.67,
-      "rsi_14": 62.98,
-      "trend_r2": 0.548,
-      "news_sentiment": 0.147,
-      "news_veto": false,
-      "alpha_score": 0.636,
+      "alpha_score": 0.638,
       "eligible": true
     },
     {
@@ -1145,9 +1128,9 @@
       "vol_20d": 27.38,
       "rsi_14": 54.69,
       "trend_r2": 0.624,
-      "news_sentiment": 0.008,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.634,
+      "alpha_score": 0.633,
       "eligible": true
     },
     {
@@ -1163,6 +1146,23 @@
       "rsi_14": 61.36,
       "trend_r2": 0.902,
       "news_sentiment": 0.035,
+      "news_veto": false,
+      "alpha_score": 0.632,
+      "eligible": true
+    },
+    {
+      "ticker": "WELL",
+      "name": "Welltower",
+      "sector": "Real Estate",
+      "region": "US",
+      "price_eur": 243.57,
+      "change_1d_pct": -1.8,
+      "ret_3m": 13.64,
+      "rel_strength_spy": 18.64,
+      "vol_20d": 16.77,
+      "rsi_14": 54.24,
+      "trend_r2": 0.604,
+      "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.632,
       "eligible": true

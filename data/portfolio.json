@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.7. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2027-01-01T00:01:14Z",
+  "last_updated": "2027-01-01T00:11:14Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (126 aptos) y 183 titulares en tiempo real de 18 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (126 aptos) y 215 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
   "positions": [
     {
       "ticker": "SHY",
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 2.77,
       "weight_pct": 20.14,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.358,
+      "last_alpha_score": 0.35,
       "news_alert": null
     },
     {
@@ -96,7 +96,7 @@
       "unrealized_pnl_pct": 4.61,
       "weight_pct": 20.5,
       "opened_at": "2026-12-24T14:30:58Z",
-      "last_alpha_score": 0.693,
+      "last_alpha_score": 0.694,
       "news_alert": null
     },
     {
@@ -159,9 +159,9 @@
       "vol_20d": 3.19,
       "rsi_14": 63.11,
       "trend_r2": 0.611,
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.011,
       "news_veto": false,
-      "alpha_score": 0.82,
+      "alpha_score": 0.819,
       "eligible": true
     },
     {
@@ -176,9 +176,9 @@
       "vol_20d": 17.12,
       "rsi_14": 61.8,
       "trend_r2": 0.747,
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.011,
       "news_veto": false,
-      "alpha_score": 0.816,
+      "alpha_score": 0.815,
       "eligible": true
     },
     {
@@ -199,6 +199,23 @@
       "eligible": true
     },
     {
+      "ticker": "DIS",
+      "name": "Walt Disney Company (The)",
+      "sector": "Communication Services",
+      "region": "US",
+      "price_eur": 125.85,
+      "change_1d_pct": -1.29,
+      "ret_3m": 32.39,
+      "rel_strength_spy": 37.39,
+      "vol_20d": 19.7,
+      "rsi_14": 60.71,
+      "trend_r2": 0.849,
+      "news_sentiment": -0.065,
+      "news_veto": false,
+      "alpha_score": 0.799,
+      "eligible": true
+    },
+    {
       "ticker": "EXLS",
       "name": "EXL Service",
       "sector": "Industrials",
@@ -213,23 +230,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.787,
-      "eligible": true
-    },
-    {
-      "ticker": "DIS",
-      "name": "Walt Disney Company (The)",
-      "sector": "Communication Services",
-      "region": "US",
-      "price_eur": 125.85,
-      "change_1d_pct": -1.29,
-      "ret_3m": 32.39,
-      "rel_strength_spy": 37.39,
-      "vol_20d": 19.7,
-      "rsi_14": 60.71,
-      "trend_r2": 0.849,
-      "news_sentiment": -0.175,
-      "news_veto": false,
-      "alpha_score": 0.786,
       "eligible": true
     },
     {
@@ -278,9 +278,9 @@
       "vol_20d": 16.89,
       "rsi_14": 58.43,
       "trend_r2": 0.734,
-      "news_sentiment": -0.007,
+      "news_sentiment": 0.013,
       "news_veto": false,
-      "alpha_score": 0.758,
+      "alpha_score": 0.761,
       "eligible": true
     },
     {
@@ -295,9 +295,9 @@
       "vol_20d": 15.64,
       "rsi_14": 63.39,
       "trend_r2": 0.779,
-      "news_sentiment": -0.007,
+      "news_sentiment": 0.013,
       "news_veto": false,
-      "alpha_score": 0.756,
+      "alpha_score": 0.759,
       "eligible": true
     },
     {
@@ -346,9 +346,26 @@
       "vol_20d": 18.78,
       "rsi_14": 52.61,
       "trend_r2": 0.808,
-      "news_sentiment": -0.007,
+      "news_sentiment": 0.013,
       "news_veto": false,
-      "alpha_score": 0.734,
+      "alpha_score": 0.737,
+      "eligible": true
+    },
+    {
+      "ticker": "ICE",
+      "name": "Intercontinental Exchange",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 170.28,
+      "change_1d_pct": -0.68,
+      "ret_3m": 19.0,
+      "rel_strength_spy": 24.0,
+      "vol_20d": 17.05,
+      "rsi_14": 55.69,
+      "trend_r2": 0.731,
+      "news_sentiment": 0.013,
+      "news_veto": false,
+      "alpha_score": 0.733,
       "eligible": true
     },
     {
@@ -366,23 +383,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.733,
-      "eligible": true
-    },
-    {
-      "ticker": "ICE",
-      "name": "Intercontinental Exchange",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 170.28,
-      "change_1d_pct": -0.68,
-      "ret_3m": 19.0,
-      "rel_strength_spy": 24.0,
-      "vol_20d": 17.05,
-      "rsi_14": 55.69,
-      "trend_r2": 0.731,
-      "news_sentiment": -0.007,
-      "news_veto": false,
-      "alpha_score": 0.73,
       "eligible": true
     },
     {
@@ -431,9 +431,9 @@
       "vol_20d": 18.81,
       "rsi_14": 50.73,
       "trend_r2": 0.762,
-      "news_sentiment": -0.007,
+      "news_sentiment": 0.013,
       "news_veto": false,
-      "alpha_score": 0.718,
+      "alpha_score": 0.721,
       "eligible": true
     },
     {
@@ -448,9 +448,9 @@
       "vol_20d": 14.22,
       "rsi_14": 60.91,
       "trend_r2": 0.819,
-      "news_sentiment": -0.007,
+      "news_sentiment": 0.013,
       "news_veto": false,
-      "alpha_score": 0.716,
+      "alpha_score": 0.719,
       "eligible": true
     },
     {
@@ -488,6 +488,23 @@
       "eligible": true
     },
     {
+      "ticker": "NDAQ",
+      "name": "Nasdaq, Inc.",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 108.72,
+      "change_1d_pct": -0.89,
+      "ret_3m": 25.35,
+      "rel_strength_spy": 30.35,
+      "vol_20d": 21.84,
+      "rsi_14": 60.77,
+      "trend_r2": 0.748,
+      "news_sentiment": 0.039,
+      "news_veto": true,
+      "alpha_score": 0.712,
+      "eligible": true
+    },
+    {
       "ticker": "PG",
       "name": "Procter & Gamble",
       "sector": "Consumer Staples",
@@ -516,26 +533,9 @@
       "vol_20d": 14.96,
       "rsi_14": 53.46,
       "trend_r2": 0.671,
-      "news_sentiment": -0.007,
+      "news_sentiment": 0.013,
       "news_veto": false,
-      "alpha_score": 0.702,
-      "eligible": true
-    },
-    {
-      "ticker": "NDAQ",
-      "name": "Nasdaq, Inc.",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 108.72,
-      "change_1d_pct": -0.89,
-      "ret_3m": 25.35,
-      "rel_strength_spy": 30.35,
-      "vol_20d": 21.84,
-      "rsi_14": 60.77,
-      "trend_r2": 0.748,
-      "news_sentiment": -0.055,
-      "news_veto": false,
-      "alpha_score": 0.7,
+      "alpha_score": 0.705,
       "eligible": true
     },
     {
@@ -590,6 +590,23 @@
       "eligible": true
     },
     {
+      "ticker": "CBOE",
+      "name": "Cboe Global Markets",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 364.8,
+      "change_1d_pct": 0.66,
+      "ret_3m": 39.19,
+      "rel_strength_spy": 44.19,
+      "vol_20d": 23.67,
+      "rsi_14": 64.12,
+      "trend_r2": 0.749,
+      "news_sentiment": 0.006,
+      "news_veto": false,
+      "alpha_score": 0.694,
+      "eligible": true
+    },
+    {
       "ticker": "SN",
       "name": "SharkNinja",
       "sector": "Consumer Discretionary",
@@ -604,23 +621,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.694,
-      "eligible": true
-    },
-    {
-      "ticker": "CBOE",
-      "name": "Cboe Global Markets",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 364.8,
-      "change_1d_pct": 0.66,
-      "ret_3m": 39.19,
-      "rel_strength_spy": 44.19,
-      "vol_20d": 23.67,
-      "rsi_14": 64.12,
-      "trend_r2": 0.749,
-      "news_sentiment": -0.004,
-      "news_veto": false,
-      "alpha_score": 0.693,
       "eligible": true
     },
     {
@@ -658,6 +658,23 @@
       "eligible": true
     },
     {
+      "ticker": "CPAY",
+      "name": "Corpay",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 438.21,
+      "change_1d_pct": -0.82,
+      "ret_3m": 18.51,
+      "rel_strength_spy": 23.51,
+      "vol_20d": 26.95,
+      "rsi_14": 53.94,
+      "trend_r2": 0.661,
+      "news_sentiment": 0.013,
+      "news_veto": false,
+      "alpha_score": 0.671,
+      "eligible": true
+    },
+    {
       "ticker": "BILL",
       "name": "Bill Holdings",
       "sector": "Information Technology",
@@ -669,9 +686,9 @@
       "vol_20d": 4.63,
       "rsi_14": 62.47,
       "trend_r2": 0.681,
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.022,
       "news_veto": false,
-      "alpha_score": 0.674,
+      "alpha_score": 0.671,
       "eligible": true
     },
     {
@@ -692,23 +709,6 @@
       "eligible": true
     },
     {
-      "ticker": "CPAY",
-      "name": "Corpay",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 438.21,
-      "change_1d_pct": -0.82,
-      "ret_3m": 18.51,
-      "rel_strength_spy": 23.51,
-      "vol_20d": 26.95,
-      "rsi_14": 53.94,
-      "trend_r2": 0.661,
-      "news_sentiment": -0.007,
-      "news_veto": false,
-      "alpha_score": 0.668,
-      "eligible": true
-    },
-    {
       "ticker": "TYL",
       "name": "Tyler Technologies",
       "sector": "Information Technology",
@@ -720,26 +720,9 @@
       "vol_20d": 19.03,
       "rsi_14": 55.26,
       "trend_r2": 0.592,
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.022,
       "news_veto": false,
-      "alpha_score": 0.668,
-      "eligible": true
-    },
-    {
-      "ticker": "CAP.PA",
-      "name": "Capgemini SE",
-      "sector": "Information Technology",
-      "region": "Europe",
-      "price_eur": 131.8,
-      "change_1d_pct": 0.76,
-      "ret_3m": 17.57,
-      "rel_strength_spy": 22.57,
-      "vol_20d": 31.08,
-      "rsi_14": 63.56,
-      "trend_r2": 0.713,
-      "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.666,
+      "alpha_score": 0.665,
       "eligible": true
     },
     {
@@ -774,6 +757,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.664,
+      "eligible": true
+    },
+    {
+      "ticker": "CAP.PA",
+      "name": "Capgemini SE",
+      "sector": "Information Technology",
+      "region": "Europe",
+      "price_eur": 131.8,
+      "change_1d_pct": 0.76,
+      "ret_3m": 17.57,
+      "rel_strength_spy": 22.57,
+      "vol_20d": 31.08,
+      "rsi_14": 63.56,
+      "trend_r2": 0.713,
+      "news_sentiment": -0.022,
+      "news_veto": false,
+      "alpha_score": 0.663,
       "eligible": true
     },
     {
@@ -947,6 +947,23 @@
       "eligible": true
     },
     {
+      "ticker": "MUV2.DE",
+      "name": "Munich Re",
+      "sector": "Financials",
+      "region": "Europe",
+      "price_eur": 600.0,
+      "change_1d_pct": 0.27,
+      "ret_3m": 19.43,
+      "rel_strength_spy": 24.43,
+      "vol_20d": 17.28,
+      "rsi_14": 64.62,
+      "trend_r2": 0.81,
+      "news_sentiment": 0.013,
+      "news_veto": false,
+      "alpha_score": 0.651,
+      "eligible": true
+    },
+    {
       "ticker": "KR",
       "name": "Kroger",
       "sector": "Consumer Staples",
@@ -961,23 +978,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.651,
-      "eligible": true
-    },
-    {
-      "ticker": "MUV2.DE",
-      "name": "Munich Re",
-      "sector": "Financials",
-      "region": "Europe",
-      "price_eur": 600.0,
-      "change_1d_pct": 0.27,
-      "ret_3m": 19.43,
-      "rel_strength_spy": 24.43,
-      "vol_20d": 17.28,
-      "rsi_14": 64.62,
-      "trend_r2": 0.81,
-      "news_sentiment": -0.007,
-      "news_veto": false,
-      "alpha_score": 0.648,
       "eligible": true
     },
     {
@@ -1032,23 +1032,6 @@
       "eligible": true
     },
     {
-      "ticker": "AMS.MC",
-      "name": "Amadeus IT Group",
-      "sector": "Information Technology",
-      "region": "Spain",
-      "price_eur": 61.66,
-      "change_1d_pct": -0.03,
-      "ret_3m": 18.35,
-      "rel_strength_spy": 23.35,
-      "vol_20d": 17.11,
-      "rsi_14": 49.94,
-      "trend_r2": 0.578,
-      "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.641,
-      "eligible": true
-    },
-    {
       "ticker": "MSCI",
       "name": "MSCI",
       "sector": "Financials",
@@ -1060,7 +1043,24 @@
       "vol_20d": 15.41,
       "rsi_14": 53.74,
       "trend_r2": 0.744,
-      "news_sentiment": -0.007,
+      "news_sentiment": 0.013,
+      "news_veto": false,
+      "alpha_score": 0.641,
+      "eligible": true
+    },
+    {
+      "ticker": "AMS.MC",
+      "name": "Amadeus IT Group",
+      "sector": "Information Technology",
+      "region": "Spain",
+      "price_eur": 61.66,
+      "change_1d_pct": -0.03,
+      "ret_3m": 18.35,
+      "rel_strength_spy": 23.35,
+      "vol_20d": 17.11,
+      "rsi_14": 49.94,
+      "trend_r2": 0.578,
+      "news_sentiment": -0.022,
       "news_veto": false,
       "alpha_score": 0.638,
       "eligible": true
@@ -1094,7 +1094,24 @@
       "vol_20d": 18.36,
       "rsi_14": 53.46,
       "trend_r2": 0.616,
-      "news_sentiment": -0.007,
+      "news_sentiment": 0.013,
+      "news_veto": false,
+      "alpha_score": 0.636,
+      "eligible": true
+    },
+    {
+      "ticker": "SPOT",
+      "name": "Spotify Technology",
+      "sector": "Communication Services",
+      "region": "Europe",
+      "price_eur": 592.05,
+      "change_1d_pct": 0.18,
+      "ret_3m": 26.99,
+      "rel_strength_spy": 31.99,
+      "vol_20d": 27.38,
+      "rsi_14": 54.69,
+      "trend_r2": 0.624,
+      "news_sentiment": -0.003,
       "news_veto": false,
       "alpha_score": 0.633,
       "eligible": true
@@ -1114,23 +1131,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.632,
-      "eligible": true
-    },
-    {
-      "ticker": "CDW",
-      "name": "CDW Corporation",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 177.38,
-      "change_1d_pct": -1.4,
-      "ret_3m": 38.22,
-      "rel_strength_spy": 43.22,
-      "vol_20d": 38.15,
-      "rsi_14": 59.92,
-      "trend_r2": 0.72,
-      "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.629,
       "eligible": true
     },
     {

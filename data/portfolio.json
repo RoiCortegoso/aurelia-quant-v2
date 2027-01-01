@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.7. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2027-01-01T03:30:59Z",
+  "last_updated": "2027-01-01T03:40:58Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (126 aptos) y 196 titulares en tiempo real de 20 fuentes. Régimen: BEAR · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
+  "last_run_summary": "Escaneados 999/1000 activos (126 aptos) y 214 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
   "positions": [
     {
       "ticker": "SHY",
@@ -96,7 +96,7 @@
       "unrealized_pnl_pct": 4.49,
       "weight_pct": 20.48,
       "opened_at": "2026-12-24T14:30:58Z",
-      "last_alpha_score": 0.696,
+      "last_alpha_score": 0.695,
       "news_alert": null
     },
     {
@@ -278,7 +278,7 @@
       "vol_20d": 16.89,
       "rsi_14": 58.43,
       "trend_r2": 0.734,
-      "news_sentiment": 0.042,
+      "news_sentiment": 0.041,
       "news_veto": false,
       "alpha_score": 0.764,
       "eligible": true
@@ -295,7 +295,7 @@
       "vol_20d": 15.64,
       "rsi_14": 63.39,
       "trend_r2": 0.779,
-      "news_sentiment": 0.042,
+      "news_sentiment": 0.041,
       "news_veto": false,
       "alpha_score": 0.762,
       "eligible": true
@@ -329,7 +329,7 @@
       "vol_20d": 18.78,
       "rsi_14": 52.61,
       "trend_r2": 0.808,
-      "news_sentiment": 0.042,
+      "news_sentiment": 0.041,
       "news_veto": false,
       "alpha_score": 0.74,
       "eligible": true
@@ -363,7 +363,7 @@
       "vol_20d": 17.05,
       "rsi_14": 55.69,
       "trend_r2": 0.731,
-      "news_sentiment": 0.042,
+      "news_sentiment": 0.041,
       "news_veto": false,
       "alpha_score": 0.736,
       "eligible": true
@@ -414,7 +414,7 @@
       "vol_20d": 18.81,
       "rsi_14": 50.73,
       "trend_r2": 0.762,
-      "news_sentiment": 0.042,
+      "news_sentiment": 0.041,
       "news_veto": false,
       "alpha_score": 0.724,
       "eligible": true
@@ -431,7 +431,7 @@
       "vol_20d": 14.22,
       "rsi_14": 60.91,
       "trend_r2": 0.819,
-      "news_sentiment": 0.042,
+      "news_sentiment": 0.041,
       "news_veto": false,
       "alpha_score": 0.722,
       "eligible": true
@@ -465,7 +465,7 @@
       "vol_20d": 21.84,
       "rsi_14": 60.77,
       "trend_r2": 0.748,
-      "news_sentiment": 0.07,
+      "news_sentiment": 0.069,
       "news_veto": false,
       "alpha_score": 0.715,
       "eligible": true
@@ -533,7 +533,7 @@
       "vol_20d": 14.96,
       "rsi_14": 53.46,
       "trend_r2": 0.671,
-      "news_sentiment": 0.042,
+      "news_sentiment": 0.041,
       "news_veto": false,
       "alpha_score": 0.708,
       "eligible": true
@@ -584,9 +584,9 @@
       "vol_20d": 23.67,
       "rsi_14": 64.12,
       "trend_r2": 0.749,
-      "news_sentiment": 0.021,
+      "news_sentiment": 0.02,
       "news_veto": false,
-      "alpha_score": 0.696,
+      "alpha_score": 0.695,
       "eligible": true
     },
     {
@@ -669,7 +669,7 @@
       "vol_20d": 26.95,
       "rsi_14": 53.94,
       "trend_r2": 0.661,
-      "news_sentiment": 0.042,
+      "news_sentiment": 0.041,
       "news_veto": false,
       "alpha_score": 0.674,
       "eligible": true
@@ -907,7 +907,7 @@
       "vol_20d": 17.28,
       "rsi_14": 64.62,
       "trend_r2": 0.81,
-      "news_sentiment": 0.042,
+      "news_sentiment": 0.041,
       "news_veto": false,
       "alpha_score": 0.654,
       "eligible": true
@@ -1043,7 +1043,7 @@
       "vol_20d": 15.41,
       "rsi_14": 53.74,
       "trend_r2": 0.744,
-      "news_sentiment": 0.042,
+      "news_sentiment": 0.041,
       "news_veto": false,
       "alpha_score": 0.644,
       "eligible": true
@@ -1111,7 +1111,7 @@
       "vol_20d": 18.36,
       "rsi_14": 53.46,
       "trend_r2": 0.616,
-      "news_sentiment": 0.042,
+      "news_sentiment": 0.041,
       "news_veto": false,
       "alpha_score": 0.639,
       "eligible": true

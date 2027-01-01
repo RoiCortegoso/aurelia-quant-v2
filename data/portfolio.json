@@ -26,7 +26,7 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.7. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2027-01-01T09:11:01Z",
+  "last_updated": "2027-01-01T09:20:51Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (125 aptos) y 218 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7, Europa.",
   "positions": [
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 2.72,
       "weight_pct": 20.14,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.35,
+      "last_alpha_score": 0.362,
       "news_alert": null
     },
     {
@@ -96,7 +96,7 @@
       "unrealized_pnl_pct": 4.49,
       "weight_pct": 20.48,
       "opened_at": "2026-12-24T14:30:58Z",
-      "last_alpha_score": 0.701,
+      "last_alpha_score": 0.699,
       "news_alert": null
     },
     {
@@ -261,9 +261,9 @@
       "vol_20d": 16.89,
       "rsi_14": 58.43,
       "trend_r2": 0.734,
-      "news_sentiment": 0.024,
+      "news_sentiment": 0.009,
       "news_veto": false,
-      "alpha_score": 0.762,
+      "alpha_score": 0.76,
       "eligible": true
     },
     {
@@ -278,9 +278,9 @@
       "vol_20d": 15.64,
       "rsi_14": 63.39,
       "trend_r2": 0.779,
-      "news_sentiment": 0.024,
+      "news_sentiment": 0.009,
       "news_veto": false,
-      "alpha_score": 0.76,
+      "alpha_score": 0.758,
       "eligible": true
     },
     {
@@ -335,23 +335,6 @@
       "eligible": true
     },
     {
-      "ticker": "V",
-      "name": "Visa Inc.",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 411.52,
-      "change_1d_pct": -2.0,
-      "ret_3m": 20.9,
-      "rel_strength_spy": 25.9,
-      "vol_20d": 18.78,
-      "rsi_14": 52.61,
-      "trend_r2": 0.808,
-      "news_sentiment": 0.024,
-      "news_veto": false,
-      "alpha_score": 0.738,
-      "eligible": true
-    },
-    {
       "ticker": "PCTY",
       "name": "Paylocity",
       "sector": "Industrials",
@@ -369,6 +352,23 @@
       "eligible": true
     },
     {
+      "ticker": "V",
+      "name": "Visa Inc.",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 411.52,
+      "change_1d_pct": -2.0,
+      "ret_3m": 20.9,
+      "rel_strength_spy": 25.9,
+      "vol_20d": 18.78,
+      "rsi_14": 52.61,
+      "trend_r2": 0.808,
+      "news_sentiment": 0.009,
+      "news_veto": false,
+      "alpha_score": 0.736,
+      "eligible": true
+    },
+    {
       "ticker": "ICE",
       "name": "Intercontinental Exchange",
       "sector": "Financials",
@@ -380,9 +380,9 @@
       "vol_20d": 17.05,
       "rsi_14": 55.69,
       "trend_r2": 0.731,
-      "news_sentiment": 0.024,
+      "news_sentiment": 0.009,
       "news_veto": false,
-      "alpha_score": 0.734,
+      "alpha_score": 0.732,
       "eligible": true
     },
     {
@@ -431,9 +431,9 @@
       "vol_20d": 18.81,
       "rsi_14": 50.73,
       "trend_r2": 0.762,
-      "news_sentiment": 0.024,
+      "news_sentiment": 0.009,
       "news_veto": false,
-      "alpha_score": 0.722,
+      "alpha_score": 0.72,
       "eligible": true
     },
     {
@@ -448,9 +448,9 @@
       "vol_20d": 14.22,
       "rsi_14": 60.91,
       "trend_r2": 0.819,
-      "news_sentiment": 0.024,
+      "news_sentiment": 0.009,
       "news_veto": false,
-      "alpha_score": 0.72,
+      "alpha_score": 0.718,
       "eligible": true
     },
     {
@@ -533,26 +533,9 @@
       "vol_20d": 21.84,
       "rsi_14": 60.77,
       "trend_r2": 0.748,
-      "news_sentiment": 0.013,
+      "news_sentiment": 0.005,
       "news_veto": true,
-      "alpha_score": 0.709,
-      "eligible": true
-    },
-    {
-      "ticker": "SN",
-      "name": "SharkNinja",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 227.17,
-      "change_1d_pct": -1.89,
-      "ret_3m": 33.34,
-      "rel_strength_spy": 38.34,
-      "vol_20d": 37.85,
-      "rsi_14": 48.93,
-      "trend_r2": 0.861,
-      "news_sentiment": 0.108,
-      "news_veto": false,
-      "alpha_score": 0.707,
+      "alpha_score": 0.708,
       "eligible": true
     },
     {
@@ -567,9 +550,9 @@
       "vol_20d": 14.96,
       "rsi_14": 53.46,
       "trend_r2": 0.671,
-      "news_sentiment": 0.024,
+      "news_sentiment": 0.009,
       "news_veto": false,
-      "alpha_score": 0.706,
+      "alpha_score": 0.704,
       "eligible": true
     },
     {
@@ -584,9 +567,9 @@
       "vol_20d": 23.67,
       "rsi_14": 64.12,
       "trend_r2": 0.749,
-      "news_sentiment": 0.067,
+      "news_sentiment": 0.053,
       "news_veto": false,
-      "alpha_score": 0.701,
+      "alpha_score": 0.699,
       "eligible": true
     },
     {
@@ -641,6 +624,23 @@
       "eligible": true
     },
     {
+      "ticker": "SN",
+      "name": "SharkNinja",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 227.17,
+      "change_1d_pct": -1.89,
+      "ret_3m": 33.34,
+      "rel_strength_spy": 38.34,
+      "vol_20d": 37.85,
+      "rsi_14": 48.93,
+      "trend_r2": 0.861,
+      "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.694,
+      "eligible": true
+    },
+    {
       "ticker": "CTAS",
       "name": "Cintas",
       "sector": "Industrials",
@@ -692,23 +692,6 @@
       "eligible": true
     },
     {
-      "ticker": "CPAY",
-      "name": "Corpay",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 437.71,
-      "change_1d_pct": -0.82,
-      "ret_3m": 18.51,
-      "rel_strength_spy": 23.51,
-      "vol_20d": 26.95,
-      "rsi_14": 53.94,
-      "trend_r2": 0.661,
-      "news_sentiment": 0.024,
-      "news_veto": false,
-      "alpha_score": 0.672,
-      "eligible": true
-    },
-    {
       "ticker": "BILL",
       "name": "Bill Holdings",
       "sector": "Information Technology",
@@ -723,6 +706,23 @@
       "news_sentiment": -0.015,
       "news_veto": false,
       "alpha_score": 0.672,
+      "eligible": true
+    },
+    {
+      "ticker": "CPAY",
+      "name": "Corpay",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 437.71,
+      "change_1d_pct": -0.82,
+      "ret_3m": 18.51,
+      "rel_strength_spy": 23.51,
+      "vol_20d": 26.95,
+      "rsi_14": 53.94,
+      "trend_r2": 0.661,
+      "news_sentiment": 0.009,
+      "news_veto": false,
+      "alpha_score": 0.67,
       "eligible": true
     },
     {
@@ -975,9 +975,9 @@
       "vol_20d": 17.28,
       "rsi_14": 64.62,
       "trend_r2": 0.81,
-      "news_sentiment": 0.024,
+      "news_sentiment": 0.009,
       "news_veto": false,
-      "alpha_score": 0.652,
+      "alpha_score": 0.65,
       "eligible": true
     },
     {
@@ -1032,23 +1032,6 @@
       "eligible": true
     },
     {
-      "ticker": "MSCI",
-      "name": "MSCI",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 614.22,
-      "change_1d_pct": -0.62,
-      "ret_3m": 19.21,
-      "rel_strength_spy": 24.21,
-      "vol_20d": 15.41,
-      "rsi_14": 53.74,
-      "trend_r2": 0.744,
-      "news_sentiment": 0.024,
-      "news_veto": false,
-      "alpha_score": 0.642,
-      "eligible": true
-    },
-    {
       "ticker": "WM",
       "name": "Waste Management",
       "sector": "Industrials",
@@ -1066,18 +1049,18 @@
       "eligible": true
     },
     {
-      "ticker": "DRI",
-      "name": "Darden Restaurants",
-      "sector": "Consumer Discretionary",
+      "ticker": "MSCI",
+      "name": "MSCI",
+      "sector": "Financials",
       "region": "US",
-      "price_eur": 231.98,
-      "change_1d_pct": -1.41,
-      "ret_3m": 25.01,
-      "rel_strength_spy": 30.01,
-      "vol_20d": 28.2,
-      "rsi_14": 58.64,
-      "trend_r2": 0.665,
-      "news_sentiment": 0.108,
+      "price_eur": 614.22,
+      "change_1d_pct": -0.62,
+      "ret_3m": 19.21,
+      "rel_strength_spy": 24.21,
+      "vol_20d": 15.41,
+      "rsi_14": 53.74,
+      "trend_r2": 0.744,
+      "news_sentiment": 0.009,
       "news_veto": false,
       "alpha_score": 0.64,
       "eligible": true
@@ -1094,9 +1077,9 @@
       "vol_20d": 18.36,
       "rsi_14": 53.46,
       "trend_r2": 0.616,
-      "news_sentiment": 0.024,
+      "news_sentiment": 0.009,
       "news_veto": false,
-      "alpha_score": 0.637,
+      "alpha_score": 0.635,
       "eligible": true
     },
     {
@@ -1134,23 +1117,6 @@
       "eligible": true
     },
     {
-      "ticker": "MCD",
-      "name": "McDonald's",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 273.46,
-      "change_1d_pct": -0.06,
-      "ret_3m": 25.34,
-      "rel_strength_spy": 30.34,
-      "vol_20d": 12.67,
-      "rsi_14": 62.98,
-      "trend_r2": 0.548,
-      "news_sentiment": 0.108,
-      "news_veto": false,
-      "alpha_score": 0.631,
-      "eligible": true
-    },
-    {
       "ticker": "DG",
       "name": "Dollar General",
       "sector": "Consumer Staples",
@@ -1165,6 +1131,40 @@
       "news_sentiment": 0.035,
       "news_veto": false,
       "alpha_score": 0.63,
+      "eligible": true
+    },
+    {
+      "ticker": "CDW",
+      "name": "CDW Corporation",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 177.18,
+      "change_1d_pct": -1.4,
+      "ret_3m": 38.22,
+      "rel_strength_spy": 43.22,
+      "vol_20d": 38.15,
+      "rsi_14": 59.92,
+      "trend_r2": 0.72,
+      "news_sentiment": -0.015,
+      "news_veto": false,
+      "alpha_score": 0.627,
+      "eligible": true
+    },
+    {
+      "ticker": "DRI",
+      "name": "Darden Restaurants",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 231.98,
+      "change_1d_pct": -1.41,
+      "ret_3m": 25.01,
+      "rel_strength_spy": 30.01,
+      "vol_20d": 28.2,
+      "rsi_14": 58.64,
+      "trend_r2": 0.665,
+      "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.627,
       "eligible": true
     }
   ]

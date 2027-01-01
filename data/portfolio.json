@@ -26,7 +26,7 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.7. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2027-01-01T08:10:59Z",
+  "last_updated": "2027-01-01T08:21:01Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (126 aptos) y 217 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7, Europa.",
   "positions": [
@@ -142,7 +142,7 @@
       "unrealized_pnl_pct": -0.63,
       "weight_pct": 19.48,
       "opened_at": "2026-12-28T13:21:03Z",
-      "last_alpha_score": 0.77,
+      "last_alpha_score": 0.771,
       "news_alert": null
     }
   ],
@@ -182,23 +182,6 @@
       "eligible": true
     },
     {
-      "ticker": "DIS",
-      "name": "Walt Disney Company (The)",
-      "sector": "Communication Services",
-      "region": "US",
-      "price_eur": 125.95,
-      "change_1d_pct": -1.29,
-      "ret_3m": 32.39,
-      "rel_strength_spy": 37.39,
-      "vol_20d": 19.7,
-      "rsi_14": 60.71,
-      "trend_r2": 0.849,
-      "news_sentiment": 0.071,
-      "news_veto": false,
-      "alpha_score": 0.816,
-      "eligible": true
-    },
-    {
       "ticker": "MSI",
       "name": "Motorola Solutions",
       "sector": "Information Technology",
@@ -213,6 +196,23 @@
       "news_sentiment": -0.007,
       "news_veto": false,
       "alpha_score": 0.815,
+      "eligible": true
+    },
+    {
+      "ticker": "DIS",
+      "name": "Walt Disney Company (The)",
+      "sector": "Communication Services",
+      "region": "US",
+      "price_eur": 125.95,
+      "change_1d_pct": -1.29,
+      "ret_3m": 32.39,
+      "rel_strength_spy": 37.39,
+      "vol_20d": 19.7,
+      "rsi_14": 60.71,
+      "trend_r2": 0.849,
+      "news_sentiment": 0.019,
+      "news_veto": false,
+      "alpha_score": 0.809,
       "eligible": true
     },
     {
@@ -261,9 +261,9 @@
       "vol_20d": 14.4,
       "rsi_14": 52.68,
       "trend_r2": 0.828,
-      "news_sentiment": 0.026,
+      "news_sentiment": 0.035,
       "news_veto": false,
-      "alpha_score": 0.77,
+      "alpha_score": 0.771,
       "eligible": true
     },
     {
@@ -278,7 +278,7 @@
       "vol_20d": 16.89,
       "rsi_14": 58.43,
       "trend_r2": 0.734,
-      "news_sentiment": 0.027,
+      "news_sentiment": 0.023,
       "news_veto": false,
       "alpha_score": 0.762,
       "eligible": true
@@ -295,7 +295,7 @@
       "vol_20d": 15.64,
       "rsi_14": 63.39,
       "trend_r2": 0.779,
-      "news_sentiment": 0.027,
+      "news_sentiment": 0.023,
       "news_veto": false,
       "alpha_score": 0.76,
       "eligible": true
@@ -363,7 +363,7 @@
       "vol_20d": 18.78,
       "rsi_14": 52.61,
       "trend_r2": 0.808,
-      "news_sentiment": 0.027,
+      "news_sentiment": 0.023,
       "news_veto": false,
       "alpha_score": 0.738,
       "eligible": true
@@ -380,7 +380,7 @@
       "vol_20d": 17.05,
       "rsi_14": 55.69,
       "trend_r2": 0.731,
-      "news_sentiment": 0.027,
+      "news_sentiment": 0.023,
       "news_veto": false,
       "alpha_score": 0.734,
       "eligible": true
@@ -414,7 +414,7 @@
       "vol_20d": 18.81,
       "rsi_14": 50.73,
       "trend_r2": 0.762,
-      "news_sentiment": 0.027,
+      "news_sentiment": 0.023,
       "news_veto": false,
       "alpha_score": 0.722,
       "eligible": true
@@ -448,7 +448,7 @@
       "vol_20d": 14.22,
       "rsi_14": 60.91,
       "trend_r2": 0.819,
-      "news_sentiment": 0.027,
+      "news_sentiment": 0.023,
       "news_veto": false,
       "alpha_score": 0.72,
       "eligible": true
@@ -488,20 +488,20 @@
       "eligible": true
     },
     {
-      "ticker": "NDAQ",
-      "name": "Nasdaq, Inc.",
-      "sector": "Financials",
+      "ticker": "SN",
+      "name": "SharkNinja",
+      "sector": "Consumer Discretionary",
       "region": "US",
-      "price_eur": 108.6,
-      "change_1d_pct": -0.89,
-      "ret_3m": 25.35,
-      "rel_strength_spy": 30.35,
-      "vol_20d": 21.84,
-      "rsi_14": 60.77,
-      "trend_r2": 0.748,
-      "news_sentiment": 0.029,
-      "news_veto": true,
-      "alpha_score": 0.711,
+      "price_eur": 227.17,
+      "change_1d_pct": -1.89,
+      "ret_3m": 33.34,
+      "rel_strength_spy": 38.34,
+      "vol_20d": 37.85,
+      "rsi_14": 48.93,
+      "trend_r2": 0.861,
+      "news_sentiment": 0.147,
+      "news_veto": false,
+      "alpha_score": 0.712,
       "eligible": true
     },
     {
@@ -516,26 +516,26 @@
       "vol_20d": 11.29,
       "rsi_14": 49.75,
       "trend_r2": 0.914,
-      "news_sentiment": 0.026,
+      "news_sentiment": 0.035,
       "news_veto": false,
-      "alpha_score": 0.709,
+      "alpha_score": 0.71,
       "eligible": true
     },
     {
-      "ticker": "SN",
-      "name": "SharkNinja",
-      "sector": "Consumer Discretionary",
+      "ticker": "NDAQ",
+      "name": "Nasdaq, Inc.",
+      "sector": "Financials",
       "region": "US",
-      "price_eur": 227.17,
-      "change_1d_pct": -1.89,
-      "ret_3m": 33.34,
-      "rel_strength_spy": 38.34,
-      "vol_20d": 37.85,
-      "rsi_14": 48.93,
-      "trend_r2": 0.861,
-      "news_sentiment": 0.108,
-      "news_veto": false,
-      "alpha_score": 0.707,
+      "price_eur": 108.6,
+      "change_1d_pct": -0.89,
+      "ret_3m": 25.35,
+      "rel_strength_spy": 30.35,
+      "vol_20d": 21.84,
+      "rsi_14": 60.77,
+      "trend_r2": 0.748,
+      "news_sentiment": 0.01,
+      "news_veto": true,
+      "alpha_score": 0.708,
       "eligible": true
     },
     {
@@ -550,7 +550,7 @@
       "vol_20d": 14.96,
       "rsi_14": 53.46,
       "trend_r2": 0.671,
-      "news_sentiment": 0.027,
+      "news_sentiment": 0.023,
       "news_veto": false,
       "alpha_score": 0.706,
       "eligible": true
@@ -584,7 +584,7 @@
       "vol_20d": 23.67,
       "rsi_14": 64.12,
       "trend_r2": 0.749,
-      "news_sentiment": 0.065,
+      "news_sentiment": 0.063,
       "news_veto": false,
       "alpha_score": 0.701,
       "eligible": true
@@ -601,9 +601,9 @@
       "vol_20d": 17.41,
       "rsi_14": 50.96,
       "trend_r2": 0.78,
-      "news_sentiment": 0.026,
+      "news_sentiment": 0.035,
       "news_veto": false,
-      "alpha_score": 0.698,
+      "alpha_score": 0.699,
       "eligible": true
     },
     {
@@ -669,9 +669,9 @@
       "vol_20d": 13.49,
       "rsi_14": 56.98,
       "trend_r2": 0.801,
-      "news_sentiment": 0.026,
+      "news_sentiment": 0.035,
       "news_veto": false,
-      "alpha_score": 0.673,
+      "alpha_score": 0.674,
       "eligible": true
     },
     {
@@ -686,7 +686,7 @@
       "vol_20d": 26.95,
       "rsi_14": 53.94,
       "trend_r2": 0.661,
-      "news_sentiment": 0.027,
+      "news_sentiment": 0.023,
       "news_veto": false,
       "alpha_score": 0.672,
       "eligible": true
@@ -703,7 +703,7 @@
       "vol_20d": 4.63,
       "rsi_14": 62.47,
       "trend_r2": 0.681,
-      "news_sentiment": -0.013,
+      "news_sentiment": -0.014,
       "news_veto": false,
       "alpha_score": 0.672,
       "eligible": true
@@ -737,9 +737,9 @@
       "vol_20d": 15.88,
       "rsi_14": 60.38,
       "trend_r2": 0.783,
-      "news_sentiment": 0.026,
+      "news_sentiment": 0.035,
       "news_veto": false,
-      "alpha_score": 0.667,
+      "alpha_score": 0.668,
       "eligible": true
     },
     {
@@ -754,9 +754,9 @@
       "vol_20d": 10.81,
       "rsi_14": 48.46,
       "trend_r2": 0.786,
-      "news_sentiment": 0.026,
+      "news_sentiment": 0.035,
       "news_veto": false,
-      "alpha_score": 0.666,
+      "alpha_score": 0.667,
       "eligible": true
     },
     {
@@ -788,7 +788,7 @@
       "vol_20d": 19.03,
       "rsi_14": 55.26,
       "trend_r2": 0.592,
-      "news_sentiment": -0.013,
+      "news_sentiment": -0.014,
       "news_veto": false,
       "alpha_score": 0.666,
       "eligible": true
@@ -839,7 +839,7 @@
       "vol_20d": 31.08,
       "rsi_14": 63.56,
       "trend_r2": 0.713,
-      "news_sentiment": -0.013,
+      "news_sentiment": -0.014,
       "news_veto": false,
       "alpha_score": 0.664,
       "eligible": true
@@ -873,9 +873,9 @@
       "vol_20d": 22.16,
       "rsi_14": 54.17,
       "trend_r2": 0.772,
-      "news_sentiment": 0.026,
+      "news_sentiment": 0.035,
       "news_veto": false,
-      "alpha_score": 0.66,
+      "alpha_score": 0.661,
       "eligible": true
     },
     {
@@ -941,9 +941,9 @@
       "vol_20d": 26.81,
       "rsi_14": 50.2,
       "trend_r2": 0.799,
-      "news_sentiment": 0.026,
+      "news_sentiment": 0.035,
       "news_veto": false,
-      "alpha_score": 0.654,
+      "alpha_score": 0.655,
       "eligible": true
     },
     {
@@ -975,7 +975,7 @@
       "vol_20d": 17.28,
       "rsi_14": 64.62,
       "trend_r2": 0.81,
-      "news_sentiment": 0.027,
+      "news_sentiment": 0.023,
       "news_veto": false,
       "alpha_score": 0.652,
       "eligible": true
@@ -1010,6 +1010,23 @@
       "rsi_14": 52.44,
       "trend_r2": 0.737,
       "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.645,
+      "eligible": true
+    },
+    {
+      "ticker": "DRI",
+      "name": "Darden Restaurants",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 231.98,
+      "change_1d_pct": -1.41,
+      "ret_3m": 25.01,
+      "rel_strength_spy": 30.01,
+      "vol_20d": 28.2,
+      "rsi_14": 58.64,
+      "trend_r2": 0.665,
+      "news_sentiment": 0.147,
       "news_veto": false,
       "alpha_score": 0.645,
       "eligible": true
@@ -1060,26 +1077,9 @@
       "vol_20d": 15.41,
       "rsi_14": 53.74,
       "trend_r2": 0.744,
-      "news_sentiment": 0.027,
+      "news_sentiment": 0.023,
       "news_veto": false,
       "alpha_score": 0.642,
-      "eligible": true
-    },
-    {
-      "ticker": "DRI",
-      "name": "Darden Restaurants",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 231.98,
-      "change_1d_pct": -1.41,
-      "ret_3m": 25.01,
-      "rel_strength_spy": 30.01,
-      "vol_20d": 28.2,
-      "rsi_14": 58.64,
-      "trend_r2": 0.665,
-      "news_sentiment": 0.108,
-      "news_veto": false,
-      "alpha_score": 0.64,
       "eligible": true
     },
     {
@@ -1094,26 +1094,9 @@
       "vol_20d": 17.11,
       "rsi_14": 49.94,
       "trend_r2": 0.578,
-      "news_sentiment": -0.013,
+      "news_sentiment": -0.014,
       "news_veto": false,
       "alpha_score": 0.639,
-      "eligible": true
-    },
-    {
-      "ticker": "SPOT",
-      "name": "Spotify Technology",
-      "sector": "Communication Services",
-      "region": "Europe",
-      "price_eur": 591.38,
-      "change_1d_pct": 0.18,
-      "ret_3m": 26.99,
-      "rel_strength_spy": 31.99,
-      "vol_20d": 27.38,
-      "rsi_14": 54.69,
-      "trend_r2": 0.624,
-      "news_sentiment": 0.029,
-      "news_veto": false,
-      "alpha_score": 0.637,
       "eligible": true
     },
     {
@@ -1128,26 +1111,43 @@
       "vol_20d": 18.36,
       "rsi_14": 53.46,
       "trend_r2": 0.616,
-      "news_sentiment": 0.027,
+      "news_sentiment": 0.023,
       "news_veto": false,
       "alpha_score": 0.637,
       "eligible": true
     },
     {
-      "ticker": "WELL",
-      "name": "Welltower",
-      "sector": "Real Estate",
+      "ticker": "MCD",
+      "name": "McDonald's",
+      "sector": "Consumer Discretionary",
       "region": "US",
-      "price_eur": 243.57,
-      "change_1d_pct": -1.8,
-      "ret_3m": 13.64,
-      "rel_strength_spy": 18.64,
-      "vol_20d": 16.77,
-      "rsi_14": 54.24,
-      "trend_r2": 0.604,
-      "news_sentiment": 0.0,
+      "price_eur": 273.46,
+      "change_1d_pct": -0.06,
+      "ret_3m": 25.34,
+      "rel_strength_spy": 30.34,
+      "vol_20d": 12.67,
+      "rsi_14": 62.98,
+      "trend_r2": 0.548,
+      "news_sentiment": 0.147,
       "news_veto": false,
-      "alpha_score": 0.632,
+      "alpha_score": 0.636,
+      "eligible": true
+    },
+    {
+      "ticker": "SPOT",
+      "name": "Spotify Technology",
+      "sector": "Communication Services",
+      "region": "Europe",
+      "price_eur": 591.38,
+      "change_1d_pct": 0.18,
+      "ret_3m": 26.99,
+      "rel_strength_spy": 31.99,
+      "vol_20d": 27.38,
+      "rsi_14": 54.69,
+      "trend_r2": 0.624,
+      "news_sentiment": 0.008,
+      "news_veto": false,
+      "alpha_score": 0.634,
       "eligible": true
     },
     {
@@ -1162,9 +1162,9 @@
       "vol_20d": 14.86,
       "rsi_14": 61.36,
       "trend_r2": 0.902,
-      "news_sentiment": 0.026,
+      "news_sentiment": 0.035,
       "news_veto": false,
-      "alpha_score": 0.631,
+      "alpha_score": 0.632,
       "eligible": true
     }
   ]

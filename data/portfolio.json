@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.7. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2027-01-01T07:30:55Z",
+  "last_updated": "2027-01-01T07:40:55Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (126 aptos) y 216 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7, Europa.",
+  "last_run_summary": "Escaneados 999/1000 activos (126 aptos) y 217 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7, Europa.",
   "positions": [
     {
       "ticker": "SHY",
@@ -176,7 +176,7 @@
       "vol_20d": 3.19,
       "rsi_14": 63.11,
       "trend_r2": 0.611,
-      "news_sentiment": -0.007,
+      "news_sentiment": -0.008,
       "news_veto": false,
       "alpha_score": 0.819,
       "eligible": true
@@ -210,7 +210,7 @@
       "vol_20d": 17.12,
       "rsi_14": 61.8,
       "trend_r2": 0.747,
-      "news_sentiment": -0.007,
+      "news_sentiment": -0.008,
       "news_veto": false,
       "alpha_score": 0.815,
       "eligible": true
@@ -261,7 +261,7 @@
       "vol_20d": 14.4,
       "rsi_14": 52.68,
       "trend_r2": 0.828,
-      "news_sentiment": 0.032,
+      "news_sentiment": 0.034,
       "news_veto": false,
       "alpha_score": 0.771,
       "eligible": true
@@ -278,9 +278,9 @@
       "vol_20d": 16.89,
       "rsi_14": 58.43,
       "trend_r2": 0.734,
-      "news_sentiment": 0.03,
+      "news_sentiment": 0.029,
       "news_veto": false,
-      "alpha_score": 0.763,
+      "alpha_score": 0.762,
       "eligible": true
     },
     {
@@ -295,9 +295,9 @@
       "vol_20d": 15.64,
       "rsi_14": 63.39,
       "trend_r2": 0.779,
-      "news_sentiment": 0.03,
+      "news_sentiment": 0.029,
       "news_veto": false,
-      "alpha_score": 0.761,
+      "alpha_score": 0.76,
       "eligible": true
     },
     {
@@ -335,23 +335,6 @@
       "eligible": true
     },
     {
-      "ticker": "V",
-      "name": "Visa Inc.",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 411.52,
-      "change_1d_pct": -2.0,
-      "ret_3m": 20.9,
-      "rel_strength_spy": 25.9,
-      "vol_20d": 18.78,
-      "rsi_14": 52.61,
-      "trend_r2": 0.808,
-      "news_sentiment": 0.03,
-      "news_veto": false,
-      "alpha_score": 0.739,
-      "eligible": true
-    },
-    {
       "ticker": "PCTY",
       "name": "Paylocity",
       "sector": "Industrials",
@@ -369,6 +352,23 @@
       "eligible": true
     },
     {
+      "ticker": "V",
+      "name": "Visa Inc.",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 411.52,
+      "change_1d_pct": -2.0,
+      "ret_3m": 20.9,
+      "rel_strength_spy": 25.9,
+      "vol_20d": 18.78,
+      "rsi_14": 52.61,
+      "trend_r2": 0.808,
+      "news_sentiment": 0.029,
+      "news_veto": false,
+      "alpha_score": 0.738,
+      "eligible": true
+    },
+    {
       "ticker": "ICE",
       "name": "Intercontinental Exchange",
       "sector": "Financials",
@@ -380,9 +380,9 @@
       "vol_20d": 17.05,
       "rsi_14": 55.69,
       "trend_r2": 0.731,
-      "news_sentiment": 0.03,
+      "news_sentiment": 0.029,
       "news_veto": false,
-      "alpha_score": 0.735,
+      "alpha_score": 0.734,
       "eligible": true
     },
     {
@@ -414,9 +414,9 @@
       "vol_20d": 18.81,
       "rsi_14": 50.73,
       "trend_r2": 0.762,
-      "news_sentiment": 0.03,
+      "news_sentiment": 0.029,
       "news_veto": false,
-      "alpha_score": 0.723,
+      "alpha_score": 0.722,
       "eligible": true
     },
     {
@@ -448,9 +448,9 @@
       "vol_20d": 14.22,
       "rsi_14": 60.91,
       "trend_r2": 0.819,
-      "news_sentiment": 0.03,
+      "news_sentiment": 0.029,
       "news_veto": false,
-      "alpha_score": 0.721,
+      "alpha_score": 0.72,
       "eligible": true
     },
     {
@@ -499,7 +499,7 @@
       "vol_20d": 21.84,
       "rsi_14": 60.77,
       "trend_r2": 0.748,
-      "news_sentiment": 0.032,
+      "news_sentiment": 0.03,
       "news_veto": true,
       "alpha_score": 0.711,
       "eligible": true
@@ -516,26 +516,9 @@
       "vol_20d": 11.29,
       "rsi_14": 49.75,
       "trend_r2": 0.914,
-      "news_sentiment": 0.032,
+      "news_sentiment": 0.034,
       "news_veto": false,
       "alpha_score": 0.71,
-      "eligible": true
-    },
-    {
-      "ticker": "MRSH",
-      "name": "Marsh McLennan",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 200.6,
-      "change_1d_pct": -0.74,
-      "ret_3m": 23.17,
-      "rel_strength_spy": 28.17,
-      "vol_20d": 14.96,
-      "rsi_14": 53.46,
-      "trend_r2": 0.671,
-      "news_sentiment": 0.03,
-      "news_veto": false,
-      "alpha_score": 0.707,
       "eligible": true
     },
     {
@@ -553,6 +536,23 @@
       "news_sentiment": 0.108,
       "news_veto": false,
       "alpha_score": 0.707,
+      "eligible": true
+    },
+    {
+      "ticker": "MRSH",
+      "name": "Marsh McLennan",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 200.6,
+      "change_1d_pct": -0.74,
+      "ret_3m": 23.17,
+      "rel_strength_spy": 28.17,
+      "vol_20d": 14.96,
+      "rsi_14": 53.46,
+      "trend_r2": 0.671,
+      "news_sentiment": 0.029,
+      "news_veto": false,
+      "alpha_score": 0.706,
       "eligible": true
     },
     {
@@ -601,7 +601,7 @@
       "vol_20d": 17.41,
       "rsi_14": 50.96,
       "trend_r2": 0.78,
-      "news_sentiment": 0.032,
+      "news_sentiment": 0.034,
       "news_veto": false,
       "alpha_score": 0.699,
       "eligible": true
@@ -669,7 +669,7 @@
       "vol_20d": 13.49,
       "rsi_14": 56.98,
       "trend_r2": 0.801,
-      "news_sentiment": 0.032,
+      "news_sentiment": 0.034,
       "news_veto": false,
       "alpha_score": 0.674,
       "eligible": true
@@ -686,9 +686,9 @@
       "vol_20d": 26.95,
       "rsi_14": 53.94,
       "trend_r2": 0.661,
-      "news_sentiment": 0.03,
+      "news_sentiment": 0.029,
       "news_veto": false,
-      "alpha_score": 0.673,
+      "alpha_score": 0.672,
       "eligible": true
     },
     {
@@ -737,7 +737,7 @@
       "vol_20d": 15.88,
       "rsi_14": 60.38,
       "trend_r2": 0.783,
-      "news_sentiment": 0.032,
+      "news_sentiment": 0.034,
       "news_veto": false,
       "alpha_score": 0.668,
       "eligible": true
@@ -754,7 +754,7 @@
       "vol_20d": 10.81,
       "rsi_14": 48.46,
       "trend_r2": 0.786,
-      "news_sentiment": 0.032,
+      "news_sentiment": 0.034,
       "news_veto": false,
       "alpha_score": 0.667,
       "eligible": true
@@ -873,7 +873,7 @@
       "vol_20d": 22.16,
       "rsi_14": 54.17,
       "trend_r2": 0.772,
-      "news_sentiment": 0.032,
+      "news_sentiment": 0.034,
       "news_veto": false,
       "alpha_score": 0.661,
       "eligible": true
@@ -941,7 +941,7 @@
       "vol_20d": 26.81,
       "rsi_14": 50.2,
       "trend_r2": 0.799,
-      "news_sentiment": 0.032,
+      "news_sentiment": 0.034,
       "news_veto": false,
       "alpha_score": 0.655,
       "eligible": true
@@ -975,9 +975,9 @@
       "vol_20d": 17.28,
       "rsi_14": 64.62,
       "trend_r2": 0.81,
-      "news_sentiment": 0.03,
+      "news_sentiment": 0.029,
       "news_veto": false,
-      "alpha_score": 0.653,
+      "alpha_score": 0.652,
       "eligible": true
     },
     {
@@ -1077,9 +1077,9 @@
       "vol_20d": 15.41,
       "rsi_14": 53.74,
       "trend_r2": 0.744,
-      "news_sentiment": 0.03,
+      "news_sentiment": 0.029,
       "news_veto": false,
-      "alpha_score": 0.643,
+      "alpha_score": 0.642,
       "eligible": true
     },
     {
@@ -1128,9 +1128,9 @@
       "vol_20d": 18.36,
       "rsi_14": 53.46,
       "trend_r2": 0.616,
-      "news_sentiment": 0.03,
+      "news_sentiment": 0.029,
       "news_veto": false,
-      "alpha_score": 0.638,
+      "alpha_score": 0.637,
       "eligible": true
     },
     {
@@ -1145,7 +1145,7 @@
       "vol_20d": 14.86,
       "rsi_14": 61.36,
       "trend_r2": 0.902,
-      "news_sentiment": 0.032,
+      "news_sentiment": 0.034,
       "news_veto": false,
       "alpha_score": 0.632,
       "eligible": true

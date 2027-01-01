@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.7. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2027-01-01T14:20:58Z",
+  "last_updated": "2027-01-01T14:30:56Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (125 aptos) y 214 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7, Europa, EEUU. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
+  "last_run_summary": "Escaneados 999/1000 activos (125 aptos) y 208 titulares en tiempo real de 20 fuentes. Régimen: BEAR · Mercados: Cripto 24/7, Europa, EEUU. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
   "positions": [
     {
       "ticker": "SHY",
@@ -142,11 +142,28 @@
       "unrealized_pnl_pct": -0.63,
       "weight_pct": 19.48,
       "opened_at": "2026-12-28T13:21:03Z",
-      "last_alpha_score": 0.749,
+      "last_alpha_score": 0.748,
       "news_alert": null
     }
   ],
   "top_screener": [
+    {
+      "ticker": "MSI",
+      "name": "Motorola Solutions",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 535.27,
+      "change_1d_pct": -1.41,
+      "ret_3m": 26.55,
+      "rel_strength_spy": 31.55,
+      "vol_20d": 17.12,
+      "rsi_14": 61.8,
+      "trend_r2": 0.747,
+      "news_sentiment": 0.06,
+      "news_veto": false,
+      "alpha_score": 0.823,
+      "eligible": true
+    },
     {
       "ticker": "PTC",
       "name": "PTC Inc.",
@@ -159,9 +176,9 @@
       "vol_20d": 3.19,
       "rsi_14": 63.11,
       "trend_r2": 0.611,
-      "news_sentiment": -0.008,
+      "news_sentiment": 0.001,
       "news_veto": false,
-      "alpha_score": 0.819,
+      "alpha_score": 0.82,
       "eligible": true
     },
     {
@@ -179,23 +196,6 @@
       "news_sentiment": 0.104,
       "news_veto": false,
       "alpha_score": 0.819,
-      "eligible": true
-    },
-    {
-      "ticker": "MSI",
-      "name": "Motorola Solutions",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 535.27,
-      "change_1d_pct": -1.41,
-      "ret_3m": 26.55,
-      "rel_strength_spy": 31.55,
-      "vol_20d": 17.12,
-      "rsi_14": 61.8,
-      "trend_r2": 0.747,
-      "news_sentiment": -0.008,
-      "news_veto": false,
-      "alpha_score": 0.815,
       "eligible": true
     },
     {
@@ -312,9 +312,9 @@
       "vol_20d": 13.36,
       "rsi_14": 51.44,
       "trend_r2": 0.829,
-      "news_sentiment": 0.032,
+      "news_sentiment": 0.027,
       "news_veto": false,
-      "alpha_score": 0.749,
+      "alpha_score": 0.748,
       "eligible": true
     },
     {
@@ -431,9 +431,9 @@
       "vol_20d": 12.68,
       "rsi_14": 55.76,
       "trend_r2": 0.81,
-      "news_sentiment": 0.032,
+      "news_sentiment": 0.027,
       "news_veto": false,
-      "alpha_score": 0.722,
+      "alpha_score": 0.721,
       "eligible": true
     },
     {
@@ -488,23 +488,6 @@
       "eligible": true
     },
     {
-      "ticker": "PG",
-      "name": "Procter & Gamble",
-      "sector": "Consumer Staples",
-      "region": "US",
-      "price_eur": 163.6,
-      "change_1d_pct": -0.7,
-      "ret_3m": 20.72,
-      "rel_strength_spy": 25.72,
-      "vol_20d": 11.29,
-      "rsi_14": 49.75,
-      "trend_r2": 0.914,
-      "news_sentiment": 0.032,
-      "news_veto": false,
-      "alpha_score": 0.71,
-      "eligible": true
-    },
-    {
       "ticker": "PHIA.AS",
       "name": "Koninklijke Philips",
       "sector": "Health Care",
@@ -517,6 +500,23 @@
       "rsi_14": 55.31,
       "trend_r2": 0.752,
       "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.709,
+      "eligible": true
+    },
+    {
+      "ticker": "PG",
+      "name": "Procter & Gamble",
+      "sector": "Consumer Staples",
+      "region": "US",
+      "price_eur": 163.6,
+      "change_1d_pct": -0.7,
+      "ret_3m": 20.72,
+      "rel_strength_spy": 25.72,
+      "vol_20d": 11.29,
+      "rsi_14": 49.75,
+      "trend_r2": 0.914,
+      "news_sentiment": 0.027,
       "news_veto": false,
       "alpha_score": 0.709,
       "eligible": true
@@ -584,9 +584,9 @@
       "vol_20d": 17.41,
       "rsi_14": 50.96,
       "trend_r2": 0.78,
-      "news_sentiment": 0.032,
+      "news_sentiment": 0.027,
       "news_veto": false,
-      "alpha_score": 0.699,
+      "alpha_score": 0.698,
       "eligible": true
     },
     {
@@ -686,9 +686,9 @@
       "vol_20d": 31.05,
       "rsi_14": 61.96,
       "trend_r2": 0.714,
-      "news_sentiment": -0.017,
+      "news_sentiment": 0.003,
       "news_veto": false,
-      "alpha_score": 0.672,
+      "alpha_score": 0.674,
       "eligible": true
     },
     {
@@ -703,9 +703,9 @@
       "vol_20d": 4.63,
       "rsi_14": 62.47,
       "trend_r2": 0.681,
-      "news_sentiment": -0.017,
+      "news_sentiment": 0.003,
       "news_veto": false,
-      "alpha_score": 0.672,
+      "alpha_score": 0.674,
       "eligible": true
     },
     {
@@ -743,6 +743,23 @@
       "eligible": true
     },
     {
+      "ticker": "TYL",
+      "name": "Tyler Technologies",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 393.97,
+      "change_1d_pct": 0.29,
+      "ret_3m": 25.91,
+      "rel_strength_spy": 30.91,
+      "vol_20d": 19.03,
+      "rsi_14": 55.26,
+      "trend_r2": 0.592,
+      "news_sentiment": 0.003,
+      "news_veto": false,
+      "alpha_score": 0.668,
+      "eligible": true
+    },
+    {
       "ticker": "TSN",
       "name": "Tyson Foods",
       "sector": "Consumer Staples",
@@ -754,9 +771,9 @@
       "vol_20d": 15.88,
       "rsi_14": 60.38,
       "trend_r2": 0.783,
-      "news_sentiment": 0.032,
+      "news_sentiment": 0.027,
       "news_veto": false,
-      "alpha_score": 0.668,
+      "alpha_score": 0.667,
       "eligible": true
     },
     {
@@ -771,24 +788,7 @@
       "vol_20d": 10.81,
       "rsi_14": 48.46,
       "trend_r2": 0.786,
-      "news_sentiment": 0.032,
-      "news_veto": false,
-      "alpha_score": 0.667,
-      "eligible": true
-    },
-    {
-      "ticker": "TYL",
-      "name": "Tyler Technologies",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 393.97,
-      "change_1d_pct": 0.29,
-      "ret_3m": 25.91,
-      "rel_strength_spy": 30.91,
-      "vol_20d": 19.03,
-      "rsi_14": 55.26,
-      "trend_r2": 0.592,
-      "news_sentiment": -0.017,
+      "news_sentiment": 0.027,
       "news_veto": false,
       "alpha_score": 0.666,
       "eligible": true
@@ -873,9 +873,9 @@
       "vol_20d": 22.16,
       "rsi_14": 54.17,
       "trend_r2": 0.772,
-      "news_sentiment": 0.032,
+      "news_sentiment": 0.027,
       "news_veto": false,
-      "alpha_score": 0.661,
+      "alpha_score": 0.66,
       "eligible": true
     },
     {
@@ -941,9 +941,9 @@
       "vol_20d": 26.81,
       "rsi_14": 50.2,
       "trend_r2": 0.799,
-      "news_sentiment": 0.032,
+      "news_sentiment": 0.027,
       "news_veto": false,
-      "alpha_score": 0.655,
+      "alpha_score": 0.654,
       "eligible": true
     },
     {
@@ -1117,23 +1117,6 @@
       "eligible": true
     },
     {
-      "ticker": "DG",
-      "name": "Dollar General",
-      "sector": "Consumer Staples",
-      "region": "US",
-      "price_eur": 133.43,
-      "change_1d_pct": -0.79,
-      "ret_3m": 18.98,
-      "rel_strength_spy": 23.98,
-      "vol_20d": 25.66,
-      "rsi_14": 54.43,
-      "trend_r2": 0.679,
-      "news_sentiment": 0.032,
-      "news_veto": false,
-      "alpha_score": 0.63,
-      "eligible": true
-    },
-    {
       "ticker": "CDW",
       "name": "CDW Corporation",
       "sector": "Information Technology",
@@ -1145,9 +1128,26 @@
       "vol_20d": 38.15,
       "rsi_14": 59.92,
       "trend_r2": 0.72,
-      "news_sentiment": -0.017,
+      "news_sentiment": 0.003,
       "news_veto": false,
-      "alpha_score": 0.627,
+      "alpha_score": 0.629,
+      "eligible": true
+    },
+    {
+      "ticker": "DG",
+      "name": "Dollar General",
+      "sector": "Consumer Staples",
+      "region": "US",
+      "price_eur": 133.43,
+      "change_1d_pct": -0.79,
+      "ret_3m": 18.98,
+      "rel_strength_spy": 23.98,
+      "vol_20d": 25.66,
+      "rsi_14": 54.43,
+      "trend_r2": 0.679,
+      "news_sentiment": 0.027,
+      "news_veto": false,
+      "alpha_score": 0.629,
       "eligible": true
     },
     {

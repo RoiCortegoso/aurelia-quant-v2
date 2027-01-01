@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.7. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2027-01-01T03:50:54Z",
+  "last_updated": "2027-01-01T04:01:15Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (126 aptos) y 215 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (126 aptos) y 211 titulares en tiempo real de 19 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -73,7 +73,7 @@
       "unrealized_pnl_pct": -0.44,
       "weight_pct": 19.52,
       "opened_at": "2026-12-21T15:48:59Z",
-      "last_alpha_score": 0.824,
+      "last_alpha_score": 0.821,
       "news_alert": null
     },
     {
@@ -176,9 +176,9 @@
       "vol_20d": 18.84,
       "rsi_14": 50.69,
       "trend_r2": 0.866,
-      "news_sentiment": 0.149,
+      "news_sentiment": 0.123,
       "news_veto": false,
-      "alpha_score": 0.824,
+      "alpha_score": 0.821,
       "eligible": true
     },
     {
@@ -227,9 +227,9 @@
       "vol_20d": 22.58,
       "rsi_14": 60.03,
       "trend_r2": 0.787,
-      "news_sentiment": 0.068,
+      "news_sentiment": 0.056,
       "news_veto": false,
-      "alpha_score": 0.795,
+      "alpha_score": 0.794,
       "eligible": true
     },
     {
@@ -278,9 +278,9 @@
       "vol_20d": 16.89,
       "rsi_14": 58.43,
       "trend_r2": 0.734,
-      "news_sentiment": 0.053,
+      "news_sentiment": 0.042,
       "news_veto": false,
-      "alpha_score": 0.765,
+      "alpha_score": 0.764,
       "eligible": true
     },
     {
@@ -295,9 +295,9 @@
       "vol_20d": 15.64,
       "rsi_14": 63.39,
       "trend_r2": 0.779,
-      "news_sentiment": 0.053,
+      "news_sentiment": 0.042,
       "news_veto": false,
-      "alpha_score": 0.763,
+      "alpha_score": 0.762,
       "eligible": true
     },
     {
@@ -312,9 +312,9 @@
       "vol_20d": 15.18,
       "rsi_14": 49.17,
       "trend_r2": 0.788,
-      "news_sentiment": 0.068,
+      "news_sentiment": 0.056,
       "news_veto": false,
-      "alpha_score": 0.752,
+      "alpha_score": 0.751,
       "eligible": true
     },
     {
@@ -329,9 +329,9 @@
       "vol_20d": 18.78,
       "rsi_14": 52.61,
       "trend_r2": 0.808,
-      "news_sentiment": 0.053,
+      "news_sentiment": 0.042,
       "news_veto": false,
-      "alpha_score": 0.741,
+      "alpha_score": 0.74,
       "eligible": true
     },
     {
@@ -346,9 +346,9 @@
       "vol_20d": 21.55,
       "rsi_14": 59.1,
       "trend_r2": 0.722,
-      "news_sentiment": 0.068,
+      "news_sentiment": 0.056,
       "news_veto": false,
-      "alpha_score": 0.741,
+      "alpha_score": 0.74,
       "eligible": true
     },
     {
@@ -380,26 +380,9 @@
       "vol_20d": 17.05,
       "rsi_14": 55.69,
       "trend_r2": 0.731,
-      "news_sentiment": 0.053,
+      "news_sentiment": 0.042,
       "news_veto": false,
-      "alpha_score": 0.737,
-      "eligible": true
-    },
-    {
-      "ticker": "MA",
-      "name": "Mastercard",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 628.89,
-      "change_1d_pct": -1.91,
-      "ret_3m": 20.84,
-      "rel_strength_spy": 25.84,
-      "vol_20d": 18.81,
-      "rsi_14": 50.73,
-      "trend_r2": 0.762,
-      "news_sentiment": 0.053,
-      "news_veto": false,
-      "alpha_score": 0.725,
+      "alpha_score": 0.736,
       "eligible": true
     },
     {
@@ -420,6 +403,23 @@
       "eligible": true
     },
     {
+      "ticker": "MA",
+      "name": "Mastercard",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 628.89,
+      "change_1d_pct": -1.91,
+      "ret_3m": 20.84,
+      "rel_strength_spy": 25.84,
+      "vol_20d": 18.81,
+      "rsi_14": 50.73,
+      "trend_r2": 0.762,
+      "news_sentiment": 0.042,
+      "news_veto": false,
+      "alpha_score": 0.724,
+      "eligible": true
+    },
+    {
       "ticker": "BRK-B",
       "name": "Berkshire Hathaway",
       "sector": "Financials",
@@ -431,9 +431,9 @@
       "vol_20d": 14.22,
       "rsi_14": 60.91,
       "trend_r2": 0.819,
-      "news_sentiment": 0.053,
+      "news_sentiment": 0.042,
       "news_veto": false,
-      "alpha_score": 0.723,
+      "alpha_score": 0.722,
       "eligible": true
     },
     {
@@ -465,9 +465,9 @@
       "vol_20d": 24.59,
       "rsi_14": 52.67,
       "trend_r2": 0.678,
-      "news_sentiment": 0.068,
+      "news_sentiment": 0.056,
       "news_veto": false,
-      "alpha_score": 0.721,
+      "alpha_score": 0.72,
       "eligible": true
     },
     {
@@ -482,9 +482,9 @@
       "vol_20d": 21.84,
       "rsi_14": 60.77,
       "trend_r2": 0.748,
-      "news_sentiment": 0.108,
+      "news_sentiment": 0.071,
       "news_veto": false,
-      "alpha_score": 0.72,
+      "alpha_score": 0.716,
       "eligible": true
     },
     {
@@ -533,9 +533,9 @@
       "vol_20d": 14.96,
       "rsi_14": 53.46,
       "trend_r2": 0.671,
-      "news_sentiment": 0.053,
+      "news_sentiment": 0.042,
       "news_veto": false,
-      "alpha_score": 0.709,
+      "alpha_score": 0.708,
       "eligible": true
     },
     {
@@ -567,9 +567,9 @@
       "vol_20d": 18.69,
       "rsi_14": 57.48,
       "trend_r2": 0.732,
-      "news_sentiment": 0.068,
+      "news_sentiment": 0.056,
       "news_veto": false,
-      "alpha_score": 0.702,
+      "alpha_score": 0.701,
       "eligible": true
     },
     {
@@ -601,7 +601,7 @@
       "vol_20d": 23.67,
       "rsi_14": 64.12,
       "trend_r2": 0.749,
-      "news_sentiment": 0.026,
+      "news_sentiment": 0.021,
       "news_veto": false,
       "alpha_score": 0.696,
       "eligible": true
@@ -618,9 +618,9 @@
       "vol_20d": 23.44,
       "rsi_14": 52.38,
       "trend_r2": 0.722,
-      "news_sentiment": 0.068,
+      "news_sentiment": 0.056,
       "news_veto": false,
-      "alpha_score": 0.696,
+      "alpha_score": 0.695,
       "eligible": true
     },
     {
@@ -652,9 +652,9 @@
       "vol_20d": 13.1,
       "rsi_14": 48.33,
       "trend_r2": 0.745,
-      "news_sentiment": 0.068,
+      "news_sentiment": 0.056,
       "news_veto": false,
-      "alpha_score": 0.689,
+      "alpha_score": 0.688,
       "eligible": true
     },
     {
@@ -669,9 +669,9 @@
       "vol_20d": 26.95,
       "rsi_14": 53.94,
       "trend_r2": 0.661,
-      "news_sentiment": 0.053,
+      "news_sentiment": 0.042,
       "news_veto": false,
-      "alpha_score": 0.675,
+      "alpha_score": 0.674,
       "eligible": true
     },
     {
@@ -720,9 +720,9 @@
       "vol_20d": 26.82,
       "rsi_14": 59.58,
       "trend_r2": 0.549,
-      "news_sentiment": 0.068,
+      "news_sentiment": 0.056,
       "news_veto": false,
-      "alpha_score": 0.67,
+      "alpha_score": 0.669,
       "eligible": true
     },
     {
@@ -743,23 +743,6 @@
       "eligible": true
     },
     {
-      "ticker": "RSG",
-      "name": "Republic Services",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 236.97,
-      "change_1d_pct": -0.44,
-      "ret_3m": 21.2,
-      "rel_strength_spy": 26.2,
-      "vol_20d": 12.38,
-      "rsi_14": 57.27,
-      "trend_r2": 0.696,
-      "news_sentiment": 0.068,
-      "news_veto": false,
-      "alpha_score": 0.667,
-      "eligible": true
-    },
-    {
       "ticker": "CAP.PA",
       "name": "Capgemini SE",
       "sector": "Information Technology",
@@ -772,6 +755,23 @@
       "rsi_14": 63.56,
       "trend_r2": 0.713,
       "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.666,
+      "eligible": true
+    },
+    {
+      "ticker": "RSG",
+      "name": "Republic Services",
+      "sector": "Industrials",
+      "region": "US",
+      "price_eur": 236.97,
+      "change_1d_pct": -0.44,
+      "ret_3m": 21.2,
+      "rel_strength_spy": 26.2,
+      "vol_20d": 12.38,
+      "rsi_14": 57.27,
+      "trend_r2": 0.696,
+      "news_sentiment": 0.056,
       "news_veto": false,
       "alpha_score": 0.666,
       "eligible": true
@@ -873,9 +873,9 @@
       "vol_20d": 38.07,
       "rsi_14": 53.55,
       "trend_r2": 0.642,
-      "news_sentiment": 0.068,
+      "news_sentiment": 0.056,
       "news_veto": false,
-      "alpha_score": 0.661,
+      "alpha_score": 0.66,
       "eligible": true
     },
     {
@@ -890,9 +890,9 @@
       "vol_20d": 27.62,
       "rsi_14": 54.27,
       "trend_r2": 0.793,
-      "news_sentiment": 0.068,
+      "news_sentiment": 0.056,
       "news_veto": false,
-      "alpha_score": 0.661,
+      "alpha_score": 0.66,
       "eligible": true
     },
     {
@@ -941,9 +941,9 @@
       "vol_20d": 17.28,
       "rsi_14": 64.62,
       "trend_r2": 0.81,
-      "news_sentiment": 0.053,
+      "news_sentiment": 0.042,
       "news_veto": false,
-      "alpha_score": 0.655,
+      "alpha_score": 0.654,
       "eligible": true
     },
     {
@@ -998,23 +998,6 @@
       "eligible": true
     },
     {
-      "ticker": "WM",
-      "name": "Waste Management",
-      "sector": "Industrials",
-      "region": "US",
-      "price_eur": 227.64,
-      "change_1d_pct": -0.25,
-      "ret_3m": 19.44,
-      "rel_strength_spy": 24.44,
-      "vol_20d": 12.05,
-      "rsi_14": 51.68,
-      "trend_r2": 0.659,
-      "news_sentiment": 0.068,
-      "news_veto": false,
-      "alpha_score": 0.646,
-      "eligible": true
-    },
-    {
       "ticker": "ABBV",
       "name": "AbbVie",
       "sector": "Health Care",
@@ -1032,18 +1015,18 @@
       "eligible": true
     },
     {
-      "ticker": "MSCI",
-      "name": "MSCI",
-      "sector": "Financials",
+      "ticker": "WM",
+      "name": "Waste Management",
+      "sector": "Industrials",
       "region": "US",
-      "price_eur": 614.22,
-      "change_1d_pct": -0.62,
-      "ret_3m": 19.21,
-      "rel_strength_spy": 24.21,
-      "vol_20d": 15.41,
-      "rsi_14": 53.74,
-      "trend_r2": 0.744,
-      "news_sentiment": 0.053,
+      "price_eur": 227.64,
+      "change_1d_pct": -0.25,
+      "ret_3m": 19.44,
+      "rel_strength_spy": 24.44,
+      "vol_20d": 12.05,
+      "rsi_14": 51.68,
+      "trend_r2": 0.659,
+      "news_sentiment": 0.056,
       "news_veto": false,
       "alpha_score": 0.645,
       "eligible": true
@@ -1061,6 +1044,23 @@
       "rsi_14": 59.61,
       "trend_r2": 0.69,
       "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.644,
+      "eligible": true
+    },
+    {
+      "ticker": "MSCI",
+      "name": "MSCI",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 614.22,
+      "change_1d_pct": -0.62,
+      "ret_3m": 19.21,
+      "rel_strength_spy": 24.21,
+      "vol_20d": 15.41,
+      "rsi_14": 53.74,
+      "trend_r2": 0.744,
+      "news_sentiment": 0.042,
       "news_veto": false,
       "alpha_score": 0.644,
       "eligible": true
@@ -1128,9 +1128,9 @@
       "vol_20d": 18.36,
       "rsi_14": 53.46,
       "trend_r2": 0.616,
-      "news_sentiment": 0.053,
+      "news_sentiment": 0.042,
       "news_veto": false,
-      "alpha_score": 0.64,
+      "alpha_score": 0.639,
       "eligible": true
     },
     {

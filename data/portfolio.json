@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.7. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2027-01-01T04:31:00Z",
+  "last_updated": "2027-01-01T04:40:55Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (126 aptos) y 211 titulares en tiempo real de 20 fuentes. Régimen: BEAR · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
+  "last_run_summary": "Escaneados 999/1000 activos (126 aptos) y 217 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
   "positions": [
     {
       "ticker": "SHY",
@@ -96,7 +96,7 @@
       "unrealized_pnl_pct": 4.49,
       "weight_pct": 20.48,
       "opened_at": "2026-12-24T14:30:58Z",
-      "last_alpha_score": 0.695,
+      "last_alpha_score": 0.696,
       "news_alert": null
     },
     {
@@ -148,6 +148,23 @@
   ],
   "top_screener": [
     {
+      "ticker": "DIS",
+      "name": "Walt Disney Company (The)",
+      "sector": "Communication Services",
+      "region": "US",
+      "price_eur": 125.95,
+      "change_1d_pct": -1.29,
+      "ret_3m": 32.39,
+      "rel_strength_spy": 37.39,
+      "vol_20d": 19.7,
+      "rsi_14": 60.71,
+      "trend_r2": 0.849,
+      "news_sentiment": 0.241,
+      "news_veto": false,
+      "alpha_score": 0.836,
+      "eligible": true
+    },
+    {
       "ticker": "EXPO",
       "name": "Exponent, Inc.",
       "sector": "Industrials",
@@ -196,23 +213,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.816,
-      "eligible": true
-    },
-    {
-      "ticker": "DIS",
-      "name": "Walt Disney Company (The)",
-      "sector": "Communication Services",
-      "region": "US",
-      "price_eur": 125.95,
-      "change_1d_pct": -1.29,
-      "ret_3m": 32.39,
-      "rel_strength_spy": 37.39,
-      "vol_20d": 19.7,
-      "rsi_14": 60.71,
-      "trend_r2": 0.849,
-      "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.807,
       "eligible": true
     },
     {
@@ -278,9 +278,9 @@
       "vol_20d": 16.89,
       "rsi_14": 58.43,
       "trend_r2": 0.734,
-      "news_sentiment": 0.037,
+      "news_sentiment": 0.054,
       "news_veto": false,
-      "alpha_score": 0.763,
+      "alpha_score": 0.766,
       "eligible": true
     },
     {
@@ -295,9 +295,9 @@
       "vol_20d": 15.64,
       "rsi_14": 63.39,
       "trend_r2": 0.779,
-      "news_sentiment": 0.037,
+      "news_sentiment": 0.054,
       "news_veto": false,
-      "alpha_score": 0.761,
+      "alpha_score": 0.764,
       "eligible": true
     },
     {
@@ -315,6 +315,23 @@
       "news_sentiment": 0.056,
       "news_veto": false,
       "alpha_score": 0.751,
+      "eligible": true
+    },
+    {
+      "ticker": "V",
+      "name": "Visa Inc.",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 411.52,
+      "change_1d_pct": -2.0,
+      "ret_3m": 20.9,
+      "rel_strength_spy": 25.9,
+      "vol_20d": 18.78,
+      "rsi_14": 52.61,
+      "trend_r2": 0.808,
+      "news_sentiment": 0.054,
+      "news_veto": false,
+      "alpha_score": 0.742,
       "eligible": true
     },
     {
@@ -352,23 +369,6 @@
       "eligible": true
     },
     {
-      "ticker": "V",
-      "name": "Visa Inc.",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 411.52,
-      "change_1d_pct": -2.0,
-      "ret_3m": 20.9,
-      "rel_strength_spy": 25.9,
-      "vol_20d": 18.78,
-      "rsi_14": 52.61,
-      "trend_r2": 0.808,
-      "news_sentiment": 0.037,
-      "news_veto": false,
-      "alpha_score": 0.739,
-      "eligible": true
-    },
-    {
       "ticker": "ICE",
       "name": "Intercontinental Exchange",
       "sector": "Financials",
@@ -380,9 +380,26 @@
       "vol_20d": 17.05,
       "rsi_14": 55.69,
       "trend_r2": 0.731,
-      "news_sentiment": 0.037,
+      "news_sentiment": 0.054,
       "news_veto": false,
-      "alpha_score": 0.735,
+      "alpha_score": 0.738,
+      "eligible": true
+    },
+    {
+      "ticker": "MA",
+      "name": "Mastercard",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 628.89,
+      "change_1d_pct": -1.91,
+      "ret_3m": 20.84,
+      "rel_strength_spy": 25.84,
+      "vol_20d": 18.81,
+      "rsi_14": 50.73,
+      "trend_r2": 0.762,
+      "news_sentiment": 0.054,
+      "news_veto": false,
+      "alpha_score": 0.726,
       "eligible": true
     },
     {
@@ -403,20 +420,20 @@
       "eligible": true
     },
     {
-      "ticker": "MA",
-      "name": "Mastercard",
+      "ticker": "BRK-B",
+      "name": "Berkshire Hathaway",
       "sector": "Financials",
       "region": "US",
-      "price_eur": 628.89,
-      "change_1d_pct": -1.91,
-      "ret_3m": 20.84,
-      "rel_strength_spy": 25.84,
-      "vol_20d": 18.81,
-      "rsi_14": 50.73,
-      "trend_r2": 0.762,
-      "news_sentiment": 0.037,
+      "price_eur": 556.3,
+      "change_1d_pct": -0.74,
+      "ret_3m": 17.28,
+      "rel_strength_spy": 22.28,
+      "vol_20d": 14.22,
+      "rsi_14": 60.91,
+      "trend_r2": 0.819,
+      "news_sentiment": 0.054,
       "news_veto": false,
-      "alpha_score": 0.723,
+      "alpha_score": 0.724,
       "eligible": true
     },
     {
@@ -437,18 +454,18 @@
       "eligible": true
     },
     {
-      "ticker": "BRK-B",
-      "name": "Berkshire Hathaway",
+      "ticker": "NDAQ",
+      "name": "Nasdaq, Inc.",
       "sector": "Financials",
       "region": "US",
-      "price_eur": 556.3,
-      "change_1d_pct": -0.74,
-      "ret_3m": 17.28,
-      "rel_strength_spy": 22.28,
-      "vol_20d": 14.22,
-      "rsi_14": 60.91,
-      "trend_r2": 0.819,
-      "news_sentiment": 0.037,
+      "price_eur": 108.6,
+      "change_1d_pct": -0.89,
+      "ret_3m": 25.35,
+      "rel_strength_spy": 30.35,
+      "vol_20d": 21.84,
+      "rsi_14": 60.77,
+      "trend_r2": 0.748,
+      "news_sentiment": 0.116,
       "news_veto": false,
       "alpha_score": 0.721,
       "eligible": true
@@ -488,20 +505,20 @@
       "eligible": true
     },
     {
-      "ticker": "NDAQ",
-      "name": "Nasdaq, Inc.",
+      "ticker": "MRSH",
+      "name": "Marsh McLennan",
       "sector": "Financials",
       "region": "US",
-      "price_eur": 108.6,
-      "change_1d_pct": -0.89,
-      "ret_3m": 25.35,
-      "rel_strength_spy": 30.35,
-      "vol_20d": 21.84,
-      "rsi_14": 60.77,
-      "trend_r2": 0.748,
-      "news_sentiment": 0.053,
+      "price_eur": 200.6,
+      "change_1d_pct": -0.74,
+      "ret_3m": 23.17,
+      "rel_strength_spy": 28.17,
+      "vol_20d": 14.96,
+      "rsi_14": 53.46,
+      "trend_r2": 0.671,
+      "news_sentiment": 0.054,
       "news_veto": false,
-      "alpha_score": 0.713,
+      "alpha_score": 0.71,
       "eligible": true
     },
     {
@@ -519,23 +536,6 @@
       "news_sentiment": 0.137,
       "news_veto": false,
       "alpha_score": 0.71,
-      "eligible": true
-    },
-    {
-      "ticker": "MRSH",
-      "name": "Marsh McLennan",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 200.6,
-      "change_1d_pct": -0.74,
-      "ret_3m": 23.17,
-      "rel_strength_spy": 28.17,
-      "vol_20d": 14.96,
-      "rsi_14": 53.46,
-      "trend_r2": 0.671,
-      "news_sentiment": 0.037,
-      "news_veto": false,
-      "alpha_score": 0.707,
       "eligible": true
     },
     {
@@ -601,9 +601,9 @@
       "vol_20d": 23.67,
       "rsi_14": 64.12,
       "trend_r2": 0.749,
-      "news_sentiment": 0.019,
+      "news_sentiment": 0.027,
       "news_veto": false,
-      "alpha_score": 0.695,
+      "alpha_score": 0.696,
       "eligible": true
     },
     {
@@ -658,6 +658,23 @@
       "eligible": true
     },
     {
+      "ticker": "CPAY",
+      "name": "Corpay",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 437.71,
+      "change_1d_pct": -0.82,
+      "ret_3m": 18.51,
+      "rel_strength_spy": 23.51,
+      "vol_20d": 26.95,
+      "rsi_14": 53.94,
+      "trend_r2": 0.661,
+      "news_sentiment": 0.054,
+      "news_veto": false,
+      "alpha_score": 0.676,
+      "eligible": true
+    },
+    {
       "ticker": "BILL",
       "name": "Bill Holdings",
       "sector": "Information Technology",
@@ -672,23 +689,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.674,
-      "eligible": true
-    },
-    {
-      "ticker": "CPAY",
-      "name": "Corpay",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 437.71,
-      "change_1d_pct": -0.82,
-      "ret_3m": 18.51,
-      "rel_strength_spy": 23.51,
-      "vol_20d": 26.95,
-      "rsi_14": 53.94,
-      "trend_r2": 0.661,
-      "news_sentiment": 0.037,
-      "news_veto": false,
-      "alpha_score": 0.673,
       "eligible": true
     },
     {
@@ -930,6 +930,23 @@
       "eligible": true
     },
     {
+      "ticker": "MUV2.DE",
+      "name": "Munich Re",
+      "sector": "Financials",
+      "region": "Europe",
+      "price_eur": 600.0,
+      "change_1d_pct": 0.27,
+      "ret_3m": 19.43,
+      "rel_strength_spy": 24.43,
+      "vol_20d": 17.28,
+      "rsi_14": 64.62,
+      "trend_r2": 0.81,
+      "news_sentiment": 0.054,
+      "news_veto": false,
+      "alpha_score": 0.656,
+      "eligible": true
+    },
+    {
       "ticker": "WAT",
       "name": "Waters Corporation",
       "sector": "Health Care",
@@ -944,23 +961,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.654,
-      "eligible": true
-    },
-    {
-      "ticker": "MUV2.DE",
-      "name": "Munich Re",
-      "sector": "Financials",
-      "region": "Europe",
-      "price_eur": 600.0,
-      "change_1d_pct": 0.27,
-      "ret_3m": 19.43,
-      "rel_strength_spy": 24.43,
-      "vol_20d": 17.28,
-      "rsi_14": 64.62,
-      "trend_r2": 0.81,
-      "news_sentiment": 0.037,
-      "news_veto": false,
-      "alpha_score": 0.653,
       "eligible": true
     },
     {
@@ -981,6 +981,23 @@
       "eligible": true
     },
     {
+      "ticker": "SPOT",
+      "name": "Spotify Technology",
+      "sector": "Communication Services",
+      "region": "Europe",
+      "price_eur": 591.38,
+      "change_1d_pct": 0.18,
+      "ret_3m": 26.99,
+      "rel_strength_spy": 31.99,
+      "vol_20d": 27.38,
+      "rsi_14": 54.69,
+      "trend_r2": 0.624,
+      "news_sentiment": 0.106,
+      "news_veto": false,
+      "alpha_score": 0.646,
+      "eligible": true
+    },
+    {
       "ticker": "AMGN",
       "name": "Amgen",
       "sector": "Health Care",
@@ -993,6 +1010,23 @@
       "rsi_14": 50.74,
       "trend_r2": 0.636,
       "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.646,
+      "eligible": true
+    },
+    {
+      "ticker": "MSCI",
+      "name": "MSCI",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 614.22,
+      "change_1d_pct": -0.62,
+      "ret_3m": 19.21,
+      "rel_strength_spy": 24.21,
+      "vol_20d": 15.41,
+      "rsi_14": 53.74,
+      "trend_r2": 0.744,
+      "news_sentiment": 0.054,
       "news_veto": false,
       "alpha_score": 0.646,
       "eligible": true
@@ -1066,23 +1100,6 @@
       "eligible": true
     },
     {
-      "ticker": "MSCI",
-      "name": "MSCI",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 614.22,
-      "change_1d_pct": -0.62,
-      "ret_3m": 19.21,
-      "rel_strength_spy": 24.21,
-      "vol_20d": 15.41,
-      "rsi_14": 53.74,
-      "trend_r2": 0.744,
-      "news_sentiment": 0.037,
-      "news_veto": false,
-      "alpha_score": 0.643,
-      "eligible": true
-    },
-    {
       "ticker": "AMS.MC",
       "name": "Amadeus IT Group",
       "sector": "Information Technology",
@@ -1111,9 +1128,9 @@
       "vol_20d": 18.36,
       "rsi_14": 53.46,
       "trend_r2": 0.616,
-      "news_sentiment": 0.037,
+      "news_sentiment": 0.054,
       "news_veto": false,
-      "alpha_score": 0.638,
+      "alpha_score": 0.641,
       "eligible": true
     },
     {
@@ -1131,23 +1148,6 @@
       "news_sentiment": 0.137,
       "news_veto": false,
       "alpha_score": 0.634,
-      "eligible": true
-    },
-    {
-      "ticker": "SPOT",
-      "name": "Spotify Technology",
-      "sector": "Communication Services",
-      "region": "Europe",
-      "price_eur": 591.38,
-      "change_1d_pct": 0.18,
-      "ret_3m": 26.99,
-      "rel_strength_spy": 31.99,
-      "vol_20d": 27.38,
-      "rsi_14": 54.69,
-      "trend_r2": 0.624,
-      "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.633,
       "eligible": true
     },
     {

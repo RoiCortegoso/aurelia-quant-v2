@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.7. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2027-01-01T00:11:14Z",
+  "last_updated": "2027-01-01T00:21:00Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (126 aptos) y 215 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
+  "last_run_summary": "Escaneados 999/1000 activos (126 aptos) y 216 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
   "positions": [
     {
       "ticker": "SHY",
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 2.77,
       "weight_pct": 20.14,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.35,
+      "last_alpha_score": 0.357,
       "news_alert": null
     },
     {
@@ -159,7 +159,7 @@
       "vol_20d": 3.19,
       "rsi_14": 63.11,
       "trend_r2": 0.611,
-      "news_sentiment": -0.011,
+      "news_sentiment": -0.009,
       "news_veto": false,
       "alpha_score": 0.819,
       "eligible": true
@@ -176,7 +176,7 @@
       "vol_20d": 17.12,
       "rsi_14": 61.8,
       "trend_r2": 0.747,
-      "news_sentiment": -0.011,
+      "news_sentiment": -0.009,
       "news_veto": false,
       "alpha_score": 0.815,
       "eligible": true
@@ -210,9 +210,9 @@
       "vol_20d": 19.7,
       "rsi_14": 60.71,
       "trend_r2": 0.849,
-      "news_sentiment": -0.065,
+      "news_sentiment": -0.028,
       "news_veto": false,
-      "alpha_score": 0.799,
+      "alpha_score": 0.804,
       "eligible": true
     },
     {
@@ -278,7 +278,7 @@
       "vol_20d": 16.89,
       "rsi_14": 58.43,
       "trend_r2": 0.734,
-      "news_sentiment": 0.013,
+      "news_sentiment": 0.019,
       "news_veto": false,
       "alpha_score": 0.761,
       "eligible": true
@@ -295,7 +295,7 @@
       "vol_20d": 15.64,
       "rsi_14": 63.39,
       "trend_r2": 0.779,
-      "news_sentiment": 0.013,
+      "news_sentiment": 0.019,
       "news_veto": false,
       "alpha_score": 0.759,
       "eligible": true
@@ -346,7 +346,7 @@
       "vol_20d": 18.78,
       "rsi_14": 52.61,
       "trend_r2": 0.808,
-      "news_sentiment": 0.013,
+      "news_sentiment": 0.019,
       "news_veto": false,
       "alpha_score": 0.737,
       "eligible": true
@@ -363,7 +363,7 @@
       "vol_20d": 17.05,
       "rsi_14": 55.69,
       "trend_r2": 0.731,
-      "news_sentiment": 0.013,
+      "news_sentiment": 0.019,
       "news_veto": false,
       "alpha_score": 0.733,
       "eligible": true
@@ -431,7 +431,7 @@
       "vol_20d": 18.81,
       "rsi_14": 50.73,
       "trend_r2": 0.762,
-      "news_sentiment": 0.013,
+      "news_sentiment": 0.019,
       "news_veto": false,
       "alpha_score": 0.721,
       "eligible": true
@@ -448,9 +448,26 @@
       "vol_20d": 14.22,
       "rsi_14": 60.91,
       "trend_r2": 0.819,
-      "news_sentiment": 0.013,
+      "news_sentiment": 0.019,
       "news_veto": false,
       "alpha_score": 0.719,
+      "eligible": true
+    },
+    {
+      "ticker": "NDAQ",
+      "name": "Nasdaq, Inc.",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 108.72,
+      "change_1d_pct": -0.89,
+      "ret_3m": 25.35,
+      "rel_strength_spy": 30.35,
+      "vol_20d": 21.84,
+      "rsi_14": 60.77,
+      "trend_r2": 0.748,
+      "news_sentiment": 0.058,
+      "news_veto": true,
+      "alpha_score": 0.714,
       "eligible": true
     },
     {
@@ -488,23 +505,6 @@
       "eligible": true
     },
     {
-      "ticker": "NDAQ",
-      "name": "Nasdaq, Inc.",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 108.72,
-      "change_1d_pct": -0.89,
-      "ret_3m": 25.35,
-      "rel_strength_spy": 30.35,
-      "vol_20d": 21.84,
-      "rsi_14": 60.77,
-      "trend_r2": 0.748,
-      "news_sentiment": 0.039,
-      "news_veto": true,
-      "alpha_score": 0.712,
-      "eligible": true
-    },
-    {
       "ticker": "PG",
       "name": "Procter & Gamble",
       "sector": "Consumer Staples",
@@ -533,7 +533,7 @@
       "vol_20d": 14.96,
       "rsi_14": 53.46,
       "trend_r2": 0.671,
-      "news_sentiment": 0.013,
+      "news_sentiment": 0.019,
       "news_veto": false,
       "alpha_score": 0.705,
       "eligible": true
@@ -601,7 +601,7 @@
       "vol_20d": 23.67,
       "rsi_14": 64.12,
       "trend_r2": 0.749,
-      "news_sentiment": 0.006,
+      "news_sentiment": 0.009,
       "news_veto": false,
       "alpha_score": 0.694,
       "eligible": true
@@ -658,23 +658,6 @@
       "eligible": true
     },
     {
-      "ticker": "CPAY",
-      "name": "Corpay",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 438.21,
-      "change_1d_pct": -0.82,
-      "ret_3m": 18.51,
-      "rel_strength_spy": 23.51,
-      "vol_20d": 26.95,
-      "rsi_14": 53.94,
-      "trend_r2": 0.661,
-      "news_sentiment": 0.013,
-      "news_veto": false,
-      "alpha_score": 0.671,
-      "eligible": true
-    },
-    {
       "ticker": "BILL",
       "name": "Bill Holdings",
       "sector": "Information Technology",
@@ -686,7 +669,24 @@
       "vol_20d": 4.63,
       "rsi_14": 62.47,
       "trend_r2": 0.681,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.018,
+      "news_veto": false,
+      "alpha_score": 0.672,
+      "eligible": true
+    },
+    {
+      "ticker": "CPAY",
+      "name": "Corpay",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 438.21,
+      "change_1d_pct": -0.82,
+      "ret_3m": 18.51,
+      "rel_strength_spy": 23.51,
+      "vol_20d": 26.95,
+      "rsi_14": 53.94,
+      "trend_r2": 0.661,
+      "news_sentiment": 0.019,
       "news_veto": false,
       "alpha_score": 0.671,
       "eligible": true
@@ -720,9 +720,9 @@
       "vol_20d": 19.03,
       "rsi_14": 55.26,
       "trend_r2": 0.592,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.018,
       "news_veto": false,
-      "alpha_score": 0.665,
+      "alpha_score": 0.666,
       "eligible": true
     },
     {
@@ -743,6 +743,23 @@
       "eligible": true
     },
     {
+      "ticker": "CAP.PA",
+      "name": "Capgemini SE",
+      "sector": "Information Technology",
+      "region": "Europe",
+      "price_eur": 131.8,
+      "change_1d_pct": 0.76,
+      "ret_3m": 17.57,
+      "rel_strength_spy": 22.57,
+      "vol_20d": 31.08,
+      "rsi_14": 63.56,
+      "trend_r2": 0.713,
+      "news_sentiment": -0.018,
+      "news_veto": false,
+      "alpha_score": 0.664,
+      "eligible": true
+    },
+    {
       "ticker": "TSN",
       "name": "Tyson Foods",
       "sector": "Consumer Staples",
@@ -757,23 +774,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.664,
-      "eligible": true
-    },
-    {
-      "ticker": "CAP.PA",
-      "name": "Capgemini SE",
-      "sector": "Information Technology",
-      "region": "Europe",
-      "price_eur": 131.8,
-      "change_1d_pct": 0.76,
-      "ret_3m": 17.57,
-      "rel_strength_spy": 22.57,
-      "vol_20d": 31.08,
-      "rsi_14": 63.56,
-      "trend_r2": 0.713,
-      "news_sentiment": -0.022,
-      "news_veto": false,
-      "alpha_score": 0.663,
       "eligible": true
     },
     {
@@ -958,7 +958,7 @@
       "vol_20d": 17.28,
       "rsi_14": 64.62,
       "trend_r2": 0.81,
-      "news_sentiment": 0.013,
+      "news_sentiment": 0.019,
       "news_veto": false,
       "alpha_score": 0.651,
       "eligible": true
@@ -1043,7 +1043,7 @@
       "vol_20d": 15.41,
       "rsi_14": 53.74,
       "trend_r2": 0.744,
-      "news_sentiment": 0.013,
+      "news_sentiment": 0.019,
       "news_veto": false,
       "alpha_score": 0.641,
       "eligible": true
@@ -1060,9 +1060,9 @@
       "vol_20d": 17.11,
       "rsi_14": 49.94,
       "trend_r2": 0.578,
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.018,
       "news_veto": false,
-      "alpha_score": 0.638,
+      "alpha_score": 0.639,
       "eligible": true
     },
     {
@@ -1094,7 +1094,7 @@
       "vol_20d": 18.36,
       "rsi_14": 53.46,
       "trend_r2": 0.616,
-      "news_sentiment": 0.013,
+      "news_sentiment": 0.019,
       "news_veto": false,
       "alpha_score": 0.636,
       "eligible": true
@@ -1111,9 +1111,9 @@
       "vol_20d": 27.38,
       "rsi_14": 54.69,
       "trend_r2": 0.624,
-      "news_sentiment": -0.003,
+      "news_sentiment": 0.016,
       "news_veto": false,
-      "alpha_score": 0.633,
+      "alpha_score": 0.635,
       "eligible": true
     },
     {
@@ -1151,18 +1151,18 @@
       "eligible": true
     },
     {
-      "ticker": "DRI",
-      "name": "Darden Restaurants",
-      "sector": "Consumer Discretionary",
+      "ticker": "CDW",
+      "name": "CDW Corporation",
+      "sector": "Information Technology",
       "region": "US",
-      "price_eur": 232.25,
-      "change_1d_pct": -1.41,
-      "ret_3m": 25.01,
-      "rel_strength_spy": 30.01,
-      "vol_20d": 28.2,
-      "rsi_14": 58.64,
-      "trend_r2": 0.665,
-      "news_sentiment": 0.0,
+      "price_eur": 177.38,
+      "change_1d_pct": -1.4,
+      "ret_3m": 38.22,
+      "rel_strength_spy": 43.22,
+      "vol_20d": 38.15,
+      "rsi_14": 59.92,
+      "trend_r2": 0.72,
+      "news_sentiment": -0.018,
       "news_veto": false,
       "alpha_score": 0.627,
       "eligible": true

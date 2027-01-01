@@ -26,7 +26,7 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.7. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2027-01-01T23:40:53Z",
+  "last_updated": "2027-01-01T23:50:59Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (125 aptos) y 212 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
@@ -159,9 +159,9 @@
       "vol_20d": 3.19,
       "rsi_14": 63.11,
       "trend_r2": 0.611,
-      "news_sentiment": 0.065,
+      "news_sentiment": 0.106,
       "news_veto": false,
-      "alpha_score": 0.828,
+      "alpha_score": 0.833,
       "eligible": true
     },
     {
@@ -193,7 +193,7 @@
       "vol_20d": 17.12,
       "rsi_14": 61.8,
       "trend_r2": 0.747,
-      "news_sentiment": 0.005,
+      "news_sentiment": 0.009,
       "news_veto": false,
       "alpha_score": 0.817,
       "eligible": true
@@ -210,9 +210,9 @@
       "vol_20d": 19.7,
       "rsi_14": 60.71,
       "trend_r2": 0.849,
-      "news_sentiment": -0.063,
+      "news_sentiment": 0.051,
       "news_veto": false,
-      "alpha_score": 0.799,
+      "alpha_score": 0.813,
       "eligible": true
     },
     {
@@ -686,9 +686,9 @@
       "vol_20d": 31.05,
       "rsi_14": 61.96,
       "trend_r2": 0.714,
-      "news_sentiment": 0.01,
+      "news_sentiment": 0.017,
       "news_veto": false,
-      "alpha_score": 0.675,
+      "alpha_score": 0.676,
       "eligible": true
     },
     {
@@ -703,9 +703,9 @@
       "vol_20d": 4.63,
       "rsi_14": 62.47,
       "trend_r2": 0.681,
-      "news_sentiment": 0.01,
+      "news_sentiment": 0.017,
       "news_veto": false,
-      "alpha_score": 0.675,
+      "alpha_score": 0.676,
       "eligible": true
     },
     {
@@ -788,9 +788,9 @@
       "vol_20d": 19.03,
       "rsi_14": 55.26,
       "trend_r2": 0.592,
-      "news_sentiment": 0.01,
+      "news_sentiment": 0.017,
       "news_veto": false,
-      "alpha_score": 0.669,
+      "alpha_score": 0.67,
       "eligible": true
     },
     {
@@ -1100,6 +1100,23 @@
       "eligible": true
     },
     {
+      "ticker": "SPOT",
+      "name": "Spotify Technology",
+      "sector": "Communication Services",
+      "region": "Europe",
+      "price_eur": 591.82,
+      "change_1d_pct": 0.18,
+      "ret_3m": 26.99,
+      "rel_strength_spy": 31.99,
+      "vol_20d": 27.38,
+      "rsi_14": 54.69,
+      "trend_r2": 0.624,
+      "news_sentiment": 0.021,
+      "news_veto": false,
+      "alpha_score": 0.635,
+      "eligible": true
+    },
+    {
       "ticker": "AD.AS",
       "name": "Ahold Delhaize",
       "sector": "Consumer Staples",
@@ -1134,23 +1151,6 @@
       "eligible": true
     },
     {
-      "ticker": "SPOT",
-      "name": "Spotify Technology",
-      "sector": "Communication Services",
-      "region": "Europe",
-      "price_eur": 591.82,
-      "change_1d_pct": 0.18,
-      "ret_3m": 26.99,
-      "rel_strength_spy": 31.99,
-      "vol_20d": 27.38,
-      "rsi_14": 54.69,
-      "trend_r2": 0.624,
-      "news_sentiment": -0.029,
-      "news_veto": false,
-      "alpha_score": 0.63,
-      "eligible": true
-    },
-    {
       "ticker": "CDW",
       "name": "CDW Corporation",
       "sector": "Information Technology",
@@ -1162,9 +1162,9 @@
       "vol_20d": 38.15,
       "rsi_14": 59.92,
       "trend_r2": 0.72,
-      "news_sentiment": 0.01,
+      "news_sentiment": 0.017,
       "news_veto": false,
-      "alpha_score": 0.63,
+      "alpha_score": 0.631,
       "eligible": true
     }
   ]

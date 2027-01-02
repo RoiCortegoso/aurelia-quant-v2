@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.7. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2027-01-02T07:31:01Z",
+  "last_updated": "2027-01-02T07:40:53Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (125 aptos) y 207 titulares en tiempo real de 20 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (125 aptos) y 213 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 2.8,
       "weight_pct": 20.14,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.339,
+      "last_alpha_score": 0.338,
       "news_alert": null
     },
     {
@@ -159,26 +159,9 @@
       "vol_20d": 17.12,
       "rsi_14": 61.8,
       "trend_r2": 0.747,
-      "news_sentiment": 0.059,
+      "news_sentiment": 0.048,
       "news_veto": false,
-      "alpha_score": 0.823,
-      "eligible": true
-    },
-    {
-      "ticker": "PTC",
-      "name": "PTC Inc.",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 186.91,
-      "change_1d_pct": 0.0,
-      "ret_3m": 34.59,
-      "rel_strength_spy": 39.59,
-      "vol_20d": 3.19,
-      "rsi_14": 63.11,
-      "trend_r2": 0.611,
-      "news_sentiment": -0.013,
-      "news_veto": false,
-      "alpha_score": 0.818,
+      "alpha_score": 0.822,
       "eligible": true
     },
     {
@@ -213,6 +196,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.806,
+      "eligible": true
+    },
+    {
+      "ticker": "PTC",
+      "name": "PTC Inc.",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 186.91,
+      "change_1d_pct": 0.0,
+      "ret_3m": 34.59,
+      "rel_strength_spy": 39.59,
+      "vol_20d": 3.19,
+      "rsi_14": 63.11,
+      "trend_r2": 0.611,
+      "news_sentiment": -0.175,
+      "news_veto": true,
+      "alpha_score": 0.799,
       "eligible": true
     },
     {
@@ -414,9 +414,9 @@
       "vol_20d": 21.84,
       "rsi_14": 60.77,
       "trend_r2": 0.748,
-      "news_sentiment": 0.159,
+      "news_sentiment": 0.195,
       "news_veto": false,
-      "alpha_score": 0.726,
+      "alpha_score": 0.73,
       "eligible": true
     },
     {
@@ -686,26 +686,9 @@
       "vol_20d": 31.05,
       "rsi_14": 61.96,
       "trend_r2": 0.714,
-      "news_sentiment": -0.013,
+      "news_sentiment": -0.035,
       "news_veto": false,
-      "alpha_score": 0.672,
-      "eligible": true
-    },
-    {
-      "ticker": "BILL",
-      "name": "Bill Holdings",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 58.52,
-      "change_1d_pct": -0.05,
-      "ret_3m": 40.93,
-      "rel_strength_spy": 45.93,
-      "vol_20d": 4.63,
-      "rsi_14": 62.47,
-      "trend_r2": 0.681,
-      "news_sentiment": -0.013,
-      "news_veto": false,
-      "alpha_score": 0.672,
+      "alpha_score": 0.67,
       "eligible": true
     },
     {
@@ -726,20 +709,20 @@
       "eligible": true
     },
     {
-      "ticker": "TYL",
-      "name": "Tyler Technologies",
+      "ticker": "BILL",
+      "name": "Bill Holdings",
       "sector": "Information Technology",
       "region": "US",
-      "price_eur": 394.27,
-      "change_1d_pct": 0.29,
-      "ret_3m": 25.91,
-      "rel_strength_spy": 30.91,
-      "vol_20d": 19.03,
-      "rsi_14": 55.26,
-      "trend_r2": 0.592,
-      "news_sentiment": -0.013,
+      "price_eur": 58.52,
+      "change_1d_pct": -0.05,
+      "ret_3m": 40.93,
+      "rel_strength_spy": 45.93,
+      "vol_20d": 4.63,
+      "rsi_14": 62.47,
+      "trend_r2": 0.681,
+      "news_sentiment": -0.035,
       "news_veto": false,
-      "alpha_score": 0.666,
+      "alpha_score": 0.67,
       "eligible": true
     },
     {
@@ -774,6 +757,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.665,
+      "eligible": true
+    },
+    {
+      "ticker": "TYL",
+      "name": "Tyler Technologies",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 394.27,
+      "change_1d_pct": 0.29,
+      "ret_3m": 25.91,
+      "rel_strength_spy": 30.91,
+      "vol_20d": 19.03,
+      "rsi_14": 55.26,
+      "trend_r2": 0.592,
+      "news_sentiment": -0.035,
+      "news_veto": false,
+      "alpha_score": 0.664,
       "eligible": true
     },
     {

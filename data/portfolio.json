@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.7. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2027-01-02T06:40:58Z",
+  "last_updated": "2027-01-02T06:51:11Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (125 aptos) y 212 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (125 aptos) y 206 titulares en tiempo real de 20 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -50,8 +50,8 @@
       "unrealized_pnl_pct": 2.8,
       "weight_pct": 20.14,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.324,
-      "news_alert": "Breaking SHY: Dylan Harper just misses a triple-double as the Spurs rout the Wizards 120-101 - ABC News - Breaking News, Latest News and Videos"
+      "last_alpha_score": 0.35,
+      "news_alert": null
     },
     {
       "ticker": "EXPO",
@@ -176,7 +176,7 @@
       "vol_20d": 3.19,
       "rsi_14": 63.11,
       "trend_r2": 0.611,
-      "news_sentiment": -0.08,
+      "news_sentiment": -0.081,
       "news_veto": true,
       "alpha_score": 0.81,
       "eligible": true
@@ -505,23 +505,6 @@
       "eligible": true
     },
     {
-      "ticker": "SN",
-      "name": "SharkNinja",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 227.34,
-      "change_1d_pct": -1.89,
-      "ret_3m": 33.34,
-      "rel_strength_spy": 38.34,
-      "vol_20d": 37.85,
-      "rsi_14": 48.93,
-      "trend_r2": 0.861,
-      "news_sentiment": 0.134,
-      "news_veto": false,
-      "alpha_score": 0.71,
-      "eligible": true
-    },
-    {
       "ticker": "PHIA.AS",
       "name": "Koninklijke Philips",
       "sector": "Health Care",
@@ -534,6 +517,23 @@
       "rsi_14": 55.31,
       "trend_r2": 0.752,
       "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.709,
+      "eligible": true
+    },
+    {
+      "ticker": "SN",
+      "name": "SharkNinja",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 227.34,
+      "change_1d_pct": -1.89,
+      "ret_3m": 33.34,
+      "rel_strength_spy": 38.34,
+      "vol_20d": 37.85,
+      "rsi_14": 48.93,
+      "trend_r2": 0.861,
+      "news_sentiment": 0.122,
       "news_veto": false,
       "alpha_score": 0.709,
       "eligible": true
@@ -686,7 +686,7 @@
       "vol_20d": 31.05,
       "rsi_14": 61.96,
       "trend_r2": 0.714,
-      "news_sentiment": -0.029,
+      "news_sentiment": -0.031,
       "news_veto": false,
       "alpha_score": 0.67,
       "eligible": true
@@ -720,7 +720,7 @@
       "vol_20d": 4.63,
       "rsi_14": 62.47,
       "trend_r2": 0.681,
-      "news_sentiment": -0.029,
+      "news_sentiment": -0.031,
       "news_veto": false,
       "alpha_score": 0.67,
       "eligible": true
@@ -771,7 +771,7 @@
       "vol_20d": 19.03,
       "rsi_14": 55.26,
       "trend_r2": 0.592,
-      "news_sentiment": -0.029,
+      "news_sentiment": -0.031,
       "news_veto": false,
       "alpha_score": 0.664,
       "eligible": true
@@ -1015,23 +1015,6 @@
       "eligible": true
     },
     {
-      "ticker": "ITX.MC",
-      "name": "Inditex",
-      "sector": "Consumer Discretionary",
-      "region": "Spain",
-      "price_eur": 59.4,
-      "change_1d_pct": -0.5,
-      "ret_3m": 13.31,
-      "rel_strength_spy": 18.31,
-      "vol_20d": 11.9,
-      "rsi_14": 54.74,
-      "trend_r2": 0.561,
-      "news_sentiment": 0.298,
-      "news_veto": false,
-      "alpha_score": 0.644,
-      "eligible": true
-    },
-    {
       "ticker": "COR",
       "name": "Cencora",
       "sector": "Health Care",
@@ -1060,9 +1043,26 @@
       "vol_20d": 28.2,
       "rsi_14": 58.64,
       "trend_r2": 0.665,
-      "news_sentiment": 0.134,
+      "news_sentiment": 0.122,
       "news_veto": false,
-      "alpha_score": 0.643,
+      "alpha_score": 0.642,
+      "eligible": true
+    },
+    {
+      "ticker": "ITX.MC",
+      "name": "Inditex",
+      "sector": "Consumer Discretionary",
+      "region": "Spain",
+      "price_eur": 59.4,
+      "change_1d_pct": -0.5,
+      "ret_3m": 13.31,
+      "rel_strength_spy": 18.31,
+      "vol_20d": 11.9,
+      "rsi_14": 54.74,
+      "trend_r2": 0.561,
+      "news_sentiment": 0.276,
+      "news_veto": false,
+      "alpha_score": 0.641,
       "eligible": true
     },
     {
@@ -1117,23 +1117,6 @@
       "eligible": true
     },
     {
-      "ticker": "MCD",
-      "name": "McDonald's",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 273.66,
-      "change_1d_pct": -0.06,
-      "ret_3m": 25.34,
-      "rel_strength_spy": 30.34,
-      "vol_20d": 12.67,
-      "rsi_14": 62.98,
-      "trend_r2": 0.548,
-      "news_sentiment": 0.134,
-      "news_veto": false,
-      "alpha_score": 0.634,
-      "eligible": true
-    },
-    {
       "ticker": "SPOT",
       "name": "Spotify Technology",
       "sector": "Communication Services",
@@ -1146,6 +1129,23 @@
       "rsi_14": 54.69,
       "trend_r2": 0.624,
       "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.633,
+      "eligible": true
+    },
+    {
+      "ticker": "MCD",
+      "name": "McDonald's",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 273.66,
+      "change_1d_pct": -0.06,
+      "ret_3m": 25.34,
+      "rel_strength_spy": 30.34,
+      "vol_20d": 12.67,
+      "rsi_14": 62.98,
+      "trend_r2": 0.548,
+      "news_sentiment": 0.122,
       "news_veto": false,
       "alpha_score": 0.633,
       "eligible": true

@@ -26,7 +26,7 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.7. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2027-01-02T05:40:58Z",
+  "last_updated": "2027-01-02T05:50:53Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (125 aptos) y 213 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 2.8,
       "weight_pct": 20.14,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.324,
+      "last_alpha_score": 0.325,
       "news_alert": "Breaking SHY: Dylan Harper just misses a triple-double as the Spurs rout the Wizards 120-101 - ABC News - Breaking News, Latest News and Videos"
     },
     {
@@ -159,9 +159,9 @@
       "vol_20d": 17.12,
       "rsi_14": 61.8,
       "trend_r2": 0.747,
-      "news_sentiment": 0.043,
+      "news_sentiment": 0.047,
       "news_veto": false,
-      "alpha_score": 0.821,
+      "alpha_score": 0.822,
       "eligible": true
     },
     {
@@ -176,7 +176,7 @@
       "vol_20d": 3.19,
       "rsi_14": 63.11,
       "trend_r2": 0.611,
-      "news_sentiment": -0.111,
+      "news_sentiment": -0.11,
       "news_veto": true,
       "alpha_score": 0.807,
       "eligible": true
@@ -505,6 +505,23 @@
       "eligible": true
     },
     {
+      "ticker": "SN",
+      "name": "SharkNinja",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 227.34,
+      "change_1d_pct": -1.89,
+      "ret_3m": 33.34,
+      "rel_strength_spy": 38.34,
+      "vol_20d": 37.85,
+      "rsi_14": 48.93,
+      "trend_r2": 0.861,
+      "news_sentiment": 0.134,
+      "news_veto": false,
+      "alpha_score": 0.71,
+      "eligible": true
+    },
+    {
       "ticker": "PHIA.AS",
       "name": "Koninklijke Philips",
       "sector": "Health Care",
@@ -624,23 +641,6 @@
       "eligible": true
     },
     {
-      "ticker": "SN",
-      "name": "SharkNinja",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 227.34,
-      "change_1d_pct": -1.89,
-      "ret_3m": 33.34,
-      "rel_strength_spy": 38.34,
-      "vol_20d": 37.85,
-      "rsi_14": 48.93,
-      "trend_r2": 0.861,
-      "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.694,
-      "eligible": true
-    },
-    {
       "ticker": "CTAS",
       "name": "Cintas",
       "sector": "Industrials",
@@ -686,9 +686,26 @@
       "vol_20d": 31.05,
       "rsi_14": 61.96,
       "trend_r2": 0.714,
-      "news_sentiment": -0.03,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.67,
+      "alpha_score": 0.671,
+      "eligible": true
+    },
+    {
+      "ticker": "BILL",
+      "name": "Bill Holdings",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 58.52,
+      "change_1d_pct": -0.05,
+      "ret_3m": 40.93,
+      "rel_strength_spy": 45.93,
+      "vol_20d": 4.63,
+      "rsi_14": 62.47,
+      "trend_r2": 0.681,
+      "news_sentiment": -0.029,
+      "news_veto": false,
+      "alpha_score": 0.671,
       "eligible": true
     },
     {
@@ -709,20 +726,20 @@
       "eligible": true
     },
     {
-      "ticker": "BILL",
-      "name": "Bill Holdings",
+      "ticker": "TYL",
+      "name": "Tyler Technologies",
       "sector": "Information Technology",
       "region": "US",
-      "price_eur": 58.52,
-      "change_1d_pct": -0.05,
-      "ret_3m": 40.93,
-      "rel_strength_spy": 45.93,
-      "vol_20d": 4.63,
-      "rsi_14": 62.47,
-      "trend_r2": 0.681,
-      "news_sentiment": -0.03,
+      "price_eur": 394.27,
+      "change_1d_pct": 0.29,
+      "ret_3m": 25.91,
+      "rel_strength_spy": 30.91,
+      "vol_20d": 19.03,
+      "rsi_14": 55.26,
+      "trend_r2": 0.592,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.67,
+      "alpha_score": 0.665,
       "eligible": true
     },
     {
@@ -757,23 +774,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.665,
-      "eligible": true
-    },
-    {
-      "ticker": "TYL",
-      "name": "Tyler Technologies",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 394.27,
-      "change_1d_pct": 0.29,
-      "ret_3m": 25.91,
-      "rel_strength_spy": 30.91,
-      "vol_20d": 19.03,
-      "rsi_14": 55.26,
-      "trend_r2": 0.592,
-      "news_sentiment": -0.03,
-      "news_veto": false,
-      "alpha_score": 0.664,
       "eligible": true
     },
     {
@@ -1015,6 +1015,23 @@
       "eligible": true
     },
     {
+      "ticker": "ITX.MC",
+      "name": "Inditex",
+      "sector": "Consumer Discretionary",
+      "region": "Spain",
+      "price_eur": 59.4,
+      "change_1d_pct": -0.5,
+      "ret_3m": 13.31,
+      "rel_strength_spy": 18.31,
+      "vol_20d": 11.9,
+      "rsi_14": 54.74,
+      "trend_r2": 0.561,
+      "news_sentiment": 0.298,
+      "news_veto": false,
+      "alpha_score": 0.644,
+      "eligible": true
+    },
+    {
       "ticker": "COR",
       "name": "Cencora",
       "sector": "Health Care",
@@ -1029,6 +1046,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.644,
+      "eligible": true
+    },
+    {
+      "ticker": "DRI",
+      "name": "Darden Restaurants",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 232.16,
+      "change_1d_pct": -1.41,
+      "ret_3m": 25.01,
+      "rel_strength_spy": 30.01,
+      "vol_20d": 28.2,
+      "rsi_14": 58.64,
+      "trend_r2": 0.665,
+      "news_sentiment": 0.134,
+      "news_veto": false,
+      "alpha_score": 0.643,
       "eligible": true
     },
     {
@@ -1083,6 +1117,23 @@
       "eligible": true
     },
     {
+      "ticker": "MCD",
+      "name": "McDonald's",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 273.66,
+      "change_1d_pct": -0.06,
+      "ret_3m": 25.34,
+      "rel_strength_spy": 30.34,
+      "vol_20d": 12.67,
+      "rsi_14": 62.98,
+      "trend_r2": 0.548,
+      "news_sentiment": 0.134,
+      "news_veto": false,
+      "alpha_score": 0.634,
+      "eligible": true
+    },
+    {
       "ticker": "SPOT",
       "name": "Spotify Technology",
       "sector": "Communication Services",
@@ -1114,57 +1165,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.632,
-      "eligible": true
-    },
-    {
-      "ticker": "DRI",
-      "name": "Darden Restaurants",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 232.16,
-      "change_1d_pct": -1.41,
-      "ret_3m": 25.01,
-      "rel_strength_spy": 30.01,
-      "vol_20d": 28.2,
-      "rsi_14": 58.64,
-      "trend_r2": 0.665,
-      "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.627,
-      "eligible": true
-    },
-    {
-      "ticker": "DG",
-      "name": "Dollar General",
-      "sector": "Consumer Staples",
-      "region": "US",
-      "price_eur": 133.54,
-      "change_1d_pct": -0.79,
-      "ret_3m": 18.98,
-      "rel_strength_spy": 23.98,
-      "vol_20d": 25.66,
-      "rsi_14": 54.43,
-      "trend_r2": 0.679,
-      "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.626,
-      "eligible": true
-    },
-    {
-      "ticker": "CDW",
-      "name": "CDW Corporation",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 177.31,
-      "change_1d_pct": -1.4,
-      "ret_3m": 38.22,
-      "rel_strength_spy": 43.22,
-      "vol_20d": 38.15,
-      "rsi_14": 59.92,
-      "trend_r2": 0.72,
-      "news_sentiment": -0.03,
-      "news_veto": false,
-      "alpha_score": 0.625,
       "eligible": true
     }
   ]

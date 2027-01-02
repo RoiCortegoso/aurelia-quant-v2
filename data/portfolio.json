@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.7. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2027-01-02T15:00:58Z",
+  "last_updated": "2027-01-02T15:10:55Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (125 aptos) y 203 titulares en tiempo real de 19 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (125 aptos) y 197 titulares en tiempo real de 18 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -148,23 +148,6 @@
   ],
   "top_screener": [
     {
-      "ticker": "MSI",
-      "name": "Motorola Solutions",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 535.68,
-      "change_1d_pct": -1.41,
-      "ret_3m": 26.55,
-      "rel_strength_spy": 31.55,
-      "vol_20d": 17.12,
-      "rsi_14": 61.8,
-      "trend_r2": 0.747,
-      "news_sentiment": -0.003,
-      "news_veto": false,
-      "alpha_score": 0.816,
-      "eligible": true
-    },
-    {
       "ticker": "PTC",
       "name": "PTC Inc.",
       "sector": "Information Technology",
@@ -176,9 +159,43 @@
       "vol_20d": 3.19,
       "rsi_14": 63.11,
       "trend_r2": 0.611,
-      "news_sentiment": -0.049,
-      "news_veto": true,
-      "alpha_score": 0.814,
+      "news_sentiment": 0.005,
+      "news_veto": false,
+      "alpha_score": 0.821,
+      "eligible": true
+    },
+    {
+      "ticker": "MSI",
+      "name": "Motorola Solutions",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 535.68,
+      "change_1d_pct": -1.41,
+      "ret_3m": 26.55,
+      "rel_strength_spy": 31.55,
+      "vol_20d": 17.12,
+      "rsi_14": 61.8,
+      "trend_r2": 0.747,
+      "news_sentiment": 0.003,
+      "news_veto": false,
+      "alpha_score": 0.816,
+      "eligible": true
+    },
+    {
+      "ticker": "DIS",
+      "name": "Walt Disney Company (The)",
+      "sector": "Communication Services",
+      "region": "US",
+      "price_eur": 126.04,
+      "change_1d_pct": -1.29,
+      "ret_3m": 32.39,
+      "rel_strength_spy": 37.39,
+      "vol_20d": 19.7,
+      "rsi_14": 60.71,
+      "trend_r2": 0.849,
+      "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.807,
       "eligible": true
     },
     {
@@ -196,23 +213,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.806,
-      "eligible": true
-    },
-    {
-      "ticker": "DIS",
-      "name": "Walt Disney Company (The)",
-      "sector": "Communication Services",
-      "region": "US",
-      "price_eur": 126.04,
-      "change_1d_pct": -1.29,
-      "ret_3m": 32.39,
-      "rel_strength_spy": 37.39,
-      "vol_20d": 19.7,
-      "rsi_14": 60.71,
-      "trend_r2": 0.849,
-      "news_sentiment": -0.059,
-      "news_veto": false,
-      "alpha_score": 0.8,
       "eligible": true
     },
     {
@@ -261,9 +261,9 @@
       "vol_20d": 14.22,
       "rsi_14": 60.91,
       "trend_r2": 0.819,
-      "news_sentiment": 0.445,
+      "news_sentiment": 0.448,
       "news_veto": false,
-      "alpha_score": 0.77,
+      "alpha_score": 0.771,
       "eligible": true
     },
     {
@@ -278,7 +278,7 @@
       "vol_20d": 16.89,
       "rsi_14": 58.43,
       "trend_r2": 0.734,
-      "news_sentiment": 0.064,
+      "news_sentiment": 0.07,
       "news_veto": false,
       "alpha_score": 0.767,
       "eligible": true
@@ -295,7 +295,7 @@
       "vol_20d": 15.64,
       "rsi_14": 63.39,
       "trend_r2": 0.779,
-      "news_sentiment": 0.064,
+      "news_sentiment": 0.07,
       "news_veto": false,
       "alpha_score": 0.765,
       "eligible": true
@@ -363,7 +363,7 @@
       "vol_20d": 18.78,
       "rsi_14": 52.61,
       "trend_r2": 0.808,
-      "news_sentiment": 0.064,
+      "news_sentiment": 0.07,
       "news_veto": false,
       "alpha_score": 0.743,
       "eligible": true
@@ -397,7 +397,7 @@
       "vol_20d": 17.05,
       "rsi_14": 55.69,
       "trend_r2": 0.731,
-      "news_sentiment": 0.064,
+      "news_sentiment": 0.07,
       "news_veto": false,
       "alpha_score": 0.739,
       "eligible": true
@@ -431,7 +431,7 @@
       "vol_20d": 18.81,
       "rsi_14": 50.73,
       "trend_r2": 0.762,
-      "news_sentiment": 0.064,
+      "news_sentiment": 0.07,
       "news_veto": false,
       "alpha_score": 0.727,
       "eligible": true
@@ -465,9 +465,9 @@
       "vol_20d": 21.84,
       "rsi_14": 60.77,
       "trend_r2": 0.748,
-      "news_sentiment": 0.109,
+      "news_sentiment": 0.136,
       "news_veto": false,
-      "alpha_score": 0.72,
+      "alpha_score": 0.723,
       "eligible": true
     },
     {
@@ -533,7 +533,7 @@
       "vol_20d": 14.96,
       "rsi_14": 53.46,
       "trend_r2": 0.671,
-      "news_sentiment": 0.064,
+      "news_sentiment": 0.07,
       "news_veto": false,
       "alpha_score": 0.711,
       "eligible": true
@@ -584,7 +584,7 @@
       "vol_20d": 23.67,
       "rsi_14": 64.12,
       "trend_r2": 0.749,
-      "news_sentiment": 0.064,
+      "news_sentiment": 0.07,
       "news_veto": false,
       "alpha_score": 0.701,
       "eligible": true
@@ -686,7 +686,7 @@
       "vol_20d": 26.95,
       "rsi_14": 53.94,
       "trend_r2": 0.661,
-      "news_sentiment": 0.064,
+      "news_sentiment": 0.07,
       "news_veto": false,
       "alpha_score": 0.677,
       "eligible": true
@@ -703,9 +703,9 @@
       "vol_20d": 31.05,
       "rsi_14": 61.96,
       "trend_r2": 0.714,
-      "news_sentiment": -0.005,
+      "news_sentiment": 0.005,
       "news_veto": false,
-      "alpha_score": 0.673,
+      "alpha_score": 0.675,
       "eligible": true
     },
     {
@@ -720,9 +720,9 @@
       "vol_20d": 4.63,
       "rsi_14": 62.47,
       "trend_r2": 0.681,
-      "news_sentiment": -0.005,
+      "news_sentiment": 0.005,
       "news_veto": false,
-      "alpha_score": 0.673,
+      "alpha_score": 0.675,
       "eligible": true
     },
     {
@@ -737,9 +737,9 @@
       "vol_20d": 19.03,
       "rsi_14": 55.26,
       "trend_r2": 0.592,
-      "news_sentiment": -0.005,
+      "news_sentiment": 0.005,
       "news_veto": false,
-      "alpha_score": 0.667,
+      "alpha_score": 0.669,
       "eligible": true
     },
     {
@@ -890,7 +890,7 @@
       "vol_20d": 17.28,
       "rsi_14": 64.62,
       "trend_r2": 0.81,
-      "news_sentiment": 0.064,
+      "news_sentiment": 0.07,
       "news_veto": false,
       "alpha_score": 0.657,
       "eligible": true
@@ -1009,7 +1009,7 @@
       "vol_20d": 15.41,
       "rsi_14": 53.74,
       "trend_r2": 0.744,
-      "news_sentiment": 0.064,
+      "news_sentiment": 0.07,
       "news_veto": false,
       "alpha_score": 0.647,
       "eligible": true
@@ -1077,7 +1077,7 @@
       "vol_20d": 18.36,
       "rsi_14": 53.46,
       "trend_r2": 0.616,
-      "news_sentiment": 0.064,
+      "news_sentiment": 0.07,
       "news_veto": false,
       "alpha_score": 0.642,
       "eligible": true
@@ -1134,6 +1134,23 @@
       "eligible": true
     },
     {
+      "ticker": "SPOT",
+      "name": "Spotify Technology",
+      "sector": "Communication Services",
+      "region": "Europe",
+      "price_eur": 591.82,
+      "change_1d_pct": 0.18,
+      "ret_3m": 26.99,
+      "rel_strength_spy": 31.99,
+      "vol_20d": 27.38,
+      "rsi_14": 54.69,
+      "trend_r2": 0.624,
+      "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.633,
+      "eligible": true
+    },
+    {
       "ticker": "WELL",
       "name": "Welltower",
       "sector": "Real Estate",
@@ -1146,23 +1163,6 @@
       "rsi_14": 54.24,
       "trend_r2": 0.604,
       "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.632,
-      "eligible": true
-    },
-    {
-      "ticker": "OLLI",
-      "name": "Ollie's Bargain Outlet",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 92.93,
-      "change_1d_pct": -1.79,
-      "ret_3m": 11.47,
-      "rel_strength_spy": 16.47,
-      "vol_20d": 35.44,
-      "rsi_14": 52.77,
-      "trend_r2": 0.809,
-      "news_sentiment": 0.169,
       "news_veto": false,
       "alpha_score": 0.632,
       "eligible": true

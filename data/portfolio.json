@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.7. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2027-01-02T16:21:01Z",
+  "last_updated": "2027-01-02T16:30:53Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (125 aptos) y 196 titulares en tiempo real de 20 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (125 aptos) y 209 titulares en tiempo real de 19 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -159,9 +159,9 @@
       "vol_20d": 17.12,
       "rsi_14": 61.8,
       "trend_r2": 0.747,
-      "news_sentiment": -0.003,
+      "news_sentiment": -0.006,
       "news_veto": false,
-      "alpha_score": 0.816,
+      "alpha_score": 0.815,
       "eligible": true
     },
     {
@@ -176,7 +176,7 @@
       "vol_20d": 3.19,
       "rsi_14": 63.11,
       "trend_r2": 0.611,
-      "news_sentiment": -0.052,
+      "news_sentiment": -0.053,
       "news_veto": true,
       "alpha_score": 0.814,
       "eligible": true
@@ -261,7 +261,7 @@
       "vol_20d": 14.22,
       "rsi_14": 60.91,
       "trend_r2": 0.819,
-      "news_sentiment": 0.427,
+      "news_sentiment": 0.428,
       "news_veto": false,
       "alpha_score": 0.768,
       "eligible": true
@@ -278,9 +278,9 @@
       "vol_20d": 16.89,
       "rsi_14": 58.43,
       "trend_r2": 0.734,
-      "news_sentiment": 0.028,
+      "news_sentiment": 0.03,
       "news_veto": false,
-      "alpha_score": 0.762,
+      "alpha_score": 0.763,
       "eligible": true
     },
     {
@@ -295,9 +295,9 @@
       "vol_20d": 15.64,
       "rsi_14": 63.39,
       "trend_r2": 0.779,
-      "news_sentiment": 0.028,
+      "news_sentiment": 0.03,
       "news_veto": false,
-      "alpha_score": 0.76,
+      "alpha_score": 0.761,
       "eligible": true
     },
     {
@@ -380,9 +380,9 @@
       "vol_20d": 18.78,
       "rsi_14": 52.61,
       "trend_r2": 0.808,
-      "news_sentiment": 0.028,
+      "news_sentiment": 0.03,
       "news_veto": false,
-      "alpha_score": 0.738,
+      "alpha_score": 0.739,
       "eligible": true
     },
     {
@@ -397,9 +397,9 @@
       "vol_20d": 17.05,
       "rsi_14": 55.69,
       "trend_r2": 0.731,
-      "news_sentiment": 0.028,
+      "news_sentiment": 0.03,
       "news_veto": false,
-      "alpha_score": 0.734,
+      "alpha_score": 0.735,
       "eligible": true
     },
     {
@@ -448,9 +448,9 @@
       "vol_20d": 18.81,
       "rsi_14": 50.73,
       "trend_r2": 0.762,
-      "news_sentiment": 0.028,
+      "news_sentiment": 0.03,
       "news_veto": false,
-      "alpha_score": 0.722,
+      "alpha_score": 0.723,
       "eligible": true
     },
     {
@@ -465,7 +465,7 @@
       "vol_20d": 21.84,
       "rsi_14": 60.77,
       "trend_r2": 0.748,
-      "news_sentiment": 0.115,
+      "news_sentiment": 0.116,
       "news_veto": false,
       "alpha_score": 0.721,
       "eligible": true
@@ -499,9 +499,9 @@
       "vol_20d": 37.85,
       "rsi_14": 48.93,
       "trend_r2": 0.861,
-      "news_sentiment": 0.159,
+      "news_sentiment": 0.167,
       "news_veto": false,
-      "alpha_score": 0.713,
+      "alpha_score": 0.714,
       "eligible": true
     },
     {
@@ -550,9 +550,9 @@
       "vol_20d": 14.96,
       "rsi_14": 53.46,
       "trend_r2": 0.671,
-      "news_sentiment": 0.028,
+      "news_sentiment": 0.03,
       "news_veto": false,
-      "alpha_score": 0.706,
+      "alpha_score": 0.707,
       "eligible": true
     },
     {
@@ -601,7 +601,7 @@
       "vol_20d": 23.67,
       "rsi_14": 64.12,
       "trend_r2": 0.749,
-      "news_sentiment": 0.014,
+      "news_sentiment": 0.015,
       "news_veto": false,
       "alpha_score": 0.695,
       "eligible": true
@@ -686,24 +686,7 @@
       "vol_20d": 31.05,
       "rsi_14": 61.96,
       "trend_r2": 0.714,
-      "news_sentiment": -0.005,
-      "news_veto": false,
-      "alpha_score": 0.673,
-      "eligible": true
-    },
-    {
-      "ticker": "BILL",
-      "name": "Bill Holdings",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 58.52,
-      "change_1d_pct": -0.05,
-      "ret_3m": 40.93,
-      "rel_strength_spy": 45.93,
-      "vol_20d": 4.63,
-      "rsi_14": 62.47,
-      "trend_r2": 0.681,
-      "news_sentiment": -0.005,
+      "news_sentiment": -0.006,
       "news_veto": false,
       "alpha_score": 0.673,
       "eligible": true
@@ -720,9 +703,26 @@
       "vol_20d": 26.95,
       "rsi_14": 53.94,
       "trend_r2": 0.661,
-      "news_sentiment": 0.028,
+      "news_sentiment": 0.03,
       "news_veto": false,
-      "alpha_score": 0.672,
+      "alpha_score": 0.673,
+      "eligible": true
+    },
+    {
+      "ticker": "BILL",
+      "name": "Bill Holdings",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 58.52,
+      "change_1d_pct": -0.05,
+      "ret_3m": 40.93,
+      "rel_strength_spy": 45.93,
+      "vol_20d": 4.63,
+      "rsi_14": 62.47,
+      "trend_r2": 0.681,
+      "news_sentiment": -0.006,
+      "news_veto": false,
+      "alpha_score": 0.673,
       "eligible": true
     },
     {
@@ -737,7 +737,7 @@
       "vol_20d": 19.03,
       "rsi_14": 55.26,
       "trend_r2": 0.592,
-      "news_sentiment": -0.005,
+      "news_sentiment": -0.006,
       "news_veto": false,
       "alpha_score": 0.667,
       "eligible": true
@@ -913,6 +913,23 @@
       "eligible": true
     },
     {
+      "ticker": "MUV2.DE",
+      "name": "Munich Re",
+      "sector": "Financials",
+      "region": "Europe",
+      "price_eur": 600.0,
+      "change_1d_pct": 0.27,
+      "ret_3m": 19.43,
+      "rel_strength_spy": 24.43,
+      "vol_20d": 17.28,
+      "rsi_14": 64.62,
+      "trend_r2": 0.81,
+      "news_sentiment": 0.03,
+      "news_veto": false,
+      "alpha_score": 0.653,
+      "eligible": true
+    },
+    {
       "ticker": "BCO",
       "name": "Brink's",
       "sector": "Industrials",
@@ -947,23 +964,6 @@
       "eligible": true
     },
     {
-      "ticker": "MUV2.DE",
-      "name": "Munich Re",
-      "sector": "Financials",
-      "region": "Europe",
-      "price_eur": 600.0,
-      "change_1d_pct": 0.27,
-      "ret_3m": 19.43,
-      "rel_strength_spy": 24.43,
-      "vol_20d": 17.28,
-      "rsi_14": 64.62,
-      "trend_r2": 0.81,
-      "news_sentiment": 0.028,
-      "news_veto": false,
-      "alpha_score": 0.652,
-      "eligible": true
-    },
-    {
       "ticker": "KR",
       "name": "Kroger",
       "sector": "Consumer Staples",
@@ -981,6 +981,23 @@
       "eligible": true
     },
     {
+      "ticker": "DRI",
+      "name": "Darden Restaurants",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 232.16,
+      "change_1d_pct": -1.41,
+      "ret_3m": 25.01,
+      "rel_strength_spy": 30.01,
+      "vol_20d": 28.2,
+      "rsi_14": 58.64,
+      "trend_r2": 0.665,
+      "news_sentiment": 0.167,
+      "news_veto": false,
+      "alpha_score": 0.647,
+      "eligible": true
+    },
+    {
       "ticker": "AMGN",
       "name": "Amgen",
       "sector": "Health Care",
@@ -993,23 +1010,6 @@
       "rsi_14": 50.74,
       "trend_r2": 0.636,
       "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.646,
-      "eligible": true
-    },
-    {
-      "ticker": "DRI",
-      "name": "Darden Restaurants",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 232.16,
-      "change_1d_pct": -1.41,
-      "ret_3m": 25.01,
-      "rel_strength_spy": 30.01,
-      "vol_20d": 28.2,
-      "rsi_14": 58.64,
-      "trend_r2": 0.665,
-      "news_sentiment": 0.159,
       "news_veto": false,
       "alpha_score": 0.646,
       "eligible": true
@@ -1060,9 +1060,43 @@
       "vol_20d": 15.41,
       "rsi_14": 53.74,
       "trend_r2": 0.744,
-      "news_sentiment": 0.028,
+      "news_sentiment": 0.03,
       "news_veto": false,
-      "alpha_score": 0.642,
+      "alpha_score": 0.643,
+      "eligible": true
+    },
+    {
+      "ticker": "ITX.MC",
+      "name": "Inditex",
+      "sector": "Consumer Discretionary",
+      "region": "Spain",
+      "price_eur": 59.4,
+      "change_1d_pct": -0.5,
+      "ret_3m": 13.31,
+      "rel_strength_spy": 18.31,
+      "vol_20d": 11.9,
+      "rsi_14": 54.74,
+      "trend_r2": 0.561,
+      "news_sentiment": 0.271,
+      "news_veto": false,
+      "alpha_score": 0.641,
+      "eligible": true
+    },
+    {
+      "ticker": "MCD",
+      "name": "McDonald's",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 273.66,
+      "change_1d_pct": -0.06,
+      "ret_3m": 25.34,
+      "rel_strength_spy": 30.34,
+      "vol_20d": 12.67,
+      "rsi_14": 62.98,
+      "trend_r2": 0.548,
+      "news_sentiment": 0.167,
+      "news_veto": false,
+      "alpha_score": 0.638,
       "eligible": true
     },
     {
@@ -1083,23 +1117,6 @@
       "eligible": true
     },
     {
-      "ticker": "MCD",
-      "name": "McDonald's",
-      "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 273.66,
-      "change_1d_pct": -0.06,
-      "ret_3m": 25.34,
-      "rel_strength_spy": 30.34,
-      "vol_20d": 12.67,
-      "rsi_14": 62.98,
-      "trend_r2": 0.548,
-      "news_sentiment": 0.159,
-      "news_veto": false,
-      "alpha_score": 0.637,
-      "eligible": true
-    },
-    {
       "ticker": "SIGI",
       "name": "Selective Insurance Group",
       "sector": "Financials",
@@ -1111,9 +1128,9 @@
       "vol_20d": 18.36,
       "rsi_14": 53.46,
       "trend_r2": 0.616,
-      "news_sentiment": 0.028,
+      "news_sentiment": 0.03,
       "news_veto": false,
-      "alpha_score": 0.637,
+      "alpha_score": 0.638,
       "eligible": true
     },
     {
@@ -1145,26 +1162,9 @@
       "vol_20d": 35.44,
       "rsi_14": 52.77,
       "trend_r2": 0.809,
-      "news_sentiment": 0.159,
+      "news_sentiment": 0.167,
       "news_veto": false,
-      "alpha_score": 0.631,
-      "eligible": true
-    },
-    {
-      "ticker": "CDW",
-      "name": "CDW Corporation",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 177.31,
-      "change_1d_pct": -1.4,
-      "ret_3m": 38.22,
-      "rel_strength_spy": 43.22,
-      "vol_20d": 38.15,
-      "rsi_14": 59.92,
-      "trend_r2": 0.72,
-      "news_sentiment": -0.005,
-      "news_veto": false,
-      "alpha_score": 0.628,
+      "alpha_score": 0.632,
       "eligible": true
     }
   ]

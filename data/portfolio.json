@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.7. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2027-01-02T05:20:56Z",
+  "last_updated": "2027-01-02T05:30:56Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (125 aptos) y 211 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (125 aptos) y 205 titulares en tiempo real de 19 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -50,8 +50,8 @@
       "unrealized_pnl_pct": 2.8,
       "weight_pct": 20.14,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.325,
-      "news_alert": "Breaking SHY: Dylan Harper just misses a triple-double as the Spurs rout the Wizards 120-101 - ABC News - Breaking News, Latest News and Videos"
+      "last_alpha_score": 0.35,
+      "news_alert": null
     },
     {
       "ticker": "EXPO",
@@ -159,9 +159,9 @@
       "vol_20d": 17.12,
       "rsi_14": 61.8,
       "trend_r2": 0.747,
-      "news_sentiment": 0.054,
+      "news_sentiment": -0.021,
       "news_veto": false,
-      "alpha_score": 0.822,
+      "alpha_score": 0.813,
       "eligible": true
     },
     {
@@ -176,26 +176,9 @@
       "vol_20d": 3.19,
       "rsi_14": 63.11,
       "trend_r2": 0.611,
-      "news_sentiment": -0.112,
+      "news_sentiment": -0.117,
       "news_veto": true,
-      "alpha_score": 0.807,
-      "eligible": true
-    },
-    {
-      "ticker": "DIS",
-      "name": "Walt Disney Company (The)",
-      "sector": "Communication Services",
-      "region": "US",
-      "price_eur": 126.04,
-      "change_1d_pct": -1.29,
-      "ret_3m": 32.39,
-      "rel_strength_spy": 37.39,
-      "vol_20d": 19.7,
-      "rsi_14": 60.71,
-      "trend_r2": 0.849,
-      "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.807,
+      "alpha_score": 0.806,
       "eligible": true
     },
     {
@@ -213,6 +196,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.806,
+      "eligible": true
+    },
+    {
+      "ticker": "DIS",
+      "name": "Walt Disney Company (The)",
+      "sector": "Communication Services",
+      "region": "US",
+      "price_eur": 126.04,
+      "change_1d_pct": -1.29,
+      "ret_3m": 32.39,
+      "rel_strength_spy": 37.39,
+      "vol_20d": 19.7,
+      "rsi_14": 60.71,
+      "trend_r2": 0.849,
+      "news_sentiment": -0.081,
+      "news_veto": false,
+      "alpha_score": 0.797,
       "eligible": true
     },
     {
@@ -278,9 +278,9 @@
       "vol_20d": 16.89,
       "rsi_14": 58.43,
       "trend_r2": 0.734,
-      "news_sentiment": 0.015,
+      "news_sentiment": 0.011,
       "news_veto": false,
-      "alpha_score": 0.761,
+      "alpha_score": 0.76,
       "eligible": true
     },
     {
@@ -295,9 +295,9 @@
       "vol_20d": 15.64,
       "rsi_14": 63.39,
       "trend_r2": 0.779,
-      "news_sentiment": 0.015,
+      "news_sentiment": 0.011,
       "news_veto": false,
-      "alpha_score": 0.759,
+      "alpha_score": 0.758,
       "eligible": true
     },
     {
@@ -363,26 +363,9 @@
       "vol_20d": 18.78,
       "rsi_14": 52.61,
       "trend_r2": 0.808,
-      "news_sentiment": 0.015,
+      "news_sentiment": 0.011,
       "news_veto": false,
-      "alpha_score": 0.737,
-      "eligible": true
-    },
-    {
-      "ticker": "ICE",
-      "name": "Intercontinental Exchange",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 170.21,
-      "change_1d_pct": -0.68,
-      "ret_3m": 19.0,
-      "rel_strength_spy": 24.0,
-      "vol_20d": 17.05,
-      "rsi_14": 55.69,
-      "trend_r2": 0.731,
-      "news_sentiment": 0.015,
-      "news_veto": false,
-      "alpha_score": 0.733,
+      "alpha_score": 0.736,
       "eligible": true
     },
     {
@@ -403,6 +386,23 @@
       "eligible": true
     },
     {
+      "ticker": "ICE",
+      "name": "Intercontinental Exchange",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 170.21,
+      "change_1d_pct": -0.68,
+      "ret_3m": 19.0,
+      "rel_strength_spy": 24.0,
+      "vol_20d": 17.05,
+      "rsi_14": 55.69,
+      "trend_r2": 0.731,
+      "news_sentiment": 0.011,
+      "news_veto": false,
+      "alpha_score": 0.732,
+      "eligible": true
+    },
+    {
       "ticker": "NDAQ",
       "name": "Nasdaq, Inc.",
       "sector": "Financials",
@@ -414,9 +414,9 @@
       "vol_20d": 21.84,
       "rsi_14": 60.77,
       "trend_r2": 0.748,
-      "news_sentiment": 0.173,
+      "news_sentiment": 0.159,
       "news_veto": false,
-      "alpha_score": 0.728,
+      "alpha_score": 0.726,
       "eligible": true
     },
     {
@@ -448,26 +448,9 @@
       "vol_20d": 18.81,
       "rsi_14": 50.73,
       "trend_r2": 0.762,
-      "news_sentiment": 0.015,
+      "news_sentiment": 0.011,
       "news_veto": false,
-      "alpha_score": 0.721,
-      "eligible": true
-    },
-    {
-      "ticker": "BRK-B",
-      "name": "Berkshire Hathaway",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 556.72,
-      "change_1d_pct": -0.74,
-      "ret_3m": 17.28,
-      "rel_strength_spy": 22.28,
-      "vol_20d": 14.22,
-      "rsi_14": 60.91,
-      "trend_r2": 0.819,
-      "news_sentiment": 0.015,
-      "news_veto": false,
-      "alpha_score": 0.719,
+      "alpha_score": 0.72,
       "eligible": true
     },
     {
@@ -483,6 +466,23 @@
       "rsi_14": 55.76,
       "trend_r2": 0.81,
       "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.718,
+      "eligible": true
+    },
+    {
+      "ticker": "BRK-B",
+      "name": "Berkshire Hathaway",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 556.72,
+      "change_1d_pct": -0.74,
+      "ret_3m": 17.28,
+      "rel_strength_spy": 22.28,
+      "vol_20d": 14.22,
+      "rsi_14": 60.91,
+      "trend_r2": 0.819,
+      "news_sentiment": 0.011,
       "news_veto": false,
       "alpha_score": 0.718,
       "eligible": true
@@ -550,9 +550,9 @@
       "vol_20d": 14.96,
       "rsi_14": 53.46,
       "trend_r2": 0.671,
-      "news_sentiment": 0.015,
+      "news_sentiment": 0.011,
       "news_veto": false,
-      "alpha_score": 0.705,
+      "alpha_score": 0.704,
       "eligible": true
     },
     {
@@ -618,7 +618,7 @@
       "vol_20d": 23.67,
       "rsi_14": 64.12,
       "trend_r2": 0.749,
-      "news_sentiment": 0.007,
+      "news_sentiment": 0.005,
       "news_veto": false,
       "alpha_score": 0.694,
       "eligible": true
@@ -686,9 +686,9 @@
       "vol_20d": 26.95,
       "rsi_14": 53.94,
       "trend_r2": 0.661,
-      "news_sentiment": 0.015,
+      "news_sentiment": 0.011,
       "news_veto": false,
-      "alpha_score": 0.671,
+      "alpha_score": 0.67,
       "eligible": true
     },
     {
@@ -703,9 +703,9 @@
       "vol_20d": 31.05,
       "rsi_14": 61.96,
       "trend_r2": 0.714,
-      "news_sentiment": -0.032,
+      "news_sentiment": -0.043,
       "news_veto": false,
-      "alpha_score": 0.67,
+      "alpha_score": 0.669,
       "eligible": true
     },
     {
@@ -720,9 +720,9 @@
       "vol_20d": 4.63,
       "rsi_14": 62.47,
       "trend_r2": 0.681,
-      "news_sentiment": -0.032,
+      "news_sentiment": -0.043,
       "news_veto": false,
-      "alpha_score": 0.67,
+      "alpha_score": 0.669,
       "eligible": true
     },
     {
@@ -760,23 +760,6 @@
       "eligible": true
     },
     {
-      "ticker": "TYL",
-      "name": "Tyler Technologies",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 394.27,
-      "change_1d_pct": 0.29,
-      "ret_3m": 25.91,
-      "rel_strength_spy": 30.91,
-      "vol_20d": 19.03,
-      "rsi_14": 55.26,
-      "trend_r2": 0.592,
-      "news_sentiment": -0.032,
-      "news_veto": false,
-      "alpha_score": 0.664,
-      "eligible": true
-    },
-    {
       "ticker": "TSN",
       "name": "Tyson Foods",
       "sector": "Consumer Staples",
@@ -806,6 +789,23 @@
       "rsi_14": 48.46,
       "trend_r2": 0.786,
       "news_sentiment": 0.0,
+      "news_veto": false,
+      "alpha_score": 0.663,
+      "eligible": true
+    },
+    {
+      "ticker": "TYL",
+      "name": "Tyler Technologies",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 394.27,
+      "change_1d_pct": 0.29,
+      "ret_3m": 25.91,
+      "rel_strength_spy": 30.91,
+      "vol_20d": 19.03,
+      "rsi_14": 55.26,
+      "trend_r2": 0.592,
+      "news_sentiment": -0.043,
       "news_veto": false,
       "alpha_score": 0.663,
       "eligible": true
@@ -947,23 +947,6 @@
       "eligible": true
     },
     {
-      "ticker": "MUV2.DE",
-      "name": "Munich Re",
-      "sector": "Financials",
-      "region": "Europe",
-      "price_eur": 600.0,
-      "change_1d_pct": 0.27,
-      "ret_3m": 19.43,
-      "rel_strength_spy": 24.43,
-      "vol_20d": 17.28,
-      "rsi_14": 64.62,
-      "trend_r2": 0.81,
-      "news_sentiment": 0.015,
-      "news_veto": false,
-      "alpha_score": 0.651,
-      "eligible": true
-    },
-    {
       "ticker": "KR",
       "name": "Kroger",
       "sector": "Consumer Staples",
@@ -978,6 +961,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.651,
+      "eligible": true
+    },
+    {
+      "ticker": "MUV2.DE",
+      "name": "Munich Re",
+      "sector": "Financials",
+      "region": "Europe",
+      "price_eur": 600.0,
+      "change_1d_pct": 0.27,
+      "ret_3m": 19.43,
+      "rel_strength_spy": 24.43,
+      "vol_20d": 17.28,
+      "rsi_14": 64.62,
+      "trend_r2": 0.81,
+      "news_sentiment": 0.011,
+      "news_veto": false,
+      "alpha_score": 0.65,
       "eligible": true
     },
     {
@@ -1043,9 +1043,9 @@
       "vol_20d": 15.41,
       "rsi_14": 53.74,
       "trend_r2": 0.744,
-      "news_sentiment": 0.015,
+      "news_sentiment": 0.011,
       "news_veto": false,
-      "alpha_score": 0.641,
+      "alpha_score": 0.64,
       "eligible": true
     },
     {
@@ -1077,26 +1077,9 @@
       "vol_20d": 18.36,
       "rsi_14": 53.46,
       "trend_r2": 0.616,
-      "news_sentiment": 0.015,
+      "news_sentiment": 0.011,
       "news_veto": false,
-      "alpha_score": 0.636,
-      "eligible": true
-    },
-    {
-      "ticker": "SPOT",
-      "name": "Spotify Technology",
-      "sector": "Communication Services",
-      "region": "Europe",
-      "price_eur": 591.82,
-      "change_1d_pct": 0.18,
-      "ret_3m": 26.99,
-      "rel_strength_spy": 31.99,
-      "vol_20d": 27.38,
-      "rsi_14": 54.69,
-      "trend_r2": 0.624,
-      "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.633,
+      "alpha_score": 0.635,
       "eligible": true
     },
     {
@@ -1114,6 +1097,23 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.632,
+      "eligible": true
+    },
+    {
+      "ticker": "SPOT",
+      "name": "Spotify Technology",
+      "sector": "Communication Services",
+      "region": "Europe",
+      "price_eur": 591.82,
+      "change_1d_pct": 0.18,
+      "ret_3m": 26.99,
+      "rel_strength_spy": 31.99,
+      "vol_20d": 27.38,
+      "rsi_14": 54.69,
+      "trend_r2": 0.624,
+      "news_sentiment": -0.037,
+      "news_veto": false,
+      "alpha_score": 0.629,
       "eligible": true
     },
     {
@@ -1151,18 +1151,18 @@
       "eligible": true
     },
     {
-      "ticker": "CDW",
-      "name": "CDW Corporation",
-      "sector": "Information Technology",
+      "ticker": "EW",
+      "name": "Edwards Lifesciences",
+      "sector": "Health Care",
       "region": "US",
-      "price_eur": 177.31,
-      "change_1d_pct": -1.4,
-      "ret_3m": 38.22,
-      "rel_strength_spy": 43.22,
-      "vol_20d": 38.15,
-      "rsi_14": 59.92,
-      "trend_r2": 0.72,
-      "news_sentiment": -0.032,
+      "price_eur": 98.28,
+      "change_1d_pct": -0.6,
+      "ret_3m": 21.65,
+      "rel_strength_spy": 26.65,
+      "vol_20d": 14.84,
+      "rsi_14": 45.01,
+      "trend_r2": 0.738,
+      "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.625,
       "eligible": true

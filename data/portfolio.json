@@ -26,7 +26,7 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.7. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2027-01-02T13:40:53Z",
+  "last_updated": "2027-01-02T13:50:54Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (125 aptos) y 217 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 2.8,
       "weight_pct": 20.14,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.33,
+      "last_alpha_score": 0.342,
       "news_alert": null
     },
     {
@@ -148,6 +148,23 @@
   ],
   "top_screener": [
     {
+      "ticker": "DIS",
+      "name": "Walt Disney Company (The)",
+      "sector": "Communication Services",
+      "region": "US",
+      "price_eur": 126.04,
+      "change_1d_pct": -1.29,
+      "ret_3m": 32.39,
+      "rel_strength_spy": 37.39,
+      "vol_20d": 19.7,
+      "rsi_14": 60.71,
+      "trend_r2": 0.849,
+      "news_sentiment": 0.08,
+      "news_veto": false,
+      "alpha_score": 0.817,
+      "eligible": true
+    },
+    {
       "ticker": "MSI",
       "name": "Motorola Solutions",
       "sector": "Information Technology",
@@ -160,23 +177,6 @@
       "rsi_14": 61.8,
       "trend_r2": 0.747,
       "news_sentiment": -0.004,
-      "news_veto": false,
-      "alpha_score": 0.816,
-      "eligible": true
-    },
-    {
-      "ticker": "DIS",
-      "name": "Walt Disney Company (The)",
-      "sector": "Communication Services",
-      "region": "US",
-      "price_eur": 126.04,
-      "change_1d_pct": -1.29,
-      "ret_3m": 32.39,
-      "rel_strength_spy": 37.39,
-      "vol_20d": 19.7,
-      "rsi_14": 60.71,
-      "trend_r2": 0.849,
-      "news_sentiment": 0.075,
       "news_veto": false,
       "alpha_score": 0.816,
       "eligible": true
@@ -261,9 +261,9 @@
       "vol_20d": 14.22,
       "rsi_14": 60.91,
       "trend_r2": 0.819,
-      "news_sentiment": 0.436,
+      "news_sentiment": 0.44,
       "news_veto": false,
-      "alpha_score": 0.769,
+      "alpha_score": 0.77,
       "eligible": true
     },
     {
@@ -278,7 +278,7 @@
       "vol_20d": 16.89,
       "rsi_14": 58.43,
       "trend_r2": 0.734,
-      "news_sentiment": 0.046,
+      "news_sentiment": 0.054,
       "news_veto": false,
       "alpha_score": 0.765,
       "eligible": true
@@ -295,7 +295,7 @@
       "vol_20d": 15.64,
       "rsi_14": 63.39,
       "trend_r2": 0.779,
-      "news_sentiment": 0.046,
+      "news_sentiment": 0.054,
       "news_veto": false,
       "alpha_score": 0.763,
       "eligible": true
@@ -363,7 +363,7 @@
       "vol_20d": 18.78,
       "rsi_14": 52.61,
       "trend_r2": 0.808,
-      "news_sentiment": 0.046,
+      "news_sentiment": 0.054,
       "news_veto": false,
       "alpha_score": 0.741,
       "eligible": true
@@ -397,7 +397,7 @@
       "vol_20d": 17.05,
       "rsi_14": 55.69,
       "trend_r2": 0.731,
-      "news_sentiment": 0.046,
+      "news_sentiment": 0.054,
       "news_veto": false,
       "alpha_score": 0.737,
       "eligible": true
@@ -420,6 +420,23 @@
       "eligible": true
     },
     {
+      "ticker": "NDAQ",
+      "name": "Nasdaq, Inc.",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 108.68,
+      "change_1d_pct": -0.89,
+      "ret_3m": 25.35,
+      "rel_strength_spy": 30.35,
+      "vol_20d": 21.84,
+      "rsi_14": 60.77,
+      "trend_r2": 0.748,
+      "news_sentiment": 0.156,
+      "news_veto": false,
+      "alpha_score": 0.726,
+      "eligible": true
+    },
+    {
       "ticker": "MA",
       "name": "Mastercard",
       "sector": "Financials",
@@ -431,7 +448,7 @@
       "vol_20d": 18.81,
       "rsi_14": 50.73,
       "trend_r2": 0.762,
-      "news_sentiment": 0.046,
+      "news_sentiment": 0.054,
       "news_veto": false,
       "alpha_score": 0.725,
       "eligible": true
@@ -451,23 +468,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.725,
-      "eligible": true
-    },
-    {
-      "ticker": "NDAQ",
-      "name": "Nasdaq, Inc.",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 108.68,
-      "change_1d_pct": -0.89,
-      "ret_3m": 25.35,
-      "rel_strength_spy": 30.35,
-      "vol_20d": 21.84,
-      "rsi_14": 60.77,
-      "trend_r2": 0.748,
-      "news_sentiment": 0.133,
-      "news_veto": false,
-      "alpha_score": 0.723,
       "eligible": true
     },
     {
@@ -499,9 +499,9 @@
       "vol_20d": 37.85,
       "rsi_14": 48.93,
       "trend_r2": 0.861,
-      "news_sentiment": 0.18,
+      "news_sentiment": 0.173,
       "news_veto": false,
-      "alpha_score": 0.716,
+      "alpha_score": 0.715,
       "eligible": true
     },
     {
@@ -550,7 +550,7 @@
       "vol_20d": 14.96,
       "rsi_14": 53.46,
       "trend_r2": 0.671,
-      "news_sentiment": 0.046,
+      "news_sentiment": 0.054,
       "news_veto": false,
       "alpha_score": 0.709,
       "eligible": true
@@ -601,7 +601,7 @@
       "vol_20d": 23.67,
       "rsi_14": 64.12,
       "trend_r2": 0.749,
-      "news_sentiment": 0.023,
+      "news_sentiment": 0.027,
       "news_veto": false,
       "alpha_score": 0.696,
       "eligible": true
@@ -686,7 +686,7 @@
       "vol_20d": 26.95,
       "rsi_14": 53.94,
       "trend_r2": 0.661,
-      "news_sentiment": 0.046,
+      "news_sentiment": 0.054,
       "news_veto": false,
       "alpha_score": 0.675,
       "eligible": true
@@ -907,7 +907,7 @@
       "vol_20d": 17.28,
       "rsi_14": 64.62,
       "trend_r2": 0.81,
-      "news_sentiment": 0.046,
+      "news_sentiment": 0.054,
       "news_veto": false,
       "alpha_score": 0.655,
       "eligible": true
@@ -992,9 +992,9 @@
       "vol_20d": 28.2,
       "rsi_14": 58.64,
       "trend_r2": 0.665,
-      "news_sentiment": 0.18,
+      "news_sentiment": 0.173,
       "news_veto": false,
-      "alpha_score": 0.649,
+      "alpha_score": 0.648,
       "eligible": true
     },
     {
@@ -1012,23 +1012,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.646,
-      "eligible": true
-    },
-    {
-      "ticker": "ITX.MC",
-      "name": "Inditex",
-      "sector": "Consumer Discretionary",
-      "region": "Spain",
-      "price_eur": 59.4,
-      "change_1d_pct": -0.5,
-      "ret_3m": 13.31,
-      "rel_strength_spy": 18.31,
-      "vol_20d": 11.9,
-      "rsi_14": 54.74,
-      "trend_r2": 0.561,
-      "news_sentiment": 0.31,
-      "news_veto": false,
-      "alpha_score": 0.645,
       "eligible": true
     },
     {
@@ -1060,7 +1043,7 @@
       "vol_20d": 15.41,
       "rsi_14": 53.74,
       "trend_r2": 0.744,
-      "news_sentiment": 0.046,
+      "news_sentiment": 0.054,
       "news_veto": false,
       "alpha_score": 0.645,
       "eligible": true
@@ -1083,20 +1066,20 @@
       "eligible": true
     },
     {
-      "ticker": "MCD",
-      "name": "McDonald's",
+      "ticker": "ITX.MC",
+      "name": "Inditex",
       "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 273.66,
-      "change_1d_pct": -0.06,
-      "ret_3m": 25.34,
-      "rel_strength_spy": 30.34,
-      "vol_20d": 12.67,
-      "rsi_14": 62.98,
-      "trend_r2": 0.548,
-      "news_sentiment": 0.18,
+      "region": "Spain",
+      "price_eur": 59.4,
+      "change_1d_pct": -0.5,
+      "ret_3m": 13.31,
+      "rel_strength_spy": 18.31,
+      "vol_20d": 11.9,
+      "rsi_14": 54.74,
+      "trend_r2": 0.561,
+      "news_sentiment": 0.274,
       "news_veto": false,
-      "alpha_score": 0.64,
+      "alpha_score": 0.641,
       "eligible": true
     },
     {
@@ -1111,9 +1094,43 @@
       "vol_20d": 18.36,
       "rsi_14": 53.46,
       "trend_r2": 0.616,
-      "news_sentiment": 0.046,
+      "news_sentiment": 0.054,
       "news_veto": false,
       "alpha_score": 0.64,
+      "eligible": true
+    },
+    {
+      "ticker": "MCD",
+      "name": "McDonald's",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 273.66,
+      "change_1d_pct": -0.06,
+      "ret_3m": 25.34,
+      "rel_strength_spy": 30.34,
+      "vol_20d": 12.67,
+      "rsi_14": 62.98,
+      "trend_r2": 0.548,
+      "news_sentiment": 0.173,
+      "news_veto": false,
+      "alpha_score": 0.639,
+      "eligible": true
+    },
+    {
+      "ticker": "SPOT",
+      "name": "Spotify Technology",
+      "sector": "Communication Services",
+      "region": "Europe",
+      "price_eur": 591.82,
+      "change_1d_pct": 0.18,
+      "ret_3m": 26.99,
+      "rel_strength_spy": 31.99,
+      "vol_20d": 27.38,
+      "rsi_14": 54.69,
+      "trend_r2": 0.624,
+      "news_sentiment": 0.04,
+      "news_veto": false,
+      "alpha_score": 0.638,
       "eligible": true
     },
     {
@@ -1134,23 +1151,6 @@
       "eligible": true
     },
     {
-      "ticker": "SPOT",
-      "name": "Spotify Technology",
-      "sector": "Communication Services",
-      "region": "Europe",
-      "price_eur": 591.82,
-      "change_1d_pct": 0.18,
-      "ret_3m": 26.99,
-      "rel_strength_spy": 31.99,
-      "vol_20d": 27.38,
-      "rsi_14": 54.69,
-      "trend_r2": 0.624,
-      "news_sentiment": 0.037,
-      "news_veto": false,
-      "alpha_score": 0.637,
-      "eligible": true
-    },
-    {
       "ticker": "OLLI",
       "name": "Ollie's Bargain Outlet",
       "sector": "Consumer Discretionary",
@@ -1162,9 +1162,9 @@
       "vol_20d": 35.44,
       "rsi_14": 52.77,
       "trend_r2": 0.809,
-      "news_sentiment": 0.18,
+      "news_sentiment": 0.173,
       "news_veto": false,
-      "alpha_score": 0.634,
+      "alpha_score": 0.633,
       "eligible": true
     }
   ]

@@ -26,7 +26,7 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.7. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2027-01-02T10:11:03Z",
+  "last_updated": "2027-01-02T10:20:56Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (125 aptos) y 213 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
@@ -96,7 +96,7 @@
       "unrealized_pnl_pct": 4.57,
       "weight_pct": 20.49,
       "opened_at": "2026-12-24T14:30:58Z",
-      "last_alpha_score": 0.692,
+      "last_alpha_score": 0.693,
       "news_alert": null
     },
     {
@@ -148,23 +148,6 @@
   ],
   "top_screener": [
     {
-      "ticker": "MSI",
-      "name": "Motorola Solutions",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 535.68,
-      "change_1d_pct": -1.41,
-      "ret_3m": 26.55,
-      "rel_strength_spy": 31.55,
-      "vol_20d": 17.12,
-      "rsi_14": 61.8,
-      "trend_r2": 0.747,
-      "news_sentiment": 0.068,
-      "news_veto": false,
-      "alpha_score": 0.824,
-      "eligible": true
-    },
-    {
       "ticker": "PTC",
       "name": "PTC Inc.",
       "sector": "Information Technology",
@@ -176,9 +159,26 @@
       "vol_20d": 3.19,
       "rsi_14": 63.11,
       "trend_r2": 0.611,
-      "news_sentiment": -0.053,
-      "news_veto": true,
-      "alpha_score": 0.814,
+      "news_sentiment": 0.003,
+      "news_veto": false,
+      "alpha_score": 0.82,
+      "eligible": true
+    },
+    {
+      "ticker": "MSI",
+      "name": "Motorola Solutions",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 535.68,
+      "change_1d_pct": -1.41,
+      "ret_3m": 26.55,
+      "rel_strength_spy": 31.55,
+      "vol_20d": 17.12,
+      "rsi_14": 61.8,
+      "trend_r2": 0.747,
+      "news_sentiment": 0.003,
+      "news_veto": false,
+      "alpha_score": 0.816,
       "eligible": true
     },
     {
@@ -278,9 +278,9 @@
       "vol_20d": 16.89,
       "rsi_14": 58.43,
       "trend_r2": 0.734,
-      "news_sentiment": -0.015,
+      "news_sentiment": 0.003,
       "news_veto": false,
-      "alpha_score": 0.757,
+      "alpha_score": 0.759,
       "eligible": true
     },
     {
@@ -295,9 +295,9 @@
       "vol_20d": 15.64,
       "rsi_14": 63.39,
       "trend_r2": 0.779,
-      "news_sentiment": -0.015,
+      "news_sentiment": 0.003,
       "news_veto": false,
-      "alpha_score": 0.755,
+      "alpha_score": 0.757,
       "eligible": true
     },
     {
@@ -363,9 +363,9 @@
       "vol_20d": 18.78,
       "rsi_14": 52.61,
       "trend_r2": 0.808,
-      "news_sentiment": -0.015,
+      "news_sentiment": 0.003,
       "news_veto": false,
-      "alpha_score": 0.733,
+      "alpha_score": 0.735,
       "eligible": true
     },
     {
@@ -397,9 +397,9 @@
       "vol_20d": 17.05,
       "rsi_14": 55.69,
       "trend_r2": 0.731,
-      "news_sentiment": -0.015,
+      "news_sentiment": 0.003,
       "news_veto": false,
-      "alpha_score": 0.729,
+      "alpha_score": 0.731,
       "eligible": true
     },
     {
@@ -420,6 +420,40 @@
       "eligible": true
     },
     {
+      "ticker": "NDAQ",
+      "name": "Nasdaq, Inc.",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 108.68,
+      "change_1d_pct": -0.89,
+      "ret_3m": 25.35,
+      "rel_strength_spy": 30.35,
+      "vol_20d": 21.84,
+      "rsi_14": 60.77,
+      "trend_r2": 0.748,
+      "news_sentiment": 0.128,
+      "news_veto": false,
+      "alpha_score": 0.722,
+      "eligible": true
+    },
+    {
+      "ticker": "MA",
+      "name": "Mastercard",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 629.74,
+      "change_1d_pct": -1.91,
+      "ret_3m": 20.84,
+      "rel_strength_spy": 25.84,
+      "vol_20d": 18.81,
+      "rsi_14": 50.73,
+      "trend_r2": 0.762,
+      "news_sentiment": 0.003,
+      "news_veto": false,
+      "alpha_score": 0.719,
+      "eligible": true
+    },
+    {
       "ticker": "UNA.AS",
       "name": "Unilever PLC",
       "sector": "Consumer Staples",
@@ -437,40 +471,6 @@
       "eligible": true
     },
     {
-      "ticker": "NDAQ",
-      "name": "Nasdaq, Inc.",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 108.68,
-      "change_1d_pct": -0.89,
-      "ret_3m": 25.35,
-      "rel_strength_spy": 30.35,
-      "vol_20d": 21.84,
-      "rsi_14": 60.77,
-      "trend_r2": 0.748,
-      "news_sentiment": 0.09,
-      "news_veto": false,
-      "alpha_score": 0.718,
-      "eligible": true
-    },
-    {
-      "ticker": "MA",
-      "name": "Mastercard",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 629.74,
-      "change_1d_pct": -1.91,
-      "ret_3m": 20.84,
-      "rel_strength_spy": 25.84,
-      "vol_20d": 18.81,
-      "rsi_14": 50.73,
-      "trend_r2": 0.762,
-      "news_sentiment": -0.015,
-      "news_veto": false,
-      "alpha_score": 0.717,
-      "eligible": true
-    },
-    {
       "ticker": "BRK-B",
       "name": "Berkshire Hathaway",
       "sector": "Financials",
@@ -482,9 +482,9 @@
       "vol_20d": 14.22,
       "rsi_14": 60.91,
       "trend_r2": 0.819,
-      "news_sentiment": -0.015,
+      "news_sentiment": 0.003,
       "news_veto": false,
-      "alpha_score": 0.715,
+      "alpha_score": 0.717,
       "eligible": true
     },
     {
@@ -567,9 +567,9 @@
       "vol_20d": 14.96,
       "rsi_14": 53.46,
       "trend_r2": 0.671,
-      "news_sentiment": -0.015,
+      "news_sentiment": 0.003,
       "news_veto": false,
-      "alpha_score": 0.701,
+      "alpha_score": 0.703,
       "eligible": true
     },
     {
@@ -635,9 +635,9 @@
       "vol_20d": 23.67,
       "rsi_14": 64.12,
       "trend_r2": 0.749,
-      "news_sentiment": -0.007,
+      "news_sentiment": 0.001,
       "news_veto": false,
-      "alpha_score": 0.692,
+      "alpha_score": 0.693,
       "eligible": true
     },
     {
@@ -686,7 +686,7 @@
       "vol_20d": 31.05,
       "rsi_14": 61.96,
       "trend_r2": 0.714,
-      "news_sentiment": 0.005,
+      "news_sentiment": 0.006,
       "news_veto": false,
       "alpha_score": 0.675,
       "eligible": true
@@ -703,26 +703,9 @@
       "vol_20d": 4.63,
       "rsi_14": 62.47,
       "trend_r2": 0.681,
-      "news_sentiment": 0.005,
+      "news_sentiment": 0.006,
       "news_veto": false,
       "alpha_score": 0.675,
-      "eligible": true
-    },
-    {
-      "ticker": "TYL",
-      "name": "Tyler Technologies",
-      "sector": "Information Technology",
-      "region": "US",
-      "price_eur": 394.27,
-      "change_1d_pct": 0.29,
-      "ret_3m": 25.91,
-      "rel_strength_spy": 30.91,
-      "vol_20d": 19.03,
-      "rsi_14": 55.26,
-      "trend_r2": 0.592,
-      "news_sentiment": 0.005,
-      "news_veto": false,
-      "alpha_score": 0.669,
       "eligible": true
     },
     {
@@ -737,9 +720,26 @@
       "vol_20d": 26.95,
       "rsi_14": 53.94,
       "trend_r2": 0.661,
-      "news_sentiment": -0.015,
+      "news_sentiment": 0.003,
       "news_veto": false,
-      "alpha_score": 0.667,
+      "alpha_score": 0.669,
+      "eligible": true
+    },
+    {
+      "ticker": "TYL",
+      "name": "Tyler Technologies",
+      "sector": "Information Technology",
+      "region": "US",
+      "price_eur": 394.27,
+      "change_1d_pct": 0.29,
+      "ret_3m": 25.91,
+      "rel_strength_spy": 30.91,
+      "vol_20d": 19.03,
+      "rsi_14": 55.26,
+      "trend_r2": 0.592,
+      "news_sentiment": 0.006,
+      "news_veto": false,
+      "alpha_score": 0.669,
       "eligible": true
     },
     {
@@ -975,9 +975,9 @@
       "vol_20d": 17.28,
       "rsi_14": 64.62,
       "trend_r2": 0.81,
-      "news_sentiment": -0.015,
+      "news_sentiment": 0.003,
       "news_veto": false,
-      "alpha_score": 0.647,
+      "alpha_score": 0.649,
       "eligible": true
     },
     {
@@ -1066,6 +1066,23 @@
       "eligible": true
     },
     {
+      "ticker": "MSCI",
+      "name": "MSCI",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 614.68,
+      "change_1d_pct": -0.62,
+      "ret_3m": 19.21,
+      "rel_strength_spy": 24.21,
+      "vol_20d": 15.41,
+      "rsi_14": 53.74,
+      "trend_r2": 0.744,
+      "news_sentiment": 0.003,
+      "news_veto": false,
+      "alpha_score": 0.639,
+      "eligible": true
+    },
+    {
       "ticker": "WM",
       "name": "Waste Management",
       "sector": "Industrials",
@@ -1083,20 +1100,20 @@
       "eligible": true
     },
     {
-      "ticker": "MSCI",
-      "name": "MSCI",
+      "ticker": "SIGI",
+      "name": "Selective Insurance Group",
       "sector": "Financials",
       "region": "US",
-      "price_eur": 614.68,
-      "change_1d_pct": -0.62,
-      "ret_3m": 19.21,
-      "rel_strength_spy": 24.21,
-      "vol_20d": 15.41,
-      "rsi_14": 53.74,
-      "trend_r2": 0.744,
-      "news_sentiment": -0.015,
+      "price_eur": 97.15,
+      "change_1d_pct": -0.08,
+      "ret_3m": 21.23,
+      "rel_strength_spy": 26.23,
+      "vol_20d": 18.36,
+      "rsi_14": 53.46,
+      "trend_r2": 0.616,
+      "news_sentiment": 0.003,
       "news_veto": false,
-      "alpha_score": 0.637,
+      "alpha_score": 0.634,
       "eligible": true
     },
     {
@@ -1146,23 +1163,6 @@
       "rsi_14": 54.24,
       "trend_r2": 0.604,
       "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.632,
-      "eligible": true
-    },
-    {
-      "ticker": "SIGI",
-      "name": "Selective Insurance Group",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 97.15,
-      "change_1d_pct": -0.08,
-      "ret_3m": 21.23,
-      "rel_strength_spy": 26.23,
-      "vol_20d": 18.36,
-      "rsi_14": 53.46,
-      "trend_r2": 0.616,
-      "news_sentiment": -0.015,
       "news_veto": false,
       "alpha_score": 0.632,
       "eligible": true

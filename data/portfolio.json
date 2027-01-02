@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.7. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2027-01-02T16:30:53Z",
+  "last_updated": "2027-01-02T16:40:52Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (125 aptos) y 209 titulares en tiempo real de 19 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
+  "last_run_summary": "Escaneados 999/1000 activos (125 aptos) y 214 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7.",
   "positions": [
     {
       "ticker": "SHY",
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 2.8,
       "weight_pct": 20.14,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.341,
+      "last_alpha_score": 0.331,
       "news_alert": null
     },
     {
@@ -96,7 +96,7 @@
       "unrealized_pnl_pct": 4.57,
       "weight_pct": 20.49,
       "opened_at": "2026-12-24T14:30:58Z",
-      "last_alpha_score": 0.695,
+      "last_alpha_score": 0.696,
       "news_alert": null
     },
     {
@@ -159,9 +159,9 @@
       "vol_20d": 17.12,
       "rsi_14": 61.8,
       "trend_r2": 0.747,
-      "news_sentiment": -0.006,
+      "news_sentiment": -0.003,
       "news_veto": false,
-      "alpha_score": 0.815,
+      "alpha_score": 0.816,
       "eligible": true
     },
     {
@@ -176,7 +176,7 @@
       "vol_20d": 3.19,
       "rsi_14": 63.11,
       "trend_r2": 0.611,
-      "news_sentiment": -0.053,
+      "news_sentiment": -0.049,
       "news_veto": true,
       "alpha_score": 0.814,
       "eligible": true
@@ -210,9 +210,9 @@
       "vol_20d": 19.7,
       "rsi_14": 60.71,
       "trend_r2": 0.849,
-      "news_sentiment": -0.1,
+      "news_sentiment": -0.095,
       "news_veto": false,
-      "alpha_score": 0.795,
+      "alpha_score": 0.796,
       "eligible": true
     },
     {
@@ -261,9 +261,9 @@
       "vol_20d": 14.22,
       "rsi_14": 60.91,
       "trend_r2": 0.819,
-      "news_sentiment": 0.428,
+      "news_sentiment": 0.437,
       "news_veto": false,
-      "alpha_score": 0.768,
+      "alpha_score": 0.769,
       "eligible": true
     },
     {
@@ -278,9 +278,9 @@
       "vol_20d": 16.89,
       "rsi_14": 58.43,
       "trend_r2": 0.734,
-      "news_sentiment": 0.03,
+      "news_sentiment": 0.05,
       "news_veto": false,
-      "alpha_score": 0.763,
+      "alpha_score": 0.765,
       "eligible": true
     },
     {
@@ -295,9 +295,9 @@
       "vol_20d": 15.64,
       "rsi_14": 63.39,
       "trend_r2": 0.779,
-      "news_sentiment": 0.03,
+      "news_sentiment": 0.05,
       "news_veto": false,
-      "alpha_score": 0.761,
+      "alpha_score": 0.763,
       "eligible": true
     },
     {
@@ -352,6 +352,23 @@
       "eligible": true
     },
     {
+      "ticker": "V",
+      "name": "Visa Inc.",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 411.84,
+      "change_1d_pct": -2.0,
+      "ret_3m": 20.9,
+      "rel_strength_spy": 25.9,
+      "vol_20d": 18.78,
+      "rsi_14": 52.61,
+      "trend_r2": 0.808,
+      "news_sentiment": 0.05,
+      "news_veto": false,
+      "alpha_score": 0.741,
+      "eligible": true
+    },
+    {
       "ticker": "BDX",
       "name": "Becton Dickinson",
       "sector": "Health Care",
@@ -369,23 +386,6 @@
       "eligible": true
     },
     {
-      "ticker": "V",
-      "name": "Visa Inc.",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 411.84,
-      "change_1d_pct": -2.0,
-      "ret_3m": 20.9,
-      "rel_strength_spy": 25.9,
-      "vol_20d": 18.78,
-      "rsi_14": 52.61,
-      "trend_r2": 0.808,
-      "news_sentiment": 0.03,
-      "news_veto": false,
-      "alpha_score": 0.739,
-      "eligible": true
-    },
-    {
       "ticker": "ICE",
       "name": "Intercontinental Exchange",
       "sector": "Financials",
@@ -397,9 +397,9 @@
       "vol_20d": 17.05,
       "rsi_14": 55.69,
       "trend_r2": 0.731,
-      "news_sentiment": 0.03,
+      "news_sentiment": 0.05,
       "news_veto": false,
-      "alpha_score": 0.735,
+      "alpha_score": 0.737,
       "eligible": true
     },
     {
@@ -420,20 +420,20 @@
       "eligible": true
     },
     {
-      "ticker": "MCK",
-      "name": "McKesson",
-      "sector": "Health Care",
+      "ticker": "NDAQ",
+      "name": "Nasdaq, Inc.",
+      "sector": "Financials",
       "region": "US",
-      "price_eur": 1036.61,
-      "change_1d_pct": -1.11,
-      "ret_3m": 21.71,
-      "rel_strength_spy": 26.71,
-      "vol_20d": 17.85,
-      "rsi_14": 58.38,
-      "trend_r2": 0.812,
-      "news_sentiment": 0.0,
+      "price_eur": 108.68,
+      "change_1d_pct": -0.89,
+      "ret_3m": 25.35,
+      "rel_strength_spy": 30.35,
+      "vol_20d": 21.84,
+      "rsi_14": 60.77,
+      "trend_r2": 0.748,
+      "news_sentiment": 0.181,
       "news_veto": false,
-      "alpha_score": 0.725,
+      "alpha_score": 0.729,
       "eligible": true
     },
     {
@@ -448,26 +448,26 @@
       "vol_20d": 18.81,
       "rsi_14": 50.73,
       "trend_r2": 0.762,
-      "news_sentiment": 0.03,
+      "news_sentiment": 0.05,
       "news_veto": false,
-      "alpha_score": 0.723,
+      "alpha_score": 0.725,
       "eligible": true
     },
     {
-      "ticker": "NDAQ",
-      "name": "Nasdaq, Inc.",
-      "sector": "Financials",
+      "ticker": "MCK",
+      "name": "McKesson",
+      "sector": "Health Care",
       "region": "US",
-      "price_eur": 108.68,
-      "change_1d_pct": -0.89,
-      "ret_3m": 25.35,
-      "rel_strength_spy": 30.35,
-      "vol_20d": 21.84,
-      "rsi_14": 60.77,
-      "trend_r2": 0.748,
-      "news_sentiment": 0.116,
+      "price_eur": 1036.61,
+      "change_1d_pct": -1.11,
+      "ret_3m": 21.71,
+      "rel_strength_spy": 26.71,
+      "vol_20d": 17.85,
+      "rsi_14": 58.38,
+      "trend_r2": 0.812,
+      "news_sentiment": 0.0,
       "news_veto": false,
-      "alpha_score": 0.721,
+      "alpha_score": 0.725,
       "eligible": true
     },
     {
@@ -550,9 +550,9 @@
       "vol_20d": 14.96,
       "rsi_14": 53.46,
       "trend_r2": 0.671,
-      "news_sentiment": 0.03,
+      "news_sentiment": 0.05,
       "news_veto": false,
-      "alpha_score": 0.707,
+      "alpha_score": 0.709,
       "eligible": true
     },
     {
@@ -601,9 +601,9 @@
       "vol_20d": 23.67,
       "rsi_14": 64.12,
       "trend_r2": 0.749,
-      "news_sentiment": 0.015,
+      "news_sentiment": 0.025,
       "news_veto": false,
-      "alpha_score": 0.695,
+      "alpha_score": 0.696,
       "eligible": true
     },
     {
@@ -675,23 +675,6 @@
       "eligible": true
     },
     {
-      "ticker": "CAP.PA",
-      "name": "Capgemini SE",
-      "sector": "Information Technology",
-      "region": "Europe",
-      "price_eur": 131.25,
-      "change_1d_pct": -0.42,
-      "ret_3m": 20.52,
-      "rel_strength_spy": 25.52,
-      "vol_20d": 31.05,
-      "rsi_14": 61.96,
-      "trend_r2": 0.714,
-      "news_sentiment": -0.006,
-      "news_veto": false,
-      "alpha_score": 0.673,
-      "eligible": true
-    },
-    {
       "ticker": "CPAY",
       "name": "Corpay",
       "sector": "Financials",
@@ -703,7 +686,24 @@
       "vol_20d": 26.95,
       "rsi_14": 53.94,
       "trend_r2": 0.661,
-      "news_sentiment": 0.03,
+      "news_sentiment": 0.05,
+      "news_veto": false,
+      "alpha_score": 0.675,
+      "eligible": true
+    },
+    {
+      "ticker": "CAP.PA",
+      "name": "Capgemini SE",
+      "sector": "Information Technology",
+      "region": "Europe",
+      "price_eur": 131.25,
+      "change_1d_pct": -0.42,
+      "ret_3m": 20.52,
+      "rel_strength_spy": 25.52,
+      "vol_20d": 31.05,
+      "rsi_14": 61.96,
+      "trend_r2": 0.714,
+      "news_sentiment": -0.005,
       "news_veto": false,
       "alpha_score": 0.673,
       "eligible": true
@@ -720,7 +720,7 @@
       "vol_20d": 4.63,
       "rsi_14": 62.47,
       "trend_r2": 0.681,
-      "news_sentiment": -0.006,
+      "news_sentiment": -0.005,
       "news_veto": false,
       "alpha_score": 0.673,
       "eligible": true
@@ -737,7 +737,7 @@
       "vol_20d": 19.03,
       "rsi_14": 55.26,
       "trend_r2": 0.592,
-      "news_sentiment": -0.006,
+      "news_sentiment": -0.005,
       "news_veto": false,
       "alpha_score": 0.667,
       "eligible": true
@@ -896,6 +896,23 @@
       "eligible": true
     },
     {
+      "ticker": "MUV2.DE",
+      "name": "Munich Re",
+      "sector": "Financials",
+      "region": "Europe",
+      "price_eur": 600.0,
+      "change_1d_pct": 0.27,
+      "ret_3m": 19.43,
+      "rel_strength_spy": 24.43,
+      "vol_20d": 17.28,
+      "rsi_14": 64.62,
+      "trend_r2": 0.81,
+      "news_sentiment": 0.05,
+      "news_veto": false,
+      "alpha_score": 0.655,
+      "eligible": true
+    },
+    {
       "ticker": "WAT",
       "name": "Waters Corporation",
       "sector": "Health Care",
@@ -910,23 +927,6 @@
       "news_sentiment": 0.0,
       "news_veto": false,
       "alpha_score": 0.654,
-      "eligible": true
-    },
-    {
-      "ticker": "MUV2.DE",
-      "name": "Munich Re",
-      "sector": "Financials",
-      "region": "Europe",
-      "price_eur": 600.0,
-      "change_1d_pct": 0.27,
-      "ret_3m": 19.43,
-      "rel_strength_spy": 24.43,
-      "vol_20d": 17.28,
-      "rsi_14": 64.62,
-      "trend_r2": 0.81,
-      "news_sentiment": 0.03,
-      "news_veto": false,
-      "alpha_score": 0.653,
       "eligible": true
     },
     {
@@ -1032,6 +1032,23 @@
       "eligible": true
     },
     {
+      "ticker": "MSCI",
+      "name": "MSCI",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 614.68,
+      "change_1d_pct": -0.62,
+      "ret_3m": 19.21,
+      "rel_strength_spy": 24.21,
+      "vol_20d": 15.41,
+      "rsi_14": 53.74,
+      "trend_r2": 0.744,
+      "news_sentiment": 0.05,
+      "news_veto": false,
+      "alpha_score": 0.645,
+      "eligible": true
+    },
+    {
       "ticker": "COR",
       "name": "Cencora",
       "sector": "Health Care",
@@ -1049,23 +1066,6 @@
       "eligible": true
     },
     {
-      "ticker": "MSCI",
-      "name": "MSCI",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 614.68,
-      "change_1d_pct": -0.62,
-      "ret_3m": 19.21,
-      "rel_strength_spy": 24.21,
-      "vol_20d": 15.41,
-      "rsi_14": 53.74,
-      "trend_r2": 0.744,
-      "news_sentiment": 0.03,
-      "news_veto": false,
-      "alpha_score": 0.643,
-      "eligible": true
-    },
-    {
       "ticker": "ITX.MC",
       "name": "Inditex",
       "sector": "Consumer Discretionary",
@@ -1080,6 +1080,23 @@
       "news_sentiment": 0.271,
       "news_veto": false,
       "alpha_score": 0.641,
+      "eligible": true
+    },
+    {
+      "ticker": "SIGI",
+      "name": "Selective Insurance Group",
+      "sector": "Financials",
+      "region": "US",
+      "price_eur": 97.15,
+      "change_1d_pct": -0.08,
+      "ret_3m": 21.23,
+      "rel_strength_spy": 26.23,
+      "vol_20d": 18.36,
+      "rsi_14": 53.46,
+      "trend_r2": 0.616,
+      "news_sentiment": 0.05,
+      "news_veto": false,
+      "alpha_score": 0.64,
       "eligible": true
     },
     {
@@ -1112,23 +1129,6 @@
       "rsi_14": 51.68,
       "trend_r2": 0.659,
       "news_sentiment": 0.0,
-      "news_veto": false,
-      "alpha_score": 0.638,
-      "eligible": true
-    },
-    {
-      "ticker": "SIGI",
-      "name": "Selective Insurance Group",
-      "sector": "Financials",
-      "region": "US",
-      "price_eur": 97.15,
-      "change_1d_pct": -0.08,
-      "ret_3m": 21.23,
-      "rel_strength_spy": 26.23,
-      "vol_20d": 18.36,
-      "rsi_14": 53.46,
-      "trend_r2": 0.616,
-      "news_sentiment": 0.03,
       "news_veto": false,
       "alpha_score": 0.638,
       "eligible": true

@@ -26,9 +26,9 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.7. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2027-01-02T18:30:54Z",
+  "last_updated": "2027-01-02T18:41:16Z",
   "last_run_status": "OK",
-  "last_run_summary": "Escaneados 999/1000 activos (125 aptos) y 207 titulares en tiempo real de 20 fuentes. Régimen: BEAR · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
+  "last_run_summary": "Escaneados 999/1000 activos (125 aptos) y 213 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
   "positions": [
     {
       "ticker": "SHY",
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 2.8,
       "weight_pct": 20.14,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.35,
+      "last_alpha_score": 0.343,
       "news_alert": null
     },
     {
@@ -482,9 +482,9 @@
       "vol_20d": 21.84,
       "rsi_14": 60.77,
       "trend_r2": 0.748,
-      "news_sentiment": 0.048,
+      "news_sentiment": 0.055,
       "news_veto": true,
-      "alpha_score": 0.713,
+      "alpha_score": 0.714,
       "eligible": true
     },
     {
@@ -516,9 +516,9 @@
       "vol_20d": 37.85,
       "rsi_14": 48.93,
       "trend_r2": 0.861,
-      "news_sentiment": 0.139,
+      "news_sentiment": 0.151,
       "news_veto": false,
-      "alpha_score": 0.711,
+      "alpha_score": 0.712,
       "eligible": true
     },
     {
@@ -1015,6 +1015,23 @@
       "eligible": true
     },
     {
+      "ticker": "DRI",
+      "name": "Darden Restaurants",
+      "sector": "Consumer Discretionary",
+      "region": "US",
+      "price_eur": 232.16,
+      "change_1d_pct": -1.41,
+      "ret_3m": 25.01,
+      "rel_strength_spy": 30.01,
+      "vol_20d": 28.2,
+      "rsi_14": 58.64,
+      "trend_r2": 0.665,
+      "news_sentiment": 0.151,
+      "news_veto": false,
+      "alpha_score": 0.645,
+      "eligible": true
+    },
+    {
       "ticker": "COR",
       "name": "Cencora",
       "sector": "Health Care",
@@ -1032,20 +1049,20 @@
       "eligible": true
     },
     {
-      "ticker": "DRI",
-      "name": "Darden Restaurants",
+      "ticker": "ITX.MC",
+      "name": "Inditex",
       "sector": "Consumer Discretionary",
-      "region": "US",
-      "price_eur": 232.16,
-      "change_1d_pct": -1.41,
-      "ret_3m": 25.01,
-      "rel_strength_spy": 30.01,
-      "vol_20d": 28.2,
-      "rsi_14": 58.64,
-      "trend_r2": 0.665,
-      "news_sentiment": 0.139,
+      "region": "Spain",
+      "price_eur": 59.4,
+      "change_1d_pct": -0.5,
+      "ret_3m": 13.31,
+      "rel_strength_spy": 18.31,
+      "vol_20d": 11.9,
+      "rsi_14": 54.74,
+      "trend_r2": 0.561,
+      "news_sentiment": 0.263,
       "news_veto": false,
-      "alpha_score": 0.644,
+      "alpha_score": 0.64,
       "eligible": true
     },
     {
@@ -1094,9 +1111,9 @@
       "vol_20d": 12.67,
       "rsi_14": 62.98,
       "trend_r2": 0.548,
-      "news_sentiment": 0.139,
+      "news_sentiment": 0.151,
       "news_veto": false,
-      "alpha_score": 0.635,
+      "alpha_score": 0.636,
       "eligible": true
     },
     {
@@ -1145,26 +1162,9 @@
       "vol_20d": 35.44,
       "rsi_14": 52.77,
       "trend_r2": 0.809,
-      "news_sentiment": 0.139,
+      "news_sentiment": 0.151,
       "news_veto": false,
-      "alpha_score": 0.629,
-      "eligible": true
-    },
-    {
-      "ticker": "SPOT",
-      "name": "Spotify Technology",
-      "sector": "Communication Services",
-      "region": "Europe",
-      "price_eur": 591.82,
-      "change_1d_pct": 0.18,
-      "ret_3m": 26.99,
-      "rel_strength_spy": 31.99,
-      "vol_20d": 27.38,
-      "rsi_14": 54.69,
-      "trend_r2": 0.624,
-      "news_sentiment": -0.043,
-      "news_veto": false,
-      "alpha_score": 0.628,
+      "alpha_score": 0.63,
       "eligible": true
     }
   ]

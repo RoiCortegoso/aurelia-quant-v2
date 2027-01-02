@@ -26,7 +26,7 @@
     "exposure_cap_pct": 45.0,
     "description": "Régimen DEFENSIVO (BEAR): SPY < SMA200, VIX 17.7. Prioridad a activos refugio (Oro/Bonos) y liquidez."
   },
-  "last_updated": "2027-01-02T17:40:56Z",
+  "last_updated": "2027-01-02T17:50:51Z",
   "last_run_status": "OK",
   "last_run_summary": "Escaneados 999/1000 activos (125 aptos) y 213 titulares en tiempo real de 21 fuentes. Régimen: BEAR · Mercados: Cripto 24/7. ⚠️ SHOCK MACRO EN NOTICIAS (-15% exp.)",
   "positions": [
@@ -50,7 +50,7 @@
       "unrealized_pnl_pct": 2.8,
       "weight_pct": 20.14,
       "opened_at": "2026-12-08T16:29:04Z",
-      "last_alpha_score": 0.334,
+      "last_alpha_score": 0.32,
       "news_alert": "Breaking SHY: Dylan Harper just misses a triple-double as the Spurs rout the Wizards 120-101 - ABC News - Breaking News, Latest News and Videos"
     },
     {
@@ -159,9 +159,9 @@
       "vol_20d": 17.12,
       "rsi_14": 61.8,
       "trend_r2": 0.747,
-      "news_sentiment": -0.003,
+      "news_sentiment": -0.005,
       "news_veto": false,
-      "alpha_score": 0.816,
+      "alpha_score": 0.815,
       "eligible": true
     },
     {
@@ -176,9 +176,9 @@
       "vol_20d": 3.19,
       "rsi_14": 63.11,
       "trend_r2": 0.611,
-      "news_sentiment": -0.049,
+      "news_sentiment": -0.055,
       "news_veto": true,
-      "alpha_score": 0.814,
+      "alpha_score": 0.813,
       "eligible": true
     },
     {
@@ -210,7 +210,7 @@
       "vol_20d": 19.7,
       "rsi_14": 60.71,
       "trend_r2": 0.849,
-      "news_sentiment": -0.06,
+      "news_sentiment": -0.058,
       "news_veto": false,
       "alpha_score": 0.8,
       "eligible": true
@@ -516,7 +516,7 @@
       "vol_20d": 21.84,
       "rsi_14": 60.77,
       "trend_r2": 0.748,
-      "news_sentiment": 0.022,
+      "news_sentiment": 0.024,
       "news_veto": true,
       "alpha_score": 0.71,
       "eligible": true
@@ -686,7 +686,7 @@
       "vol_20d": 31.05,
       "rsi_14": 61.96,
       "trend_r2": 0.714,
-      "news_sentiment": -0.005,
+      "news_sentiment": -0.011,
       "news_veto": false,
       "alpha_score": 0.673,
       "eligible": true
@@ -703,7 +703,7 @@
       "vol_20d": 4.63,
       "rsi_14": 62.47,
       "trend_r2": 0.681,
-      "news_sentiment": -0.005,
+      "news_sentiment": -0.011,
       "news_veto": false,
       "alpha_score": 0.673,
       "eligible": true
@@ -737,7 +737,7 @@
       "vol_20d": 19.03,
       "rsi_14": 55.26,
       "trend_r2": 0.592,
-      "news_sentiment": -0.005,
+      "news_sentiment": -0.011,
       "news_veto": false,
       "alpha_score": 0.667,
       "eligible": true
@@ -1145,9 +1145,9 @@
       "vol_20d": 27.38,
       "rsi_14": 54.69,
       "trend_r2": 0.624,
-      "news_sentiment": -0.03,
+      "news_sentiment": -0.029,
       "news_veto": false,
-      "alpha_score": 0.629,
+      "alpha_score": 0.63,
       "eligible": true
     },
     {
